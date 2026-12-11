@@ -1,0 +1,950 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p163.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Pensions",
+            "block_bbox": [
+                328,
+                155,
+                682,
+                233
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    328.0,
+                    155.0
+                ],
+                [
+                    682.0,
+                    155.0
+                ],
+                [
+                    682.0,
+                    233.0
+                ],
+                [
+                    328.0,
+                    233.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Accounting Policy: Pensions",
+            "block_bbox": [
+                353,
+                282,
+                1091,
+                343
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    353.0,
+                    282.0
+                ],
+                [
+                    1091.0,
+                    282.0
+                ],
+                [
+                    1091.0,
+                    343.0
+                ],
+                [
+                    353.0,
+                    343.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The HM Treasury Group operates several retirement benefit plans for its employees, including defined benefit plans, defined contribution plans and post-retirement healthcare benefits.",
+            "block_bbox": [
+                348,
+                355,
+                2153,
+                515
+            ],
+            "block_id": 2,
+            "block_order": 3,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    348.0,
+                    355.0
+                ],
+                [
+                    2153.0,
+                    355.0
+                ],
+                [
+                    2153.0,
+                    515.0
+                ],
+                [
+                    348.0,
+                    515.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Defined contribution schemes",
+            "block_bbox": [
+                355,
+                532,
+                1054,
+                587
+            ],
+            "block_id": 3,
+            "block_order": 4,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    355.0,
+                    532.0
+                ],
+                [
+                    1054.0,
+                    532.0
+                ],
+                [
+                    1054.0,
+                    587.0
+                ],
+                [
+                    355.0,
+                    587.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "A defined contribution plan is a pension arrangement where the employer pays fixed contributions into a separate fund. UK Government Investments Ltd (UKGI), Reclaim Fund Ltd (RFL), Pool Reinsurance Company Limited (Pool Re) and the Royal Household operate defined contribution schemes.",
+            "block_bbox": [
+                349,
+                607,
+                2170,
+                817
+            ],
+            "block_id": 4,
+            "block_order": 5,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    349.0,
+                    607.0
+                ],
+                [
+                    2170.0,
+                    607.0
+                ],
+                [
+                    2170.0,
+                    817.0
+                ],
+                [
+                    349.0,
+                    817.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Defined benefit schemes",
+            "block_bbox": [
+                356,
+                834,
+                941,
+                889
+            ],
+            "block_id": 5,
+            "block_order": 6,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    356.0,
+                    834.0
+                ],
+                [
+                    941.0,
+                    834.0
+                ],
+                [
+                    941.0,
+                    889.0
+                ],
+                [
+                    356.0,
+                    889.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "UK Asset Resolution (UKAR), and the Royal Household operate defined benefit schemes that are separate from the civil service pension schemes and accounted for under IAS 19 Employee Benefits.",
+            "block_bbox": [
+                352,
+                909,
+                2116,
+                1068
+            ],
+            "block_id": 6,
+            "block_order": 7,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    352.0,
+                    909.0
+                ],
+                [
+                    2116.0,
+                    909.0
+                ],
+                [
+                    2116.0,
+                    1068.0
+                ],
+                [
+                    352.0,
+                    1068.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Core Treasury, its Executive Agencies, the Office for Budget Responsibility (OBR) and the Royal Household (in addition to its funded defined benefit, and defined contribution schemes) participate in unfunded defined benefit schemes which are accounted for as defined contribution schemes. This is because the share of the underlying assets and liabilities of the scheme attributable to employees funded by the employer, $ ^{85} $ on a consistent and reasonable basis, is not possible.",
+            "block_bbox": [
+                350,
+                1084,
+                2144,
+                1405
+            ],
+            "block_id": 7,
+            "block_order": 8,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    350.0,
+                    1084.0
+                ],
+                [
+                    2144.0,
+                    1084.0
+                ],
+                [
+                    2144.0,
+                    1405.0
+                ],
+                [
+                    350.0,
+                    1405.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Pension benefits provided through civil service pension arrangements are detailed in the Remuneration Report. HM Treasury recognises the expected cost of future pension liabilities over the period during which it benefits from employees' service, by payment to civil service pension schemes of amounts calculated on an accruing basis. Liability for payment of future benefits is a charge on the scheme.",
+            "block_bbox": [
+                351,
+                1419,
+                2148,
+                1685
+            ],
+            "block_id": 8,
+            "block_order": 9,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    351.0,
+                    1419.0
+                ],
+                [
+                    2148.0,
+                    1419.0
+                ],
+                [
+                    2148.0,
+                    1685.0
+                ],
+                [
+                    351.0,
+                    1685.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The costs of defined contribution schemes are recognised as an expense in the Statement of Comprehensive Net Expenditure (SoCNE) as incurred. Prepaid contributions are recognised as an asset, to the extent that a cash refund or a reduction in future payments is available.",
+            "block_bbox": [
+                352,
+                1701,
+                1954,
+                1913
+            ],
+            "block_id": 9,
+            "block_order": 10,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    352.0,
+                    1701.0
+                ],
+                [
+                    1954.0,
+                    1701.0
+                ],
+                [
+                    1954.0,
+                    1913.0
+                ],
+                [
+                    352.0,
+                    1913.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Significant judgements and estimates",
+            "block_bbox": [
+                322,
+                2002,
+                1538,
+                2075
+            ],
+            "block_id": 10,
+            "block_order": 11,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    322.0,
+                    2002.0
+                ],
+                [
+                    1538.0,
+                    2002.0
+                ],
+                [
+                    1538.0,
+                    2075.0
+                ],
+                [
+                    322.0,
+                    2075.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The pension costs and obligations of the Group's defined benefit pension schemes are calculated in accordance with IAS 19 Employee Benefits on a range of actuarial assumptions including the discount rate, inflation rate and mortality. A small change in assumptions can have a significant impact on the valuation of the liabilities.",
+            "block_bbox": [
+                349,
+                2116,
+                2174,
+                2331
+            ],
+            "block_id": 11,
+            "block_order": 12,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    349.0,
+                    2116.0
+                ],
+                [
+                    2174.0,
+                    2116.0
+                ],
+                [
+                    2174.0,
+                    2331.0
+                ],
+                [
+                    349.0,
+                    2331.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "85 Or its equivalent in previous years.",
+            "block_bbox": [
+                320,
+                3093,
+                923,
+                3138
+            ],
+            "block_id": 12,
+            "block_order": null,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    3093.0
+                ],
+                [
+                    923.0,
+                    3093.0
+                ],
+                [
+                    923.0,
+                    3138.0
+                ],
+                [
+                    320.0,
+                    3138.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "162",
+            "block_bbox": [
+                217,
+                3205,
+                274,
+                3245
+            ],
+            "block_id": 13,
+            "block_order": null,
+            "group_id": 13,
+            "block_polygon_points": [
+                [
+                    217.0,
+                    3205.0
+                ],
+                [
+                    274.0,
+                    3205.0
+                ],
+                [
+                    274.0,
+                    3245.0
+                ],
+                [
+                    217.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                327,
+                3205,
+                1100,
+                3246
+            ],
+            "block_id": 14,
+            "block_order": null,
+            "group_id": 14,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    3205.0
+                ],
+                [
+                    1100.0,
+                    3205.0
+                ],
+                [
+                    1100.0,
+                    3246.0
+                ],
+                [
+                    327.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8688680529594421,
+                "coordinate": [
+                    328,
+                    155,
+                    682,
+                    233
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        328.0,
+                        155.0
+                    ],
+                    [
+                        682.0,
+                        155.0
+                    ],
+                    [
+                        682.0,
+                        233.0
+                    ],
+                    [
+                        328.0,
+                        233.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8491994738578796,
+                "coordinate": [
+                    353,
+                    282,
+                    1091,
+                    343
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        353.0,
+                        282.0
+                    ],
+                    [
+                        1091.0,
+                        282.0
+                    ],
+                    [
+                        1091.0,
+                        343.0
+                    ],
+                    [
+                        353.0,
+                        343.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9027550220489502,
+                "coordinate": [
+                    348,
+                    355,
+                    2153,
+                    515
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        348.0,
+                        355.0
+                    ],
+                    [
+                        2153.0,
+                        355.0
+                    ],
+                    [
+                        2153.0,
+                        515.0
+                    ],
+                    [
+                        348.0,
+                        515.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8064322471618652,
+                "coordinate": [
+                    355,
+                    532,
+                    1054,
+                    587
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        355.0,
+                        532.0
+                    ],
+                    [
+                        1054.0,
+                        532.0
+                    ],
+                    [
+                        1054.0,
+                        587.0
+                    ],
+                    [
+                        355.0,
+                        587.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9175377488136292,
+                "coordinate": [
+                    349,
+                    607,
+                    2170,
+                    817
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        349.0,
+                        607.0
+                    ],
+                    [
+                        2170.0,
+                        607.0
+                    ],
+                    [
+                        2170.0,
+                        817.0
+                    ],
+                    [
+                        349.0,
+                        817.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8216977715492249,
+                "coordinate": [
+                    356,
+                    834,
+                    941,
+                    889
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        356.0,
+                        834.0
+                    ],
+                    [
+                        941.0,
+                        834.0
+                    ],
+                    [
+                        941.0,
+                        889.0
+                    ],
+                    [
+                        356.0,
+                        889.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9226230978965759,
+                "coordinate": [
+                    352,
+                    909,
+                    2116,
+                    1068
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        352.0,
+                        909.0
+                    ],
+                    [
+                        2116.0,
+                        909.0
+                    ],
+                    [
+                        2116.0,
+                        1068.0
+                    ],
+                    [
+                        352.0,
+                        1068.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9506188035011292,
+                "coordinate": [
+                    350,
+                    1084,
+                    2144,
+                    1405
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        350.0,
+                        1084.0
+                    ],
+                    [
+                        2144.0,
+                        1084.0
+                    ],
+                    [
+                        2144.0,
+                        1405.0
+                    ],
+                    [
+                        350.0,
+                        1405.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9415218234062195,
+                "coordinate": [
+                    351,
+                    1419,
+                    2148,
+                    1685
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        351.0,
+                        1419.0
+                    ],
+                    [
+                        2148.0,
+                        1419.0
+                    ],
+                    [
+                        2148.0,
+                        1685.0
+                    ],
+                    [
+                        351.0,
+                        1685.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.92620450258255,
+                "coordinate": [
+                    352,
+                    1701,
+                    1954,
+                    1913
+                ],
+                "order": 10,
+                "polygon_points": [
+                    [
+                        352.0,
+                        1701.0
+                    ],
+                    [
+                        1954.0,
+                        1701.0
+                    ],
+                    [
+                        1954.0,
+                        1913.0
+                    ],
+                    [
+                        352.0,
+                        1913.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8764508366584778,
+                "coordinate": [
+                    322,
+                    2002,
+                    1538,
+                    2075
+                ],
+                "order": 11,
+                "polygon_points": [
+                    [
+                        322.0,
+                        2002.0
+                    ],
+                    [
+                        1538.0,
+                        2002.0
+                    ],
+                    [
+                        1538.0,
+                        2075.0
+                    ],
+                    [
+                        322.0,
+                        2075.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9363468885421753,
+                "coordinate": [
+                    349,
+                    2116,
+                    2174,
+                    2331
+                ],
+                "order": 12,
+                "polygon_points": [
+                    [
+                        349.0,
+                        2116.0
+                    ],
+                    [
+                        2174.0,
+                        2116.0
+                    ],
+                    [
+                        2174.0,
+                        2331.0
+                    ],
+                    [
+                        349.0,
+                        2331.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.8690090775489807,
+                "coordinate": [
+                    320,
+                    3093,
+                    923,
+                    3138
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        320.0,
+                        3093.0
+                    ],
+                    [
+                        923.0,
+                        3093.0
+                    ],
+                    [
+                        923.0,
+                        3138.0
+                    ],
+                    [
+                        320.0,
+                        3138.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7191383838653564,
+                "coordinate": [
+                    217,
+                    3205,
+                    274,
+                    3245
+                ],
+                "order": 13,
+                "polygon_points": [
+                    [
+                        217.0,
+                        3205.0
+                    ],
+                    [
+                        274.0,
+                        3205.0
+                    ],
+                    [
+                        274.0,
+                        3245.0
+                    ],
+                    [
+                        217.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8395525217056274,
+                "coordinate": [
+                    327,
+                    3205,
+                    1100,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        3205.0
+                    ],
+                    [
+                        1100.0,
+                        3205.0
+                    ],
+                    [
+                        1100.0,
+                        3246.0
+                    ],
+                    [
+                        327.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

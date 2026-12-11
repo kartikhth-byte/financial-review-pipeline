@@ -1,0 +1,431 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p019.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Related Issues and risks",
+            "block_bbox": [
+                325,
+                158,
+                1089,
+                221
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    325.0,
+                    158.0
+                ],
+                [
+                    1089.0,
+                    158.0
+                ],
+                [
+                    1089.0,
+                    221.0
+                ],
+                [
+                    325.0,
+                    221.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The below risk around the continued uncertainty and volatility in global markets and among international investors has been assessed as having the greatest potential impact on the delivery of HM Treasury's Growth objective.",
+            "block_bbox": [
+                319,
+                240,
+                2175,
+                398
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    240.0
+                ],
+                [
+                    2175.0,
+                    240.0
+                ],
+                [
+                    2175.0,
+                    398.0
+                ],
+                [
+                    319.0,
+                    398.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>Risk</td><td>Description</td><td>Mitigations</td></tr><tr><td>Delivery of the Growth Mission</td><td>The Growth Mission is the vehicle through which the government&#x27;s commitments to economic growth will be delivered. But the growth mission is dependent on wider macroeconomic factors. There is a risk that continuing high levels of uncertainty and volatility in global markets and among international investors could impact the UK&#x27;s ability to attract the investment needed to deliver growth opportunities. Broader risks to the economic outlook remain, with increased uncertainty, notably around global trade policy, and developments in the Middle East of particular concern.</td><td>The government is working to boost investor confidence and secure investment in opportunities across all regions of the UK. We have established a robust growth policy, strategy and delivery architecture to oversee the Growth Mission and drive delivery, including a Growth Delivery Unit, Growth Mission Board and regular reporting and monitoring on key workstreams.</td></tr></table>",
+            "block_bbox": [
+                336,
+                430,
+                2215,
+                1394
+            ],
+            "block_id": 2,
+            "block_order": null,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    336.0,
+                    430.0
+                ],
+                [
+                    2215.0,
+                    430.0
+                ],
+                [
+                    2215.0,
+                    1394.0
+                ],
+                [
+                    336.0,
+                    1394.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                331,
+                1457,
+                2219,
+                2802
+            ],
+            "block_id": 3,
+            "block_order": null,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    331.0,
+                    1457.0
+                ],
+                [
+                    2219.0,
+                    1457.0
+                ],
+                [
+                    2219.0,
+                    2802.0
+                ],
+                [
+                    331.0,
+                    2802.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "18",
+            "block_bbox": [
+                225,
+                3204,
+                268,
+                3245
+            ],
+            "block_id": 4,
+            "block_order": null,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    225.0,
+                    3204.0
+                ],
+                [
+                    268.0,
+                    3204.0
+                ],
+                [
+                    268.0,
+                    3245.0
+                ],
+                [
+                    225.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                327,
+                3205,
+                1100,
+                3246
+            ],
+            "block_id": 5,
+            "block_order": null,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    3205.0
+                ],
+                [
+                    1100.0,
+                    3205.0
+                ],
+                [
+                    1100.0,
+                    3246.0
+                ],
+                [
+                    327.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8657150864601135,
+                "coordinate": [
+                    325,
+                    158,
+                    1089,
+                    221
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        325.0,
+                        158.0
+                    ],
+                    [
+                        1089.0,
+                        158.0
+                    ],
+                    [
+                        1089.0,
+                        221.0
+                    ],
+                    [
+                        325.0,
+                        221.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.93123459815979,
+                "coordinate": [
+                    319,
+                    240,
+                    2175,
+                    398
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        319.0,
+                        240.0
+                    ],
+                    [
+                        2175.0,
+                        240.0
+                    ],
+                    [
+                        2175.0,
+                        398.0
+                    ],
+                    [
+                        319.0,
+                        398.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9703598022460938,
+                "coordinate": [
+                    336,
+                    430,
+                    2215,
+                    1394
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        336.0,
+                        430.0
+                    ],
+                    [
+                        2215.0,
+                        430.0
+                    ],
+                    [
+                        2215.0,
+                        1394.0
+                    ],
+                    [
+                        336.0,
+                        1394.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.7516864538192749,
+                "coordinate": [
+                    369,
+                    755,
+                    499,
+                    881
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        369.0,
+                        755.0
+                    ],
+                    [
+                        499.0,
+                        755.0
+                    ],
+                    [
+                        499.0,
+                        881.0
+                    ],
+                    [
+                        369.0,
+                        881.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9848270416259766,
+                "coordinate": [
+                    331,
+                    1457,
+                    2219,
+                    2802
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        331.0,
+                        1457.0
+                    ],
+                    [
+                        2219.0,
+                        1457.0
+                    ],
+                    [
+                        2219.0,
+                        2802.0
+                    ],
+                    [
+                        331.0,
+                        2802.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7314438223838806,
+                "coordinate": [
+                    225,
+                    3204,
+                    268,
+                    3245
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        225.0,
+                        3204.0
+                    ],
+                    [
+                        268.0,
+                        3204.0
+                    ],
+                    [
+                        268.0,
+                        3245.0
+                    ],
+                    [
+                        225.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8309688568115234,
+                "coordinate": [
+                    327,
+                    3205,
+                    1100,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        3205.0
+                    ],
+                    [
+                        1100.0,
+                        3205.0
+                    ],
+                    [
+                        1100.0,
+                        3246.0
+                    ],
+                    [
+                        327.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

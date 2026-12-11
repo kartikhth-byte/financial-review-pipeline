@@ -1,0 +1,828 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p107.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "doc_title",
+            "block_content": "Parliamentary Accountability and Audit Report",
+            "block_bbox": [
+                323,
+                153,
+                1588,
+                349
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    323.0,
+                    153.0
+                ],
+                [
+                    1588.0,
+                    153.0
+                ],
+                [
+                    1588.0,
+                    349.0
+                ],
+                [
+                    323.0,
+                    349.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The parliamentary accountability and audit report presents the department's expenditure against the budgets set by Parliament and the audit opinion on the financial statements prepared by the National Audit Office.",
+            "block_bbox": [
+                319,
+                478,
+                1179,
+                798
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    478.0
+                ],
+                [
+                    1179.0,
+                    478.0
+                ],
+                [
+                    1179.0,
+                    798.0
+                ],
+                [
+                    319.0,
+                    798.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Statement of Outturn\nagainst Parliamentary\nSupply (audited)",
+            "block_bbox": [
+                321,
+                850,
+                1159,
+                1112
+            ],
+            "block_id": 2,
+            "block_order": 3,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    850.0
+                ],
+                [
+                    1159.0,
+                    850.0
+                ],
+                [
+                    1159.0,
+                    1112.0
+                ],
+                [
+                    321.0,
+                    1112.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "In addition to the primary statements prepared under IFRS, the Government Financial Reporting Manual (FReM) requires HM Treasury to prepare a Statement of Outturn against Parliamentary Supply (SOPS) and supporting notes.",
+            "block_bbox": [
+                320,
+                1120,
+                1162,
+                1488
+            ],
+            "block_id": 3,
+            "block_order": 4,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    1120.0
+                ],
+                [
+                    1162.0,
+                    1120.0
+                ],
+                [
+                    1162.0,
+                    1488.0
+                ],
+                [
+                    320.0,
+                    1488.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The SOPS and related notes are subject to audit, as detailed in the Certificate and Report of the Comptroller and Auditor General to the House of Commons.",
+            "block_bbox": [
+                319,
+                1522,
+                1221,
+                1738
+            ],
+            "block_id": 4,
+            "block_order": 5,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    1522.0
+                ],
+                [
+                    1221.0,
+                    1522.0
+                ],
+                [
+                    1221.0,
+                    1738.0
+                ],
+                [
+                    319.0,
+                    1738.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The SOPS is a key accountability statement that shows how an entity has spent against the Supply Estimate in detail. Supply is the monetary provision (for resource and capital purposes) and cash (drawn primarily from the Consolidated Fund), that Parliament gives statutory authority for entities to utilise. The Estimate details supply and is voted on by Parliament at the start of the financial year.\nShould an entity exceed the limits set by their Supply Estimate, called control limits, the accounts will receive a qualified opinion.",
+            "block_bbox": [
+                319,
+                1773,
+                1236,
+                2349
+            ],
+            "block_id": 5,
+            "block_order": 6,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    1773.0
+                ],
+                [
+                    1236.0,
+                    1773.0
+                ],
+                [
+                    1236.0,
+                    2349.0
+                ],
+                [
+                    319.0,
+                    2349.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "",
+            "block_bbox": [
+                1298,
+                479,
+                2153,
+                695
+            ],
+            "block_id": 6,
+            "block_order": 7,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    1298.0,
+                    479.0
+                ],
+                [
+                    2153.0,
+                    479.0
+                ],
+                [
+                    2153.0,
+                    695.0
+                ],
+                [
+                    1298.0,
+                    695.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The format of the SOPS mirrors the Supply Estimates, published on gov.uk, to enable comparability between what Parliament approves and the final outturn.",
+            "block_bbox": [
+                1298,
+                728,
+                2226,
+                944
+            ],
+            "block_id": 7,
+            "block_order": 8,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    1298.0,
+                    728.0
+                ],
+                [
+                    2226.0,
+                    728.0
+                ],
+                [
+                    2226.0,
+                    944.0
+                ],
+                [
+                    1298.0,
+                    944.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The SOPS contain a summary table, detailing performance against the control limits that Parliament has voted on, cash spent (budgets are compiled on an accruals basis and so outturn won't exactly tie to cash spent) and administration.",
+            "block_bbox": [
+                1299,
+                980,
+                2215,
+                1348
+            ],
+            "block_id": 8,
+            "block_order": 9,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    1299.0,
+                    980.0
+                ],
+                [
+                    2215.0,
+                    980.0
+                ],
+                [
+                    2215.0,
+                    1348.0
+                ],
+                [
+                    1299.0,
+                    1348.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The supporting notes detail the following: Outturn by Estimate line, providing a more detailed breakdown (note 1); a reconciliation of outturn to net operating expenditure in the Statement of Comprehensive Net Expenditure (SOCNE), to tie the SOPS to the financial statements (note 2); a reconciliation of outturn to net cash requirement (note 3); and an analysis of income payable to the Consolidated Fund (note 4).",
+            "block_bbox": [
+                1296,
+                1387,
+                2230,
+                1963
+            ],
+            "block_id": 9,
+            "block_order": 10,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    1296.0,
+                    1387.0
+                ],
+                [
+                    2230.0,
+                    1387.0
+                ],
+                [
+                    2230.0,
+                    1963.0
+                ],
+                [
+                    1296.0,
+                    1963.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The SOPS and Estimates are compiled against the budgeting framework, which is similar but different to IFRS. HM Treasury sets the budgetary framework for government spending.",
+            "block_bbox": [
+                1297,
+                1997,
+                2139,
+                2264
+            ],
+            "block_id": 10,
+            "block_order": 11,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    1297.0,
+                    1997.0
+                ],
+                [
+                    2139.0,
+                    1997.0
+                ],
+                [
+                    2139.0,
+                    2264.0
+                ],
+                [
+                    1297.0,
+                    2264.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "106",
+            "block_bbox": [
+                217,
+                3204,
+                278,
+                3246
+            ],
+            "block_id": 11,
+            "block_order": null,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    217.0,
+                    3204.0
+                ],
+                [
+                    278.0,
+                    3204.0
+                ],
+                [
+                    278.0,
+                    3246.0
+                ],
+                [
+                    217.0,
+                    3246.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                327,
+                3205,
+                1100,
+                3246
+            ],
+            "block_id": 12,
+            "block_order": null,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    3205.0
+                ],
+                [
+                    1100.0,
+                    3205.0
+                ],
+                [
+                    1100.0,
+                    3246.0
+                ],
+                [
+                    327.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 6,
+                "label": "doc_title",
+                "score": 0.7389260530471802,
+                "coordinate": [
+                    323,
+                    153,
+                    1588,
+                    349
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        323.0,
+                        153.0
+                    ],
+                    [
+                        1588.0,
+                        153.0
+                    ],
+                    [
+                        1588.0,
+                        349.0
+                    ],
+                    [
+                        323.0,
+                        349.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.948282778263092,
+                "coordinate": [
+                    319,
+                    478,
+                    1179,
+                    798
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        319.0,
+                        478.0
+                    ],
+                    [
+                        1179.0,
+                        478.0
+                    ],
+                    [
+                        1179.0,
+                        798.0
+                    ],
+                    [
+                        319.0,
+                        798.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9268285036087036,
+                "coordinate": [
+                    321,
+                    850,
+                    1159,
+                    1112
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        321.0,
+                        850.0
+                    ],
+                    [
+                        1159.0,
+                        850.0
+                    ],
+                    [
+                        1159.0,
+                        1112.0
+                    ],
+                    [
+                        321.0,
+                        1112.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9436390995979309,
+                "coordinate": [
+                    320,
+                    1120,
+                    1162,
+                    1488
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        320.0,
+                        1120.0
+                    ],
+                    [
+                        1162.0,
+                        1120.0
+                    ],
+                    [
+                        1162.0,
+                        1488.0
+                    ],
+                    [
+                        320.0,
+                        1488.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9371219873428345,
+                "coordinate": [
+                    319,
+                    1522,
+                    1221,
+                    1738
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        319.0,
+                        1522.0
+                    ],
+                    [
+                        1221.0,
+                        1522.0
+                    ],
+                    [
+                        1221.0,
+                        1738.0
+                    ],
+                    [
+                        319.0,
+                        1738.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9566279053688049,
+                "coordinate": [
+                    319,
+                    1773,
+                    1236,
+                    2349
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        319.0,
+                        1773.0
+                    ],
+                    [
+                        1236.0,
+                        1773.0
+                    ],
+                    [
+                        1236.0,
+                        2349.0
+                    ],
+                    [
+                        319.0,
+                        2349.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9358385801315308,
+                "coordinate": [
+                    1298,
+                    479,
+                    2153,
+                    695
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        1298.0,
+                        479.0
+                    ],
+                    [
+                        2153.0,
+                        479.0
+                    ],
+                    [
+                        2153.0,
+                        695.0
+                    ],
+                    [
+                        1298.0,
+                        695.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9386851787567139,
+                "coordinate": [
+                    1298,
+                    728,
+                    2226,
+                    944
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        1298.0,
+                        728.0
+                    ],
+                    [
+                        2226.0,
+                        728.0
+                    ],
+                    [
+                        2226.0,
+                        944.0
+                    ],
+                    [
+                        1298.0,
+                        944.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9462841153144836,
+                "coordinate": [
+                    1299,
+                    980,
+                    2215,
+                    1348
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        1299.0,
+                        980.0
+                    ],
+                    [
+                        2215.0,
+                        980.0
+                    ],
+                    [
+                        2215.0,
+                        1348.0
+                    ],
+                    [
+                        1299.0,
+                        1348.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9566184282302856,
+                "coordinate": [
+                    1296,
+                    1387,
+                    2230,
+                    1963
+                ],
+                "order": 10,
+                "polygon_points": [
+                    [
+                        1296.0,
+                        1387.0
+                    ],
+                    [
+                        2230.0,
+                        1387.0
+                    ],
+                    [
+                        2230.0,
+                        1963.0
+                    ],
+                    [
+                        1296.0,
+                        1963.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9416419863700867,
+                "coordinate": [
+                    1297,
+                    1997,
+                    2139,
+                    2264
+                ],
+                "order": 11,
+                "polygon_points": [
+                    [
+                        1297.0,
+                        1997.0
+                    ],
+                    [
+                        2139.0,
+                        1997.0
+                    ],
+                    [
+                        2139.0,
+                        2264.0
+                    ],
+                    [
+                        1297.0,
+                        2264.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7186672687530518,
+                "coordinate": [
+                    217,
+                    3204,
+                    278,
+                    3246
+                ],
+                "order": 12,
+                "polygon_points": [
+                    [
+                        217.0,
+                        3204.0
+                    ],
+                    [
+                        278.0,
+                        3204.0
+                    ],
+                    [
+                        278.0,
+                        3246.0
+                    ],
+                    [
+                        217.0,
+                        3246.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8252241611480713,
+                "coordinate": [
+                    327,
+                    3205,
+                    1100,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        3205.0
+                    ],
+                    [
+                        1100.0,
+                        3205.0
+                    ],
+                    [
+                        1100.0,
+                        3246.0
+                    ],
+                    [
+                        327.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

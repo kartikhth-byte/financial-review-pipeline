@@ -1,0 +1,29 @@
+{
+  "chunks_expected": 1761,
+  "chunks_stored": 1761,
+  "chunks_indexed": 1761,
+  "missing_from_db": [],
+  "stored_not_indexed": [],
+  "cells": 4194,
+  "messages": 3,
+  "pages": 254,
+  "source_readback": [
+    {
+      "kind": "email",
+      "file": "Financial_Review_Incoming_Email.eml",
+      "status": "ok",
+      "sha256": "a65dec29efd2665601dd9417ecf84f124a651a520e6eb1427367a1724086a805"
+    },
+    {
+      "kind": "attachment",
+      "file": "001_Financial.pdf",
+      "status": "ok",
+      "sha256": "fe89016601a8cee2c78a991c6269a2227c7e395a7dfa87435008db8c4ef35369"
+    }
+  ],
+  "vector_backend": "vector(384)",
+  "embed_model": "st:BAAI/bge-small-en-v1.5",
+  "embedded_this_run": 1,
+  "seconds": 31.9,
+  "status": "ok"
+}

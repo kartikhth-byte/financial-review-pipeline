@@ -1,0 +1,889 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p063.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "Permanent Secretaries",
+            "block_bbox": [
+                325,
+                156,
+                1189,
+                232
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    325.0,
+                    156.0
+                ],
+                [
+                    1189.0,
+                    156.0
+                ],
+                [
+                    1189.0,
+                    232.0
+                ],
+                [
+                    325.0,
+                    232.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                331,
+                460,
+                732,
+                904
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    331.0,
+                    460.0
+                ],
+                [
+                    732.0,
+                    460.0
+                ],
+                [
+                    732.0,
+                    904.0
+                ],
+                [
+                    331.0,
+                    904.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "1. James Bowler CB\nPermanent Secretary and Principal Accounting Officer",
+            "block_bbox": [
+                323,
+                948,
+                1307,
+                1034
+            ],
+            "block_id": 2,
+            "block_order": 1,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    323.0,
+                    948.0
+                ],
+                [
+                    1307.0,
+                    948.0
+                ],
+                [
+                    1307.0,
+                    1034.0
+                ],
+                [
+                    323.0,
+                    1034.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "James Bowler CB is the Permanent Secretary and Principal Accounting Officer (PAO) for HM Treasury.",
+            "block_bbox": [
+                320,
+                1068,
+                2140,
+                1116
+            ],
+            "block_id": 3,
+            "block_order": 2,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    1068.0
+                ],
+                [
+                    2140.0,
+                    1068.0
+                ],
+                [
+                    2140.0,
+                    1116.0
+                ],
+                [
+                    320.0,
+                    1116.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "As the Permanent Secretary and PAO for HM Treasury Group, James is responsible for the delivery of the department's strategy and is accountable to Parliament for the organisation and management of the department. This includes its use of public money and stewardship of assets. He also has overall responsibility for the delivery of the priorities of ministers and the decisions and actions taken by Treasury officials.",
+            "block_bbox": [
+                319,
+                1147,
+                2148,
+                1363
+            ],
+            "block_id": 4,
+            "block_order": 3,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    317.3587646484375,
+                    1162.013427734375
+                ],
+                [
+                    2147.0,
+                    1147.0
+                ],
+                [
+                    2148.64111328125,
+                    1346.986572265625
+                ],
+                [
+                    318.999755859375,
+                    1362.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "As at 31 March 2025, the department's Second Permanent Secretaries Beth Russell CB and Sam Beckett CB supported the Permanent Secretary.",
+            "block_bbox": [
+                320,
+                1394,
+                2180,
+                1483
+            ],
+            "block_id": 5,
+            "block_order": 4,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    1394.0
+                ],
+                [
+                    2180.0,
+                    1394.0
+                ],
+                [
+                    2180.0,
+                    1483.0
+                ],
+                [
+                    320.0,
+                    1483.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                332,
+                1597,
+                732,
+                2045
+            ],
+            "block_id": 6,
+            "block_order": null,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    332.0,
+                    1597.0
+                ],
+                [
+                    732.0,
+                    1597.0
+                ],
+                [
+                    732.0,
+                    2045.0
+                ],
+                [
+                    332.0,
+                    2045.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "2. Beth Russell CB\nTax, Welfare and Growth",
+            "block_bbox": [
+                325,
+                2088,
+                769,
+                2173
+            ],
+            "block_id": 7,
+            "block_order": 5,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    325.0,
+                    2088.0
+                ],
+                [
+                    769.0,
+                    2088.0
+                ],
+                [
+                    769.0,
+                    2173.0
+                ],
+                [
+                    325.0,
+                    2173.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Beth Russell CB supports the Permanent Secretary in the running and oversight of the department. Beth is responsible for Tax, Welfare and Growth policy, as well as leadership of the Darlington Economic Campus.",
+            "block_bbox": [
+                323,
+                2208,
+                849,
+                2553
+            ],
+            "block_id": 8,
+            "block_order": 6,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    323.0,
+                    2208.0
+                ],
+                [
+                    849.0,
+                    2208.0
+                ],
+                [
+                    849.0,
+                    2553.0
+                ],
+                [
+                    323.0,
+                    2553.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                1000,
+                1596,
+                1402,
+                2046
+            ],
+            "block_id": 9,
+            "block_order": null,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    1000.0,
+                    1596.0
+                ],
+                [
+                    1402.0,
+                    1596.0
+                ],
+                [
+                    1402.0,
+                    2046.0
+                ],
+                [
+                    1000.0,
+                    2046.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "3. Sam Beckett CB\nChief Economic Adviser",
+            "block_bbox": [
+                995,
+                2088,
+                1425,
+                2173
+            ],
+            "block_id": 10,
+            "block_order": 7,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    995.0,
+                    2088.0
+                ],
+                [
+                    1425.0,
+                    2088.0
+                ],
+                [
+                    1425.0,
+                    2173.0
+                ],
+                [
+                    995.0,
+                    2173.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Sam Beckett CB is responsible for HM Treasury's work programme, on supporting the government's objectives on macroeconomic stability, HM Treasury's relationships on monetary policy and the wider economic community. Sam is Chief Economic Adviser and leads the Government Economic Service.",
+            "block_bbox": [
+                991,
+                2206,
+                1604,
+                2637
+            ],
+            "block_id": 11,
+            "block_order": 8,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    991.0,
+                    2206.0
+                ],
+                [
+                    1604.0,
+                    2206.0
+                ],
+                [
+                    1604.0,
+                    2637.0
+                ],
+                [
+                    991.0,
+                    2637.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "62",
+            "block_bbox": [
+                225,
+                3205,
+                269,
+                3245
+            ],
+            "block_id": 12,
+            "block_order": null,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    225.0,
+                    3205.0
+                ],
+                [
+                    269.0,
+                    3205.0
+                ],
+                [
+                    269.0,
+                    3245.0
+                ],
+                [
+                    225.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                327,
+                3205,
+                1099,
+                3246
+            ],
+            "block_id": 13,
+            "block_order": null,
+            "group_id": 13,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    3205.0
+                ],
+                [
+                    1099.0,
+                    3205.0
+                ],
+                [
+                    1099.0,
+                    3246.0
+                ],
+                [
+                    327.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.7658939361572266,
+                "coordinate": [
+                    325,
+                    156,
+                    1189,
+                    232
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        325.0,
+                        156.0
+                    ],
+                    [
+                        1189.0,
+                        156.0
+                    ],
+                    [
+                        1189.0,
+                        232.0
+                    ],
+                    [
+                        325.0,
+                        232.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9539199471473694,
+                "coordinate": [
+                    331,
+                    460,
+                    732,
+                    904
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        331.0,
+                        460.0
+                    ],
+                    [
+                        732.0,
+                        460.0
+                    ],
+                    [
+                        732.0,
+                        904.0
+                    ],
+                    [
+                        331.0,
+                        904.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.44609254598617554,
+                "coordinate": [
+                    323,
+                    948,
+                    1307,
+                    1034
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        323.0,
+                        948.0
+                    ],
+                    [
+                        1307.0,
+                        948.0
+                    ],
+                    [
+                        1307.0,
+                        1034.0
+                    ],
+                    [
+                        323.0,
+                        1034.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8429548740386963,
+                "coordinate": [
+                    320,
+                    1068,
+                    2140,
+                    1116
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        320.0,
+                        1068.0
+                    ],
+                    [
+                        2140.0,
+                        1068.0
+                    ],
+                    [
+                        2140.0,
+                        1116.0
+                    ],
+                    [
+                        320.0,
+                        1116.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9449452757835388,
+                "coordinate": [
+                    319,
+                    1147,
+                    2148,
+                    1363
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        317.3587646484375,
+                        1162.013427734375
+                    ],
+                    [
+                        2147.0,
+                        1147.0
+                    ],
+                    [
+                        2148.64111328125,
+                        1346.986572265625
+                    ],
+                    [
+                        318.999755859375,
+                        1362.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8982129096984863,
+                "coordinate": [
+                    320,
+                    1394,
+                    2180,
+                    1483
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        320.0,
+                        1394.0
+                    ],
+                    [
+                        2180.0,
+                        1394.0
+                    ],
+                    [
+                        2180.0,
+                        1483.0
+                    ],
+                    [
+                        320.0,
+                        1483.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9474419355392456,
+                "coordinate": [
+                    332,
+                    1597,
+                    732,
+                    2045
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        332.0,
+                        1597.0
+                    ],
+                    [
+                        732.0,
+                        1597.0
+                    ],
+                    [
+                        732.0,
+                        2045.0
+                    ],
+                    [
+                        332.0,
+                        2045.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8293852210044861,
+                "coordinate": [
+                    325,
+                    2088,
+                    769,
+                    2173
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        325.0,
+                        2088.0
+                    ],
+                    [
+                        769.0,
+                        2088.0
+                    ],
+                    [
+                        769.0,
+                        2173.0
+                    ],
+                    [
+                        325.0,
+                        2173.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9383997917175293,
+                "coordinate": [
+                    323,
+                    2208,
+                    849,
+                    2553
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        323.0,
+                        2208.0
+                    ],
+                    [
+                        849.0,
+                        2208.0
+                    ],
+                    [
+                        849.0,
+                        2553.0
+                    ],
+                    [
+                        323.0,
+                        2553.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9504982233047485,
+                "coordinate": [
+                    1000,
+                    1596,
+                    1402,
+                    2046
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1000.0,
+                        1596.0
+                    ],
+                    [
+                        1402.0,
+                        1596.0
+                    ],
+                    [
+                        1402.0,
+                        2046.0
+                    ],
+                    [
+                        1000.0,
+                        2046.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.822076678276062,
+                "coordinate": [
+                    995,
+                    2088,
+                    1425,
+                    2173
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        995.0,
+                        2088.0
+                    ],
+                    [
+                        1425.0,
+                        2088.0
+                    ],
+                    [
+                        1425.0,
+                        2173.0
+                    ],
+                    [
+                        995.0,
+                        2173.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9412268400192261,
+                "coordinate": [
+                    991,
+                    2206,
+                    1604,
+                    2637
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        991.0,
+                        2206.0
+                    ],
+                    [
+                        1604.0,
+                        2206.0
+                    ],
+                    [
+                        1604.0,
+                        2637.0
+                    ],
+                    [
+                        991.0,
+                        2637.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7159810066223145,
+                "coordinate": [
+                    225,
+                    3205,
+                    269,
+                    3245
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        225.0,
+                        3205.0
+                    ],
+                    [
+                        269.0,
+                        3205.0
+                    ],
+                    [
+                        269.0,
+                        3245.0
+                    ],
+                    [
+                        225.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.824553906917572,
+                "coordinate": [
+                    327,
+                    3205,
+                    1099,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        3205.0
+                    ],
+                    [
+                        1099.0,
+                        3205.0
+                    ],
+                    [
+                        1099.0,
+                        3246.0
+                    ],
+                    [
+                        327.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

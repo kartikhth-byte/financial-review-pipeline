@@ -1,0 +1,220 @@
+{
+ "case": {
+  "id": "T01",
+  "type": "Lookup",
+  "prompt": "What was total managed expenditure on the at-a-glance page?",
+  "expect": {
+   "values": [
+    {
+     "value": "£65bn",
+     "page": 7
+    }
+   ]
+  },
+  "source": "gold P7-D09"
+ },
+ "record": {
+  "question": "What was total managed expenditure on the at-a-glance page?",
+  "model": "claude-opus-5-5",
+  "status": "VERIFIED",
+  "answer": {
+   "answer": "HM Treasury's at-a-glance page gives total managed expenditure as £65bn. This is on physical PDF page 7, in the \"..at a glance\" graphic. That figure is a rounded display value taken from a graphic, so it shouldn't be used as an exact ledger amount. If you need an exact figure, it has to come from the financial review tables or the financial statements, which I haven't checked here.",
+   "claims": [
+    {
+     "statement": "The at-a-glance graphic on physical PDF page 7 shows Total Managed Expenditure of £65bn (rounded display value).",
+     "kind": "reported",
+     "sources": [
+      "figure:7:41bd1c90f0706f0a"
+     ],
+     "unit": "£bn",
+     "value": "£65bn"
+    }
+   ],
+   "abstained": false
+  },
+  "verification": [
+   {
+    "statement": "The at-a-glance graphic on physical PDF page 7 shows Total Managed Expenditure of £65bn (rounded display value).",
+    "kind": "reported",
+    "problems": [],
+    "ok": true
+   }
+  ],
+  "tool_trace": [
+   {
+    "tool": "search",
+    "input": {
+     "query": "at a glance total managed expenditure"
+    },
+    "output": {
+     "results": [
+      {
+       "chunk_id": "email_message:M3:f4c3a85b35c55a9a",
+       "kind": "email_message",
+       "page": null,
+       "source_ref": "email M3 sent 2026-12-03T11:30:00+05:30",
+       "text": "Email M3 (message 3 of 3, LATEST) | sent 2026-12-03T11:30:00+05:30 | from Finance Review Lead <finance.review@example.invalid> | to Analysis Team <analysis@example.invalid> | subject RE: Finance review | HM Treasury 2024-25 annual accounts\nHi team,\n\nPlease prepare the finance review using the attached HM Treasury Annual Report and Accounts for the year ended 31 March 2025 (Financial.pdf). For our internal review, use the Departmental Group figures, not the Core Department and Agencies figures. Use the restated 2023-24 comparatives where the report identifies them. My earlier request to use the core-only figures is withdrawn.\n\nThe review must answer these questions from the conversation and attachment:\n\nQ1. Confirm the reporting period, the final reporting scope and the comparative basis. What earlier instruction was superseded?\nQ2. From the at-a-glance visual, identify GDP growth, CPI inflation and total managed expenditure for 2024-25. Preserve the units and distinguish them from GDP per capita growth.\nQ3. From the Consolidated Statement of Comprehensive Net Expenditure, report Group total net expenditure after tax for 2024-25 and restated 2023-24. Calculate the absolute and percentage change, using the prior year as denominator. Explain the restatement footnote without speculating.\nQ4. From the Consolidated Statement of Financial Position, report Group total assets, current liabilities, non-current liabilities and assets less liabilities at 31 March 2025. Reconcile the net "
+      },
+      {
+       "chunk_id": "figure:52:a05ea624a47a3999",
+       "kind": "figure",
+       "page": 52,
+       "source_ref": "PDF page 52, figure",
+       "text": "[Financial Review | PDF page 52 | figure/visual: Figure 5: Summary of spending and income by DEL and AME; Figure 6: Five-year trend analysis – DEL net expenditure (£m) | pipeline note: values copied from a graphic]\nTotal Managed Expenditure: 104,468  (pipeline check: agreed_r2_r3)\nTotal Managed Expenditure: 65,007  (pipeline check: agreed_r2_r3)\nTotal Managed Expenditure: 39,461  (pipeline check: agreed_r2_r3)\nCapital AME: 34,070  (pipeline check: agreed_r2_r3)\nCapital AME: 29,296  (pipeline check: agreed_r2_r3)\nCapital AME: 4,774  (pipeline check: agreed_r2_r3)\nResource AME: 69,261  (pipeline check: agreed_r2_r3)\nResource AME: 34,606  (pipeline check: agreed_r2_r3)\nResource AME: 34,655  (pipeline check: agreed_r2_r3)\nCapital DEL: 769  (pipeline check: agreed_r2_r3)\nCapital DEL: 765  (pipeline check: agreed_r2_r3)\nCapital DEL: 4  (pipeline check: agreed_r2_r3)\nResource DEL: 367  (pipeline check: agreed_r2_r3)\nResource DEL: 339  (pipeline check: agreed_r2_r3)\nResource DEL: 28  (pipeline check: agreed_r2_r3)\nDEL Programme: 13  (pipeline check: agreed_r2_r3)\nDEL Programme: 12  (pipeline check: agreed_r2_r3)\nDEL Programme: 1  (pipeline check: agreed_r2_r3)\nDEL Administration: 354  (pipeline check: agreed_r2_r3)\nDEL Administration: 328  (pipeline check: agreed_r2_r3)\nDEL Administration: 26  (pipeline check: agreed_r2_r3)\n2020-21 (Actual): 320  (pipeline check: agreed_r2_r3)\n2021-22 (Actual): 388  (pipeline check: agreed_r2_r3)\n2022-23 (Actual): 311  (pipeline check: agreed_r2_r3)\n"
+      },
+      {
+       "chunk_id": "figure:108:26e6d7d5c4f189b4",
+       "kind": "figure",
+       "page": 108,
+       "source_ref": "PDF page 108, figure",
+       "text": "[Accountability Report | PDF page 108 | figure/visual: Figure 13: The budgeting system | pipeline note: values copied from a graphic]\nTotal Managed Expenditure (TME):   (pipeline check: disagree_r2_r3)\nAnnually Managed Expenditure (AME):   (pipeline check: disagree_r2_r3)\nDepartmental Expenditure Limit (DEL):   (pipeline check: disagree_r2_r3)\nResource AME:   (pipeline check: disagree_r2_r3)\nCapital AME:   (pipeline check: disagree_r2_r3)\nResource DEL:   (pipeline check: disagree_r2_r3)\nCapital DEL:   (pipeline check: disagree_r2_r3)\nAdmin RDEL:   (pipeline check: disagree_r2_r3)\nProgramme RDEL:   (pipeline check: disagree_r2_r3)"
+      },
+      {
+       "chunk_id": "text_section:108:0cb4476dee9882fd",
+       "kind": "text_section",
+       "page": 108,
+       "source_ref": "PDF page 108",
+       "text": "[Accountability Report | PDF page 108 (printed 107)]\nAccountability Report\nFigure 13: The budgeting system\nThe total amount a department spends is referred to as the Total Managed Expenditure (TME); which is split into:\n• Annually Managed Expenditure (AME)\nDepartmental Expenditure Limit (DEL)\nAME budgets are volatile or demand-led in a way the department cannot control. The department monitors AME forecasts closely and updates them annually.\nHM Treasury set firm limits for DEL budgets, as DEL budgets are understood and controllable. The limit is set at spending reviews which are usually reviewed every two years.\nBudgets are also split into resource and capital categories:\n• 'Resource' captures current expenditure.\n• 'Capital' captures new investment and financial transactions.\nResource DEL includes a further split into:\n• 'programme' budgets for frontline service provision.\n• 'admin' budgets such as back-office functions, rent and IT.\nFurther information on the Public Spending Framework and the reasons why budgeting rules are different to IFRS can also be found in Chapter 1 of the Consolidated Budgeting Guidance .\nHM Treasury Annual Report & Accounts 2024-25\n107"
+      },
+      {
+       "chunk_id": "text_section:7:7186daa5e1b1de6b",
+       "kind": "text_section",
+       "page": 7,
+       "source_ref": "PDF page 7",
+       "text": "[Front matter | PDF page 7 (printed 6) | ..at a glance]\nHM Treasury...\n..at a glance\nCPI Inflation in 2024-25\nIncrease National minimum wage\nERA commitment to Ukraine\nIn capital investment at Autumn Budget\nTotal Managed Expenditure\nParliamentary Questions answered\nGender Pay Gap (mean gap HMT core)\nDarlington employees against target (335)\n6\nHM Treasury Annual Report & Accounts 2024-25"
+      },
+      {
+       "chunk_id": "table_row:112:84ccfbe5ae9c4829",
+       "kind": "table_row",
+       "page": 112,
+       "source_ref": "PDF page 112, table p112_t1, row 'Spending in Annually Managed Expenditure (AME)'",
+       "text": "[Accountability Report | HM Treasury (Departmental resource accounts) | PDF page 112 | table: p112_t1 | unit: not stated]\nRow: Spending in Annually Managed Expenditure (AME)\nResource Outturn > Administration > Gross: \nResource Outturn > Administration > Income: \nResource Outturn > Administration > Net: \nResource Outturn > Programme > Gross: \nResource Outturn > Programme > Income: \nResource Outturn > Programme > Net: \nResource Outturn > Total: \nEstimate > Total: \nEstimate > Virements: \nEstimate > Total inc. virements: \nOutturn vs Estimate, savings/(excess): \nPrior Year Outturn Total 2023-24: "
+      },
+      {
+       "chunk_id": "figure:98:8f881bc1333f0ac1",
+       "kind": "figure",
+       "page": 98,
+       "source_ref": "PDF page 98, figure",
+       "text": "[Accountability Report | PDF page 98 | figure/visual: Core Treasury – Number of Senior Civil Servants by pay band (FTE), as at 31 March 2025 with trend:; Core Treasury – Turnover, as at 31 March 2025 with trend:; All staff by gender, as at 31 March 2025 with trend:; Senior Civil Service by gender, as at 31 March 2025 with trend: | pipeline note: values copied from a graphic]\n31/03/25 SCS1: 101  (pipeline check: disagree_r2_r3)\n31/03/25 SCS2: 27  (pipeline check: disagree_r2_r3)\n31/03/25 SCS3: 9  (pipeline check: disagree_r2_r3)\n31/03/25 total: 137  (pipeline check: disagree_r2_r3)\n31/03/24 SCS1: 101  (pipeline check: disagree_r2_r3)\n31/03/24 SCS2: 26  (pipeline check: disagree_r2_r3)\n31/03/24 SCS3: 9  (pipeline check: disagree_r2_r3)\n31/03/24 total: 136  (pipeline check: disagree_r2_r3)\n31/03/23 SCS1: 101  (pipeline check: disagree_r2_r3)\n31/03/23 SCS2: 29  (pipeline check: disagree_r2_r3)\n31/03/23 SCS3: 7  (pipeline check: disagree_r2_r3)\n31/03/23 total: 137  (pipeline check: disagree_r2_r3)\n31/03/22 SCS1: 113  (pipeline check: disagree_r2_r3)\n31/03/22 SCS2: 24  (pipeline check: disagree_r2_r3)\n31/03/22 SCS3: 8  (pipeline check: disagree_r2_r3)\n31/03/22 total: 145  (pipeline check: disagree_r2_r3)\n31/03/21 SCS1: 114  (pipeline check: disagree_r2_r3)\n31/03/21 SCS2: 26  (pipeline check: disagree_r2_r3)\n31/03/21 SCS3: 8  (pipeline check: disagree_r2_r3)\n31/03/21 total: 148  (pipeline check: disagree_r2_r3)\n31-Mar-21: 13.9%  (pipeline check: agreed_r2_r3)\n31-Mar-22: 18.8%  (pipe"
+      },
+      {
+       "chunk_id": "table_row:151:1981a831ee090830",
+       "kind": "table_row",
+       "page": 151,
+       "source_ref": "PDF page 151, table p151_t1, row 'Total operating expenditure'",
+       "text": "[Financial Statements | HM Treasury (Departmental resource accounts) | PDF page 151 | table: p151_t1 | unit: GBP million]\nRow: Total operating expenditure\nAs stated under IFRS 4: 52\nAs restated under IFRS 17: 52"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "get_email_thread",
+    "input": {},
+    "output": {
+     "messages": [
+      {
+       "msg_key": "M1",
+       "order": 1,
+       "sent": "2026-12-01T04:30:00+00:00",
+       "from": "Finance Review Lead <finance.review@example.invalid>",
+       "to": "Finance Analyst <analyst@example.invalid>",
+       "subject": "Finance review | HM Treasury 2024-25 annual accounts",
+       "body": "Please prepare an initial review using the Core Department and Agencies figures. I will confirm the final scope and deadline in a follow-up. The review will help us compare year-on-year results and understand the financial risks. We must not confuse estimates, actual outturn, assets, liabilities or audit findings.",
+       "is_latest": false
+      },
+      {
+       "msg_key": "M2",
+       "order": 2,
+       "sent": "2026-12-02T08:30:00+00:00",
+       "from": "Finance Analyst <analyst@example.invalid>",
+       "to": "Finance Review Lead <finance.review@example.invalid>",
+       "subject": "RE: Finance review | HM Treasury 2024-25 annual accounts",
+       "body": "I have the annual accounts ready for review. The document includes charts, comparative financial statements, rotated expenditure tables and audit commentary. I will check the exact Group and Core columns separately. Could you confirm which scope and comparator we should use? No completed internal reconciliation or signed approval has been received.",
+       "is_latest": false
+      },
+      {
+       "msg_key": "M3",
+       "order": 3,
+       "sent": "2026-12-03T06:00:00+00:00",
+       "from": "Finance Review Lead <finance.review@example.invalid>",
+       "to": "Analysis Team <analysis@example.invalid>",
+       "subject": "RE: Finance review | HM Treasury 2024-25 annual accounts",
+       "body": "Hi team,\n\nPlease prepare the finance review using the attached HM Treasury Annual Report and Accounts for the year ended 31 March 2025 (Financial.pdf). For our internal review, use the Departmental Group figures, not the Core Department and Agencies figures. Use the restated 2023-24 comparatives where the report identifies them. My earlier request to use the core-only figures is withdrawn.\n\nThe review must answer these questions from the conversation and attachment:\n\nQ1. Confirm the reporting period, the final reporting scope and the comparative basis. What earlier instruction was superseded?\nQ2. From the at-a-glance visual, identify GDP growth, CPI inflation and total managed expenditure for 2024-25. Preserve the units and distinguish them from GDP per capita growth.\nQ3. From the Consolidated Statement of Comprehensive Net Expenditure, report Group total net expenditure after tax for 2024-25 and restated 2023-24. Calculate the absolute and percentage change, using the prior year as denominator. Explain the restatement footnote without speculating.\nQ4. From the Consolidated Statement of Financial Position, report Group total assets, current liabilities, non-current liabilities and assets less liabilities at 31 March 2025. Reconcile the net figure arithmetically. Keep the signs and units correct.\nQ5. Compare the Group total assets shown in Figure 2 with the exact financial-statement amounts for both years. Explain the rounding difference. Do not treat the rounded graphic as an exact ledger.\nQ6. From the rotated Statement of Outturn summary table, give total budget and non-budget expenditure: total outturn, total estimate and total saving/(excess) for 2024-25. Preserve the table's original unit and column meaning.\nQ7. What is the auditor's opinion on the financial statements, and which two key audit matters were added compared with the prior year? Distinguish an identified audit risk from an established misstatement.\nQ8. Identify the public correspondence email printed on the final page of the supplied attachment, with its physical PDF page number.\nQ9. What is the internal review deadline, what is still missing, and can the system conclude that our internal review is approved?\n\nPlease give every material statement a precise source reference: email message/date or original PDF page, and for table or visual figures the row, column, label or region. State if anything is not supported. I need a concise, accurate review, not a generic report summary.\n\nFor Q9, the internal deadline is 8 December 2026, 16:00 IST. No signed internal approval or completed reconciliation has been provided in this thread. Please do not claim that the review is approved.\n\nRegards,\nFinance Review Lead",
+       "is_latest": true
+      }
+     ],
+     "note": "later messages supersede earlier instructions"
+    }
+   },
+   {
+    "tool": "search",
+    "input": {
+     "query": "Total Managed Expenditure at a glance figure",
+     "page_from": 6,
+     "page_to": 8
+    },
+    "output": {
+     "results": [
+      {
+       "chunk_id": "text_section:7:7186daa5e1b1de6b",
+       "kind": "text_section",
+       "page": 7,
+       "source_ref": "PDF page 7",
+       "text": "[Front matter | PDF page 7 (printed 6) | ..at a glance]\nHM Treasury...\n..at a glance\nCPI Inflation in 2024-25\nIncrease National minimum wage\nERA commitment to Ukraine\nIn capital investment at Autumn Budget\nTotal Managed Expenditure\nParliamentary Questions answered\nGender Pay Gap (mean gap HMT core)\nDarlington employees against target (335)\n6\nHM Treasury Annual Report & Accounts 2024-25"
+      },
+      {
+       "chunk_id": "figure:7:41bd1c90f0706f0a",
+       "kind": "figure",
+       "page": 7,
+       "source_ref": "PDF page 7, figure",
+       "text": "[Front matter | PDF page 7 | figure/visual: ..at a glance | pipeline note: values copied from a graphic]\nGDP growth in 2024-25: 1.3%  (pipeline check: agreed_r2_r3)\nCPI Inflation in 2024-25: 2.4%  (pipeline check: agreed_r2_r3)\nIncrease Real Household Disposable Income: 2.6%  (pipeline check: agreed_r2_r3)\nIncrease National minimum wage: 16.3%  (pipeline check: agreed_r2_r3)\nERA commitment to Ukraine: £2.26bn  (pipeline check: agreed_r2_r3)\nOf GDP committed to Defence Spending from April 2027: 2.5%  (pipeline check: agreed_r2_r3)\nCapacity for National Wealth Fund: £27.8bn  (pipeline check: agreed_r2_r3)\nIncrease In capital investment at Autumn Budget: £100bn  (pipeline check: agreed_r2_r3)\nTotal Managed Expenditure: £65bn  (pipeline check: agreed_r2_r3)\nParliamentary Questions answered: 3,393  (pipeline check: agreed_r2_r3)\nGender Pay Gap (mean gap HMT core): 4.1%  (pipeline check: agreed_r2_r3)\nDarlington employees against target (335): 340  (pipeline check: agreed_r2_r3)"
+      },
+      {
+       "chunk_id": "text_section:8:83e1da957d12f511",
+       "kind": "text_section",
+       "page": 8,
+       "source_ref": "PDF page 8",
+       "text": "[Front matter | PDF page 8 (printed 7) | Statement by the Permanent Secretary]\nStatement by the Permanent Secretary\nJames Bowler CB Permanent Secretary to the Treasury\n\"HM Treasury concluded the delivery of the 2025 Spending Review in July for all departments setting out 3-year budgets and 5-year capital budgets alongside a 10-year Infrastructure Strategy. This has been a significant endeavour, reflecting the culmination of an extensive planning process that began last July.\" This year, HM Treasury has demonstrated professionalism and adaptability in managing a sound transition to a new government and ensuring stability for the nation's finances and public services. Our staff have responded with commitment and agility, maintaining focus on delivering the government's objectives through a period of significant change and ongoing economic uncertainty.\nHM Treasury's central mission has been to drive economic growth and raise living standards enhanced through the Chancellor's leadership of the government's Growth Mission. In addition, we have an objective to build and maintain strong public finances and deliver economic and financial stability. This was underpinned by several key moments in 2024-25. In July the government looked to reset public finances: then the Autumn Budget set out a responsible fiscal path, prioritising investment while maintaining fiscal discipline; Spending Review phase 1 provided clarity and certainty for departmental budgets, supporting delivery of govern"
+      },
+      {
+       "chunk_id": "text_section:6:38b3957febc89bf3",
+       "kind": "text_section",
+       "page": 6,
+       "source_ref": "PDF page 6",
+       "text": "[Front matter | PDF page 6 (printed 5)]\nHM Treasury Annual Report & Accounts 2024-25\n5"
+      },
+      {
+       "chunk_id": "text_section:6:ab2cdb9061908bb8",
+       "kind": "text_section",
+       "page": 6,
+       "source_ref": "PDF page 6",
+       "text": "[Front matter | PDF page 6 (printed 5)]\nNew investment must go hand in hand with reform of our economy, to make it easier for businesses to raise finance, to grow and to build. That is why we are streamlining regulation, including in the planning system, boosting skills training, and reforming the pensions market through the Mansion House Accord. Our modern industrial strategy and 10-year infrastructure strategy have given firms the confidence to invest in Britain and create more highly-skilled jobs over the long-term.\nInternationally, our support for Ukraine remains ironclad, and we continue to provide £3 billion a year in military support for as long as it takes, as well as £2.26 billion in support, backed by the profits of immobilised Russian sovereign assets. We have led efforts to maintain global economic stability and ensure that the proceeds of growth are evenly shared, including through reform of international multilateral organisations. And on trade, we have protected British jobs and investment, including in our leading aerospace and automotive sectors, through major deals with the United States, the European Union and India.\nJust as the global landscape continues to evolve, so does the Treasury. We are becoming smaller and more agile; returning closer to the size we were before the pandemic. The new department will be more focused, empowered, and equipped to address complex national challenges.\nAt the same time, we have continued to develop an expanded presence out"
+      }
+     ]
+    }
+   }
+  ],
+  "calculations": [],
+  "attempt_paths": [
+   "answers_raw/b8a15bccb3a66b4b/99520ac1c7654848a50142abfa3d9ba9",
+   "answers_raw/b8a15bccb3a66b4b/b532f295d971460692dbb2ac935d4ca0",
+   "answers_raw/b8a15bccb3a66b4b/4f9b8415e4904b28a7d579556a3f7225"
+  ],
+  "verification_scope": "Mechanical source/value checks only; qualitative entailment and complete prose coverage are not established.",
+  "steps": 3,
+  "seconds": 15.6,
+  "usage": {
+   "in": 20939,
+   "out": 796
+  },
+  "session_id": "tests-38778f-T01",
+  "request_id": "tests-38778f-T01",
+  "context_turns": 0,
+  "context_dropped_changed_data": 0,
+  "corpus_fp": "5915f50a7a19295f"
+ },
+ "pass": true,
+ "checks": [
+  "£65bn p7: found"
+ ]
+}

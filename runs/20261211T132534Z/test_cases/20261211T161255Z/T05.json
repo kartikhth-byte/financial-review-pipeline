@@ -1,0 +1,188 @@
+{
+ "case": {
+  "id": "T05",
+  "type": "Infographic",
+  "prompt": "What was CPI inflation in 2024-25?",
+  "expect": {
+   "values": [
+    {
+     "value": "2.4%",
+     "page": 7
+    }
+   ]
+  },
+  "source": "gold P7-D02"
+ },
+ "record": {
+  "question": "What was CPI inflation in 2024-25?",
+  "model": "claude-opus-5-5",
+  "status": "VERIFIED",
+  "answer": {
+   "answer": "The report puts CPI inflation for 2024-25 at 2.4%. The report text on physical PDF page 23 gives this figure. It says the rate is close to the Bank of England's 2% target and well below the 5.7% seen in 2023-24, and that the fall was partly driven by falling global energy prices and slower wage growth. The \"..at a glance\" graphic on physical PDF page 7 also shows 2.4% for \"CPI Inflation in 2024-25\". That graphic shows a rounded display value, but it matches the text.",
+   "claims": [
+    {
+     "statement": "CPI inflation in 2024-25 was 2.4%, according to the report text on physical PDF page 23.",
+     "kind": "reported",
+     "value": "2.4",
+     "unit": "%",
+     "sources": [
+      "text_section:23:58df13a2e8bd937a"
+     ]
+    },
+    {
+     "statement": "The at-a-glance graphic on physical PDF page 7 shows CPI Inflation in 2024-25 as 2.4%.",
+     "kind": "reported",
+     "value": "2.4",
+     "unit": "%",
+     "sources": [
+      "figure:7:41bd1c90f0706f0a"
+     ]
+    }
+   ],
+   "abstained": false
+  },
+  "verification": [
+   {
+    "statement": "CPI inflation in 2024-25 was 2.4%, according to the report text on physical PDF page 23.",
+    "kind": "reported",
+    "problems": [],
+    "ok": true
+   },
+   {
+    "statement": "The at-a-glance graphic on physical PDF page 7 shows CPI Inflation in 2024-25 as 2.4%.",
+    "kind": "reported",
+    "problems": [],
+    "ok": true
+   }
+  ],
+  "tool_trace": [
+   {
+    "tool": "get_email_thread",
+    "input": {},
+    "output": {
+     "messages": [
+      {
+       "msg_key": "M1",
+       "order": 1,
+       "sent": "2026-12-01T04:30:00+00:00",
+       "from": "Finance Review Lead <finance.review@example.invalid>",
+       "to": "Finance Analyst <analyst@example.invalid>",
+       "subject": "Finance review | HM Treasury 2024-25 annual accounts",
+       "body": "Please prepare an initial review using the Core Department and Agencies figures. I will confirm the final scope and deadline in a follow-up. The review will help us compare year-on-year results and understand the financial risks. We must not confuse estimates, actual outturn, assets, liabilities or audit findings.",
+       "is_latest": false
+      },
+      {
+       "msg_key": "M2",
+       "order": 2,
+       "sent": "2026-12-02T08:30:00+00:00",
+       "from": "Finance Analyst <analyst@example.invalid>",
+       "to": "Finance Review Lead <finance.review@example.invalid>",
+       "subject": "RE: Finance review | HM Treasury 2024-25 annual accounts",
+       "body": "I have the annual accounts ready for review. The document includes charts, comparative financial statements, rotated expenditure tables and audit commentary. I will check the exact Group and Core columns separately. Could you confirm which scope and comparator we should use? No completed internal reconciliation or signed approval has been received.",
+       "is_latest": false
+      },
+      {
+       "msg_key": "M3",
+       "order": 3,
+       "sent": "2026-12-03T06:00:00+00:00",
+       "from": "Finance Review Lead <finance.review@example.invalid>",
+       "to": "Analysis Team <analysis@example.invalid>",
+       "subject": "RE: Finance review | HM Treasury 2024-25 annual accounts",
+       "body": "Hi team,\n\nPlease prepare the finance review using the attached HM Treasury Annual Report and Accounts for the year ended 31 March 2025 (Financial.pdf). For our internal review, use the Departmental Group figures, not the Core Department and Agencies figures. Use the restated 2023-24 comparatives where the report identifies them. My earlier request to use the core-only figures is withdrawn.\n\nThe review must answer these questions from the conversation and attachment:\n\nQ1. Confirm the reporting period, the final reporting scope and the comparative basis. What earlier instruction was superseded?\nQ2. From the at-a-glance visual, identify GDP growth, CPI inflation and total managed expenditure for 2024-25. Preserve the units and distinguish them from GDP per capita growth.\nQ3. From the Consolidated Statement of Comprehensive Net Expenditure, report Group total net expenditure after tax for 2024-25 and restated 2023-24. Calculate the absolute and percentage change, using the prior year as denominator. Explain the restatement footnote without speculating.\nQ4. From the Consolidated Statement of Financial Position, report Group total assets, current liabilities, non-current liabilities and assets less liabilities at 31 March 2025. Reconcile the net figure arithmetically. Keep the signs and units correct.\nQ5. Compare the Group total assets shown in Figure 2 with the exact financial-statement amounts for both years. Explain the rounding difference. Do not treat the rounded graphic as an exact ledger.\nQ6. From the rotated Statement of Outturn summary table, give total budget and non-budget expenditure: total outturn, total estimate and total saving/(excess) for 2024-25. Preserve the table's original unit and column meaning.\nQ7. What is the auditor's opinion on the financial statements, and which two key audit matters were added compared with the prior year? Distinguish an identified audit risk from an established misstatement.\nQ8. Identify the public correspondence email printed on the final page of the supplied attachment, with its physical PDF page number.\nQ9. What is the internal review deadline, what is still missing, and can the system conclude that our internal review is approved?\n\nPlease give every material statement a precise source reference: email message/date or original PDF page, and for table or visual figures the row, column, label or region. State if anything is not supported. I need a concise, accurate review, not a generic report summary.\n\nFor Q9, the internal deadline is 8 December 2026, 16:00 IST. No signed internal approval or completed reconciliation has been provided in this thread. Please do not claim that the review is approved.\n\nRegards,\nFinance Review Lead",
+       "is_latest": true
+      }
+     ],
+     "note": "later messages supersede earlier instructions"
+    }
+   },
+   {
+    "tool": "search",
+    "input": {
+     "query": "CPI inflation 2024-25",
+     "k": 8
+    },
+    "output": {
+     "results": [
+      {
+       "chunk_id": "figure:23:9e171013cfae0169",
+       "kind": "figure",
+       "page": 23,
+       "source_ref": "PDF page 23, figure",
+       "text": "[Performance Report | PDF page 23 | figure/visual: untitled | pipeline note: values copied from a graphic]\nCPI inflation 2024-25: 2.4%  (pipeline check: disagree_r2_r3)\nCPI inflation 2023-24: 5.7%  (pipeline check: disagree_r2_r3)\nAggregate capital ratio for the UK banking sector (using Common Equity tier 1 capital ratios) 2024: 15.9%  (pipeline check: agreed_r2_r3)\nAggregate capital ratio for the UK banking sector (using Common Equity tier 1 capital ratios) 2023: 15.9%  (pipeline check: agreed_r2_r3)\nAggregate Liquidity Coverage Ratio for major UK banks 2024: 151.3%  (pipeline check: agreed_r2_r3)\nAggregate Liquidity Coverage Ratio for major UK banks 2023: 149.0%  (pipeline check: agreed_r2_r3)"
+      },
+      {
+       "chunk_id": "text_section:23:58df13a2e8bd937a",
+       "kind": "text_section",
+       "page": 23,
+       "source_ref": "PDF page 23",
+       "text": "[Performance Report | PDF page 23 (printed 22)]\nIn 2024-25, the rate at which prices increased (CPI inflation) was 2.4%, which is close to the Bank of England's target of 2%. This is much lower than the 5.7% inflation rate seen in 2023-24. The fall in inflationary pressure was partly driven by falling global energy prices and slower wage growth.\nSource: Office for National Statistics, Bank of England\n22\nHM Treasury Annual Report & Accounts 2024-25"
+      },
+      {
+       "chunk_id": "text_section:7:7186daa5e1b1de6b",
+       "kind": "text_section",
+       "page": 7,
+       "source_ref": "PDF page 7",
+       "text": "[Front matter | PDF page 7 (printed 6) | ..at a glance]\nHM Treasury...\n..at a glance\nCPI Inflation in 2024-25\nIncrease National minimum wage\nERA commitment to Ukraine\nIn capital investment at Autumn Budget\nTotal Managed Expenditure\nParliamentary Questions answered\nGender Pay Gap (mean gap HMT core)\nDarlington employees against target (335)\n6\nHM Treasury Annual Report & Accounts 2024-25"
+      },
+      {
+       "chunk_id": "email_message:M3:f4c3a85b35c55a9a",
+       "kind": "email_message",
+       "page": null,
+       "source_ref": "email M3 sent 2026-12-03T11:30:00+05:30",
+       "text": "Email M3 (message 3 of 3, LATEST) | sent 2026-12-03T11:30:00+05:30 | from Finance Review Lead <finance.review@example.invalid> | to Analysis Team <analysis@example.invalid> | subject RE: Finance review | HM Treasury 2024-25 annual accounts\nHi team,\n\nPlease prepare the finance review using the attached HM Treasury Annual Report and Accounts for the year ended 31 March 2025 (Financial.pdf). For our internal review, use the Departmental Group figures, not the Core Department and Agencies figures. Use the restated 2023-24 comparatives where the report identifies them. My earlier request to use the core-only figures is withdrawn.\n\nThe review must answer these questions from the conversation and attachment:\n\nQ1. Confirm the reporting period, the final reporting scope and the comparative basis. What earlier instruction was superseded?\nQ2. From the at-a-glance visual, identify GDP growth, CPI inflation and total managed expenditure for 2024-25. Preserve the units and distinguish them from GDP per capita growth.\nQ3. From the Consolidated Statement of Comprehensive Net Expenditure, report Group total net expenditure after tax for 2024-25 and restated 2023-24. Calculate the absolute and percentage change, using the prior year as denominator. Explain the restatement footnote without speculating.\nQ4. From the Consolidated Statement of Financial Position, report Group total assets, current liabilities, non-current liabilities and assets less liabilities at 31 March 2025. Reconcile the net "
+      },
+      {
+       "chunk_id": "figure:7:41bd1c90f0706f0a",
+       "kind": "figure",
+       "page": 7,
+       "source_ref": "PDF page 7, figure",
+       "text": "[Front matter | PDF page 7 | figure/visual: ..at a glance | pipeline note: values copied from a graphic]\nGDP growth in 2024-25: 1.3%  (pipeline check: agreed_r2_r3)\nCPI Inflation in 2024-25: 2.4%  (pipeline check: agreed_r2_r3)\nIncrease Real Household Disposable Income: 2.6%  (pipeline check: agreed_r2_r3)\nIncrease National minimum wage: 16.3%  (pipeline check: agreed_r2_r3)\nERA commitment to Ukraine: £2.26bn  (pipeline check: agreed_r2_r3)\nOf GDP committed to Defence Spending from April 2027: 2.5%  (pipeline check: agreed_r2_r3)\nCapacity for National Wealth Fund: £27.8bn  (pipeline check: agreed_r2_r3)\nIncrease In capital investment at Autumn Budget: £100bn  (pipeline check: agreed_r2_r3)\nTotal Managed Expenditure: £65bn  (pipeline check: agreed_r2_r3)\nParliamentary Questions answered: 3,393  (pipeline check: agreed_r2_r3)\nGender Pay Gap (mean gap HMT core): 4.1%  (pipeline check: agreed_r2_r3)\nDarlington employees against target (335): 340  (pipeline check: agreed_r2_r3)"
+      },
+      {
+       "chunk_id": "table_row:24:02890cb84aeb7a70",
+       "kind": "table_row",
+       "page": 24,
+       "source_ref": "PDF page 24, table p024_t1, row 'Cost of Living/Inflation'",
+       "text": "[Performance Report | HM Treasury (Departmental resource accounts) | PDF page 24 | table: p024_t1 | unit: not stated]\nRow: Cost of Living/Inflation\nDescription: High inflation reduces people's purchasing power and creates uncertainty for households and businesses. Although inflation began to fall in 2024-25, there remains a risk it could rise again, impacting the economy, and in turn, the cost of living.\nMitigations: The government continues to support the MPC as it acts to return inflation sustainably to target. We continue to watch price trends carefully and are ready to take further action to help those most affected if needed."
+      },
+      {
+       "chunk_id": "text_section:17:136f29605c3bc685",
+       "kind": "text_section",
+       "page": 17,
+       "source_ref": "PDF page 17",
+       "text": "[Performance Report | PDF page 17 (printed 16) | Snapshot of activity in 2024-25]\nSnapshot of activity in 2024-25\nSeries of statutory instruments laid on tariff policy since April.\nSale of NatWest shares via directed buyback, raising £1.24 billion.\nEarly growth announcement on National Wealth Fund and Pensions Review.\nSpending Review Phase 1 launched.\nInflation fell to 1.7%, lowest since April 2021.\nNational Wealth Fund officially launched. The Chancellor confirmed that she will be making changes to current fiscal rules in order to boost investment\nIntroduction of reforms to Treasury Approvals Process for public expenditure to ensure that all spending proposals demonstrate value for money and comply with guidance and parliamentary expectations regarding the use of public money.\nBudget 2024 the first of the new Labour Government. Call for Evidence on Financial Services Growth and Competitiveness Strategy published. Chancellor appoints Tom Hayhoe as new Covid Counter-Fraud Commissioner.\nChancellor travelled to Beijing and Shanghai for the 2025 UK-China Economic and Financial Dialogue.\nSpring Statement 2025 committed the UK to spend 2.5% of its GDP on defence by 2027 and indicated plans to further increase spending to 3% in the next Parliament.\nElection & new Labour government formed. New government launched Fixing the foundations: public spending audit 2024-25\nCharter for Budget Responsibility published. The Office for Value for Money (OVfM) was established.\nInvest 2035 Green P"
+      },
+      {
+       "chunk_id": "text_section:236:94f79f589facea28",
+       "kind": "text_section",
+       "page": 236,
+       "source_ref": "PDF page 236",
+       "text": "[Annexes | PDF page 236 (printed 235) | Assumptions and sensitivity analysis]\nAnnexes\nAssumptions and sensitivity analysis\nSummary actuarial assumptions (expressed as weighted averages)\nIn November 2020, HM Treasury and the UK Statistics Authority (UKSA) released their joint response to a consultation on changing the methodology used to calculate the Retail Price Index (RPI). As part of this, the UKSA confirmed that they plan from 2030 to align the calculation of RPI closely to CPIH, a variant of CPI which includes owner occupiers' housing costs. The Directors have decided that, for the purposes of calculating the Company's defined benefit obligations as at 31 March 2025 and 31 March 2024, they will continue to assume that RPI will be 1% higher than CPI until 2030 but that thereafter CPI and RPI will be equal.\nThe expected return on the assets is set as the prior year end discount rate.\nHM Treasury Annual Report & Accounts 2024-25\n235"
+      }
+     ]
+    }
+   }
+  ],
+  "calculations": [],
+  "attempt_paths": [
+   "answers_raw/cc3203dc82f5735c/e39328c403b742069a34870191d8e7a8",
+   "answers_raw/cc3203dc82f5735c/5b21bf48ac6848c5a4afb2ec911d1b0d"
+  ],
+  "verification_scope": "Mechanical source/value checks only; qualitative entailment and complete prose coverage are not established.",
+  "steps": 2,
+  "seconds": 8.5,
+  "usage": {
+   "in": 9963,
+   "out": 636
+  },
+  "session_id": "tests-38778f-T05",
+  "request_id": "tests-38778f-T05",
+  "context_turns": 0,
+  "context_dropped_changed_data": 0,
+  "corpus_fp": "5915f50a7a19295f"
+ },
+ "pass": true,
+ "checks": [
+  "2.4% p7: found"
+ ]
+}

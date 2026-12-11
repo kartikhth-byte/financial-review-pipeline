@@ -1,0 +1,112 @@
+{
+ "case": {
+  "id": "T12",
+  "type": "Back page",
+  "prompt": "What email address does the report give for enquiries?",
+  "expect": {
+   "terms": [
+    "public\\.enquiries@hmtreasury\\.gov\\.uk"
+   ],
+   "cites_page": 254
+  },
+  "source": "gold P254-EMAIL"
+ },
+ "record": {
+  "question": "What email address does the report give for enquiries?",
+  "model": "claude-opus-5-5",
+  "status": "VERIFIED",
+  "answer": {
+   "answer": "For general enquiries about HM Treasury and its work, or to ask for the information in an alternative format, the report gives the email address public.enquiries@hmtreasury.gov.uk. This is in the \"HM Treasury contacts\" section on physical PDF page 254.",
+   "claims": [
+    {
+     "statement": "The report gives public.enquiries@hmtreasury.gov.uk as the email contact for general enquiries about HM Treasury and its work, or for alternative formats.",
+     "kind": "qualitative",
+     "sources": [
+      "text_section:254:9901e4710d616d9c"
+     ],
+     "value": null,
+     "unit": null
+    }
+   ],
+   "abstained": false
+  },
+  "verification": [
+   {
+    "statement": "The report gives public.enquiries@hmtreasury.gov.uk as the email contact for general enquiries about HM Treasury and its work, or for alternative formats.",
+    "kind": "qualitative",
+    "problems": [],
+    "ok": true
+   }
+  ],
+  "tool_trace": [
+   {
+    "tool": "search",
+    "input": {
+     "query": "enquiries email address contact",
+     "k": 5
+    },
+    "output": {
+     "results": [
+      {
+       "chunk_id": "text_section:254:9901e4710d616d9c",
+       "kind": "text_section",
+       "page": 254,
+       "source_ref": "PDF page 254",
+       "text": "[Trust Statement | PDF page 254 | HM Treasury contacts]\nHM Treasury contacts\nThis document can be downloaded from www.gov.uk\nIf you require this information in an alternative format or have general enquiries about HM Treasury and its work, contact:\nCorrespondence Team HM Treasury 1 Horse Guards Road London SW1A 2HQ\nTel: 020 7270 5000\nEmail: public.enquiries@hmtreasury.gov.uk"
+      },
+      {
+       "chunk_id": "table_row:44:215d9243c6d29eb4",
+       "kind": "table_row",
+       "page": 44,
+       "source_ref": "PDF page 44, table p044_t1, row 'Scrutiny by Public'",
+       "text": "[Performance Report | HM Treasury (Departmental resource accounts) | PDF page 44 | table: p044_t1 | unit: not stated]\nRow: Scrutiny by Public\nDetail: Scrutiny by Public Treasury ministers and officials are committed to providing a timely and quality responses to all correspondence and enquiries.\nPerformance: In the calendar year of 2024, HM Treasury replied to 6,373 enquiries from MPs (ministerial correspondence) and of those 52% of replies to MPs were within HM Treasury's 20 working day deadline.6 The increase in response times was primarily due to a significant rise in the volume of correspondence following the change in government and subsequent fiscal developments. However, since the reporting period, the average number of days taken to respond to ministerial correspondence has decreased. HM Treasury replied to 2,123 enquiries direct from members of the public treated as official correspondence and of those 70% of replies were within HM Treasury's 20 working day deadline."
+      },
+      {
+       "chunk_id": "email_message:M1:c5ac4be0c076c518",
+       "kind": "email_message",
+       "page": null,
+       "source_ref": "email M1 sent 2026-12-01T10:00:00+05:30",
+       "text": "Email M1 (message 1 of 3) | sent 2026-12-01T10:00:00+05:30 | from Finance Review Lead <finance.review@example.invalid> | to Finance Analyst <analyst@example.invalid> | subject Finance review | HM Treasury 2024-25 annual accounts\nPlease prepare an initial review using the Core Department and Agencies figures. I will confirm the final scope and deadline in a follow-up. The review will help us compare year-on-year results and understand the financial risks. We must not confuse estimates, actual outturn, assets, liabilities or audit findings."
+      },
+      {
+       "chunk_id": "table_row:95:ee9c0aca8ddc97a1",
+       "kind": "table_row",
+       "page": 95,
+       "source_ref": "PDF page 95, table p095_t1, row 'Baroness Bloomfield, Lords Whip (Baroness in Waiting) (from 29/07/2019 to 18/05/23)'",
+       "text": "[Accountability Report | HM Treasury (Departmental resource accounts) | PDF page 95 | table: p095_t1 | unit: not stated]\nRow: Baroness Bloomfield, Lords Whip (Baroness in Waiting) (from 29/07/2019 to 18/05/23)\n2023-24 > Actual Severance Received: 16,406\n2023-24 > Severance Entitlement: 16,406"
+      },
+      {
+       "chunk_id": "table_row:95:96b05110e9ef81a0",
+       "kind": "table_row",
+       "page": 95,
+       "source_ref": "PDF page 95, table p095_t1, row 'Lord Evans of Rainow, Lord in Waiting (from 01/01/2023 to 05/07/2024)'",
+       "text": "[Accountability Report | HM Treasury (Departmental resource accounts) | PDF page 95 | table: p095_t1 | unit: not stated]\nRow: Lord Evans of Rainow, Lord in Waiting (from 01/01/2023 to 05/07/2024)\n2024-25 > Actual Severance Received: 16,406\n2024-25 > Severance Entitlement: 16,406"
+      }
+     ]
+    }
+   }
+  ],
+  "calculations": [],
+  "attempt_paths": [
+   "answers_raw/2954bcd2801d3f20/2039b33214274553b5d65832d77b8cfd",
+   "answers_raw/2954bcd2801d3f20/32eedc5aa5384a53b1556fd976f3e751"
+  ],
+  "verification_scope": "Mechanical source/value checks only; qualitative entailment and complete prose coverage are not established.",
+  "steps": 2,
+  "seconds": 5.0,
+  "usage": {
+   "in": 6351,
+   "out": 354
+  },
+  "session_id": "tests-38778f-T12",
+  "request_id": "tests-38778f-T12",
+  "context_turns": 0,
+  "context_dropped_changed_data": 0,
+  "corpus_fp": "5915f50a7a19295f"
+ },
+ "pass": true,
+ "checks": [
+  "'public\\.enquiries@hmtreasury\\.gov\\.uk': found",
+  "cites p254: yes"
+ ]
+}

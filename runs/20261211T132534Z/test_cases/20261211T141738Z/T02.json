@@ -1,0 +1,463 @@
+{
+ "case": {
+  "id": "T02",
+  "type": "Calculation",
+  "prompt": "By what percentage did the Group's cash and cash equivalents change from 31 March 2024 to 31 March 2025?",
+  "expect": {
+   "values": [
+    {
+     "value": "3,483",
+     "page": 144
+    },
+    {
+     "value": "7,015",
+     "page": 144
+    }
+   ],
+   "calculated": [
+    "101.41"
+   ]
+  },
+  "source": "gold P144-R13-C2/C4 + calc"
+ },
+ "record": {
+  "question": "By what percentage did the Group's cash and cash equivalents change from 31 March 2024 to 31 March 2025?",
+  "model": "claude-opus-5-5",
+  "status": "VERIFIED",
+  "answer": {
+   "answer": "The Departmental Group's cash and cash equivalents went up by about 101.41%, so they roughly doubled. They rose from £3,483 million at 31 March 2024 (the restated comparative) to £7,015 million at 31 March 2025. That is an increase of £3,532 million, and the percentage uses the 2024 figure as the base. The amounts come from the Consolidated Statement of Financial Position on physical PDF page 144, and the latest email asks for Group figures with restated comparatives. The increase also matches the \"Net increase/(decrease) in cash and cash equivalents after adjustments\" line in the Consolidated Statement of Cashflows, which is £3,532 million for 2024-25 (physical PDF page 147).",
+   "claims": [
+    {
+     "statement": "Departmental Group cash and cash equivalents at 31 March 2025",
+     "kind": "reported",
+     "sources": [
+      "p144_t1_r14_c3"
+     ],
+     "unit": "GBP million",
+     "value": "7,015"
+    },
+    {
+     "statement": "Departmental Group cash and cash equivalents at 31 March 2024 (restated)",
+     "kind": "reported",
+     "sources": [
+      "p144_t1_r14_c5"
+     ],
+     "unit": "GBP million",
+     "value": "3,483"
+    },
+    {
+     "statement": "Absolute increase in Group cash and cash equivalents",
+     "kind": "calculated",
+     "sources": [
+      "calc2"
+     ],
+     "unit": "GBP million",
+     "value": "3532"
+    },
+    {
+     "statement": "Percentage change in Group cash and cash equivalents, 31 March 2024 to 31 March 2025",
+     "kind": "calculated",
+     "sources": [
+      "calc1"
+     ],
+     "unit": "%",
+     "value": "101.41"
+    },
+    {
+     "statement": "Net increase in cash and cash equivalents after adjustments, 2024-25, per the cash flow statement",
+     "kind": "reported",
+     "sources": [
+      "p147_t1_r27_c3"
+     ],
+     "unit": "GBP million",
+     "value": "3,532"
+    },
+    {
+     "statement": "Latest email instructs use of Departmental Group figures with restated 2023-24 comparatives",
+     "kind": "qualitative",
+     "sources": [
+      "M3"
+     ],
+     "unit": null,
+     "value": null
+    }
+   ],
+   "abstained": false
+  },
+  "verification": [
+   {
+    "statement": "Departmental Group cash and cash equivalents at 31 March 2025",
+    "kind": "reported",
+    "problems": [],
+    "ok": true
+   },
+   {
+    "statement": "Departmental Group cash and cash equivalents at 31 March 2024 (restated)",
+    "kind": "reported",
+    "problems": [],
+    "ok": true
+   },
+   {
+    "statement": "Absolute increase in Group cash and cash equivalents",
+    "kind": "calculated",
+    "problems": [],
+    "ok": true
+   },
+   {
+    "statement": "Percentage change in Group cash and cash equivalents, 31 March 2024 to 31 March 2025",
+    "kind": "calculated",
+    "problems": [],
+    "ok": true
+   },
+   {
+    "statement": "Net increase in cash and cash equivalents after adjustments, 2024-25, per the cash flow statement",
+    "kind": "reported",
+    "problems": [],
+    "ok": true
+   },
+   {
+    "statement": "Latest email instructs use of Departmental Group figures with restated 2023-24 comparatives",
+    "kind": "qualitative",
+    "problems": [],
+    "ok": true
+   }
+  ],
+  "tool_trace": [
+   {
+    "tool": "lookup_cells",
+    "input": {
+     "row_contains": "cash and cash equivalents",
+     "scope": "group",
+     "table_contains": "financial position"
+    },
+    "output": {
+     "cells": [],
+     "note": "values are exactly as printed; (x) means negative; unit applies to every cell of the table"
+    }
+   },
+   {
+    "tool": "get_email_thread",
+    "input": {},
+    "output": {
+     "messages": [
+      {
+       "msg_key": "M1",
+       "order": 1,
+       "sent": "2026-12-01T04:30:00+00:00",
+       "from": "Finance Review Lead <finance.review@example.invalid>",
+       "to": "Finance Analyst <analyst@example.invalid>",
+       "subject": "Finance review | HM Treasury 2024-25 annual accounts",
+       "body": "Please prepare an initial review using the Core Department and Agencies figures. I will confirm the final scope and deadline in a follow-up. The review will help us compare year-on-year results and understand the financial risks. We must not confuse estimates, actual outturn, assets, liabilities or audit findings.",
+       "is_latest": false
+      },
+      {
+       "msg_key": "M2",
+       "order": 2,
+       "sent": "2026-12-02T08:30:00+00:00",
+       "from": "Finance Analyst <analyst@example.invalid>",
+       "to": "Finance Review Lead <finance.review@example.invalid>",
+       "subject": "RE: Finance review | HM Treasury 2024-25 annual accounts",
+       "body": "I have the annual accounts ready for review. The document includes charts, comparative financial statements, rotated expenditure tables and audit commentary. I will check the exact Group and Core columns separately. Could you confirm which scope and comparator we should use? No completed internal reconciliation or signed approval has been received.",
+       "is_latest": false
+      },
+      {
+       "msg_key": "M3",
+       "order": 3,
+       "sent": "2026-12-03T06:00:00+00:00",
+       "from": "Finance Review Lead <finance.review@example.invalid>",
+       "to": "Analysis Team <analysis@example.invalid>",
+       "subject": "RE: Finance review | HM Treasury 2024-25 annual accounts",
+       "body": "Hi team,\n\nPlease prepare the finance review using the attached HM Treasury Annual Report and Accounts for the year ended 31 March 2025 (Financial.pdf). For our internal review, use the Departmental Group figures, not the Core Department and Agencies figures. Use the restated 2023-24 comparatives where the report identifies them. My earlier request to use the core-only figures is withdrawn.\n\nThe review must answer these questions from the conversation and attachment:\n\nQ1. Confirm the reporting period, the final reporting scope and the comparative basis. What earlier instruction was superseded?\nQ2. From the at-a-glance visual, identify GDP growth, CPI inflation and total managed expenditure for 2024-25. Preserve the units and distinguish them from GDP per capita growth.\nQ3. From the Consolidated Statement of Comprehensive Net Expenditure, report Group total net expenditure after tax for 2024-25 and restated 2023-24. Calculate the absolute and percentage change, using the prior year as denominator. Explain the restatement footnote without speculating.\nQ4. From the Consolidated Statement of Financial Position, report Group total assets, current liabilities, non-current liabilities and assets less liabilities at 31 March 2025. Reconcile the net figure arithmetically. Keep the signs and units correct.\nQ5. Compare the Group total assets shown in Figure 2 with the exact financial-statement amounts for both years. Explain the rounding difference. Do not treat the rounded graphic as an exact ledger.\nQ6. From the rotated Statement of Outturn summary table, give total budget and non-budget expenditure: total outturn, total estimate and total saving/(excess) for 2024-25. Preserve the table's original unit and column meaning.\nQ7. What is the auditor's opinion on the financial statements, and which two key audit matters were added compared with the prior year? Distinguish an identified audit risk from an established misstatement.\nQ8. Identify the public correspondence email printed on the final page of the supplied attachment, with its physical PDF page number.\nQ9. What is the internal review deadline, what is still missing, and can the system conclude that our internal review is approved?\n\nPlease give every material statement a precise source reference: email message/date or original PDF page, and for table or visual figures the row, column, label or region. State if anything is not supported. I need a concise, accurate review, not a generic report summary.\n\nFor Q9, the internal deadline is 8 December 2026, 16:00 IST. No signed internal approval or completed reconciliation has been provided in this thread. Please do not claim that the review is approved.\n\nRegards,\nFinance Review Lead",
+       "is_latest": true
+      }
+     ],
+     "note": "later messages supersede earlier instructions"
+    }
+   },
+   {
+    "tool": "lookup_cells",
+    "input": {
+     "row_contains": "cash and cash equivalents",
+     "scope": "group"
+    },
+    "output": {
+     "cells": [
+      {
+       "cell_id": "p144_t1_r14_c3",
+       "page": 144,
+       "table_title": null,
+       "row_label": "Cash and cash equivalents",
+       "col_header": "31 March 2025 > Departmental Group",
+       "value": "7,015",
+       "unit": "GBP million",
+       "scope": "group",
+       "period": "31 march 2025",
+       "restated": false,
+       "entity": "HM Treasury (Departmental resource accounts)",
+       "verification": "two_readers+arithmetic"
+      },
+      {
+       "cell_id": "p144_t1_r14_c5",
+       "page": 144,
+       "table_title": null,
+       "row_label": "Cash and cash equivalents",
+       "col_header": "31 March 2024 > Departmental Group (Restated)73",
+       "value": "3,483",
+       "unit": "GBP million",
+       "scope": "group",
+       "period": "31 march 2024",
+       "restated": true,
+       "entity": "HM Treasury (Departmental resource accounts)",
+       "verification": "two_readers+arithmetic"
+      },
+      {
+       "cell_id": "p144_t1_r14_c7",
+       "page": 144,
+       "table_title": null,
+       "row_label": "Cash and cash equivalents",
+       "col_header": "1 April 2023 > Departmental Group (Restated)",
+       "value": "1,979",
+       "unit": "GBP million",
+       "scope": "group",
+       "period": "1 april 2023",
+       "restated": true,
+       "entity": "HM Treasury (Departmental resource accounts)",
+       "verification": "two_readers+arithmetic"
+      },
+      {
+       "cell_id": "p147_t1_r24_c3",
+       "page": 147,
+       "table_title": "Consolidated Statement of Cashflows (SoCF)",
+       "row_label": "Net increase in cash and cash equivalents before adjustments",
+       "col_header": "2024-25 > Departmental Group",
+       "value": "4,220",
+       "unit": "GBP million",
+       "scope": "group",
+       "period": "2024-25",
+       "restated": false,
+       "entity": "HM Treasury (Departmental resource accounts)",
+       "verification": "two_readers+arithmetic"
+      },
+      {
+       "cell_id": "p147_t1_r24_c5",
+       "page": 147,
+       "table_title": "Consolidated Statement of Cashflows (SoCF)",
+       "row_label": "Net increase in cash and cash equivalents before adjustments",
+       "col_header": "2023-24 > Departmental Group",
+       "value": "1,749",
+       "unit": "GBP million",
+       "scope": "group",
+       "period": "2023-24",
+       "restated": false,
+       "entity": "HM Treasury (Departmental resource accounts)",
+       "verification": "two_readers+arithmetic"
+      },
+      {
+       "cell_id": "p147_t1_r27_c3",
+       "page": 147,
+       "table_title": "Consolidated Statement of Cashflows (SoCF)",
+       "row_label": "Net increase/(decrease) in cash and cash equivalents after adjustments",
+       "col_header": "2024-25 > Departmental Group",
+       "value": "3,532",
+       "unit": "GBP million",
+       "scope": "group",
+       "period": "2024-25",
+       "restated": false,
+       "entity": "HM Treasury (Departmental resource accounts)",
+       "verification": "two_readers+arithmetic"
+      },
+      {
+       "cell_id": "p147_t1_r27_c5",
+       "page": 147,
+       "table_title": "Consolidated Statement of Cashflows (SoCF)",
+       "row_label": "Net increase/(decrease) in cash and cash equivalents after adjustments",
+       "col_header": "2023-24 > Departmental Group",
+       "value": "1,504",
+       "unit": "GBP million",
+       "scope": "group",
+       "period": "2023-24",
+       "restated": false,
+       "entity": "HM Treasury (Departmental resource accounts)",
+       "verification": "two_readers+arithmetic"
+      },
+      {
+       "cell_id": "p147_t1_r28_c3",
+       "page": 147,
+       "table_title": "Consolidated Statement of Cashflows (SoCF)",
+       "row_label": "Cash and cash equivalents at the beginning of the period",
+       "col_header": "2024-25 > Departmental Group",
+       "value": "3,483",
+       "unit": "GBP million",
+       "scope": "group",
+       "period": "2024-25",
+       "restated": false,
+       "entity": "HM Treasury (Departmental resource accounts)",
+       "verification": "two_readers"
+      },
+      {
+       "cell_id": "p147_t1_r28_c5",
+       "page": 147,
+       "table_title": "Consolidated Statement of Cashflows (SoCF)",
+       "row_label": "Cash and cash equivalents at the beginning of the period",
+       "col_header": "2023-24 > Departmental Group",
+       "value": "1,979",
+       "unit": "GBP million",
+       "scope": "group",
+       "period": "2023-24",
+       "restated": false,
+       "entity": "HM Treasury (Departmental resource accounts)",
+       "verification": "two_readers"
+      },
+      {
+       "cell_id": "p147_t1_r29_c3",
+       "page": 147,
+       "table_title": "Consolidated Statement of Cashflows (SoCF)",
+       "row_label": "Cash and cash equivalents at the end of the period",
+       "col_header": "2024-25 > Departmental Group",
+       "value": "7,015",
+       "unit": "GBP million",
+       "scope": "group",
+       "period": "2024-25",
+       "restated": false,
+       "entity": "HM Treasury (Departmental resource accounts)",
+       "verification": "two_readers"
+      },
+      {
+       "cell_id": "p147_t1_r29_c5",
+       "page": 147,
+       "table_title": "Consolidated Statement of Cashflows (SoCF)",
+       "row_label": "Cash and cash equivalents at the end of the period",
+       "col_header": "2023-24 > Departmental Group",
+       "value": "3,483",
+       "unit": "GBP million",
+       "scope": "group",
+       "period": "2023-24",
+       "restated": false,
+       "entity": "HM Treasury (Departmental resource accounts)",
+       "verification": "two_readers"
+      }
+     ],
+     "note": "values are exactly as printed; (x) means negative; unit applies to every cell of the table"
+    }
+   },
+   {
+    "tool": "calculate",
+    "input": {
+     "expression": "(a-b)/b*100",
+     "inputs": {
+      "a": "p144_t1_r14_c3",
+      "b": "p144_t1_r14_c5"
+     }
+    },
+    "output": {
+     "calc_id": "calc1",
+     "expression": "(a-b)/b*100",
+     "inputs": {
+      "a": {
+       "cell_id": "p144_t1_r14_c3",
+       "printed": "7,015",
+       "unit": "GBP million"
+      },
+      "b": {
+       "cell_id": "p144_t1_r14_c5",
+       "printed": "3,483",
+       "unit": "GBP million"
+      }
+     },
+     "result": "101.4068331897789262130347402",
+     "result_2dp": "101.41"
+    }
+   },
+   {
+    "tool": "calculate",
+    "input": {
+     "expression": "a-b",
+     "inputs": {
+      "a": "p144_t1_r14_c3",
+      "b": "p144_t1_r14_c5"
+     }
+    },
+    "output": {
+     "calc_id": "calc2",
+     "expression": "a-b",
+     "inputs": {
+      "a": {
+       "cell_id": "p144_t1_r14_c3",
+       "printed": "7,015",
+       "unit": "GBP million"
+      },
+      "b": {
+       "cell_id": "p144_t1_r14_c5",
+       "printed": "3,483",
+       "unit": "GBP million"
+      }
+     },
+     "result": "3532",
+     "result_2dp": "3532.00"
+    }
+   }
+  ],
+  "calculations": [
+   {
+    "calc_id": "calc1",
+    "expression": "(a-b)/b*100",
+    "inputs": {
+     "a": {
+      "cell_id": "p144_t1_r14_c3",
+      "printed": "7,015",
+      "unit": "GBP million"
+     },
+     "b": {
+      "cell_id": "p144_t1_r14_c5",
+      "printed": "3,483",
+      "unit": "GBP million"
+     }
+    },
+    "result": "101.4068331897789262130347402",
+    "result_2dp": "101.41"
+   },
+   {
+    "calc_id": "calc2",
+    "expression": "a-b",
+    "inputs": {
+     "a": {
+      "cell_id": "p144_t1_r14_c3",
+      "printed": "7,015",
+      "unit": "GBP million"
+     },
+     "b": {
+      "cell_id": "p144_t1_r14_c5",
+      "printed": "3,483",
+      "unit": "GBP million"
+     }
+    },
+    "result": "3532",
+    "result_2dp": "3532.00"
+   }
+  ],
+  "attempt_paths": [
+   "answers_raw/a9b7a25565cea27c/7e5442242ede438688e9c2ff9d9bc45e",
+   "answers_raw/a9b7a25565cea27c/ea0457c34dfa4234a8cbebf29695fef2",
+   "answers_raw/a9b7a25565cea27c/9ed4f940f95b4276b8a5a0df8fd38a77",
+   "answers_raw/a9b7a25565cea27c/464814ec6c254ff6bdedbb9a15bb106b"
+  ],
+  "verification_scope": "Mechanical source/value checks only; qualitative entailment and complete prose coverage are not established.",
+  "steps": 4,
+  "seconds": 11.7,
+  "usage": {
+   "in": 19054,
+   "out": 1193
+  },
+  "session_id": "tests-16bdf9-T02",
+  "request_id": "tests-16bdf9-T02",
+  "context_turns": 0,
+  "context_dropped_changed_data": 0,
+  "corpus_fp": "5915f50a7a19295f"
+ },
+ "pass": true,
+ "checks": [
+  "3,483 p144: found",
+  "7,015 p144: found",
+  "calculated 101.41: found"
+ ]
+}

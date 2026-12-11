@@ -1,0 +1,462 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p117.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "paragraph_title",
+            "block_content": "SOPS4 Amounts of income to the Consolidated Fund\nSOPS4.1 Analysis of income payable to the Consolidated Fund (in £000's)",
+            "block_bbox": [
+                320,
+                156,
+                2009,
+                293
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    156.0
+                ],
+                [
+                    2009.0,
+                    156.0
+                ],
+                [
+                    2009.0,
+                    293.0
+                ],
+                [
+                    320.0,
+                    293.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td rowspan=\"2\">Item</td><td rowspan=\"2\">Note</td><td colspan=\"2\">Outturn total</td><td colspan=\"2\">Prior Year, 2023-24</td></tr><tr><td>Accruals</td><td>Cash basis</td><td>Accruals</td><td>Cash basis</td></tr><tr><td>Operating income outside the scope of the Estimate</td><td></td><td>264,626</td><td>171,666</td><td>227,967</td><td>244,932</td></tr><tr><td>Total amount payable to the Consolidated Fund</td><td></td><td>264,626</td><td>171,666</td><td>227,967</td><td>244,932</td></tr></table>",
+            "block_bbox": [
+                326,
+                305,
+                2221,
+                679
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    326.0,
+                    305.0
+                ],
+                [
+                    2221.0,
+                    305.0
+                ],
+                [
+                    2221.0,
+                    679.0
+                ],
+                [
+                    326.0,
+                    679.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Operating income outside the scope of the Estimate includes the inter-company income from Pool Re under the retrocession agreement, which eliminates at group level, and the income received to the government as a gift to the nation. See also Note 3 – Other operating income.",
+            "block_bbox": [
+                320,
+                736,
+                2219,
+                949
+            ],
+            "block_id": 2,
+            "block_order": 2,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    736.0
+                ],
+                [
+                    2219.0,
+                    736.0
+                ],
+                [
+                    2219.0,
+                    949.0
+                ],
+                [
+                    320.0,
+                    949.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "SOPS4.2 Consolidated Fund income",
+            "block_bbox": [
+                319,
+                991,
+                1261,
+                1047
+            ],
+            "block_id": 3,
+            "block_order": 3,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    991.0
+                ],
+                [
+                    1261.0,
+                    991.0
+                ],
+                [
+                    1261.0,
+                    1047.0
+                ],
+                [
+                    319.0,
+                    1047.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Consolidated Fund income shown in the table above does not include any amounts collected by the department where it was acting as agent of the Consolidated Fund rather than as principal. Full details of income collected as agent for the Consolidated Fund are in the department's Trust Statement in this Annual Report and Accounts.",
+            "block_bbox": [
+                319,
+                1064,
+                2163,
+                1277
+            ],
+            "block_id": 4,
+            "block_order": 4,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    1064.0
+                ],
+                [
+                    2163.0,
+                    1064.0
+                ],
+                [
+                    2163.0,
+                    1277.0
+                ],
+                [
+                    319.0,
+                    1277.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "116",
+            "block_bbox": [
+                219,
+                3204,
+                272,
+                3245
+            ],
+            "block_id": 5,
+            "block_order": null,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    219.0,
+                    3204.0
+                ],
+                [
+                    272.0,
+                    3204.0
+                ],
+                [
+                    272.0,
+                    3245.0
+                ],
+                [
+                    219.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                328,
+                3206,
+                1099,
+                3246
+            ],
+            "block_id": 6,
+            "block_order": null,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    328.0,
+                    3206.0
+                ],
+                [
+                    1099.0,
+                    3206.0
+                ],
+                [
+                    1099.0,
+                    3246.0
+                ],
+                [
+                    328.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.43035808205604553,
+                "coordinate": [
+                    320,
+                    156,
+                    2009,
+                    293
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        320.0,
+                        156.0
+                    ],
+                    [
+                        2009.0,
+                        156.0
+                    ],
+                    [
+                        2009.0,
+                        293.0
+                    ],
+                    [
+                        320.0,
+                        293.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9577243328094482,
+                "coordinate": [
+                    326,
+                    305,
+                    2221,
+                    679
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        326.0,
+                        305.0
+                    ],
+                    [
+                        2221.0,
+                        305.0
+                    ],
+                    [
+                        2221.0,
+                        679.0
+                    ],
+                    [
+                        326.0,
+                        679.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9316630959510803,
+                "coordinate": [
+                    320,
+                    736,
+                    2219,
+                    949
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        320.0,
+                        736.0
+                    ],
+                    [
+                        2219.0,
+                        736.0
+                    ],
+                    [
+                        2219.0,
+                        949.0
+                    ],
+                    [
+                        320.0,
+                        949.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8660771250724792,
+                "coordinate": [
+                    319,
+                    991,
+                    1261,
+                    1047
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        319.0,
+                        991.0
+                    ],
+                    [
+                        1261.0,
+                        991.0
+                    ],
+                    [
+                        1261.0,
+                        1047.0
+                    ],
+                    [
+                        319.0,
+                        1047.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9417281150817871,
+                "coordinate": [
+                    319,
+                    1064,
+                    2163,
+                    1277
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        319.0,
+                        1064.0
+                    ],
+                    [
+                        2163.0,
+                        1064.0
+                    ],
+                    [
+                        2163.0,
+                        1277.0
+                    ],
+                    [
+                        319.0,
+                        1277.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7261708974838257,
+                "coordinate": [
+                    219,
+                    3204,
+                    272,
+                    3245
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        219.0,
+                        3204.0
+                    ],
+                    [
+                        272.0,
+                        3204.0
+                    ],
+                    [
+                        272.0,
+                        3245.0
+                    ],
+                    [
+                        219.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8150759339332581,
+                "coordinate": [
+                    328,
+                    3206,
+                    1099,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        328.0,
+                        3206.0
+                    ],
+                    [
+                        1099.0,
+                        3206.0
+                    ],
+                    [
+                        1099.0,
+                        3246.0
+                    ],
+                    [
+                        328.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

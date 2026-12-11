@@ -1,0 +1,645 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p051.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "figure_title",
+            "block_content": "Figure 4: Grant in Aid funding (£m)",
+            "block_bbox": [
+                354,
+                184,
+                1120,
+                243
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    354.0,
+                    184.0
+                ],
+                [
+                    1120.0,
+                    184.0
+                ],
+                [
+                    1120.0,
+                    243.0
+                ],
+                [
+                    354.0,
+                    243.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                345,
+                276,
+                2193,
+                1416
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    345.0,
+                    276.0
+                ],
+                [
+                    2193.0,
+                    276.0
+                ],
+                [
+                    2193.0,
+                    1416.0
+                ],
+                [
+                    345.0,
+                    1416.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The money HM Treasury spends is divided into two main types:",
+            "block_bbox": [
+                322,
+                1501,
+                1689,
+                1558
+            ],
+            "block_id": 2,
+            "block_order": 1,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    322.0,
+                    1501.0
+                ],
+                [
+                    1689.0,
+                    1501.0
+                ],
+                [
+                    1689.0,
+                    1558.0
+                ],
+                [
+                    322.0,
+                    1558.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Departmental Expenditure Limits (DEL): This is money set aside for planned, regular spending over several years. It covers things like running the department and supporting key organisations.",
+            "block_bbox": [
+                328,
+                1596,
+                2219,
+                1757
+            ],
+            "block_id": 3,
+            "block_order": 2,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    328.0,
+                    1596.0
+                ],
+                [
+                    2219.0,
+                    1596.0
+                ],
+                [
+                    2219.0,
+                    1757.0
+                ],
+                [
+                    328.0,
+                    1757.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "- Annually Managed Expenditure (AME): This is money for costs that are harder to predict or control, such as changes in the value of government assets or payments related to the UK's exit from the European Union.",
+            "block_bbox": [
+                324,
+                1775,
+                2167,
+                1934
+            ],
+            "block_id": 4,
+            "block_order": 3,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    324.0,
+                    1775.0
+                ],
+                [
+                    2167.0,
+                    1775.0
+                ],
+                [
+                    2167.0,
+                    1934.0
+                ],
+                [
+                    324.0,
+                    1934.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "In 2024-25, most of the Resource DEL budget was used to fund the core activities of HM Treasury Group (68%), with the rest supporting the department's arm's length bodies (32%). Within the core department, the largest proportion of spending went on staff costs (69%), with the remainder used for other activities including supporting government ministers at international events, taking part in the COVID Inquiry, strengthening the UK's sanctions regime, supporting key industries, funding innovation in finance and technology, and maintaining HM Treasury offices around the country.",
+            "block_bbox": [
+                316,
+                1972,
+                2211,
+                2342
+            ],
+            "block_id": 5,
+            "block_order": 4,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    316.0,
+                    1972.0
+                ],
+                [
+                    2211.0,
+                    1972.0
+                ],
+                [
+                    2211.0,
+                    2342.0
+                ],
+                [
+                    316.0,
+                    2342.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "A significant amount of AME spending was used to support financial stability through the Bank of England's Asset Purchase Facility. Other AME transactions included managing financial arrangements with the European Union and the sale of the government's shares in NatWest Group.",
+            "block_bbox": [
+                318,
+                2377,
+                2174,
+                2593
+            ],
+            "block_id": 6,
+            "block_order": 5,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    2377.0
+                ],
+                [
+                    2174.0,
+                    2377.0
+                ],
+                [
+                    2174.0,
+                    2593.0
+                ],
+                [
+                    318.0,
+                    2593.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "A summary of spending and income by DEL and AME is shown on the following page. More detail about differences between what was planned and what was actually spent can be found on page 113.",
+            "block_bbox": [
+                319,
+                2629,
+                2195,
+                2788
+            ],
+            "block_id": 7,
+            "block_order": 6,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    2629.0
+                ],
+                [
+                    2195.0,
+                    2629.0
+                ],
+                [
+                    2195.0,
+                    2788.0
+                ],
+                [
+                    319.0,
+                    2788.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "50",
+            "block_bbox": [
+                222,
+                3203,
+                269,
+                3245
+            ],
+            "block_id": 8,
+            "block_order": null,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    222.0,
+                    3203.0
+                ],
+                [
+                    269.0,
+                    3203.0
+                ],
+                [
+                    269.0,
+                    3245.0
+                ],
+                [
+                    222.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                327,
+                3205,
+                1100,
+                3246
+            ],
+            "block_id": 9,
+            "block_order": null,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    3205.0
+                ],
+                [
+                    1100.0,
+                    3205.0
+                ],
+                [
+                    1100.0,
+                    3246.0
+                ],
+                [
+                    327.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 7,
+                "label": "figure_title",
+                "score": 0.839538037776947,
+                "coordinate": [
+                    354,
+                    184,
+                    1120,
+                    243
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        354.0,
+                        184.0
+                    ],
+                    [
+                        1120.0,
+                        184.0
+                    ],
+                    [
+                        1120.0,
+                        243.0
+                    ],
+                    [
+                        354.0,
+                        243.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9570377469062805,
+                "coordinate": [
+                    345,
+                    276,
+                    2193,
+                    1416
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        345.0,
+                        276.0
+                    ],
+                    [
+                        2193.0,
+                        276.0
+                    ],
+                    [
+                        2193.0,
+                        1416.0
+                    ],
+                    [
+                        345.0,
+                        1416.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8618747591972351,
+                "coordinate": [
+                    322,
+                    1501,
+                    1689,
+                    1558
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        322.0,
+                        1501.0
+                    ],
+                    [
+                        1689.0,
+                        1501.0
+                    ],
+                    [
+                        1689.0,
+                        1558.0
+                    ],
+                    [
+                        322.0,
+                        1558.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9332180023193359,
+                "coordinate": [
+                    328,
+                    1596,
+                    2219,
+                    1757
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        328.0,
+                        1596.0
+                    ],
+                    [
+                        2219.0,
+                        1596.0
+                    ],
+                    [
+                        2219.0,
+                        1757.0
+                    ],
+                    [
+                        328.0,
+                        1757.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9334481358528137,
+                "coordinate": [
+                    324,
+                    1775,
+                    2167,
+                    1934
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        324.0,
+                        1775.0
+                    ],
+                    [
+                        2167.0,
+                        1775.0
+                    ],
+                    [
+                        2167.0,
+                        1934.0
+                    ],
+                    [
+                        324.0,
+                        1934.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9616644978523254,
+                "coordinate": [
+                    316,
+                    1972,
+                    2211,
+                    2342
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        316.0,
+                        1972.0
+                    ],
+                    [
+                        2211.0,
+                        1972.0
+                    ],
+                    [
+                        2211.0,
+                        2342.0
+                    ],
+                    [
+                        316.0,
+                        2342.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9547285437583923,
+                "coordinate": [
+                    318,
+                    2377,
+                    2174,
+                    2593
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        318.0,
+                        2377.0
+                    ],
+                    [
+                        2174.0,
+                        2377.0
+                    ],
+                    [
+                        2174.0,
+                        2593.0
+                    ],
+                    [
+                        318.0,
+                        2593.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9387502074241638,
+                "coordinate": [
+                    319,
+                    2629,
+                    2195,
+                    2788
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        319.0,
+                        2629.0
+                    ],
+                    [
+                        2195.0,
+                        2629.0
+                    ],
+                    [
+                        2195.0,
+                        2788.0
+                    ],
+                    [
+                        319.0,
+                        2788.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7272754907608032,
+                "coordinate": [
+                    222,
+                    3203,
+                    269,
+                    3245
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        222.0,
+                        3203.0
+                    ],
+                    [
+                        269.0,
+                        3203.0
+                    ],
+                    [
+                        269.0,
+                        3245.0
+                    ],
+                    [
+                        222.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8237715363502502,
+                "coordinate": [
+                    327,
+                    3205,
+                    1100,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        3205.0
+                    ],
+                    [
+                        1100.0,
+                        3205.0
+                    ],
+                    [
+                        1100.0,
+                        3246.0
+                    ],
+                    [
+                        327.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

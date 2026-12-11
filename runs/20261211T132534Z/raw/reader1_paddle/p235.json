@@ -1,0 +1,645 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p235.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 3301,
+    "height": 2550,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "aside_text",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                54,
+                319,
+                96,
+                1100
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    54.0,
+                    319.0
+                ],
+                [
+                    96.0,
+                    319.0
+                ],
+                [
+                    96.0,
+                    1100.0
+                ],
+                [
+                    54.0,
+                    1100.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "234",
+            "block_bbox": [
+                57,
+                212,
+                97,
+                280
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    57.0,
+                    212.0
+                ],
+                [
+                    97.0,
+                    212.0
+                ],
+                [
+                    97.0,
+                    280.0
+                ],
+                [
+                    57.0,
+                    280.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The major categories of the defined benefit assets at the end of the year were as follows:",
+            "block_bbox": [
+                166,
+                320,
+                2160,
+                377
+            ],
+            "block_id": 2,
+            "block_order": 1,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    166.0,
+                    320.0
+                ],
+                [
+                    2160.0,
+                    320.0
+                ],
+                [
+                    2160.0,
+                    377.0
+                ],
+                [
+                    166.0,
+                    377.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td rowspan=\"3\">£m</td><td colspan=\"5\">2024-25</td><td colspan=\"5\">2023-24</td></tr><tr><td colspan=\"2\">Quoted</td><td colspan=\"2\">Unquoted</td><td colspan=\"2\">Quoted</td><td colspan=\"4\">Unquoted</td></tr><tr><td>Heritage B&amp;B</td><td>Heritage NRAM</td><td>Heritage B&amp;B</td><td>Heritage NRAM</td><td>Total</td><td>Heritage B&amp;B</td><td>Heritage NRAM</td><td>Heritage B&amp;B</td><td>Heritage NRAM</td><td>Total</td></tr><tr><td>Bulk annuity contacts</td><td>-</td><td>-</td><td>4.4</td><td>172.4</td><td>176.8</td><td>-</td><td>-</td><td>6.1</td><td>198.1</td><td>204.2</td></tr><tr><td>Liability-hedging investments</td><td>688.1</td><td>212.9</td><td>-</td><td>-</td><td>901.0</td><td>891.3</td><td>264.9</td><td>-</td><td>-</td><td>1,156.2</td></tr><tr><td>Repurchase agreements</td><td>-</td><td>-</td><td>-</td><td>(3.0)</td><td>(3.0)</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Cash flow management investments</td><td>-</td><td>-</td><td>-</td><td>29.1</td><td>29.1</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Bonds (UK)</td><td>17.2</td><td>-</td><td>-</td><td>-</td><td>17.2</td><td>17.4</td><td>-</td><td>-</td><td>-</td><td>17.4</td></tr><tr><td>Cash and cash equivalents</td><td>-</td><td>-</td><td>129.7</td><td>4.7</td><td>134.4</td><td>-</td><td>-</td><td>15.1</td><td>4.3</td><td>19.4</td></tr><tr><td>Total</td><td>705.3</td><td>212.9</td><td>134.1</td><td>203.2</td><td>1,255.5</td><td>908.7</td><td>264.9</td><td>21.2</td><td>202.4</td><td>1,397.2</td></tr></table>",
+            "block_bbox": [
+                156,
+                406,
+                3139,
+                1151
+            ],
+            "block_id": 3,
+            "block_order": null,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    156.0,
+                    406.0
+                ],
+                [
+                    3139.0,
+                    406.0
+                ],
+                [
+                    3139.0,
+                    1151.0
+                ],
+                [
+                    156.0,
+                    1151.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Heritage Bradford and Bingley (Heritage B&B)",
+            "block_bbox": [
+                166,
+                1202,
+                1184,
+                1257
+            ],
+            "block_id": 4,
+            "block_order": 2,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    166.0,
+                    1202.0
+                ],
+                [
+                    1184.0,
+                    1202.0
+                ],
+                [
+                    1184.0,
+                    1257.0
+                ],
+                [
+                    166.0,
+                    1257.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The credit or cost to the group of funding the Scheme guaranteed benefits varies over time, dependent on market conditions and life expectancies. The credit in the year was £7.6m (31 March 2024: credit of £10.1m) and the retirement benefit remeasurement gain recognised in other comprehensive income during the year was £8.9m (2024: loss of £60.3m).",
+            "block_bbox": [
+                164,
+                1270,
+                3040,
+                1433
+            ],
+            "block_id": 5,
+            "block_order": 3,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    164.0,
+                    1270.0
+                ],
+                [
+                    3040.0,
+                    1270.0
+                ],
+                [
+                    3040.0,
+                    1433.0
+                ],
+                [
+                    164.0,
+                    1433.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Heritage Northern Rock (Heritage NRAM)",
+            "block_bbox": [
+                165,
+                1468,
+                1086,
+                1523
+            ],
+            "block_id": 6,
+            "block_order": 4,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    165.0,
+                    1468.0
+                ],
+                [
+                    1086.0,
+                    1468.0
+                ],
+                [
+                    1086.0,
+                    1523.0
+                ],
+                [
+                    165.0,
+                    1523.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The credit or cost of funding the Scheme guaranteed benefits varies over time, dependent on market conditions and life expectancies. The credit in the year was £3.2m (2024: credit of £3.5m) and the retirement benefit remeasurement loss recognised in other comprehensive income during the year was £2.2m (2024: loss of £30.1m).",
+            "block_bbox": [
+                161,
+                1536,
+                2759,
+                1698
+            ],
+            "block_id": 7,
+            "block_order": 5,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    161.0,
+                    1536.0
+                ],
+                [
+                    2759.0,
+                    1536.0
+                ],
+                [
+                    2759.0,
+                    1698.0
+                ],
+                [
+                    161.0,
+                    1698.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "B&B post-retirement medical (PMI) and NRAM Unfunded (Unfunded)",
+            "block_bbox": [
+                166,
+                1734,
+                1686,
+                1790
+            ],
+            "block_id": 8,
+            "block_order": 6,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    166.0,
+                    1734.0
+                ],
+                [
+                    1686.0,
+                    1734.0
+                ],
+                [
+                    1686.0,
+                    1790.0
+                ],
+                [
+                    166.0,
+                    1790.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The actuarial assumptions used in respect of discount rates and inflation for both the unfunded and PMI defined benefit obligations were consistent with those for the funded defined benefit schemes. The life expectancy assumptions for the B&B unfunded and PMI defined benefit obligations were consistent with those for the Heritage Bradford & Bingley schemes, and the life expectancy assumptions for the NRAM unfunded defined benefit obligations were consistent with those for the Heritage NRAM schemes. In addition, in respect of the PMI defined benefit obligations, medical inflation is assumed to be 5.5% (2024: 5.5%).",
+            "block_bbox": [
+                162,
+                1802,
+                3126,
+                2066
+            ],
+            "block_id": 9,
+            "block_order": 7,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    162.0,
+                    1802.0
+                ],
+                [
+                    3126.0,
+                    1802.0
+                ],
+                [
+                    3126.0,
+                    2066.0
+                ],
+                [
+                    162.0,
+                    2066.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 2,
+                "label": "aside_text",
+                "score": 0.8315007090568542,
+                "coordinate": [
+                    54,
+                    319,
+                    96,
+                    1100
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        54.0,
+                        319.0
+                    ],
+                    [
+                        96.0,
+                        319.0
+                    ],
+                    [
+                        96.0,
+                        1100.0
+                    ],
+                    [
+                        54.0,
+                        1100.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.4991950988769531,
+                "coordinate": [
+                    57,
+                    212,
+                    97,
+                    280
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        57.0,
+                        212.0
+                    ],
+                    [
+                        97.0,
+                        212.0
+                    ],
+                    [
+                        97.0,
+                        280.0
+                    ],
+                    [
+                        57.0,
+                        280.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8482276797294617,
+                "coordinate": [
+                    166,
+                    320,
+                    2160,
+                    377
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        166.0,
+                        320.0
+                    ],
+                    [
+                        2160.0,
+                        320.0
+                    ],
+                    [
+                        2160.0,
+                        377.0
+                    ],
+                    [
+                        166.0,
+                        377.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9637198448181152,
+                "coordinate": [
+                    156,
+                    406,
+                    3139,
+                    1151
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        156.0,
+                        406.0
+                    ],
+                    [
+                        3139.0,
+                        406.0
+                    ],
+                    [
+                        3139.0,
+                        1151.0
+                    ],
+                    [
+                        156.0,
+                        1151.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8775290250778198,
+                "coordinate": [
+                    166,
+                    1202,
+                    1184,
+                    1257
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        166.0,
+                        1202.0
+                    ],
+                    [
+                        1184.0,
+                        1202.0
+                    ],
+                    [
+                        1184.0,
+                        1257.0
+                    ],
+                    [
+                        166.0,
+                        1257.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9339380264282227,
+                "coordinate": [
+                    164,
+                    1270,
+                    3040,
+                    1433
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        164.0,
+                        1270.0
+                    ],
+                    [
+                        3040.0,
+                        1270.0
+                    ],
+                    [
+                        3040.0,
+                        1433.0
+                    ],
+                    [
+                        164.0,
+                        1433.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8649932742118835,
+                "coordinate": [
+                    165,
+                    1468,
+                    1086,
+                    1523
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        165.0,
+                        1468.0
+                    ],
+                    [
+                        1086.0,
+                        1468.0
+                    ],
+                    [
+                        1086.0,
+                        1523.0
+                    ],
+                    [
+                        165.0,
+                        1523.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9457123875617981,
+                "coordinate": [
+                    161,
+                    1536,
+                    2759,
+                    1698
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        161.0,
+                        1536.0
+                    ],
+                    [
+                        2759.0,
+                        1536.0
+                    ],
+                    [
+                        2759.0,
+                        1698.0
+                    ],
+                    [
+                        161.0,
+                        1698.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8831210732460022,
+                "coordinate": [
+                    166,
+                    1734,
+                    1686,
+                    1790
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        166.0,
+                        1734.0
+                    ],
+                    [
+                        1686.0,
+                        1734.0
+                    ],
+                    [
+                        1686.0,
+                        1790.0
+                    ],
+                    [
+                        166.0,
+                        1790.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9610887169837952,
+                "coordinate": [
+                    162,
+                    1802,
+                    3126,
+                    2066
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        162.0,
+                        1802.0
+                    ],
+                    [
+                        3126.0,
+                        1802.0
+                    ],
+                    [
+                        3126.0,
+                        2066.0
+                    ],
+                    [
+                        162.0,
+                        2066.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

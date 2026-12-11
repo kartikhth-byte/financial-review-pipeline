@@ -1,0 +1,889 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p092.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "Accountability Report",
+            "block_bbox": [
+                1794,
+                50,
+                2165,
+                88
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    1794.0,
+                    50.0
+                ],
+                [
+                    2165.0,
+                    50.0
+                ],
+                [
+                    2165.0,
+                    88.0
+                ],
+                [
+                    1794.0,
+                    88.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td></td><td colspan=\"4\">2024-25</td><td colspan=\"4\">2023-24</td></tr><tr><td>£ $ ^{{40}} $</td><td>Salary (FYE)</td><td>Benefits in kind</td><td>Pension benefits $ ^{{41}} $</td><td>Total</td><td>Salary (FYE)</td><td>Benefits in kind</td><td>Pension benefits $ ^{{33}} $</td><td>Total</td></tr><tr><td colspan=\"9\">Current Ministers</td></tr><tr><td>Bim Afolami Economic Secretary to the Treasury from 13/11/2023 to 05/07/2024</td><td>5,894 (22,375)</td><td>-</td><td>1,000</td><td>7,000</td><td>8,577 (22,375)</td><td>-</td><td>2,000</td><td>11,000</td></tr><tr><td>Baroness Vere of Norbiton Treasury Lords Minister from 15/11/2023 to 05/07/2024</td><td>18,805 (70,969)</td><td>-</td><td>4,000</td><td>23,000</td><td>25,179 (70,969)</td><td>-</td><td>8,000</td><td>33,000</td></tr><tr><td>Baroness Penn Treasury Lords Minister (from 30/10/22 to 14/11/23) $ ^{{45}} $</td><td>-</td><td>-</td><td>-</td><td>-</td><td>47,313 (70,969)</td><td>-</td><td>10,000</td><td>57,000</td></tr><tr><td>John Glen $ ^{{46}} $ Chief Secretary to the Treasury (from 25/10/22 to 12/11/23) $ ^{{47}} $</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Victoria Atkins Financial Secretary to the Treasury (from 27/10/22 to 12/11/23) $ ^{{48}} $</td><td>-</td><td>-</td><td>-</td><td>-</td><td>21,120 (31,680)</td><td>-</td><td>5,000</td><td>26,000</td></tr><tr><td>Andrew Griffith $ ^{{44}} $ Economic Secretary to the Treasury (from 25/10/22 to 12/11/23) $ ^{{49}} $</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>James Cartlidge Exchequer Secretary to the Treasury (from 28/10/22 to 21/04/23) $ ^{{50}} $</td><td>-</td><td>-</td><td>-</td><td>-</td><td>1,865 (22,375)</td><td>-</td><td>1,000</td><td>3,000</td></tr></table>",
+            "block_bbox": [
+                325,
+                166,
+                2223,
+                1400
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    325.0,
+                    166.0
+                ],
+                [
+                    2223.0,
+                    166.0
+                ],
+                [
+                    2223.0,
+                    1400.0
+                ],
+                [
+                    325.0,
+                    1400.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Treasury ministers – severance payments $ ^{51} $ (audited)",
+            "block_bbox": [
+                323,
+                1456,
+                1461,
+                1512
+            ],
+            "block_id": 2,
+            "block_order": 1,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    323.0,
+                    1456.0
+                ],
+                [
+                    1461.0,
+                    1456.0
+                ],
+                [
+                    1461.0,
+                    1512.0
+                ],
+                [
+                    323.0,
+                    1512.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td></td><td colspan=\"2\">2024-25</td><td colspan=\"2\">2023-24</td></tr><tr><td>£52</td><td>Actual Severance Received</td><td>Severance Entitlement</td><td>Actual Severance Received</td><td>Severance Entitlement</td></tr><tr><td>Tulip Siddiq Economic Secretary to the Treasury (from 09/07/2024 to 14/01/2025)</td><td>5,594</td><td>5,594</td><td>-</td><td>-</td></tr><tr><td>Jeremy Hunt Chancellor of the Exchequer from (14/10/2022 to 05/07/2024)</td><td>16,876</td><td>16,876</td><td>-</td><td>-</td></tr><tr><td>Gareth Davies Exchequer Secretary to the Treasury (from 21/04/2023 to 05/07/2024)</td><td>5,593</td><td>5,593</td><td>-</td><td>-</td></tr><tr><td>Laura Trott MBE Chief Secretary to the Treasury (from 13/11/2023 to 05/07/2024)</td><td>7,920</td><td>7,920</td><td>-</td><td>-</td></tr><tr><td>Nigel Huddleston Financial Secretary to the Treasury (from 13/11/2023 to 05/07/2024)</td><td>7,920</td><td>7,920</td><td>-</td><td>-</td></tr><tr><td>Bim Afolami Economic Secretary to the Treasury (from 13/11/2023 to 05/07/2024)</td><td>5,593</td><td>5,593</td><td>-</td><td>-</td></tr><tr><td>Baroness Vere of Norbiton Treasury Lords Minister (from 15/11/2023 to 05/07/2024)</td><td>17,742</td><td>17,742</td><td>-</td><td>-</td></tr></table>",
+            "block_bbox": [
+                325,
+                1526,
+                2225,
+                2344
+            ],
+            "block_id": 3,
+            "block_order": null,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    325.0,
+                    1526.0
+                ],
+                [
+                    2225.0,
+                    1526.0
+                ],
+                [
+                    2225.0,
+                    2344.0
+                ],
+                [
+                    325.0,
+                    2344.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "45 Baroness Penn did not receive a severance payment due to changing roles (Parliamentary Under Secretary of State in the Department for Levelling Up, Housing and Communities)",
+            "block_bbox": [
+                319,
+                2567,
+                2204,
+                2644
+            ],
+            "block_id": 4,
+            "block_order": null,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    2567.0
+                ],
+                [
+                    2204.0,
+                    2567.0
+                ],
+                [
+                    2204.0,
+                    2644.0
+                ],
+                [
+                    319.0,
+                    2644.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "46 These ministers were in unpaid roles, therefore there are no figures to disclose.",
+            "block_bbox": [
+                318,
+                2644,
+                1635,
+                2682
+            ],
+            "block_id": 5,
+            "block_order": null,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    2644.0
+                ],
+                [
+                    1635.0,
+                    2644.0
+                ],
+                [
+                    1635.0,
+                    2682.0
+                ],
+                [
+                    318.0,
+                    2682.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "47 John Glen did not receive a severance payment due to changing roles (Paymaster General, and Minister for the Cabinet Office)",
+            "block_bbox": [
+                319,
+                2680,
+                2135,
+                2757
+            ],
+            "block_id": 6,
+            "block_order": null,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    2680.0
+                ],
+                [
+                    2135.0,
+                    2680.0
+                ],
+                [
+                    2135.0,
+                    2757.0
+                ],
+                [
+                    319.0,
+                    2757.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "48 Victoria Atkins did not receive a severance payment due to changing roles (Secretary of State for Health and Social Care)",
+            "block_bbox": [
+                318,
+                2758,
+                2096,
+                2830
+            ],
+            "block_id": 7,
+            "block_order": null,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    2758.0
+                ],
+                [
+                    2096.0,
+                    2758.0
+                ],
+                [
+                    2096.0,
+                    2830.0
+                ],
+                [
+                    318.0,
+                    2830.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "49 Andrew Griffith did not receive a severance payment due to changing roles (Minister of State Department for Science, Innovation and Technology)",
+            "block_bbox": [
+                320,
+                2832,
+                2104,
+                2906
+            ],
+            "block_id": 8,
+            "block_order": null,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    2832.0
+                ],
+                [
+                    2104.0,
+                    2832.0
+                ],
+                [
+                    2104.0,
+                    2906.0
+                ],
+                [
+                    320.0,
+                    2906.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "50 On 21 April 2023 James Cartlidge was replaced by Gareth Davies as Exchequer Secretary to HM Treasury.",
+            "block_bbox": [
+                321,
+                2905,
+                2030,
+                2947
+            ],
+            "block_id": 9,
+            "block_order": null,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    2905.0
+                ],
+                [
+                    2030.0,
+                    2905.0
+                ],
+                [
+                    2030.0,
+                    2947.0
+                ],
+                [
+                    321.0,
+                    2947.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "James Cartlidge did not receive a severance payment due to changing roles (Minister of State – Ministry of Defence) 51 Ministers who have not attained the age of 65 and are not appointed to a relevant ministerial or other paid office within 3 weeks of the last day of service, are eligible for a severance payment of one quarter of the annual ministerial salary being paid.",
+            "block_bbox": [
+                318,
+                2943,
+                2165,
+                3097
+            ],
+            "block_id": 10,
+            "block_order": null,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    2943.0
+                ],
+                [
+                    2165.0,
+                    2943.0
+                ],
+                [
+                    2165.0,
+                    3097.0
+                ],
+                [
+                    318.0,
+                    3097.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "52 Severance payments are presented to the nearest £1.",
+            "block_bbox": [
+                323,
+                3095,
+                1222,
+                3136
+            ],
+            "block_id": 11,
+            "block_order": null,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    323.0,
+                    3095.0
+                ],
+                [
+                    1222.0,
+                    3095.0
+                ],
+                [
+                    1222.0,
+                    3136.0
+                ],
+                [
+                    323.0,
+                    3136.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                1450,
+                3206,
+                2226,
+                3245
+            ],
+            "block_id": 12,
+            "block_order": null,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    1450.0,
+                    3206.0
+                ],
+                [
+                    2226.0,
+                    3206.0
+                ],
+                [
+                    2226.0,
+                    3245.0
+                ],
+                [
+                    1450.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "91",
+            "block_bbox": [
+                2284,
+                3206,
+                2323,
+                3245
+            ],
+            "block_id": 13,
+            "block_order": null,
+            "group_id": 13,
+            "block_polygon_points": [
+                [
+                    2284.0,
+                    3206.0
+                ],
+                [
+                    2322.0,
+                    3206.0
+                ],
+                [
+                    2322.0,
+                    3244.0
+                ],
+                [
+                    2284.0,
+                    3244.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.8274224400520325,
+                "coordinate": [
+                    1794,
+                    50,
+                    2165,
+                    88
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1794.0,
+                        50.0
+                    ],
+                    [
+                        2165.0,
+                        50.0
+                    ],
+                    [
+                        2165.0,
+                        88.0
+                    ],
+                    [
+                        1794.0,
+                        88.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9796494841575623,
+                "coordinate": [
+                    325,
+                    166,
+                    2223,
+                    1400
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        325.0,
+                        166.0
+                    ],
+                    [
+                        2223.0,
+                        166.0
+                    ],
+                    [
+                        2223.0,
+                        1400.0
+                    ],
+                    [
+                        325.0,
+                        1400.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.6154302954673767,
+                "coordinate": [
+                    323,
+                    1456,
+                    1461,
+                    1512
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        323.0,
+                        1456.0
+                    ],
+                    [
+                        1461.0,
+                        1456.0
+                    ],
+                    [
+                        1461.0,
+                        1512.0
+                    ],
+                    [
+                        323.0,
+                        1512.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9733535647392273,
+                "coordinate": [
+                    325,
+                    1526,
+                    2225,
+                    2344
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        325.0,
+                        1526.0
+                    ],
+                    [
+                        2225.0,
+                        1526.0
+                    ],
+                    [
+                        2225.0,
+                        2344.0
+                    ],
+                    [
+                        325.0,
+                        2344.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.8770986199378967,
+                "coordinate": [
+                    319,
+                    2567,
+                    2204,
+                    2644
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        319.0,
+                        2567.0
+                    ],
+                    [
+                        2204.0,
+                        2567.0
+                    ],
+                    [
+                        2204.0,
+                        2644.0
+                    ],
+                    [
+                        319.0,
+                        2644.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.7776539921760559,
+                "coordinate": [
+                    318,
+                    2644,
+                    1635,
+                    2682
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        318.0,
+                        2644.0
+                    ],
+                    [
+                        1635.0,
+                        2644.0
+                    ],
+                    [
+                        1635.0,
+                        2682.0
+                    ],
+                    [
+                        318.0,
+                        2682.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.8816614151000977,
+                "coordinate": [
+                    319,
+                    2680,
+                    2135,
+                    2757
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        319.0,
+                        2680.0
+                    ],
+                    [
+                        2135.0,
+                        2680.0
+                    ],
+                    [
+                        2135.0,
+                        2757.0
+                    ],
+                    [
+                        319.0,
+                        2757.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.9101526141166687,
+                "coordinate": [
+                    318,
+                    2758,
+                    2096,
+                    2830
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        318.0,
+                        2758.0
+                    ],
+                    [
+                        2096.0,
+                        2758.0
+                    ],
+                    [
+                        2096.0,
+                        2830.0
+                    ],
+                    [
+                        318.0,
+                        2830.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.8719958662986755,
+                "coordinate": [
+                    320,
+                    2832,
+                    2104,
+                    2906
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        320.0,
+                        2832.0
+                    ],
+                    [
+                        2104.0,
+                        2832.0
+                    ],
+                    [
+                        2104.0,
+                        2906.0
+                    ],
+                    [
+                        320.0,
+                        2906.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.6876397728919983,
+                "coordinate": [
+                    321,
+                    2905,
+                    2030,
+                    2947
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        321.0,
+                        2905.0
+                    ],
+                    [
+                        2030.0,
+                        2905.0
+                    ],
+                    [
+                        2030.0,
+                        2947.0
+                    ],
+                    [
+                        321.0,
+                        2947.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.743663489818573,
+                "coordinate": [
+                    318,
+                    2943,
+                    2165,
+                    3097
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        318.0,
+                        2943.0
+                    ],
+                    [
+                        2165.0,
+                        2943.0
+                    ],
+                    [
+                        2165.0,
+                        3097.0
+                    ],
+                    [
+                        318.0,
+                        3097.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.716938853263855,
+                "coordinate": [
+                    323,
+                    3095,
+                    1222,
+                    3136
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        323.0,
+                        3095.0
+                    ],
+                    [
+                        1222.0,
+                        3095.0
+                    ],
+                    [
+                        1222.0,
+                        3136.0
+                    ],
+                    [
+                        323.0,
+                        3136.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8519299030303955,
+                "coordinate": [
+                    1450,
+                    3206,
+                    2226,
+                    3245
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1450.0,
+                        3206.0
+                    ],
+                    [
+                        2226.0,
+                        3206.0
+                    ],
+                    [
+                        2226.0,
+                        3245.0
+                    ],
+                    [
+                        1450.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6744816899299622,
+                "coordinate": [
+                    2284,
+                    3206,
+                    2323,
+                    3245
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        2284.0,
+                        3206.0
+                    ],
+                    [
+                        2322.0,
+                        3206.0
+                    ],
+                    [
+                        2322.0,
+                        3244.0
+                    ],
+                    [
+                        2284.0,
+                        3244.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

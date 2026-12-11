@@ -1,0 +1,2170 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p015.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Director-led groups",
+            "block_bbox": [
+                327,
+                157,
+                949,
+                226
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    157.0
+                ],
+                [
+                    949.0,
+                    157.0
+                ],
+                [
+                    949.0,
+                    226.0
+                ],
+                [
+                    327.0,
+                    226.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                344,
+                357,
+                687,
+                663
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    344.0,
+                    357.0
+                ],
+                [
+                    687.0,
+                    357.0
+                ],
+                [
+                    687.0,
+                    663.0
+                ],
+                [
+                    344.0,
+                    663.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Business and International Tax Group",
+            "block_bbox": [
+                737,
+                254,
+                1436,
+                298
+            ],
+            "block_id": 2,
+            "block_order": 2,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    737.0,
+                    254.0
+                ],
+                [
+                    1436.0,
+                    254.0
+                ],
+                [
+                    1436.0,
+                    298.0
+                ],
+                [
+                    737.0,
+                    298.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Provides strategic oversight of taxes and customs duties, delivering policy change in consultation with stakeholders and managing the UK's international tax relationships and risks to the tax base.",
+            "block_bbox": [
+                731,
+                297,
+                2199,
+                432
+            ],
+            "block_id": 3,
+            "block_order": 3,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    731.0,
+                    297.0
+                ],
+                [
+                    2199.0,
+                    297.0
+                ],
+                [
+                    2199.0,
+                    432.0
+                ],
+                [
+                    731.0,
+                    432.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Personal Tax, Welfare and Pensions Group",
+            "block_bbox": [
+                735,
+                439,
+                1529,
+                483
+            ],
+            "block_id": 4,
+            "block_order": 4,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    735.0,
+                    439.0
+                ],
+                [
+                    1529.0,
+                    439.0
+                ],
+                [
+                    1529.0,
+                    483.0
+                ],
+                [
+                    735.0,
+                    483.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Leads on tax, benefits, pensions and labour market policy, working closely with departments such as DWP and HMRC to shape the government's relationship with the public.",
+            "block_bbox": [
+                733,
+                481,
+                2148,
+                615
+            ],
+            "block_id": 5,
+            "block_order": 5,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    733.0,
+                    481.0
+                ],
+                [
+                    2148.0,
+                    481.0
+                ],
+                [
+                    2148.0,
+                    615.0
+                ],
+                [
+                    733.0,
+                    615.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Strategy, Planning and Budget Group (SPB)",
+            "block_bbox": [
+                735,
+                623,
+                1547,
+                667
+            ],
+            "block_id": 6,
+            "block_order": 6,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    735.0,
+                    623.0
+                ],
+                [
+                    1547.0,
+                    623.0
+                ],
+                [
+                    1547.0,
+                    667.0
+                ],
+                [
+                    735.0,
+                    667.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Acts as the central policy function, leading on strategy, resourcing and prioritisation, and supporting the Executive Management Board to bring together departmental objectives into a coherent strategy.",
+            "block_bbox": [
+                733,
+                667,
+                2037,
+                803
+            ],
+            "block_id": 7,
+            "block_order": 7,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    733.0,
+                    667.0
+                ],
+                [
+                    2037.0,
+                    667.0
+                ],
+                [
+                    2037.0,
+                    803.0
+                ],
+                [
+                    733.0,
+                    803.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                358,
+                828,
+                686,
+                1122
+            ],
+            "block_id": 8,
+            "block_order": null,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    358.0,
+                    828.0
+                ],
+                [
+                    686.0,
+                    828.0
+                ],
+                [
+                    686.0,
+                    1122.0
+                ],
+                [
+                    358.0,
+                    1122.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Public Services Group",
+            "block_bbox": [
+                738,
+                838,
+                1154,
+                882
+            ],
+            "block_id": 9,
+            "block_order": 8,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    738.0,
+                    838.0
+                ],
+                [
+                    1154.0,
+                    838.0
+                ],
+                [
+                    1154.0,
+                    882.0
+                ],
+                [
+                    738.0,
+                    882.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Oversees public service spending to ensure high quality and value for money, working directly with departments responsible for service delivery.",
+            "block_bbox": [
+                735,
+                883,
+                2122,
+                973
+            ],
+            "block_id": 10,
+            "block_order": 9,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    735.0,
+                    883.0
+                ],
+                [
+                    2122.0,
+                    883.0
+                ],
+                [
+                    2122.0,
+                    973.0
+                ],
+                [
+                    735.0,
+                    973.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Public Spending Group",
+            "block_bbox": [
+                738,
+                981,
+                1178,
+                1024
+            ],
+            "block_id": 11,
+            "block_order": 10,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    738.0,
+                    981.0
+                ],
+                [
+                    1178.0,
+                    981.0
+                ],
+                [
+                    1178.0,
+                    1024.0
+                ],
+                [
+                    738.0,
+                    1024.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Leads on public spending strategy and public sector pay policy, controlling and reporting on spending, value for money and efficiency, and supporting improvements in government finance and capability.",
+            "block_bbox": [
+                735,
+                1025,
+                2085,
+                1162
+            ],
+            "block_id": 12,
+            "block_order": 11,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    735.0,
+                    1025.0
+                ],
+                [
+                    2085.0,
+                    1025.0
+                ],
+                [
+                    2085.0,
+                    1162.0
+                ],
+                [
+                    735.0,
+                    1162.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                346,
+                1216,
+                688,
+                1514
+            ],
+            "block_id": 13,
+            "block_order": null,
+            "group_id": 13,
+            "block_polygon_points": [
+                [
+                    346.0,
+                    1216.0
+                ],
+                [
+                    688.0,
+                    1216.0
+                ],
+                [
+                    688.0,
+                    1514.0
+                ],
+                [
+                    346.0,
+                    1514.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Economics Group",
+            "block_bbox": [
+                739,
+                1204,
+                1076,
+                1246
+            ],
+            "block_id": 14,
+            "block_order": 12,
+            "group_id": 14,
+            "block_polygon_points": [
+                [
+                    739.0,
+                    1204.0
+                ],
+                [
+                    1076.0,
+                    1204.0
+                ],
+                [
+                    1076.0,
+                    1246.0
+                ],
+                [
+                    739.0,
+                    1246.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Provides economic surveillance and macroeconomic advice to inform policy decisions, and promotes professionalism and economic research across government.",
+            "block_bbox": [
+                735,
+                1246,
+                2014,
+                1380
+            ],
+            "block_id": 15,
+            "block_order": 13,
+            "group_id": 15,
+            "block_polygon_points": [
+                [
+                    735.0,
+                    1246.0
+                ],
+                [
+                    2014.0,
+                    1246.0
+                ],
+                [
+                    2014.0,
+                    1380.0
+                ],
+                [
+                    735.0,
+                    1380.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Fiscal Group",
+            "block_bbox": [
+                738,
+                1387,
+                980,
+                1429
+            ],
+            "block_id": 16,
+            "block_order": 14,
+            "group_id": 16,
+            "block_polygon_points": [
+                [
+                    738.0,
+                    1387.0
+                ],
+                [
+                    980.0,
+                    1387.0
+                ],
+                [
+                    980.0,
+                    1429.0
+                ],
+                [
+                    738.0,
+                    1429.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Ensures fiscal policy supports economic objectives and public finance sustainability, overseeing key financial assets and liabilities and meeting the government's financing needs.",
+            "block_bbox": [
+                734,
+                1431,
+                2029,
+                1567
+            ],
+            "block_id": 17,
+            "block_order": 15,
+            "group_id": 17,
+            "block_polygon_points": [
+                [
+                    734.0,
+                    1431.0
+                ],
+                [
+                    2029.0,
+                    1431.0
+                ],
+                [
+                    2029.0,
+                    1567.0
+                ],
+                [
+                    734.0,
+                    1567.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                363,
+                1626,
+                681,
+                1898
+            ],
+            "block_id": 18,
+            "block_order": null,
+            "group_id": 18,
+            "block_polygon_points": [
+                [
+                    363.0,
+                    1626.0
+                ],
+                [
+                    681.0,
+                    1626.0
+                ],
+                [
+                    681.0,
+                    1898.0
+                ],
+                [
+                    363.0,
+                    1898.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Enterprise & Growth Unit",
+            "block_bbox": [
+                738,
+                1672,
+                1213,
+                1717
+            ],
+            "block_id": 19,
+            "block_order": 16,
+            "group_id": 19,
+            "block_polygon_points": [
+                [
+                    738.0,
+                    1672.0
+                ],
+                [
+                    1213.0,
+                    1672.0
+                ],
+                [
+                    1213.0,
+                    1717.0
+                ],
+                [
+                    738.0,
+                    1717.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Responsible for growth-related policy and spending, encouraging private sector investment, innovation, enterprise and the transition to a low carbon economy. The groups are Infrastructure & Growth, Companies & Economic Security and Climate, Energy & Environment.",
+            "block_bbox": [
+                734,
+                1717,
+                2166,
+                1911
+            ],
+            "block_id": 20,
+            "block_order": 17,
+            "group_id": 20,
+            "block_polygon_points": [
+                [
+                    734.0,
+                    1717.0
+                ],
+                [
+                    2166.0,
+                    1717.0
+                ],
+                [
+                    2166.0,
+                    1911.0
+                ],
+                [
+                    734.0,
+                    1911.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "International Finance and Economic Security Group",
+            "block_bbox": [
+                733,
+                2007,
+                1698,
+                2053
+            ],
+            "block_id": 21,
+            "block_order": 18,
+            "group_id": 21,
+            "block_polygon_points": [
+                [
+                    733.0,
+                    2007.0
+                ],
+                [
+                    1698.0,
+                    2007.0
+                ],
+                [
+                    1698.0,
+                    2053.0
+                ],
+                [
+                    733.0,
+                    2053.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                344,
+                2095,
+                697,
+                2399
+            ],
+            "block_id": 22,
+            "block_order": null,
+            "group_id": 22,
+            "block_polygon_points": [
+                [
+                    344.0,
+                    2095.0
+                ],
+                [
+                    697.0,
+                    2095.0
+                ],
+                [
+                    697.0,
+                    2399.0
+                ],
+                [
+                    344.0,
+                    2399.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Represents HM Treasury at major international forums (G7, G20, IMF) to address global economic challenges including climate, development and debt. It also leads policy on China, Ukraine and international economic security.",
+            "block_bbox": [
+                733,
+                2051,
+                2152,
+                2187
+            ],
+            "block_id": 23,
+            "block_order": 19,
+            "group_id": 23,
+            "block_polygon_points": [
+                [
+                    733.0,
+                    2051.0
+                ],
+                [
+                    2152.0,
+                    2051.0
+                ],
+                [
+                    2152.0,
+                    2187.0
+                ],
+                [
+                    733.0,
+                    2187.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "International Partnerships and Trade Group",
+            "block_bbox": [
+                734,
+                2193,
+                1550,
+                2236
+            ],
+            "block_id": 24,
+            "block_order": 20,
+            "group_id": 24,
+            "block_polygon_points": [
+                [
+                    734.0,
+                    2193.0
+                ],
+                [
+                    1550.0,
+                    2193.0
+                ],
+                [
+                    1550.0,
+                    2236.0
+                ],
+                [
+                    734.0,
+                    2236.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Manages bilateral relationships with key economies including the EU, analyses global economic impacts on the UK, and strengthens UK trading relationships.",
+            "block_bbox": [
+                733,
+                2235,
+                2146,
+                2328
+            ],
+            "block_id": 25,
+            "block_order": 21,
+            "group_id": 25,
+            "block_polygon_points": [
+                [
+                    733.0,
+                    2235.0
+                ],
+                [
+                    2146.0,
+                    2235.0
+                ],
+                [
+                    2146.0,
+                    2328.0
+                ],
+                [
+                    733.0,
+                    2328.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Economic Crime and Sanctions Group",
+            "block_bbox": [
+                737,
+                2334,
+                1447,
+                2378
+            ],
+            "block_id": 26,
+            "block_order": 22,
+            "group_id": 26,
+            "block_polygon_points": [
+                [
+                    737.0,
+                    2334.0
+                ],
+                [
+                    1447.0,
+                    2334.0
+                ],
+                [
+                    1447.0,
+                    2378.0
+                ],
+                [
+                    737.0,
+                    2378.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Develops and implements financial sanctions policy and tackles economic crime and illicit finance. This Office of Financial Sanctions Implementation ensures sanctions are properly understood, implemented and enforced.",
+            "block_bbox": [
+                734,
+                2377,
+                2184,
+                2513
+            ],
+            "block_id": 27,
+            "block_order": 23,
+            "group_id": 27,
+            "block_polygon_points": [
+                [
+                    734.0,
+                    2377.0
+                ],
+                [
+                    2184.0,
+                    2377.0
+                ],
+                [
+                    2184.0,
+                    2513.0
+                ],
+                [
+                    734.0,
+                    2513.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                344,
+                2566,
+                695,
+                2869
+            ],
+            "block_id": 28,
+            "block_order": null,
+            "group_id": 28,
+            "block_polygon_points": [
+                [
+                    344.0,
+                    2566.0
+                ],
+                [
+                    695.0,
+                    2566.0
+                ],
+                [
+                    695.0,
+                    2869.0
+                ],
+                [
+                    344.0,
+                    2869.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Financial Services Group",
+            "block_bbox": [
+                737,
+                2570,
+                1203,
+                2612
+            ],
+            "block_id": 29,
+            "block_order": 24,
+            "group_id": 29,
+            "block_polygon_points": [
+                [
+                    737.0,
+                    2570.0
+                ],
+                [
+                    1203.0,
+                    2570.0
+                ],
+                [
+                    1203.0,
+                    2612.0
+                ],
+                [
+                    737.0,
+                    2612.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Helps to make sure that the UK's financial services sector supports economic growth and meets the needs of consumers and businesses across the country. It also works to keep the UK competitive as a leading global financial centre.",
+            "block_bbox": [
+                734,
+                2615,
+                2146,
+                2748
+            ],
+            "block_id": 30,
+            "block_order": 25,
+            "group_id": 30,
+            "block_polygon_points": [
+                [
+                    734.0,
+                    2615.0
+                ],
+                [
+                    2146.0,
+                    2615.0
+                ],
+                [
+                    2146.0,
+                    2748.0
+                ],
+                [
+                    734.0,
+                    2748.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Financial Stability Group",
+            "block_bbox": [
+                738,
+                2754,
+                1200,
+                2798
+            ],
+            "block_id": 31,
+            "block_order": 26,
+            "group_id": 31,
+            "block_polygon_points": [
+                [
+                    738.0,
+                    2754.0
+                ],
+                [
+                    1200.0,
+                    2754.0
+                ],
+                [
+                    1200.0,
+                    2798.0
+                ],
+                [
+                    738.0,
+                    2798.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Helps to keep the UK's financial system stable and resilient. By doing this, it supports sustainable economic growth and strong public finances.",
+            "block_bbox": [
+                737,
+                2798,
+                2087,
+                2891
+            ],
+            "block_id": 32,
+            "block_order": 27,
+            "group_id": 32,
+            "block_polygon_points": [
+                [
+                    737.0,
+                    2798.0
+                ],
+                [
+                    2087.0,
+                    2798.0
+                ],
+                [
+                    2087.0,
+                    2891.0
+                ],
+                [
+                    737.0,
+                    2891.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "14",
+            "block_bbox": [
+                224,
+                3203,
+                267,
+                3244
+            ],
+            "block_id": 33,
+            "block_order": null,
+            "group_id": 33,
+            "block_polygon_points": [
+                [
+                    224.0,
+                    3203.0
+                ],
+                [
+                    267.0,
+                    3203.0
+                ],
+                [
+                    267.0,
+                    3244.0
+                ],
+                [
+                    224.0,
+                    3244.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                327,
+                3205,
+                1099,
+                3245
+            ],
+            "block_id": 34,
+            "block_order": null,
+            "group_id": 34,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    3205.0
+                ],
+                [
+                    1099.0,
+                    3205.0
+                ],
+                [
+                    1099.0,
+                    3245.0
+                ],
+                [
+                    327.0,
+                    3245.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.767154335975647,
+                "coordinate": [
+                    327,
+                    157,
+                    949,
+                    226
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        327.0,
+                        157.0
+                    ],
+                    [
+                        949.0,
+                        157.0
+                    ],
+                    [
+                        949.0,
+                        226.0
+                    ],
+                    [
+                        327.0,
+                        226.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.8444271683692932,
+                "coordinate": [
+                    344,
+                    357,
+                    687,
+                    663
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        344.0,
+                        357.0
+                    ],
+                    [
+                        687.0,
+                        357.0
+                    ],
+                    [
+                        687.0,
+                        663.0
+                    ],
+                    [
+                        344.0,
+                        663.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.853646457195282,
+                "coordinate": [
+                    737,
+                    254,
+                    1436,
+                    298
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        737.0,
+                        254.0
+                    ],
+                    [
+                        1436.0,
+                        254.0
+                    ],
+                    [
+                        1436.0,
+                        298.0
+                    ],
+                    [
+                        737.0,
+                        298.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9109432101249695,
+                "coordinate": [
+                    731,
+                    297,
+                    2199,
+                    432
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        731.0,
+                        297.0
+                    ],
+                    [
+                        2199.0,
+                        297.0
+                    ],
+                    [
+                        2199.0,
+                        432.0
+                    ],
+                    [
+                        731.0,
+                        432.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8744443655014038,
+                "coordinate": [
+                    735,
+                    439,
+                    1529,
+                    483
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        735.0,
+                        439.0
+                    ],
+                    [
+                        1529.0,
+                        439.0
+                    ],
+                    [
+                        1529.0,
+                        483.0
+                    ],
+                    [
+                        735.0,
+                        483.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9190607070922852,
+                "coordinate": [
+                    733,
+                    481,
+                    2148,
+                    615
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        733.0,
+                        481.0
+                    ],
+                    [
+                        2148.0,
+                        481.0
+                    ],
+                    [
+                        2148.0,
+                        615.0
+                    ],
+                    [
+                        733.0,
+                        615.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8440889120101929,
+                "coordinate": [
+                    735,
+                    623,
+                    1547,
+                    667
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        735.0,
+                        623.0
+                    ],
+                    [
+                        1547.0,
+                        623.0
+                    ],
+                    [
+                        1547.0,
+                        667.0
+                    ],
+                    [
+                        735.0,
+                        667.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9206418991088867,
+                "coordinate": [
+                    733,
+                    667,
+                    2037,
+                    803
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        733.0,
+                        667.0
+                    ],
+                    [
+                        2037.0,
+                        667.0
+                    ],
+                    [
+                        2037.0,
+                        803.0
+                    ],
+                    [
+                        733.0,
+                        803.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.7727431058883667,
+                "coordinate": [
+                    358,
+                    828,
+                    686,
+                    1122
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        358.0,
+                        828.0
+                    ],
+                    [
+                        686.0,
+                        828.0
+                    ],
+                    [
+                        686.0,
+                        1122.0
+                    ],
+                    [
+                        358.0,
+                        1122.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8547008037567139,
+                "coordinate": [
+                    738,
+                    838,
+                    1154,
+                    882
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        738.0,
+                        838.0
+                    ],
+                    [
+                        1154.0,
+                        838.0
+                    ],
+                    [
+                        1154.0,
+                        882.0
+                    ],
+                    [
+                        738.0,
+                        882.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8835591077804565,
+                "coordinate": [
+                    735,
+                    883,
+                    2122,
+                    973
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        735.0,
+                        883.0
+                    ],
+                    [
+                        2122.0,
+                        883.0
+                    ],
+                    [
+                        2122.0,
+                        973.0
+                    ],
+                    [
+                        735.0,
+                        973.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8239803910255432,
+                "coordinate": [
+                    738,
+                    981,
+                    1178,
+                    1024
+                ],
+                "order": 10,
+                "polygon_points": [
+                    [
+                        738.0,
+                        981.0
+                    ],
+                    [
+                        1178.0,
+                        981.0
+                    ],
+                    [
+                        1178.0,
+                        1024.0
+                    ],
+                    [
+                        738.0,
+                        1024.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9188970923423767,
+                "coordinate": [
+                    735,
+                    1025,
+                    2085,
+                    1162
+                ],
+                "order": 11,
+                "polygon_points": [
+                    [
+                        735.0,
+                        1025.0
+                    ],
+                    [
+                        2085.0,
+                        1025.0
+                    ],
+                    [
+                        2085.0,
+                        1162.0
+                    ],
+                    [
+                        735.0,
+                        1162.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.8372206091880798,
+                "coordinate": [
+                    346,
+                    1216,
+                    688,
+                    1514
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        346.0,
+                        1216.0
+                    ],
+                    [
+                        688.0,
+                        1216.0
+                    ],
+                    [
+                        688.0,
+                        1514.0
+                    ],
+                    [
+                        346.0,
+                        1514.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8509852290153503,
+                "coordinate": [
+                    739,
+                    1204,
+                    1076,
+                    1246
+                ],
+                "order": 12,
+                "polygon_points": [
+                    [
+                        739.0,
+                        1204.0
+                    ],
+                    [
+                        1076.0,
+                        1204.0
+                    ],
+                    [
+                        1076.0,
+                        1246.0
+                    ],
+                    [
+                        739.0,
+                        1246.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.909442663192749,
+                "coordinate": [
+                    735,
+                    1246,
+                    2014,
+                    1380
+                ],
+                "order": 13,
+                "polygon_points": [
+                    [
+                        735.0,
+                        1246.0
+                    ],
+                    [
+                        2014.0,
+                        1246.0
+                    ],
+                    [
+                        2014.0,
+                        1380.0
+                    ],
+                    [
+                        735.0,
+                        1380.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8025438189506531,
+                "coordinate": [
+                    738,
+                    1387,
+                    980,
+                    1429
+                ],
+                "order": 14,
+                "polygon_points": [
+                    [
+                        738.0,
+                        1387.0
+                    ],
+                    [
+                        980.0,
+                        1387.0
+                    ],
+                    [
+                        980.0,
+                        1429.0
+                    ],
+                    [
+                        738.0,
+                        1429.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.91653972864151,
+                "coordinate": [
+                    734,
+                    1431,
+                    2029,
+                    1567
+                ],
+                "order": 15,
+                "polygon_points": [
+                    [
+                        734.0,
+                        1431.0
+                    ],
+                    [
+                        2029.0,
+                        1431.0
+                    ],
+                    [
+                        2029.0,
+                        1567.0
+                    ],
+                    [
+                        734.0,
+                        1567.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.8104128837585449,
+                "coordinate": [
+                    363,
+                    1626,
+                    681,
+                    1898
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        363.0,
+                        1626.0
+                    ],
+                    [
+                        681.0,
+                        1626.0
+                    ],
+                    [
+                        681.0,
+                        1898.0
+                    ],
+                    [
+                        363.0,
+                        1898.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8318744897842407,
+                "coordinate": [
+                    738,
+                    1672,
+                    1213,
+                    1717
+                ],
+                "order": 16,
+                "polygon_points": [
+                    [
+                        738.0,
+                        1672.0
+                    ],
+                    [
+                        1213.0,
+                        1672.0
+                    ],
+                    [
+                        1213.0,
+                        1717.0
+                    ],
+                    [
+                        738.0,
+                        1717.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9259405136108398,
+                "coordinate": [
+                    734,
+                    1717,
+                    2166,
+                    1911
+                ],
+                "order": 17,
+                "polygon_points": [
+                    [
+                        734.0,
+                        1717.0
+                    ],
+                    [
+                        2166.0,
+                        1717.0
+                    ],
+                    [
+                        2166.0,
+                        1911.0
+                    ],
+                    [
+                        734.0,
+                        1911.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8371129631996155,
+                "coordinate": [
+                    733,
+                    2007,
+                    1698,
+                    2053
+                ],
+                "order": 18,
+                "polygon_points": [
+                    [
+                        733.0,
+                        2007.0
+                    ],
+                    [
+                        1698.0,
+                        2007.0
+                    ],
+                    [
+                        1698.0,
+                        2053.0
+                    ],
+                    [
+                        733.0,
+                        2053.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.845375120639801,
+                "coordinate": [
+                    344,
+                    2095,
+                    697,
+                    2399
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        344.0,
+                        2095.0
+                    ],
+                    [
+                        697.0,
+                        2095.0
+                    ],
+                    [
+                        697.0,
+                        2399.0
+                    ],
+                    [
+                        344.0,
+                        2399.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9093510508537292,
+                "coordinate": [
+                    733,
+                    2051,
+                    2152,
+                    2187
+                ],
+                "order": 19,
+                "polygon_points": [
+                    [
+                        733.0,
+                        2051.0
+                    ],
+                    [
+                        2152.0,
+                        2051.0
+                    ],
+                    [
+                        2152.0,
+                        2187.0
+                    ],
+                    [
+                        733.0,
+                        2187.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8204638957977295,
+                "coordinate": [
+                    734,
+                    2193,
+                    1550,
+                    2236
+                ],
+                "order": 20,
+                "polygon_points": [
+                    [
+                        734.0,
+                        2193.0
+                    ],
+                    [
+                        1550.0,
+                        2193.0
+                    ],
+                    [
+                        1550.0,
+                        2236.0
+                    ],
+                    [
+                        734.0,
+                        2236.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8783665895462036,
+                "coordinate": [
+                    733,
+                    2235,
+                    2146,
+                    2328
+                ],
+                "order": 21,
+                "polygon_points": [
+                    [
+                        733.0,
+                        2235.0
+                    ],
+                    [
+                        2146.0,
+                        2235.0
+                    ],
+                    [
+                        2146.0,
+                        2328.0
+                    ],
+                    [
+                        733.0,
+                        2328.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8181332945823669,
+                "coordinate": [
+                    737,
+                    2334,
+                    1447,
+                    2378
+                ],
+                "order": 22,
+                "polygon_points": [
+                    [
+                        737.0,
+                        2334.0
+                    ],
+                    [
+                        1447.0,
+                        2334.0
+                    ],
+                    [
+                        1447.0,
+                        2378.0
+                    ],
+                    [
+                        737.0,
+                        2378.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9279922246932983,
+                "coordinate": [
+                    734,
+                    2377,
+                    2184,
+                    2513
+                ],
+                "order": 23,
+                "polygon_points": [
+                    [
+                        734.0,
+                        2377.0
+                    ],
+                    [
+                        2184.0,
+                        2377.0
+                    ],
+                    [
+                        2184.0,
+                        2513.0
+                    ],
+                    [
+                        734.0,
+                        2513.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.8535175919532776,
+                "coordinate": [
+                    344,
+                    2566,
+                    695,
+                    2869
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        344.0,
+                        2566.0
+                    ],
+                    [
+                        695.0,
+                        2566.0
+                    ],
+                    [
+                        695.0,
+                        2869.0
+                    ],
+                    [
+                        344.0,
+                        2869.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8385304808616638,
+                "coordinate": [
+                    737,
+                    2570,
+                    1203,
+                    2612
+                ],
+                "order": 24,
+                "polygon_points": [
+                    [
+                        737.0,
+                        2570.0
+                    ],
+                    [
+                        1203.0,
+                        2570.0
+                    ],
+                    [
+                        1203.0,
+                        2612.0
+                    ],
+                    [
+                        737.0,
+                        2612.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9183949828147888,
+                "coordinate": [
+                    734,
+                    2615,
+                    2146,
+                    2748
+                ],
+                "order": 25,
+                "polygon_points": [
+                    [
+                        734.0,
+                        2615.0
+                    ],
+                    [
+                        2146.0,
+                        2615.0
+                    ],
+                    [
+                        2146.0,
+                        2748.0
+                    ],
+                    [
+                        734.0,
+                        2748.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8130061626434326,
+                "coordinate": [
+                    738,
+                    2754,
+                    1200,
+                    2798
+                ],
+                "order": 26,
+                "polygon_points": [
+                    [
+                        738.0,
+                        2754.0
+                    ],
+                    [
+                        1200.0,
+                        2754.0
+                    ],
+                    [
+                        1200.0,
+                        2798.0
+                    ],
+                    [
+                        738.0,
+                        2798.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8782114386558533,
+                "coordinate": [
+                    737,
+                    2798,
+                    2087,
+                    2891
+                ],
+                "order": 27,
+                "polygon_points": [
+                    [
+                        737.0,
+                        2798.0
+                    ],
+                    [
+                        2087.0,
+                        2798.0
+                    ],
+                    [
+                        2087.0,
+                        2891.0
+                    ],
+                    [
+                        737.0,
+                        2891.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.715722918510437,
+                "coordinate": [
+                    224,
+                    3203,
+                    267,
+                    3244
+                ],
+                "order": 28,
+                "polygon_points": [
+                    [
+                        224.0,
+                        3203.0
+                    ],
+                    [
+                        267.0,
+                        3203.0
+                    ],
+                    [
+                        267.0,
+                        3244.0
+                    ],
+                    [
+                        224.0,
+                        3244.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.862152636051178,
+                "coordinate": [
+                    327,
+                    3205,
+                    1099,
+                    3245
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        3205.0
+                    ],
+                    [
+                        1099.0,
+                        3205.0
+                    ],
+                    [
+                        1099.0,
+                        3245.0
+                    ],
+                    [
+                        327.0,
+                        3245.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

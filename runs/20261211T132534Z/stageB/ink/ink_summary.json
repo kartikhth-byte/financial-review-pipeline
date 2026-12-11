@@ -1,0 +1,201 @@
+{
+ "pages": 254,
+ "ink_covered_pct": 97.356,
+ "pages_with_uncovered_regions": 210,
+ "uncovered_regions": 376,
+ "region_verdicts": {
+  "graphic_no_text": 243,
+  "text_already_extracted": 121,
+  "POSSIBLE_UNREAD_TEXT": 12
+ },
+ "possible_unread_text": [
+  {
+   "page": 7,
+   "bbox": [
+    324,
+    480,
+    2228,
+    3048
+   ],
+   "words": [
+    "ONO",
+    "ONO",
+    "ainrurn",
+    "eee",
+    "ONO",
+    "ONO",
+    "OON",
+    "pein",
+    "eee",
+    "ONO",
+    "ONO",
+    "OONmN"
+   ]
+  },
+  {
+   "page": 17,
+   "bbox": [
+    320,
+    160,
+    2228,
+    3088
+   ],
+   "words": [
+    "lax",
+    "porcy",
+    "08,",
+    "ane",
+    "08",
+    "wax",
+    "hens",
+    "085",
+    "ane",
+    "pumnene",
+    "08",
+    "ane",
+    "soancelior",
+    "tevelies",
+    "SkeChing",
+    "Maren",
+    "conrirmea"
+   ]
+  },
+  {
+   "page": 18,
+   "bbox": [
+    1528,
+    2912,
+    2224,
+    2940
+   ],
+   "words": [
+    "BSC"
+   ]
+  },
+  {
+   "page": 46,
+   "bbox": [
+    100,
+    304,
+    1800,
+    428
+   ],
+   "words": [
+    "nama"
+   ]
+  },
+  {
+   "page": 56,
+   "bbox": [
+    100,
+    304,
+    1884,
+    1204
+   ],
+   "words": [
+    "ile",
+    "TLL"
+   ]
+  },
+  {
+   "page": 56,
+   "bbox": [
+    1972,
+    928,
+    2364,
+    1172
+   ],
+   "words": [
+    "eED"
+   ]
+  },
+  {
+   "page": 56,
+   "bbox": [
+    2252,
+    928,
+    2448,
+    2532
+   ],
+   "words": [
+    "fae",
+    "elie",
+    "Zee",
+    "etdedaa",
+    "reese",
+    "WONT",
+    "REEF",
+    "rere"
+   ]
+  },
+  {
+   "page": 112,
+   "bbox": [
+    0,
+    2252,
+    128,
+    2340
+   ],
+   "words": [
+    "oll",
+    "oll"
+   ]
+  },
+  {
+   "page": 193,
+   "bbox": [
+    1276,
+    880,
+    2232,
+    2628
+   ],
+   "words": [
+    "Enil.",
+    "istomers,"
+   ]
+  },
+  {
+   "page": 194,
+   "bbox": [
+    320,
+    160,
+    2232,
+    2788
+   ],
+   "words": [
+    "NWE",
+    "Enil"
+   ]
+  },
+  {
+   "page": 238,
+   "bbox": [
+    100,
+    304,
+    2452,
+    1832
+   ],
+   "words": [
+    "463",
+    "34",
+    "seed",
+    "fing",
+    "OCYEF"
+   ]
+  },
+  {
+   "page": 238,
+   "bbox": [
+    104,
+    2292,
+    968,
+    3300
+   ],
+   "words": [
+    "Correg",
+    "exs",
+    "80"
+   ]
+  }
+ ]
+}

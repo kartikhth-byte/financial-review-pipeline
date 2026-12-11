@@ -1,0 +1,706 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p003.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "text",
+            "block_content": "This is part of a series of departmental publications which, along with the Main Estimates 2025-26 and the document Public Expenditure: Statistical Analyses 2025, present the government's outturn for 2024-25 and planned expenditure for 2025-26.",
+            "block_bbox": [
+                320,
+                156,
+                2133,
+                320
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    156.0
+                ],
+                [
+                    2133.0,
+                    156.0
+                ],
+                [
+                    2133.0,
+                    320.0
+                ],
+                [
+                    320.0,
+                    320.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "OGL",
+            "block_bbox": [
+                321,
+                1924,
+                539,
+                2019
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    1924.0
+                ],
+                [
+                    539.0,
+                    1924.0
+                ],
+                [
+                    539.0,
+                    2019.0
+                ],
+                [
+                    321.0,
+                    2019.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "© Crown copyright 2025",
+            "block_bbox": [
+                322,
+                2065,
+                855,
+                2123
+            ],
+            "block_id": 2,
+            "block_order": 3,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    322.0,
+                    2065.0
+                ],
+                [
+                    855.0,
+                    2065.0
+                ],
+                [
+                    855.0,
+                    2123.0
+                ],
+                [
+                    322.0,
+                    2123.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "This publication is licensed under the terms of the Open Government Licence v3.0 except where otherwise stated. To view this licence, visit nationalarchives.gov.uk/doc/open-government-licence/version/3.",
+            "block_bbox": [
+                318,
+                2160,
+                2155,
+                2323
+            ],
+            "block_id": 3,
+            "block_order": 4,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    2160.0
+                ],
+                [
+                    2155.0,
+                    2160.0
+                ],
+                [
+                    2155.0,
+                    2323.0
+                ],
+                [
+                    318.0,
+                    2323.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Where we have identified any third-party copyright information you will need to obtain permission from the copyright holders concerned.",
+            "block_bbox": [
+                319,
+                2358,
+                2195,
+                2470
+            ],
+            "block_id": 4,
+            "block_order": 5,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    2358.0
+                ],
+                [
+                    2195.0,
+                    2358.0
+                ],
+                [
+                    2195.0,
+                    2470.0
+                ],
+                [
+                    319.0,
+                    2470.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "This publication is available at:  $ \\underline{\\text{www.gov.uk/official-documents.}} $",
+            "block_bbox": [
+                321,
+                2505,
+                1687,
+                2564
+            ],
+            "block_id": 5,
+            "block_order": 6,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    2505.0
+                ],
+                [
+                    1687.0,
+                    2505.0
+                ],
+                [
+                    1687.0,
+                    2564.0
+                ],
+                [
+                    321.0,
+                    2564.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Any enquiries regarding this publication should be sent to us at public.enquiries@hmtreasury.gov.uk",
+            "block_bbox": [
+                320,
+                2601,
+                1689,
+                2711
+            ],
+            "block_id": 6,
+            "block_order": 7,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    2601.0
+                ],
+                [
+                    1689.0,
+                    2601.0
+                ],
+                [
+                    1689.0,
+                    2711.0
+                ],
+                [
+                    320.0,
+                    2711.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "ISBN 978-1-5286-5532-3",
+            "block_bbox": [
+                323,
+                2745,
+                848,
+                2803
+            ],
+            "block_id": 7,
+            "block_order": 8,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    323.0,
+                    2745.0
+                ],
+                [
+                    848.0,
+                    2745.0
+                ],
+                [
+                    848.0,
+                    2803.0
+                ],
+                [
+                    323.0,
+                    2803.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "E03222296 07/25",
+            "block_bbox": [
+                323,
+                2839,
+                738,
+                2898
+            ],
+            "block_id": 8,
+            "block_order": 9,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    323.0,
+                    2839.0
+                ],
+                [
+                    738.0,
+                    2839.0
+                ],
+                [
+                    738.0,
+                    2898.0
+                ],
+                [
+                    323.0,
+                    2898.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Printed on paper containing 40% recycled fibre content minimum",
+            "block_bbox": [
+                320,
+                2936,
+                1752,
+                2995
+            ],
+            "block_id": 9,
+            "block_order": 10,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    2936.0
+                ],
+                [
+                    1752.0,
+                    2936.0
+                ],
+                [
+                    1752.0,
+                    2995.0
+                ],
+                [
+                    320.0,
+                    2995.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Printed in the UK by HH Associates Ltd. on behalf of the Controller of His Majesty's Stationary Office",
+            "block_bbox": [
+                320,
+                3031,
+                2087,
+                3141
+            ],
+            "block_id": 10,
+            "block_order": 11,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    3031.0
+                ],
+                [
+                    2087.0,
+                    3031.0
+                ],
+                [
+                    2087.0,
+                    3141.0
+                ],
+                [
+                    320.0,
+                    3141.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8976244926452637,
+                "coordinate": [
+                    320,
+                    156,
+                    2133,
+                    320
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        320.0,
+                        156.0
+                    ],
+                    [
+                        2133.0,
+                        156.0
+                    ],
+                    [
+                        2133.0,
+                        320.0
+                    ],
+                    [
+                        320.0,
+                        320.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8492611646652222,
+                "coordinate": [
+                    321,
+                    1924,
+                    539,
+                    2019
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        321.0,
+                        1924.0
+                    ],
+                    [
+                        539.0,
+                        1924.0
+                    ],
+                    [
+                        539.0,
+                        2019.0
+                    ],
+                    [
+                        321.0,
+                        2019.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.762521505355835,
+                "coordinate": [
+                    322,
+                    2065,
+                    855,
+                    2123
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        322.0,
+                        2065.0
+                    ],
+                    [
+                        855.0,
+                        2065.0
+                    ],
+                    [
+                        855.0,
+                        2123.0
+                    ],
+                    [
+                        322.0,
+                        2123.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9221598505973816,
+                "coordinate": [
+                    318,
+                    2160,
+                    2155,
+                    2323
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        318.0,
+                        2160.0
+                    ],
+                    [
+                        2155.0,
+                        2160.0
+                    ],
+                    [
+                        2155.0,
+                        2323.0
+                    ],
+                    [
+                        318.0,
+                        2323.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9044826626777649,
+                "coordinate": [
+                    319,
+                    2358,
+                    2195,
+                    2470
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        319.0,
+                        2358.0
+                    ],
+                    [
+                        2195.0,
+                        2358.0
+                    ],
+                    [
+                        2195.0,
+                        2470.0
+                    ],
+                    [
+                        319.0,
+                        2470.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8554275035858154,
+                "coordinate": [
+                    321,
+                    2505,
+                    1687,
+                    2564
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        321.0,
+                        2505.0
+                    ],
+                    [
+                        1687.0,
+                        2505.0
+                    ],
+                    [
+                        1687.0,
+                        2564.0
+                    ],
+                    [
+                        321.0,
+                        2564.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9036449193954468,
+                "coordinate": [
+                    320,
+                    2601,
+                    1689,
+                    2711
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        320.0,
+                        2601.0
+                    ],
+                    [
+                        1689.0,
+                        2601.0
+                    ],
+                    [
+                        1689.0,
+                        2711.0
+                    ],
+                    [
+                        320.0,
+                        2711.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8300474286079407,
+                "coordinate": [
+                    323,
+                    2745,
+                    848,
+                    2803
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        323.0,
+                        2745.0
+                    ],
+                    [
+                        848.0,
+                        2745.0
+                    ],
+                    [
+                        848.0,
+                        2803.0
+                    ],
+                    [
+                        323.0,
+                        2803.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8004489541053772,
+                "coordinate": [
+                    323,
+                    2839,
+                    738,
+                    2898
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        323.0,
+                        2839.0
+                    ],
+                    [
+                        738.0,
+                        2839.0
+                    ],
+                    [
+                        738.0,
+                        2898.0
+                    ],
+                    [
+                        323.0,
+                        2898.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8187296390533447,
+                "coordinate": [
+                    320,
+                    2936,
+                    1752,
+                    2995
+                ],
+                "order": 10,
+                "polygon_points": [
+                    [
+                        320.0,
+                        2936.0
+                    ],
+                    [
+                        1752.0,
+                        2936.0
+                    ],
+                    [
+                        1752.0,
+                        2995.0
+                    ],
+                    [
+                        320.0,
+                        2995.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8752900958061218,
+                "coordinate": [
+                    320,
+                    3031,
+                    2087,
+                    3141
+                ],
+                "order": 11,
+                "polygon_points": [
+                    [
+                        320.0,
+                        3031.0
+                    ],
+                    [
+                        2087.0,
+                        3031.0
+                    ],
+                    [
+                        2087.0,
+                        3141.0
+                    ],
+                    [
+                        320.0,
+                        3141.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

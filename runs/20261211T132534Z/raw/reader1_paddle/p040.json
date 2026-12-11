@@ -1,0 +1,950 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p040.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "Performance Report",
+            "block_bbox": [
+                1792,
+                49,
+                2144,
+                89
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    1792.0,
+                    49.0
+                ],
+                [
+                    2144.0,
+                    49.0
+                ],
+                [
+                    2144.0,
+                    89.0
+                ],
+                [
+                    1792.0,
+                    89.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Health, safety and wellbeing",
+            "block_bbox": [
+                322,
+                158,
+                955,
+                212
+            ],
+            "block_id": 1,
+            "block_order": 1,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    322.0,
+                    158.0
+                ],
+                [
+                    955.0,
+                    158.0
+                ],
+                [
+                    955.0,
+                    212.0
+                ],
+                [
+                    322.0,
+                    212.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "HM Treasury actively promotes the health, safety and wellbeing of its staff. Mental wellbeing guidance and details of support $ ^{5} $ available are regularly communicated to all HM Treasury employees.",
+            "block_bbox": [
+                320,
+                226,
+                1169,
+                542
+            ],
+            "block_id": 2,
+            "block_order": 2,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    226.0
+                ],
+                [
+                    1169.0,
+                    226.0
+                ],
+                [
+                    1169.0,
+                    542.0
+                ],
+                [
+                    320.0,
+                    542.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                331,
+                577,
+                1243,
+                1553
+            ],
+            "block_id": 3,
+            "block_order": null,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    331.0,
+                    577.0
+                ],
+                [
+                    1243.0,
+                    577.0
+                ],
+                [
+                    1243.0,
+                    1553.0
+                ],
+                [
+                    331.0,
+                    1553.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Fewer than five work-related accidents, near misses or ill health reports were received in the reporting period. None were reportable to the Health & Safety Executive under the Reporting of Injuries, Diseases, or Dangerous Occurrence Regulations 2013. A new eyecare contract was implemented to ensure HM Treasury remain compliant with the Health and Safety (Display Screen Equipment) Regulations 1992. HM Treasury has prepared a new fire evacuation marshal process in London.",
+            "block_bbox": [
+                319,
+                1608,
+                1226,
+                2291
+            ],
+            "block_id": 4,
+            "block_order": 3,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    1608.0
+                ],
+                [
+                    1226.0,
+                    1608.0
+                ],
+                [
+                    1226.0,
+                    2291.0
+                ],
+                [
+                    319.0,
+                    2291.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Reward and recognition",
+            "block_bbox": [
+                322,
+                2326,
+                863,
+                2378
+            ],
+            "block_id": 5,
+            "block_order": 4,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    322.0,
+                    2326.0
+                ],
+                [
+                    863.0,
+                    2326.0
+                ],
+                [
+                    863.0,
+                    2378.0
+                ],
+                [
+                    322.0,
+                    2378.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "In line with other government departments, HM Treasury's pay award in 2024-25 ensured all eligible colleagues in delegated grades received a pay award of 5%. HM Treasury complied with the independent Senior Salaries Review Body (SSRB) recommendations and applied an across-the-board increase for all SCS of 5% from 1 April 2024.\nHM Treasury de-merged our legacy 'Range D' grade to implement the Civil Service standard 'Higher Executive Officer (HEO)' and 'Senior Executive Officer (SEO)' grades. In doing so we were able to deliver greater flexibility for progression, retention and attraction. Alongside this, we ensured the competitiveness of our graduate programme was improved within the 2024-25 pay remits.",
+            "block_bbox": [
+                318,
+                2394,
+                1227,
+                2866
+            ],
+            "block_id": 6,
+            "block_order": 5,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    2394.0
+                ],
+                [
+                    1227.0,
+                    2394.0
+                ],
+                [
+                    1227.0,
+                    2866.0
+                ],
+                [
+                    318.0,
+                    2866.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "",
+            "block_bbox": [
+                1294,
+                157,
+                2185,
+                730
+            ],
+            "block_id": 7,
+            "block_order": 6,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    1294.0,
+                    157.0
+                ],
+                [
+                    2185.0,
+                    157.0
+                ],
+                [
+                    2185.0,
+                    730.0
+                ],
+                [
+                    1294.0,
+                    730.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "HM Treasury rewarded staff that met and exceeded their performance targets. In line with practice across the Civil Service and the private sector, HM Treasury also recognises in-year performance through occasional special non-consolidated awards paid in-year, to recognise exceptional performance for specific contributions or pieces of work.",
+            "block_bbox": [
+                1297,
+                771,
+                2187,
+                1245
+            ],
+            "block_id": 8,
+            "block_order": 7,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    1297.0,
+                    771.0
+                ],
+                [
+                    2187.0,
+                    771.0
+                ],
+                [
+                    2187.0,
+                    1245.0
+                ],
+                [
+                    1297.0,
+                    1245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Commitment to Fair Pay and Diversity",
+            "block_bbox": [
+                1301,
+                1281,
+                2154,
+                1335
+            ],
+            "block_id": 9,
+            "block_order": 8,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    1301.0,
+                    1281.0
+                ],
+                [
+                    2154.0,
+                    1281.0
+                ],
+                [
+                    2154.0,
+                    1335.0
+                ],
+                [
+                    1301.0,
+                    1335.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "HM Treasury annually publishes the  $ \\underline{\\text{gender pay gap report}} $ for the department, referred to as 'core' in the publication, and HM Treasury Group, referred to as 'group' in the publication. Considerable progress has been made in recent years however in the most recent report the pay gap for HM Treasury core widened slightly with a mean and median gap of 4.1% and 10.5%, respectively, representing marginal increases of 0.8 and 2.6 percentage points. HM Treasury remains committed to improving the gender pay gap, taking forward gender representation at all grades and considering the use of allowances.",
+            "block_bbox": [
+                1295,
+                1349,
+                2222,
+                2181
+            ],
+            "block_id": 10,
+            "block_order": 9,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    1295.0,
+                    1349.0
+                ],
+                [
+                    2222.0,
+                    1349.0
+                ],
+                [
+                    2222.0,
+                    2181.0
+                ],
+                [
+                    1295.0,
+                    2181.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "All candidates can request reasonable adjustments to enable them to participate fully in the recruitment process. Candidates do not have to apply through the Disability Confident Scheme (DCS) to request adjustments. We are committed to creating an open and accessible recruitment process and supporting adjustments for all candidates is a key driver for promoting diversity and inclusivity within our recruitment practices.",
+            "block_bbox": [
+                1295,
+                2221,
+                2170,
+                2898
+            ],
+            "block_id": 11,
+            "block_order": 10,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    1295.0,
+                    2221.0
+                ],
+                [
+                    2170.0,
+                    2221.0
+                ],
+                [
+                    2170.0,
+                    2898.0
+                ],
+                [
+                    1295.0,
+                    2898.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "5 Support includes Mental Health First Aiders, Treasury Supporters, Group Wellbeing Champions and the Employee Assistance Programme contract. The service provided awareness information and counselling sessions as appropriate.",
+            "block_bbox": [
+                316,
+                3054,
+                2189,
+                3138
+            ],
+            "block_id": 12,
+            "block_order": null,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    316.0,
+                    3054.0
+                ],
+                [
+                    2189.0,
+                    3054.0
+                ],
+                [
+                    2189.0,
+                    3138.0
+                ],
+                [
+                    316.0,
+                    3138.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                1451,
+                3206,
+                2226,
+                3245
+            ],
+            "block_id": 13,
+            "block_order": null,
+            "group_id": 13,
+            "block_polygon_points": [
+                [
+                    1451.0,
+                    3206.0
+                ],
+                [
+                    2226.0,
+                    3206.0
+                ],
+                [
+                    2226.0,
+                    3245.0
+                ],
+                [
+                    1451.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "39",
+            "block_bbox": [
+                2279,
+                3206,
+                2325,
+                3245
+            ],
+            "block_id": 14,
+            "block_order": null,
+            "group_id": 14,
+            "block_polygon_points": [
+                [
+                    2279.0,
+                    3206.0
+                ],
+                [
+                    2325.0,
+                    3206.0
+                ],
+                [
+                    2325.0,
+                    3245.0
+                ],
+                [
+                    2279.0,
+                    3245.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.8056444525718689,
+                "coordinate": [
+                    1792,
+                    49,
+                    2144,
+                    89
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1792.0,
+                        49.0
+                    ],
+                    [
+                        2144.0,
+                        49.0
+                    ],
+                    [
+                        2144.0,
+                        89.0
+                    ],
+                    [
+                        1792.0,
+                        89.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8563231229782104,
+                "coordinate": [
+                    322,
+                    158,
+                    955,
+                    212
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        322.0,
+                        158.0
+                    ],
+                    [
+                        955.0,
+                        158.0
+                    ],
+                    [
+                        955.0,
+                        212.0
+                    ],
+                    [
+                        322.0,
+                        212.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9336010217666626,
+                "coordinate": [
+                    320,
+                    226,
+                    1169,
+                    542
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        320.0,
+                        226.0
+                    ],
+                    [
+                        1169.0,
+                        226.0
+                    ],
+                    [
+                        1169.0,
+                        542.0
+                    ],
+                    [
+                        320.0,
+                        542.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.982628583908081,
+                "coordinate": [
+                    331,
+                    577,
+                    1243,
+                    1553
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        331.0,
+                        577.0
+                    ],
+                    [
+                        1243.0,
+                        577.0
+                    ],
+                    [
+                        1243.0,
+                        1553.0
+                    ],
+                    [
+                        331.0,
+                        1553.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9580115675926208,
+                "coordinate": [
+                    319,
+                    1608,
+                    1226,
+                    2291
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        319.0,
+                        1608.0
+                    ],
+                    [
+                        1226.0,
+                        1608.0
+                    ],
+                    [
+                        1226.0,
+                        2291.0
+                    ],
+                    [
+                        319.0,
+                        2291.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8400343060493469,
+                "coordinate": [
+                    322,
+                    2326,
+                    863,
+                    2378
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        322.0,
+                        2326.0
+                    ],
+                    [
+                        863.0,
+                        2326.0
+                    ],
+                    [
+                        863.0,
+                        2378.0
+                    ],
+                    [
+                        322.0,
+                        2378.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9522826075553894,
+                "coordinate": [
+                    318,
+                    2394,
+                    1227,
+                    2866
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        318.0,
+                        2394.0
+                    ],
+                    [
+                        1227.0,
+                        2394.0
+                    ],
+                    [
+                        1227.0,
+                        2866.0
+                    ],
+                    [
+                        318.0,
+                        2866.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.962513267993927,
+                "coordinate": [
+                    1294,
+                    157,
+                    2185,
+                    730
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        1294.0,
+                        157.0
+                    ],
+                    [
+                        2185.0,
+                        157.0
+                    ],
+                    [
+                        2185.0,
+                        730.0
+                    ],
+                    [
+                        1294.0,
+                        730.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9544603824615479,
+                "coordinate": [
+                    1297,
+                    771,
+                    2187,
+                    1245
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        1297.0,
+                        771.0
+                    ],
+                    [
+                        2187.0,
+                        771.0
+                    ],
+                    [
+                        2187.0,
+                        1245.0
+                    ],
+                    [
+                        1297.0,
+                        1245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8548505306243896,
+                "coordinate": [
+                    1301,
+                    1281,
+                    2154,
+                    1335
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        1301.0,
+                        1281.0
+                    ],
+                    [
+                        2154.0,
+                        1281.0
+                    ],
+                    [
+                        2154.0,
+                        1335.0
+                    ],
+                    [
+                        1301.0,
+                        1335.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9609622955322266,
+                "coordinate": [
+                    1295,
+                    1349,
+                    2222,
+                    2181
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        1295.0,
+                        1349.0
+                    ],
+                    [
+                        2222.0,
+                        1349.0
+                    ],
+                    [
+                        2222.0,
+                        2181.0
+                    ],
+                    [
+                        1295.0,
+                        2181.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9554564952850342,
+                "coordinate": [
+                    1295,
+                    2221,
+                    2170,
+                    2898
+                ],
+                "order": 10,
+                "polygon_points": [
+                    [
+                        1295.0,
+                        2221.0
+                    ],
+                    [
+                        2170.0,
+                        2221.0
+                    ],
+                    [
+                        2170.0,
+                        2898.0
+                    ],
+                    [
+                        1295.0,
+                        2898.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.8630954623222351,
+                "coordinate": [
+                    316,
+                    3054,
+                    2189,
+                    3138
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        316.0,
+                        3054.0
+                    ],
+                    [
+                        2189.0,
+                        3054.0
+                    ],
+                    [
+                        2189.0,
+                        3138.0
+                    ],
+                    [
+                        316.0,
+                        3138.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8240951299667358,
+                "coordinate": [
+                    1451,
+                    3206,
+                    2226,
+                    3245
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1451.0,
+                        3206.0
+                    ],
+                    [
+                        2226.0,
+                        3206.0
+                    ],
+                    [
+                        2226.0,
+                        3245.0
+                    ],
+                    [
+                        1451.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6869272589683533,
+                "coordinate": [
+                    2279,
+                    3206,
+                    2325,
+                    3245
+                ],
+                "order": 11,
+                "polygon_points": [
+                    [
+                        2279.0,
+                        3206.0
+                    ],
+                    [
+                        2325.0,
+                        3206.0
+                    ],
+                    [
+                        2325.0,
+                        3245.0
+                    ],
+                    [
+                        2279.0,
+                        3245.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

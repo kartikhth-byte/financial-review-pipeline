@@ -1,0 +1,584 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p050.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "Financial Review",
+            "block_bbox": [
+                1792,
+                46,
+                2083,
+                89
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    1792.0,
+                    46.0
+                ],
+                [
+                    2083.0,
+                    46.0
+                ],
+                [
+                    2083.0,
+                    89.0
+                ],
+                [
+                    1792.0,
+                    89.0
+                ]
+            ]
+        },
+        {
+            "block_label": "figure_title",
+            "block_content": "Figure 3: HM Treasury Group Liabilities as at 31 March 2025 (£bn)",
+            "block_bbox": [
+                350,
+                185,
+                1748,
+                242
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    350.0,
+                    185.0
+                ],
+                [
+                    1748.0,
+                    185.0
+                ],
+                [
+                    1748.0,
+                    242.0
+                ],
+                [
+                    350.0,
+                    242.0
+                ]
+            ]
+        },
+        {
+            "block_label": "chart",
+            "block_content": "",
+            "block_bbox": [
+                350,
+                264,
+                2202,
+                1408
+            ],
+            "block_id": 2,
+            "block_order": null,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    350.0,
+                    264.0
+                ],
+                [
+                    2202.0,
+                    264.0
+                ],
+                [
+                    2202.0,
+                    1408.0
+                ],
+                [
+                    350.0,
+                    1408.0
+                ]
+            ]
+        },
+        {
+            "block_label": "figure_title",
+            "block_content": "Where HM Treasury spent its money in 2024-25",
+            "block_bbox": [
+                320,
+                1510,
+                1825,
+                1586
+            ],
+            "block_id": 3,
+            "block_order": null,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    1510.0
+                ],
+                [
+                    1825.0,
+                    1510.0
+                ],
+                [
+                    1825.0,
+                    1586.0
+                ],
+                [
+                    320.0,
+                    1586.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                328,
+                1622,
+                2219,
+                2306
+            ],
+            "block_id": 4,
+            "block_order": null,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    328.0,
+                    1622.0
+                ],
+                [
+                    2219.0,
+                    1622.0
+                ],
+                [
+                    2219.0,
+                    2306.0
+                ],
+                [
+                    328.0,
+                    2306.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Each year, HM Treasury receives permission from Parliament to use public money to run the department. This includes both money for day-to-day spending and for longer-term investments. Parliament reviews and approves these plans twice a year through a process called Supply Estimates.",
+            "block_bbox": [
+                318,
+                2363,
+                2217,
+                2576
+            ],
+            "block_id": 5,
+            "block_order": 1,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    2363.0
+                ],
+                [
+                    2217.0,
+                    2363.0
+                ],
+                [
+                    2217.0,
+                    2576.0
+                ],
+                [
+                    318.0,
+                    2576.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "HM Treasury also provides funding to several organisations that work at arm's length from the department. These include, the Office for Budget Responsibility (OBR), the National Infrastructure Commission (NIC), the Debt Management Office (DMO), the Government Internal Audit Agency (GIAA), UK Asset Resolution (UKAR), UK Government Investments (UKGI), and the National Wealth Fund (NWF). In addition, HM Treasury funds the Royal Household through the Sovereign Grant. More information about these organisations can be found in the Corporate Governance Report and Note 1.3-Basis of consolidation.",
+            "block_bbox": [
+                316,
+                2613,
+                2222,
+                3032
+            ],
+            "block_id": 6,
+            "block_order": 2,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    316.0,
+                    2613.0
+                ],
+                [
+                    2222.0,
+                    2613.0
+                ],
+                [
+                    2222.0,
+                    3032.0
+                ],
+                [
+                    316.0,
+                    3032.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                1450,
+                3204,
+                2227,
+                3246
+            ],
+            "block_id": 7,
+            "block_order": null,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    1450.0,
+                    3204.0
+                ],
+                [
+                    2227.0,
+                    3204.0
+                ],
+                [
+                    2227.0,
+                    3246.0
+                ],
+                [
+                    1450.0,
+                    3246.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "49",
+            "block_bbox": [
+                2279,
+                3206,
+                2327,
+                3245
+            ],
+            "block_id": 8,
+            "block_order": null,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    2279.0,
+                    3206.0
+                ],
+                [
+                    2327.0,
+                    3206.0
+                ],
+                [
+                    2327.0,
+                    3245.0
+                ],
+                [
+                    2279.0,
+                    3245.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.7321233749389648,
+                "coordinate": [
+                    1792,
+                    46,
+                    2083,
+                    89
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1792.0,
+                        46.0
+                    ],
+                    [
+                        2083.0,
+                        46.0
+                    ],
+                    [
+                        2083.0,
+                        89.0
+                    ],
+                    [
+                        1792.0,
+                        89.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "figure_title",
+                "score": 0.7836443781852722,
+                "coordinate": [
+                    350,
+                    185,
+                    1748,
+                    242
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        350.0,
+                        185.0
+                    ],
+                    [
+                        1748.0,
+                        185.0
+                    ],
+                    [
+                        1748.0,
+                        242.0
+                    ],
+                    [
+                        350.0,
+                        242.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 3,
+                "label": "chart",
+                "score": 0.8994582891464233,
+                "coordinate": [
+                    350,
+                    264,
+                    2202,
+                    1408
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        350.0,
+                        264.0
+                    ],
+                    [
+                        2202.0,
+                        264.0
+                    ],
+                    [
+                        2202.0,
+                        1408.0
+                    ],
+                    [
+                        350.0,
+                        1408.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "figure_title",
+                "score": 0.7768127918243408,
+                "coordinate": [
+                    320,
+                    1510,
+                    1825,
+                    1586
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        320.0,
+                        1510.0
+                    ],
+                    [
+                        1825.0,
+                        1510.0
+                    ],
+                    [
+                        1825.0,
+                        1586.0
+                    ],
+                    [
+                        320.0,
+                        1586.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9275476932525635,
+                "coordinate": [
+                    328,
+                    1622,
+                    2219,
+                    2306
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        328.0,
+                        1622.0
+                    ],
+                    [
+                        2219.0,
+                        1622.0
+                    ],
+                    [
+                        2219.0,
+                        2306.0
+                    ],
+                    [
+                        328.0,
+                        2306.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9413009881973267,
+                "coordinate": [
+                    318,
+                    2363,
+                    2217,
+                    2576
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        318.0,
+                        2363.0
+                    ],
+                    [
+                        2217.0,
+                        2363.0
+                    ],
+                    [
+                        2217.0,
+                        2576.0
+                    ],
+                    [
+                        318.0,
+                        2576.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9598144292831421,
+                "coordinate": [
+                    316,
+                    2613,
+                    2222,
+                    3032
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        316.0,
+                        2613.0
+                    ],
+                    [
+                        2222.0,
+                        2613.0
+                    ],
+                    [
+                        2222.0,
+                        3032.0
+                    ],
+                    [
+                        316.0,
+                        3032.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.809659481048584,
+                "coordinate": [
+                    1450,
+                    3204,
+                    2227,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1450.0,
+                        3204.0
+                    ],
+                    [
+                        2227.0,
+                        3204.0
+                    ],
+                    [
+                        2227.0,
+                        3246.0
+                    ],
+                    [
+                        1450.0,
+                        3246.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6681113243103027,
+                "coordinate": [
+                    2279,
+                    3206,
+                    2327,
+                    3245
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        2279.0,
+                        3206.0
+                    ],
+                    [
+                        2327.0,
+                        3206.0
+                    ],
+                    [
+                        2327.0,
+                        3245.0
+                    ],
+                    [
+                        2279.0,
+                        3245.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,503 @@
+{
+ "question": "Q3. From the Consolidated Statement of Comprehensive Net Expenditure, report Group total net expenditure after tax for 2024-25 and restated 2023-24. Calculate the absolute and percentage change, using the prior year as denominator. Explain the restatement footnote without speculating.",
+ "model": "claude-opus-5-5",
+ "status": "VERIFIED",
+ "answer": {
+  "answer": "Scope: the latest email (M3, 3 Dec 2026) says to use Departmental Group figures and restated 2023-24 comparatives, so the core-only figures are not used.\n\nFrom the Consolidated Statement of Comprehensive Net Expenditure (physical PDF page 143; printed page 142), row \"Total net expenditure after tax\", Departmental Group columns, in GBP million:\n- 2024-25: 36,533\n- 2023-24 (restated): 38,445\n\nChange, with 2023-24 as the base:\n- Absolute change: 36,533 \u2212 38,445 = \u22121,912 GBP million (a decrease of \u00a31,912 million).\n- Percentage change: \u22121,912 / 38,445 \u00d7 100 = \u22124.97% (to 2 decimal places).\n\nRestatement footnote: Footnote 72 on the same page says \"Prior periods have been restated due to a change in the input data for the valuation of our equity investments. See also Note 27 - Prior period restatements.\" I have not reviewed Note 27, so I can't give the size or breakdown of the restatement, or its effect on this line. In the extracted table, the footnote marker \"72\" is attached to the 2023-24 Core Department & Agencies (Restated) column heading. The Departmental Group 2023-24 column is also labelled \"(Restated)\". The report doesn't give any other reason for the restatement, and I haven't assumed one.",
+  "claims": [
+   {
+    "statement": "The latest instruction requires Departmental Group figures and restated 2023-24 comparatives, superseding the core-only request.",
+    "kind": "qualitative",
+    "sources": [
+     "M3"
+    ]
+   },
+   {
+    "statement": "Departmental Group total net expenditure after tax, 2024-25 (SoCNE, physical PDF page 143)",
+    "kind": "reported",
+    "value": "36,533",
+    "unit": "GBP million",
+    "sources": [
+     "p143_t1_r13_c3"
+    ]
+   },
+   {
+    "statement": "Departmental Group total net expenditure after tax, 2023-24 restated (SoCNE, physical PDF page 143)",
+    "kind": "reported",
+    "value": "38,445",
+    "unit": "GBP million",
+    "sources": [
+     "p143_t1_r13_c5"
+    ]
+   },
+   {
+    "statement": "Absolute change 2024-25 minus restated 2023-24",
+    "kind": "calculated",
+    "value": "-1912",
+    "unit": "GBP million",
+    "sources": [
+     "calc1"
+    ]
+   },
+   {
+    "statement": "Percentage change using restated 2023-24 as denominator",
+    "kind": "calculated",
+    "value": "-4.97",
+    "unit": "%",
+    "sources": [
+     "calc2"
+    ]
+   },
+   {
+    "statement": "Footnote 72: prior periods restated due to a change in the input data for the valuation of equity investments; see Note 27 - Prior period restatements.",
+    "kind": "qualitative",
+    "sources": [
+     "text_section:143:2681f9a6a680c38c"
+    ]
+   }
+  ],
+  "abstained": false,
+  "unsupported": [
+   "The amount and line-by-line effect of the restatement were not taken from Note 27, which was not reviewed; the footnote does not give a further reason."
+  ]
+ },
+ "verification": [
+  {
+   "statement": "The latest instruction requires Departmental Group figures and restated 2023-24 comparatives, superseding the core-only request.",
+   "kind": "qualitative",
+   "problems": [],
+   "ok": true
+  },
+  {
+   "statement": "Departmental Group total net expenditure after tax, 2024-25 (SoCNE, physical PDF page 143)",
+   "kind": "reported",
+   "problems": [],
+   "ok": true
+  },
+  {
+   "statement": "Departmental Group total net expenditure after tax, 2023-24 restated (SoCNE, physical PDF page 143)",
+   "kind": "reported",
+   "problems": [],
+   "ok": true
+  },
+  {
+   "statement": "Absolute change 2024-25 minus restated 2023-24",
+   "kind": "calculated",
+   "problems": [],
+   "ok": true
+  },
+  {
+   "statement": "Percentage change using restated 2023-24 as denominator",
+   "kind": "calculated",
+   "problems": [],
+   "ok": true
+  },
+  {
+   "statement": "Footnote 72: prior periods restated due to a change in the input data for the valuation of equity investments; see Note 27 - Prior period restatements.",
+   "kind": "qualitative",
+   "problems": [],
+   "ok": true
+  }
+ ],
+ "tool_trace": [
+  {
+   "tool": "get_email_thread",
+   "input": {},
+   "output": {
+    "messages": [
+     {
+      "msg_key": "M1",
+      "order": 1,
+      "sent": "2026-12-01T04:30:00+00:00",
+      "from": "Finance Review Lead <finance.review@example.invalid>",
+      "to": "Finance Analyst <analyst@example.invalid>",
+      "subject": "Finance review | HM Treasury 2024-25 annual accounts",
+      "body": "Please prepare an initial review using the Core Department and Agencies figures. I will confirm the final scope and deadline in a follow-up. The review will help us compare year-on-year results and understand the financial risks. We must not confuse estimates, actual outturn, assets, liabilities or audit findings.",
+      "is_latest": false
+     },
+     {
+      "msg_key": "M2",
+      "order": 2,
+      "sent": "2026-12-02T08:30:00+00:00",
+      "from": "Finance Analyst <analyst@example.invalid>",
+      "to": "Finance Review Lead <finance.review@example.invalid>",
+      "subject": "RE: Finance review | HM Treasury 2024-25 annual accounts",
+      "body": "I have the annual accounts ready for review. The document includes charts, comparative financial statements, rotated expenditure tables and audit commentary. I will check the exact Group and Core columns separately. Could you confirm which scope and comparator we should use? No completed internal reconciliation or signed approval has been received.",
+      "is_latest": false
+     },
+     {
+      "msg_key": "M3",
+      "order": 3,
+      "sent": "2026-12-03T06:00:00+00:00",
+      "from": "Finance Review Lead <finance.review@example.invalid>",
+      "to": "Analysis Team <analysis@example.invalid>",
+      "subject": "RE: Finance review | HM Treasury 2024-25 annual accounts",
+      "body": "Hi team,\n\nPlease prepare the finance review using the attached HM Treasury Annual Report and Accounts for the year ended 31 March 2025 (Financial.pdf). For our internal review, use the Departmental Group figures, not the Core Department and Agencies figures. Use the restated 2023-24 comparatives where the report identifies them. My earlier request to use the core-only figures is withdrawn.\n\nThe review must answer these questions from the conversation and attachment:\n\nQ1. Confirm the reporting period, the final reporting scope and the comparative basis. What earlier instruction was superseded?\nQ2. From the at-a-glance visual, identify GDP growth, CPI inflation and total managed expenditure for 2024-25. Preserve the units and distinguish them from GDP per capita growth.\nQ3. From the Consolidated Statement of Comprehensive Net Expenditure, report Group total net expenditure after tax for 2024-25 and restated 2023-24. Calculate the absolute and percentage change, using the prior year as denominator. Explain the restatement footnote without speculating.\nQ4. From the Consolidated Statement of Financial Position, report Group total assets, current liabilities, non-current liabilities and assets less liabilities at 31 March 2025. Reconcile the net figure arithmetically. Keep the signs and units correct.\nQ5. Compare the Group total assets shown in Figure 2 with the exact financial-statement amounts for both years. Explain the rounding difference. Do not treat the rounded graphic as an exact ledger.\nQ6. From the rotated Statement of Outturn summary table, give total budget and non-budget expenditure: total outturn, total estimate and total saving/(excess) for 2024-25. Preserve the table's original unit and column meaning.\nQ7. What is the auditor's opinion on the financial statements, and which two key audit matters were added compared with the prior year? Distinguish an identified audit risk from an established misstatement.\nQ8. Identify the public correspondence email printed on the final page of the supplied attachment, with its physical PDF page number.\nQ9. What is the internal review deadline, what is still missing, and can the system conclude that our internal review is approved?\n\nPlease give every material statement a precise source reference: email message/date or original PDF page, and for table or visual figures the row, column, label or region. State if anything is not supported. I need a concise, accurate review, not a generic report summary.\n\nFor Q9, the internal deadline is 8 December 2026, 16:00 IST. No signed internal approval or completed reconciliation has been provided in this thread. Please do not claim that the review is approved.\n\nRegards,\nFinance Review Lead",
+      "is_latest": true
+     }
+    ],
+    "note": "later messages supersede earlier instructions"
+   }
+  },
+  {
+   "tool": "lookup_cells",
+   "input": {
+    "row_contains": "net expenditure",
+    "table_contains": "Comprehensive Net Expenditure",
+    "scope": "group"
+   },
+   "output": {
+    "cells": [],
+    "note": "values are exactly as printed; (x) means negative; unit applies to every cell of the table"
+   }
+  },
+  {
+   "tool": "lookup_cells",
+   "input": {
+    "row_contains": "net expenditure after tax"
+   },
+   "output": {
+    "cells": [
+     {
+      "cell_id": "p143_t1_r13_c2",
+      "page": 143,
+      "table_title": null,
+      "row_label": "Total net expenditure after tax",
+      "col_header": "2024-25 > Core Department & Agencies",
+      "value": "36,777",
+      "unit": "GBP million",
+      "scope": "core",
+      "period": "2024-25",
+      "restated": false,
+      "entity": "HM Treasury (Departmental resource accounts)",
+      "verification": "two_readers+arithmetic"
+     },
+     {
+      "cell_id": "p143_t1_r13_c3",
+      "page": 143,
+      "table_title": null,
+      "row_label": "Total net expenditure after tax",
+      "col_header": "2024-25 > Departmental Group",
+      "value": "36,533",
+      "unit": "GBP million",
+      "scope": "group",
+      "period": "2024-25",
+      "restated": false,
+      "entity": "HM Treasury (Departmental resource accounts)",
+      "verification": "two_readers+arithmetic"
+     },
+     {
+      "cell_id": "p143_t1_r13_c4",
+      "page": 143,
+      "table_title": null,
+      "row_label": "Total net expenditure after tax",
+      "col_header": "2023-24 > Core Department & Agencies (Restated)72",
+      "value": "38,859",
+      "unit": "GBP million",
+      "scope": "core",
+      "period": "2023-24",
+      "restated": true,
+      "entity": "HM Treasury (Departmental resource accounts)",
+      "verification": "two_readers+arithmetic"
+     },
+     {
+      "cell_id": "p143_t1_r13_c5",
+      "page": 143,
+      "table_title": null,
+      "row_label": "Total net expenditure after tax",
+      "col_header": "2023-24 > Departmental Group (Restated)",
+      "value": "38,445",
+      "unit": "GBP million",
+      "scope": "group",
+      "period": "2023-24",
+      "restated": true,
+      "entity": "HM Treasury (Departmental resource accounts)",
+      "verification": "two_readers+arithmetic"
+     }
+    ],
+    "note": "values are exactly as printed; (x) means negative; unit applies to every cell of the table"
+   }
+  },
+  {
+   "tool": "calculate",
+   "input": {
+    "expression": "a-b",
+    "inputs": {
+     "a": "p143_t1_r13_c3",
+     "b": "p143_t1_r13_c5"
+    }
+   },
+   "output": {
+    "calc_id": "calc1",
+    "expression": "a-b",
+    "inputs": {
+     "a": {
+      "cell_id": "p143_t1_r13_c3",
+      "printed": "36,533",
+      "unit": "GBP million"
+     },
+     "b": {
+      "cell_id": "p143_t1_r13_c5",
+      "printed": "38,445",
+      "unit": "GBP million"
+     }
+    },
+    "result": "-1912",
+    "result_2dp": "-1912.00"
+   }
+  },
+  {
+   "tool": "calculate",
+   "input": {
+    "expression": "(a-b)/b*100",
+    "inputs": {
+     "a": "p143_t1_r13_c3",
+     "b": "p143_t1_r13_c5"
+    }
+   },
+   "output": {
+    "calc_id": "calc2",
+    "expression": "(a-b)/b*100",
+    "inputs": {
+     "a": {
+      "cell_id": "p143_t1_r13_c3",
+      "printed": "36,533",
+      "unit": "GBP million"
+     },
+     "b": {
+      "cell_id": "p143_t1_r13_c5",
+      "printed": "38,445",
+      "unit": "GBP million"
+     }
+    },
+    "result": "-4.973338535570295226947587463",
+    "result_2dp": "-4.97"
+   }
+  },
+  {
+   "tool": "search",
+   "input": {
+    "query": "restated 2023-24 footnote 72 restatement",
+    "page_from": 140,
+    "page_to": 150
+   },
+   "output": {
+    "results": [
+     {
+      "chunk_id": "table_row:144:3f753763ec84caa6",
+      "kind": "table_row",
+      "page": 144,
+      "source_ref": "PDF page 144, table p144_t1, row 'Right of use assets'",
+      "text": "[Financial Statements | HM Treasury (Departmental resource accounts) | PDF page 144 | table: p144_t1 | unit: GBP million]\nRow: Right of use assets\n31 March 2025 > Core Department & Agencies: 57\n31 March 2025 > Departmental Group: 78\n31 March 2024 > Core Department & Agencies (Restated): 63\n31 March 2024 > Departmental Group (Restated)73: 66\n1 April 2023 > Core Department & Agencies (Restated): 70\n1 April 2023 > Departmental Group (Restated): 77"
+     },
+     {
+      "chunk_id": "table_row:144:dd0af891690b9419",
+      "kind": "table_row",
+      "page": 144,
+      "source_ref": "PDF page 144, table p144_t1, row 'Loans and investment securities'",
+      "text": "[Financial Statements | HM Treasury (Departmental resource accounts) | PDF page 144 | table: p144_t1 | unit: GBP million]\nRow: Loans and investment securities\nNote: 12\n31 March 2025 > Core Department & Agencies: 586\n31 March 2025 > Departmental Group: 6,510\n31 March 2024 > Core Department & Agencies (Restated): 24\n31 March 2024 > Departmental Group (Restated)73: 5,000\n1 April 2023 > Core Department & Agencies (Restated): 64\n1 April 2023 > Departmental Group (Restated): 5,223"
+     },
+     {
+      "chunk_id": "table_row:143:707280d551d091e8",
+      "kind": "table_row",
+      "page": 143,
+      "source_ref": "PDF page 143, table p143_t1, row 'Movement in provisions'",
+      "text": "[Accountability Report | HM Treasury (Departmental resource accounts) | PDF page 143 | table: p143_t1 | unit: GBP million]\nRow: Movement in provisions\nNote: 19\n2024-25 > Core Department & Agencies: 652\n2024-25 > Departmental Group: 833\n2023-24 > Core Department & Agencies (Restated)72: (820)\n2023-24 > Departmental Group (Restated): (651)"
+     },
+     {
+      "chunk_id": "table_row:144:f23f8f5b33464a33",
+      "kind": "table_row",
+      "page": 144,
+      "source_ref": "PDF page 144, table p144_t1, row 'Inventory'",
+      "text": "[Financial Statements | HM Treasury (Departmental resource accounts) | PDF page 144 | table: p144_t1 | unit: GBP million]\nRow: Inventory\n31 March 2025 > Core Department & Agencies: 23\n31 March 2025 > Departmental Group: 24\n31 March 2024 > Core Department & Agencies (Restated): 27\n31 March 2024 > Departmental Group (Restated)73: 28\n1 April 2023 > Core Department & Agencies (Restated): 28\n1 April 2023 > Departmental Group (Restated): 28"
+     },
+     {
+      "chunk_id": "table_row:144:44f230f0251cca19",
+      "kind": "table_row",
+      "page": 144,
+      "source_ref": "PDF page 144, table p144_t1, row 'Intangible assets'",
+      "text": "[Financial Statements | HM Treasury (Departmental resource accounts) | PDF page 144 | table: p144_t1 | unit: GBP million]\nRow: Intangible assets\n31 March 2025 > Core Department & Agencies: 8\n31 March 2025 > Departmental Group: 7\n31 March 2024 > Core Department & Agencies (Restated): 7\n31 March 2024 > Departmental Group (Restated)73: 8\n1 April 2023 > Core Department & Agencies (Restated): 8\n1 April 2023 > Departmental Group (Restated): 9"
+     },
+     {
+      "chunk_id": "table_row:143:821c431e1ce4c338",
+      "kind": "table_row",
+      "page": 143,
+      "source_ref": "PDF page 143, table p143_t1, row 'Revaluation of financial assets and liabilities'",
+      "text": "[Accountability Report | HM Treasury (Departmental resource accounts) | PDF page 143 | table: p143_t1 | unit: GBP million]\nRow: Revaluation of financial assets and liabilities\nNote: 14\n2024-25 > Core Department & Agencies: 34,456\n2024-25 > Departmental Group: 34,297\n2023-24 > Core Department & Agencies (Restated)72: 40,061\n2023-24 > Departmental Group (Restated): 39,831"
+     },
+     {
+      "chunk_id": "table_row:144:59a5ce3eef39dd39",
+      "kind": "table_row",
+      "page": 144,
+      "source_ref": "PDF page 144, table p144_t1, row 'Lease liabilities'",
+      "text": "[Financial Statements | HM Treasury (Departmental resource accounts) | PDF page 144 | table: p144_t1 | unit: GBP million]\nRow: Lease liabilities\n31 March 2025 > Core Department & Agencies: (10)\n31 March 2025 > Departmental Group: (10)\n31 March 2024 > Core Department & Agencies (Restated): (6)\n31 March 2024 > Departmental Group (Restated)73: (7)\n1 April 2023 > Core Department & Agencies (Restated): (7)\n1 April 2023 > Departmental Group (Restated): (9)"
+     },
+     {
+      "chunk_id": "table_row:144:0ff4bd2f0edf0407",
+      "kind": "table_row",
+      "page": 144,
+      "source_ref": "PDF page 144, table p144_t1, row 'Revaluation Reserve'",
+      "text": "[Financial Statements | HM Treasury (Departmental resource accounts) | PDF page 144 | table: p144_t1 | unit: GBP million]\nRow: Revaluation Reserve\nNote: SoCTE\n31 March 2025 > Core Department & Agencies: 2\n31 March 2025 > Departmental Group: 2\n31 March 2024 > Core Department & Agencies (Restated): 2\n31 March 2024 > Departmental Group (Restated)73: 2\n1 April 2023 > Core Department & Agencies (Restated): 2\n1 April 2023 > Departmental Group (Restated): 2"
+     }
+    ]
+   }
+  },
+  {
+   "tool": "read",
+   "input": {
+    "page": "143"
+   },
+   "output": {
+    "physical_page": 143,
+    "total_physical_pages": 254,
+    "printed_page_number": "142",
+    "section": "Accountability Report",
+    "chunks": [
+     {
+      "chunk_id": "text_section:143:2681f9a6a680c38c",
+      "kind": "text_section",
+      "source_ref": "PDF page 143",
+      "text": "[Accountability Report | PDF page 143 (printed 142)]\nConsolidated Statement of Comprehensive Net Expenditure (SoCNE) for the period ended 31 March 2025\nThe notes on pages 147 to 215 and Annex C form part of these accounts.\n72 Prior periods have been restated due to a change in the input data for the valuation of our equity investments. See also Note 27 - Prior period restatements.\n142\nHM Treasury Annual Report & Accounts 2024-25"
+     },
+     {
+      "chunk_id": "table_row:143:0869fd642dd443a0",
+      "kind": "table_row",
+      "source_ref": "PDF page 143, table p143_t1, row 'Total other comprehensive net (income)/expenditure'",
+      "text": "[Accountability Report | HM Treasury (Departmental resource accounts) | PDF page 143 | table: p143_t1 | unit: GBP million]\nRow: Total other comprehensive net (income)/expenditure\n2024-25 > Core Department & Agencies: (3,175)\n2024-25 > Departmental Group: (3,247)\n2023-24 > Core Department & Agencies (Restated)72: (89)\n2023-24 > Departmental Group (Restated): (11)"
+     },
+     {
+      "chunk_id": "table_row:143:1359c3af0368b087",
+      "kind": "table_row",
+      "source_ref": "PDF page 143, table p143_t1, row 'Taxation'",
+      "text": "[Accountability Report | HM Treasury (Departmental resource accounts) | PDF page 143 | table: p143_t1 | unit: GBP million]\nRow: Taxation\n2024-25 > Departmental Group: 56\n2023-24 > Departmental Group (Restated): 95"
+     },
+     {
+      "chunk_id": "table_row:143:2d5a1d4e7511752c",
+      "kind": "table_row",
+      "source_ref": "PDF page 143, table p143_t1, row 'Total net expenditure after tax'",
+      "text": "[Accountability Report | HM Treasury (Departmental resource accounts) | PDF page 143 | table: p143_t1 | unit: GBP million]\nRow: Total net expenditure after tax\n2024-25 > Core Department & Agencies: 36,777\n2024-25 > Departmental Group: 36,533\n2023-24 > Core Department & Agencies (Restated)72: 38,859\n2023-24 > Departmental Group (Restated): 38,445"
+     },
+     {
+      "chunk_id": "table_row:143:4d2a42eab9e24456",
+      "kind": "table_row",
+      "source_ref": "PDF page 143, table p143_t1, row 'Other operating income'",
+      "text": "[Accountability Report | HM Treasury (Departmental resource accounts) | PDF page 143 | table: p143_t1 | unit: GBP million]\nRow: Other operating income\nNote: 3\n2024-25 > Core Department & Agencies: (286)\n2024-25 > Departmental Group: (538)\n2023-24 > Core Department & Agencies (Restated)72: (228)\n2023-24 > Departmental Group (Restated): (598)"
+     },
+     {
+      "chunk_id": "table_row:143:54ef3494bbb2d246",
+      "kind": "table_row",
+      "source_ref": "PDF page 143, table p143_t1, row 'Operating costs'",
+      "text": "[Accountability Report | HM Treasury (Departmental resource accounts) | PDF page 143 | table: p143_t1 | unit: GBP million]\nRow: Operating costs\nNote: 6\n2024-25 > Core Department & Agencies: 2,070\n2024-25 > Departmental Group: 2,081\n2023-24 > Core Department & Agencies (Restated)72: 319\n2023-24 > Departmental Group (Restated): 331"
+     },
+     {
+      "chunk_id": "table_row:143:590ddffb0a1f424d",
+      "kind": "table_row",
+      "source_ref": "PDF page 143, table p143_t1, row 'Staff costs'",
+      "text": "[Accountability Report | HM Treasury (Departmental resource accounts) | PDF page 143 | table: p143_t1 | unit: GBP million]\nRow: Staff costs\nNote: 5\n2024-25 > Core Department & Agencies: 211\n2024-25 > Departmental Group: 313\n2023-24 > Core Department & Agencies (Restated)72: 209\n2023-24 > Departmental Group (Restated): 297"
+     },
+     {
+      "chunk_id": "table_row:143:69ed16cd9e8cc2a7",
+      "kind": "table_row",
+      "source_ref": "PDF page 143, table p143_t1, row 'Net (gain)/loss on assets recognised in reserves'",
+      "text": "[Accountability Report | HM Treasury (Departmental resource accounts) | PDF page 143 | table: p143_t1 | unit: GBP million]\nRow: Net (gain)/loss on assets recognised in reserves\nNote: SoCTE\n2024-25 > Core Department & Agencies: (3,175)\n2024-25 > Departmental Group: (3,240)\n2023-24 > Core Department & Agencies (Restated)72: (89)\n2023-24 > Departmental Group (Restated): (80)"
+     },
+     {
+      "chunk_id": "table_row:143:707280d551d091e8",
+      "kind": "table_row",
+      "source_ref": "PDF page 143, table p143_t1, row 'Movement in provisions'",
+      "text": "[Accountability Report | HM Treasury (Departmental resource accounts) | PDF page 143 | table: p143_t1 | unit: GBP million]\nRow: Movement in provisions\nNote: 19\n2024-25 > Core Department & Agencies: 652\n2024-25 > Departmental Group: 833\n2023-24 > Core Department & Agencies (Restated)72: (820)\n2023-24 > Departmental Group (Restated): (651)"
+     },
+     {
+      "chunk_id": "table_row:143:81d687a57fc0c44c",
+      "kind": "table_row",
+      "source_ref": "PDF page 143, table p143_t1, row 'Total operating expenditure'",
+      "text": "[Accountability Report | HM Treasury (Departmental resource accounts) | PDF page 143 | table: p143_t1 | unit: GBP million]\nRow: Total operating expenditure\n2024-25 > Core Department & Agencies: 2,933\n2024-25 > Departmental Group: 3,227\n2023-24 > Core Department & Agencies (Restated)72: (292)\n2023-24 > Departmental Group (Restated): (23)"
+     },
+     {
+      "chunk_id": "table_row:143:821c431e1ce4c338",
+      "kind": "table_row",
+      "source_ref": "PDF page 143, table p143_t1, row 'Revaluation of financial assets and liabilities'",
+      "text": "[Accountability Report | HM Treasury (Departmental resource accounts) | PDF page 143 | table: p143_t1 | unit: GBP million]\nRow: Revaluation of financial assets and liabilities\nNote: 14\n2024-25 > Core Department & Agencies: 34,456\n2024-25 > Departmental Group: 34,297\n2023-24 > Core Department & Agencies (Restated)72: 40,061\n2023-24 > Departmental Group (Restated): 39,831"
+     },
+     {
+      "chunk_id": "table_row:143:876231c9851aefd0",
+      "kind": "table_row",
+      "source_ref": "PDF page 143, table p143_t1, row 'Total operating income'",
+      "text": "[Accountability Report | HM Treasury (Departmental resource accounts) | PDF page 143 | table: p143_t1 | unit: GBP million]\nRow: Total operating income\n2024-25 > Core Department & Agencies: (334)\n2024-25 > Departmental Group: (586)\n2023-24 > Core Department & Agencies (Restated)72: (275)\n2023-24 > Departmental Group (Restated): (645)"
+     },
+     {
+      "chunk_id": "table_row:143:9b62f4a634b8c813",
+      "kind": "table_row",
+      "source_ref": "PDF page 143, table p143_t1, row 'Finance income'",
+      "text": "[Accountability Report | HM Treasury (Departmental resource accounts) | PDF page 143 | table: p143_t1 | unit: GBP million]\nRow: Finance income\nNote: 4\n2024-25 > Core Department & Agencies: (286)\n2024-25 > Departmental Group: (561)\n2023-24 > Core Department & Agencies (Restated)72: (621)\n2023-24 > Departmental Group (Restated): (816)"
+     },
+     {
+      "chunk_id": "table_row:143:b00b50e125161165",
+      "kind": "table_row",
+      "source_ref": "PDF page 143, table p143_t1, row 'Income from sales of goods and services'",
+      "text": "[Accountability Report | HM Treasury (Departmental resource accounts) | PDF page 143 | table: p143_t1 | unit: GBP million]\nRow: Income from sales of goods and services\nNote: 2\n2024-25 > Core Department & Agencies: (48)\n2024-25 > Departmental Group: (48)\n2023-24 > Core Department & Agencies (Restated)72: (47)\n2023-24 > Departmental Group (Restated): (47)"
+     },
+     {
+      "chunk_id": "table_row:143:ba445c2019ef649a",
+      "kind": "table_row",
+      "source_ref": "PDF page 143, table p143_t1, row 'Finance expense'",
+      "text": "[Accountability Report | HM Treasury (Departmental resource accounts) | PDF page 143 | table: p143_t1 | unit: GBP million]\nRow: Finance expense\nNote: 4\n2024-25 > Core Department & Agencies: 8\n2024-25 > Departmental Group: 100\n2023-24 > Core Department & Agencies (Restated)72: (14)\n2023-24 > Departmental Group (Restated): 3"
+     }
+    ]
+   }
+  }
+ ],
+ "calculations": [
+  {
+   "calc_id": "calc1",
+   "expression": "a-b",
+   "inputs": {
+    "a": {
+     "cell_id": "p143_t1_r13_c3",
+     "printed": "36,533",
+     "unit": "GBP million"
+    },
+    "b": {
+     "cell_id": "p143_t1_r13_c5",
+     "printed": "38,445",
+     "unit": "GBP million"
+    }
+   },
+   "result": "-1912",
+   "result_2dp": "-1912.00"
+  },
+  {
+   "calc_id": "calc2",
+   "expression": "(a-b)/b*100",
+   "inputs": {
+    "a": {
+     "cell_id": "p143_t1_r13_c3",
+     "printed": "36,533",
+     "unit": "GBP million"
+    },
+    "b": {
+     "cell_id": "p143_t1_r13_c5",
+     "printed": "38,445",
+     "unit": "GBP million"
+    }
+   },
+   "result": "-4.973338535570295226947587463",
+   "result_2dp": "-4.97"
+  }
+ ],
+ "attempt_paths": [
+  "answers_raw/dc12cbb5d75aa4bb/e1a308d6918942e8a96a24273ee0b42c",
+  "answers_raw/dc12cbb5d75aa4bb/9b1fcdc1f9ba4f55954a5a5d89e28e78",
+  "answers_raw/dc12cbb5d75aa4bb/9f68718d3abe44babc89c91de76adc97",
+  "answers_raw/dc12cbb5d75aa4bb/962746c3692e4d0cb188951ab6dd42f1",
+  "answers_raw/dc12cbb5d75aa4bb/75ea3bc5b08343a4a11913281ca67b1f"
+ ],
+ "verification_scope": "Mechanical source/value checks only; qualitative entailment and complete prose coverage are not established.",
+ "steps": 5,
+ "seconds": 15.5,
+ "usage": {
+  "in": 29036,
+  "out": 1687
+ },
+ "id": "Q3"
+}

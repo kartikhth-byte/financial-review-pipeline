@@ -1,0 +1,919 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p246.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "Trust Statement",
+            "block_bbox": [
+                1795,
+                47,
+                2071,
+                89
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    1795.0,
+                    47.0
+                ],
+                [
+                    2071.0,
+                    47.0
+                ],
+                [
+                    2071.0,
+                    89.0
+                ],
+                [
+                    1795.0,
+                    89.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "rationale of any significant transactions\nthat are unusual or outside the normal\ncourse of business; and",
+            "block_bbox": [
+                380,
+                157,
+                1241,
+                318
+            ],
+            "block_id": 1,
+            "block_order": 1,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    380.0,
+                    157.0
+                ],
+                [
+                    1241.0,
+                    157.0
+                ],
+                [
+                    1241.0,
+                    318.0
+                ],
+                [
+                    380.0,
+                    318.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "I reviewed the accounts and underlying evidence to ensure the operation of the HM Treasury Trust Statement is within the legal framework under which it was established.",
+            "block_bbox": [
+                327,
+                333,
+                1246,
+                598
+            ],
+            "block_id": 2,
+            "block_order": 2,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    333.0
+                ],
+                [
+                    1246.0,
+                    333.0
+                ],
+                [
+                    1246.0,
+                    598.0
+                ],
+                [
+                    327.0,
+                    598.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "I communicated relevant identified laws and regulations and potential risks of fraud to all engagement team members and remained alert to any indications of fraud or non-compliance with laws and regulations throughout the audit.",
+            "block_bbox": [
+                320,
+                635,
+                1210,
+                955
+            ],
+            "block_id": 3,
+            "block_order": 3,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    635.0
+                ],
+                [
+                    1210.0,
+                    635.0
+                ],
+                [
+                    1210.0,
+                    955.0
+                ],
+                [
+                    320.0,
+                    955.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "A further description of my responsibilities for the audit of the financial statements is located on the Financial Reporting Council's website at:  $ \\underline{\\text{www.frc.org.uk/auditorsresponsibilities}} $. This description forms part of my certificate.",
+            "block_bbox": [
+                319,
+                988,
+                1241,
+                1308
+            ],
+            "block_id": 4,
+            "block_order": 4,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    988.0
+                ],
+                [
+                    1241.0,
+                    988.0
+                ],
+                [
+                    1241.0,
+                    1308.0
+                ],
+                [
+                    319.0,
+                    1308.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Other auditor's responsibilities",
+            "block_bbox": [
+                322,
+                1353,
+                809,
+                1496
+            ],
+            "block_id": 5,
+            "block_order": 5,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    322.0,
+                    1353.0
+                ],
+                [
+                    809.0,
+                    1353.0
+                ],
+                [
+                    809.0,
+                    1496.0
+                ],
+                [
+                    322.0,
+                    1496.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "I am required to obtain sufficient appropriate audit evidence to give reasonable assurance that the expenditure and income recorded in the financial statements have been applied to the purposes intended by Parliament and the financial transactions recorded in the financial statements conform to the authorities which govern them.\nI communicate with those charged with governance regarding, among other matters, the planned scope and timing of the audit and significant audit findings, including any significant deficiencies in internal control I identify during my audit.",
+            "block_bbox": [
+                319,
+                1510,
+                1241,
+                1983
+            ],
+            "block_id": 6,
+            "block_order": 6,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    1510.0
+                ],
+                [
+                    1241.0,
+                    1510.0
+                ],
+                [
+                    1241.0,
+                    1983.0
+                ],
+                [
+                    319.0,
+                    1983.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "",
+            "block_bbox": [
+                1298,
+                156,
+                2214,
+                475
+            ],
+            "block_id": 7,
+            "block_order": 7,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    1298.0,
+                    156.0
+                ],
+                [
+                    2214.0,
+                    156.0
+                ],
+                [
+                    2214.0,
+                    475.0
+                ],
+                [
+                    1298.0,
+                    475.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Report",
+            "block_bbox": [
+                1305,
+                529,
+                1576,
+                603
+            ],
+            "block_id": 8,
+            "block_order": 8,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    1305.0,
+                    529.0
+                ],
+                [
+                    1576.0,
+                    529.0
+                ],
+                [
+                    1576.0,
+                    603.0
+                ],
+                [
+                    1305.0,
+                    603.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "I have no observations to make on these financial statements.",
+            "block_bbox": [
+                1299,
+                615,
+                2181,
+                725
+            ],
+            "block_id": 9,
+            "block_order": 9,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    1299.0,
+                    615.0
+                ],
+                [
+                    2181.0,
+                    615.0
+                ],
+                [
+                    2181.0,
+                    725.0
+                ],
+                [
+                    1299.0,
+                    725.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "18 July 2025",
+            "block_bbox": [
+                1949,
+                863,
+                2228,
+                915
+            ],
+            "block_id": 10,
+            "block_order": 10,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    1949.0,
+                    863.0
+                ],
+                [
+                    2228.0,
+                    863.0
+                ],
+                [
+                    2228.0,
+                    915.0
+                ],
+                [
+                    1949.0,
+                    915.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Gareth Davies 18 Jul\nComptroller and Auditor General\nNational Audit Office\n157-197 Buckingham Palace Road\nVictoria\nLondon\nSW1W 9SP",
+            "block_bbox": [
+                1303,
+                876,
+                2078,
+                1232
+            ],
+            "block_id": 11,
+            "block_order": 11,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    1303.0,
+                    876.0
+                ],
+                [
+                    2078.0,
+                    876.0
+                ],
+                [
+                    2078.0,
+                    1232.0
+                ],
+                [
+                    1303.0,
+                    1232.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                1451,
+                3205,
+                2226,
+                3245
+            ],
+            "block_id": 12,
+            "block_order": null,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    1451.0,
+                    3205.0
+                ],
+                [
+                    2226.0,
+                    3205.0
+                ],
+                [
+                    2226.0,
+                    3245.0
+                ],
+                [
+                    1451.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "245",
+            "block_bbox": [
+                2272,
+                3202,
+                2334,
+                3245
+            ],
+            "block_id": 13,
+            "block_order": null,
+            "group_id": 13,
+            "block_polygon_points": [
+                [
+                    2272.0,
+                    3202.0
+                ],
+                [
+                    2334.0,
+                    3202.0
+                ],
+                [
+                    2334.0,
+                    3245.0
+                ],
+                [
+                    2272.0,
+                    3245.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.7571929693222046,
+                "coordinate": [
+                    1795,
+                    47,
+                    2071,
+                    89
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1795.0,
+                        47.0
+                    ],
+                    [
+                        2071.0,
+                        47.0
+                    ],
+                    [
+                        2071.0,
+                        89.0
+                    ],
+                    [
+                        1795.0,
+                        89.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9181574583053589,
+                "coordinate": [
+                    380,
+                    157,
+                    1241,
+                    318
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        380.0,
+                        157.0
+                    ],
+                    [
+                        1241.0,
+                        157.0
+                    ],
+                    [
+                        1241.0,
+                        318.0
+                    ],
+                    [
+                        380.0,
+                        318.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9376706480979919,
+                "coordinate": [
+                    327,
+                    333,
+                    1246,
+                    598
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        327.0,
+                        333.0
+                    ],
+                    [
+                        1246.0,
+                        333.0
+                    ],
+                    [
+                        1246.0,
+                        598.0
+                    ],
+                    [
+                        327.0,
+                        598.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.944864809513092,
+                "coordinate": [
+                    320,
+                    635,
+                    1210,
+                    955
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        320.0,
+                        635.0
+                    ],
+                    [
+                        1210.0,
+                        635.0
+                    ],
+                    [
+                        1210.0,
+                        955.0
+                    ],
+                    [
+                        320.0,
+                        955.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9437264800071716,
+                "coordinate": [
+                    319,
+                    988,
+                    1241,
+                    1308
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        319.0,
+                        988.0
+                    ],
+                    [
+                        1241.0,
+                        988.0
+                    ],
+                    [
+                        1241.0,
+                        1308.0
+                    ],
+                    [
+                        319.0,
+                        1308.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8788957595825195,
+                "coordinate": [
+                    322,
+                    1353,
+                    809,
+                    1496
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        322.0,
+                        1353.0
+                    ],
+                    [
+                        809.0,
+                        1353.0
+                    ],
+                    [
+                        809.0,
+                        1496.0
+                    ],
+                    [
+                        322.0,
+                        1496.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9474269151687622,
+                "coordinate": [
+                    319,
+                    1510,
+                    1241,
+                    1983
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        319.0,
+                        1510.0
+                    ],
+                    [
+                        1241.0,
+                        1510.0
+                    ],
+                    [
+                        1241.0,
+                        1983.0
+                    ],
+                    [
+                        319.0,
+                        1983.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9453081488609314,
+                "coordinate": [
+                    1298,
+                    156,
+                    2214,
+                    475
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        1298.0,
+                        156.0
+                    ],
+                    [
+                        2214.0,
+                        156.0
+                    ],
+                    [
+                        2214.0,
+                        475.0
+                    ],
+                    [
+                        1298.0,
+                        475.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.833610475063324,
+                "coordinate": [
+                    1305,
+                    529,
+                    1576,
+                    603
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        1305.0,
+                        529.0
+                    ],
+                    [
+                        1576.0,
+                        529.0
+                    ],
+                    [
+                        1576.0,
+                        603.0
+                    ],
+                    [
+                        1305.0,
+                        603.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8838080763816833,
+                "coordinate": [
+                    1299,
+                    615,
+                    2181,
+                    725
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        1299.0,
+                        615.0
+                    ],
+                    [
+                        2181.0,
+                        615.0
+                    ],
+                    [
+                        2181.0,
+                        725.0
+                    ],
+                    [
+                        1299.0,
+                        725.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.46707645058631897,
+                "coordinate": [
+                    1303,
+                    863,
+                    1626,
+                    914
+                ],
+                "order": 10,
+                "polygon_points": [
+                    [
+                        1303.0,
+                        863.0
+                    ],
+                    [
+                        1626.0,
+                        863.0
+                    ],
+                    [
+                        1626.0,
+                        914.0
+                    ],
+                    [
+                        1303.0,
+                        914.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.48183706402778625,
+                "coordinate": [
+                    1949,
+                    863,
+                    2228,
+                    915
+                ],
+                "order": 11,
+                "polygon_points": [
+                    [
+                        1949.0,
+                        863.0
+                    ],
+                    [
+                        2228.0,
+                        863.0
+                    ],
+                    [
+                        2228.0,
+                        915.0
+                    ],
+                    [
+                        1949.0,
+                        915.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.5919567942619324,
+                "coordinate": [
+                    1303,
+                    876,
+                    2078,
+                    1232
+                ],
+                "order": 12,
+                "polygon_points": [
+                    [
+                        1303.0,
+                        876.0
+                    ],
+                    [
+                        2078.0,
+                        876.0
+                    ],
+                    [
+                        2078.0,
+                        1232.0
+                    ],
+                    [
+                        1303.0,
+                        1232.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8097360730171204,
+                "coordinate": [
+                    1451,
+                    3205,
+                    2226,
+                    3245
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1451.0,
+                        3205.0
+                    ],
+                    [
+                        2226.0,
+                        3205.0
+                    ],
+                    [
+                        2226.0,
+                        3245.0
+                    ],
+                    [
+                        1451.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.649782121181488,
+                "coordinate": [
+                    2272,
+                    3202,
+                    2334,
+                    3245
+                ],
+                "order": 13,
+                "polygon_points": [
+                    [
+                        2272.0,
+                        3202.0
+                    ],
+                    [
+                        2334.0,
+                        3202.0
+                    ],
+                    [
+                        2334.0,
+                        3245.0
+                    ],
+                    [
+                        2272.0,
+                        3245.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

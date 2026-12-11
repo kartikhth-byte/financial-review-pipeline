@@ -1,0 +1,767 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p185.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "text",
+            "block_content": "and modelling based on these assumptions would result in an assumed annual rate of 16.2%. However, the levels of decommitments estimated are an area of forecast uncertainty, with limited data available for analysis. HM Treasury considers the historical decommitment rate-based approach to be the best available, as it overcomes issues in uncertainty in forecast methodology and further judgements, such as distribution of decommitments over future years. To provide further clarity for illustrative purposes, the outstanding value of Gross UK-specific RAL commitments at the end of 2024 is estimated at £3,019mn, of which HM Treasury estimates £241m will be decommitted. As mentioned above, the UK does not pay the ‘Gross RAL’ value to the EU as the amount paid is relative to the value of RAL less decommitments in arrears, based on the EU’s actual spend. Further analysis on the sensitivity around decommitments is provided below.",
+            "block_bbox": [
+                351,
+                189,
+                2163,
+                821
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    351.0,
+                    189.0
+                ],
+                [
+                    2163.0,
+                    189.0
+                ],
+                [
+                    2163.0,
+                    821.0
+                ],
+                [
+                    351.0,
+                    821.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "The RAL liability represented most of the provisioned settlement.",
+            "block_bbox": [
+                321,
+                899,
+                1729,
+                957
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    899.0
+                ],
+                [
+                    1729.0,
+                    899.0
+                ],
+                [
+                    1729.0,
+                    957.0
+                ],
+                [
+                    321.0,
+                    957.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Current forecasting estimates that the liability represented by the provision in the accounts will be fulfilled within eight years of the first payment. The payment obligations with the greatest amounts crystallised in the earliest years, with payments reducing sharply as time passes, with a provision of £2.4bn remaining at 31 March 2025 (2023-24: £3.7bn).",
+            "block_bbox": [
+                319,
+                993,
+                2207,
+                1258
+            ],
+            "block_id": 2,
+            "block_order": 3,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    993.0
+                ],
+                [
+                    2207.0,
+                    993.0
+                ],
+                [
+                    2207.0,
+                    1258.0
+                ],
+                [
+                    319.0,
+                    1258.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The sensitivity of the total EU related provision value to key assumptions which are relevant to all Articles are outlined on page 191.",
+            "block_bbox": [
+                320,
+                1296,
+                2098,
+                1406
+            ],
+            "block_id": 3,
+            "block_order": 4,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    1296.0
+                ],
+                [
+                    2098.0,
+                    1296.0
+                ],
+                [
+                    2098.0,
+                    1406.0
+                ],
+                [
+                    320.0,
+                    1406.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Specific to RAL is the assumption relating to decommitments as set out above. The impact on the valuation of provisions from this assumption is:",
+            "block_bbox": [
+                319,
+                1445,
+                2028,
+                1553
+            ],
+            "block_id": 4,
+            "block_order": 5,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    1445.0
+                ],
+                [
+                    2028.0,
+                    1445.0
+                ],
+                [
+                    2028.0,
+                    1553.0
+                ],
+                [
+                    319.0,
+                    1553.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>Assumption</td><td>Change</td><td>Degree of Uncertainty</td><td>Sensitivity of output to change in input</td><td>Financial impact</td></tr><tr><td>Decommitments - the proportion of EU Budgetary commitments in the RAL that are not implemented</td><td>A decrease of 5 percentage points</td><td>High</td><td>Moderate</td><td>An increase of £84m</td></tr></table>",
+            "block_bbox": [
+                324,
+                1590,
+                2219,
+                1947
+            ],
+            "block_id": 5,
+            "block_order": null,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    324.0,
+                    1590.0
+                ],
+                [
+                    2219.0,
+                    1590.0
+                ],
+                [
+                    2219.0,
+                    1947.0
+                ],
+                [
+                    324.0,
+                    1947.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The UK's liability will be reduced by a number of items. For instance; the amount of net financial corrections; the proceeds of any Member State Making Available Resources infringements; and Traditional Own Resources adjustments. The fair value of the asset arising is estimated to be £123m (2023-24: £127m).",
+            "block_bbox": [
+                318,
+                2005,
+                2192,
+                2219
+            ],
+            "block_id": 6,
+            "block_order": 6,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    2005.0
+                ],
+                [
+                    2192.0,
+                    2005.0
+                ],
+                [
+                    2192.0,
+                    2219.0
+                ],
+                [
+                    318.0,
+                    2219.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "£379m (2023-24: £1.1bn) is payable from the UK to the EU. This represents the amounts payable from formal notification of the amounts due at 31 March and transferred from the provision for this article.",
+            "block_bbox": [
+                318,
+                2254,
+                2188,
+                2415
+            ],
+            "block_id": 7,
+            "block_order": 7,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    2254.0
+                ],
+                [
+                    2188.0,
+                    2254.0
+                ],
+                [
+                    2188.0,
+                    2415.0
+                ],
+                [
+                    318.0,
+                    2415.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Article 141 – “Fines decided upon before or on 31 December 2020” known as ‘Fines’",
+            "block_bbox": [
+                319,
+                2456,
+                2197,
+                2574
+            ],
+            "block_id": 8,
+            "block_order": 8,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    2456.0
+                ],
+                [
+                    2197.0,
+                    2456.0
+                ],
+                [
+                    2197.0,
+                    2574.0
+                ],
+                [
+                    319.0,
+                    2574.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The UK is entitled to a share of EU fine income that relates to activity up to, and in exceptional cases after, 31 December 2020. This includes circumstances where collection of the fine income arises post UK exit. The fair value of the fine income asset is estimated to be £407m (2023-24: £44m). The increase is mainly driven by a large competition penalty becoming definitive during the year.",
+            "block_bbox": [
+                317,
+                2591,
+                2227,
+                2859
+            ],
+            "block_id": 9,
+            "block_order": 9,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    2591.0
+                ],
+                [
+                    2227.0,
+                    2591.0
+                ],
+                [
+                    2227.0,
+                    2859.0
+                ],
+                [
+                    317.0,
+                    2859.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "184",
+            "block_bbox": [
+                215,
+                3204,
+                275,
+                3245
+            ],
+            "block_id": 10,
+            "block_order": null,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    215.0,
+                    3204.0
+                ],
+                [
+                    275.0,
+                    3204.0
+                ],
+                [
+                    275.0,
+                    3245.0
+                ],
+                [
+                    215.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                327,
+                3205,
+                1101,
+                3246
+            ],
+            "block_id": 11,
+            "block_order": null,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    3205.0
+                ],
+                [
+                    1101.0,
+                    3205.0
+                ],
+                [
+                    1101.0,
+                    3246.0
+                ],
+                [
+                    327.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9624187350273132,
+                "coordinate": [
+                    351,
+                    189,
+                    2163,
+                    821
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        351.0,
+                        189.0
+                    ],
+                    [
+                        2163.0,
+                        189.0
+                    ],
+                    [
+                        2163.0,
+                        821.0
+                    ],
+                    [
+                        351.0,
+                        821.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.6050045490264893,
+                "coordinate": [
+                    321,
+                    899,
+                    1729,
+                    957
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        321.0,
+                        899.0
+                    ],
+                    [
+                        1729.0,
+                        899.0
+                    ],
+                    [
+                        1729.0,
+                        957.0
+                    ],
+                    [
+                        321.0,
+                        957.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9504887461662292,
+                "coordinate": [
+                    319,
+                    993,
+                    2207,
+                    1258
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        319.0,
+                        993.0
+                    ],
+                    [
+                        2207.0,
+                        993.0
+                    ],
+                    [
+                        2207.0,
+                        1258.0
+                    ],
+                    [
+                        319.0,
+                        1258.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9287173748016357,
+                "coordinate": [
+                    320,
+                    1296,
+                    2098,
+                    1406
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        320.0,
+                        1296.0
+                    ],
+                    [
+                        2098.0,
+                        1296.0
+                    ],
+                    [
+                        2098.0,
+                        1406.0
+                    ],
+                    [
+                        320.0,
+                        1406.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9191274642944336,
+                "coordinate": [
+                    319,
+                    1445,
+                    2028,
+                    1553
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        319.0,
+                        1445.0
+                    ],
+                    [
+                        2028.0,
+                        1445.0
+                    ],
+                    [
+                        2028.0,
+                        1553.0
+                    ],
+                    [
+                        319.0,
+                        1553.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.961076557636261,
+                "coordinate": [
+                    324,
+                    1590,
+                    2219,
+                    1947
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        324.0,
+                        1590.0
+                    ],
+                    [
+                        2219.0,
+                        1590.0
+                    ],
+                    [
+                        2219.0,
+                        1947.0
+                    ],
+                    [
+                        324.0,
+                        1947.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9458239078521729,
+                "coordinate": [
+                    318,
+                    2005,
+                    2192,
+                    2219
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        318.0,
+                        2005.0
+                    ],
+                    [
+                        2192.0,
+                        2005.0
+                    ],
+                    [
+                        2192.0,
+                        2219.0
+                    ],
+                    [
+                        318.0,
+                        2219.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9384281039237976,
+                "coordinate": [
+                    318,
+                    2254,
+                    2188,
+                    2415
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        318.0,
+                        2254.0
+                    ],
+                    [
+                        2188.0,
+                        2254.0
+                    ],
+                    [
+                        2188.0,
+                        2415.0
+                    ],
+                    [
+                        318.0,
+                        2415.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.7970958948135376,
+                "coordinate": [
+                    319,
+                    2456,
+                    2197,
+                    2574
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        319.0,
+                        2456.0
+                    ],
+                    [
+                        2197.0,
+                        2456.0
+                    ],
+                    [
+                        2197.0,
+                        2574.0
+                    ],
+                    [
+                        319.0,
+                        2574.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9515929818153381,
+                "coordinate": [
+                    317,
+                    2591,
+                    2227,
+                    2859
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        317.0,
+                        2591.0
+                    ],
+                    [
+                        2227.0,
+                        2591.0
+                    ],
+                    [
+                        2227.0,
+                        2859.0
+                    ],
+                    [
+                        317.0,
+                        2859.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7163084745407104,
+                "coordinate": [
+                    215,
+                    3204,
+                    275,
+                    3245
+                ],
+                "order": 10,
+                "polygon_points": [
+                    [
+                        215.0,
+                        3204.0
+                    ],
+                    [
+                        275.0,
+                        3204.0
+                    ],
+                    [
+                        275.0,
+                        3245.0
+                    ],
+                    [
+                        215.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8310436606407166,
+                "coordinate": [
+                    327,
+                    3205,
+                    1101,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        3205.0
+                    ],
+                    [
+                        1101.0,
+                        3205.0
+                    ],
+                    [
+                        1101.0,
+                        3246.0
+                    ],
+                    [
+                        327.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,401 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p106.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "Accountability Report",
+            "block_bbox": [
+                1794,
+                48,
+                2166,
+                90
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    1794.0,
+                    48.0
+                ],
+                [
+                    2166.0,
+                    48.0
+                ],
+                [
+                    2166.0,
+                    90.0
+                ],
+                [
+                    1794.0,
+                    90.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Off-payroll engagements between 1 April 2024 and 31 March 2025 for board members, and/or senior officials with significant financial responsibility",
+            "block_bbox": [
+                321,
+                158,
+                2054,
+                340
+            ],
+            "block_id": 1,
+            "block_order": 1,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    158.0
+                ],
+                [
+                    2054.0,
+                    158.0
+                ],
+                [
+                    2054.0,
+                    340.0
+                ],
+                [
+                    321.0,
+                    340.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td></td><td>Core Treasury</td><td>DMO</td><td>NWF</td></tr><tr><td>No. of off-payroll engagements of board members, and/or senior officials with significant financial responsibility during the financial year</td><td>-</td><td>-</td><td>2</td></tr><tr><td>Total no. of individuals on payroll and off payroll that have been deemed “board members and/or senior officials with significant financial responsibility,” during the financial year. This figure includes both on-payroll and off-payroll engagements.</td><td>16</td><td>9</td><td>20</td></tr></table>",
+            "block_bbox": [
+                328,
+                355,
+                2224,
+                866
+            ],
+            "block_id": 2,
+            "block_order": null,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    328.0,
+                    355.0
+                ],
+                [
+                    2224.0,
+                    355.0
+                ],
+                [
+                    2224.0,
+                    866.0
+                ],
+                [
+                    328.0,
+                    866.0
+                ]
+            ]
+        },
+        {
+            "block_label": "vision_footnote",
+            "block_content": "James Bowler CB\nPermanent Secretary\n17 July 2025",
+            "block_bbox": [
+                320,
+                1006,
+                803,
+                1168
+            ],
+            "block_id": 3,
+            "block_order": null,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    1006.0
+                ],
+                [
+                    803.0,
+                    1006.0
+                ],
+                [
+                    803.0,
+                    1168.0
+                ],
+                [
+                    320.0,
+                    1168.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                1451,
+                3205,
+                2227,
+                3245
+            ],
+            "block_id": 4,
+            "block_order": null,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    1451.0,
+                    3205.0
+                ],
+                [
+                    2227.0,
+                    3205.0
+                ],
+                [
+                    2227.0,
+                    3245.0
+                ],
+                [
+                    1451.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "105",
+            "block_bbox": [
+                2276,
+                3204,
+                2332,
+                3245
+            ],
+            "block_id": 5,
+            "block_order": null,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    2276.0,
+                    3204.0
+                ],
+                [
+                    2332.0,
+                    3204.0
+                ],
+                [
+                    2332.0,
+                    3245.0
+                ],
+                [
+                    2276.0,
+                    3245.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.7858704924583435,
+                "coordinate": [
+                    1794,
+                    48,
+                    2166,
+                    90
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1794.0,
+                        48.0
+                    ],
+                    [
+                        2166.0,
+                        48.0
+                    ],
+                    [
+                        2166.0,
+                        90.0
+                    ],
+                    [
+                        1794.0,
+                        90.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.6773966550827026,
+                "coordinate": [
+                    321,
+                    158,
+                    2054,
+                    340
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        321.0,
+                        158.0
+                    ],
+                    [
+                        2054.0,
+                        158.0
+                    ],
+                    [
+                        2054.0,
+                        340.0
+                    ],
+                    [
+                        321.0,
+                        340.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.953312873840332,
+                "coordinate": [
+                    328,
+                    355,
+                    2224,
+                    866
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        328.0,
+                        355.0
+                    ],
+                    [
+                        2224.0,
+                        355.0
+                    ],
+                    [
+                        2224.0,
+                        866.0
+                    ],
+                    [
+                        328.0,
+                        866.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 24,
+                "label": "vision_footnote",
+                "score": 0.3718568682670593,
+                "coordinate": [
+                    320,
+                    1006,
+                    803,
+                    1168
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        320.0,
+                        1006.0
+                    ],
+                    [
+                        803.0,
+                        1006.0
+                    ],
+                    [
+                        803.0,
+                        1168.0
+                    ],
+                    [
+                        320.0,
+                        1168.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8133093118667603,
+                "coordinate": [
+                    1451,
+                    3205,
+                    2227,
+                    3245
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1451.0,
+                        3205.0
+                    ],
+                    [
+                        2227.0,
+                        3205.0
+                    ],
+                    [
+                        2227.0,
+                        3245.0
+                    ],
+                    [
+                        1451.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6879687309265137,
+                "coordinate": [
+                    2276,
+                    3204,
+                    2332,
+                    3245
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        2276.0,
+                        3204.0
+                    ],
+                    [
+                        2332.0,
+                        3204.0
+                    ],
+                    [
+                        2332.0,
+                        3245.0
+                    ],
+                    [
+                        2276.0,
+                        3245.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

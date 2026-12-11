@@ -1,0 +1,889 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p042.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "Performance Report",
+            "block_bbox": [
+                1792,
+                50,
+                2144,
+                88
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    1792.0,
+                    50.0
+                ],
+                [
+                    2144.0,
+                    50.0
+                ],
+                [
+                    2144.0,
+                    88.0
+                ],
+                [
+                    1792.0,
+                    88.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "(FTE) members of staff in the DEC, just above the publicly declared target of 335 FTE.",
+            "block_bbox": [
+                320,
+                156,
+                1172,
+                315
+            ],
+            "block_id": 1,
+            "block_order": 1,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    156.0
+                ],
+                [
+                    1172.0,
+                    156.0
+                ],
+                [
+                    1172.0,
+                    315.0
+                ],
+                [
+                    320.0,
+                    315.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "During 2024-25, around 75% of new Darlington starters were not Civil Servants before they joined HM Treasury. Since opening, 54 HM Treasury staff have relocated to the Darlington office. We have fully embedded a multi-site working culture in HMT, taking a microcosm approach to building our Darlington workforce, meaning we have representation from all policy areas. The campus includes HM Treasury roles at all grades, including a Second Permanent Secretary and a Director General.",
+            "block_bbox": [
+                319,
+                354,
+                1231,
+                1035
+            ],
+            "block_id": 2,
+            "block_order": 2,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    354.0
+                ],
+                [
+                    1231.0,
+                    354.0
+                ],
+                [
+                    1231.0,
+                    1035.0
+                ],
+                [
+                    319.0,
+                    1035.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Investing in New Facilities",
+            "block_bbox": [
+                1299,
+                158,
+                1884,
+                210
+            ],
+            "block_id": 3,
+            "block_order": 3,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    1299.0,
+                    158.0
+                ],
+                [
+                    1884.0,
+                    158.0
+                ],
+                [
+                    1884.0,
+                    210.0
+                ],
+                [
+                    1299.0,
+                    210.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Feethams House continues to operate as the DEC's temporary home; however, considerable progress has been made establishing a new hub on the site of a former car park at Brunswick Street. Having received planning permission for a five-story, 10,000 square metre hub, full construction is expected to begin in January 2026, with completion in late 2027. HM Treasury has played a key role as lead client department and once completed, the building will have a full range of facilities to support delivery of HM Treasury and other government functions in the region.",
+            "block_bbox": [
+                1294,
+                227,
+                2193,
+                1008
+            ],
+            "block_id": 4,
+            "block_order": 4,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    1294.0,
+                    227.0
+                ],
+                [
+                    2193.0,
+                    227.0
+                ],
+                [
+                    2193.0,
+                    1008.0
+                ],
+                [
+                    1294.0,
+                    1008.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Case Study: Darlington Economic Campus (DEC)",
+            "block_bbox": [
+                353,
+                1137,
+                1608,
+                1196
+            ],
+            "block_id": 5,
+            "block_order": 5,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    353.0,
+                    1137.0
+                ],
+                [
+                    1608.0,
+                    1137.0
+                ],
+                [
+                    1608.0,
+                    1196.0
+                ],
+                [
+                    353.0,
+                    1196.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Several external studies have highlighted the DEC as a successful model for civil service relocation and regional development. The Places for Growth Formative Evaluation Report highlights that DEC exceeds Civil Service averages for senior roles outside London and has influenced the creation of other regional hubs in cities such as Sheffield and Manchester. The Institute for Government recognises the DEC's role in diversifying talent, reshaping policymaking. The Drees & Sommer Evaluation Report notes the DEC's positive impact on local communities and businesses – driving economic growth, job creation and contributing to levelling up deprived areas.",
+            "block_bbox": [
+                348,
+                1210,
+                2172,
+                1679
+            ],
+            "block_id": 6,
+            "block_order": 6,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    348.0,
+                    1210.0
+                ],
+                [
+                    2172.0,
+                    1210.0
+                ],
+                [
+                    2172.0,
+                    1679.0
+                ],
+                [
+                    348.0,
+                    1679.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "DEC hosted the first Growth Mission Board outside of London in December 2024, with a specific focus on Place, the Chancellor chaired an insightful session on driving economic growth and improving living standards for working people. This included a Chancellor-led Mayoral Roundtable, with nine mayors in attendance at DEC.",
+            "block_bbox": [
+                349,
+                1698,
+                2182,
+                1910
+            ],
+            "block_id": 7,
+            "block_order": 7,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    349.0,
+                    1698.0
+                ],
+                [
+                    2182.0,
+                    1698.0
+                ],
+                [
+                    2182.0,
+                    1910.0
+                ],
+                [
+                    349.0,
+                    1910.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "DEC also hosted the Treasury Select Committee for the first time in February 2025, titled ‘The Work of the Treasury’. Alongside the committee meeting, we also facilitated a roundtable with DEC-based apprentices to discuss their experiences of apprenticeships in the Civil Service. This included a staff engagement session to discuss the benefits of cross-departmental collaboration in DEC.",
+            "block_bbox": [
+                349,
+                1926,
+                2145,
+                2189
+            ],
+            "block_id": 8,
+            "block_order": 8,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    349.0,
+                    1926.0
+                ],
+                [
+                    2145.0,
+                    1926.0
+                ],
+                [
+                    2145.0,
+                    2189.0
+                ],
+                [
+                    349.0,
+                    2189.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "DEC has engaged in over 200 outreach and engagement events in the region to date, including many local and regional careers and jobs fairs. Over 100 young people have come into the campus for a range of work experience and internship events in the second half of 2024. We continue to deliver policy taster sessions in schools and colleges in the local area.",
+            "block_bbox": [
+                350,
+                2209,
+                2191,
+                2471
+            ],
+            "block_id": 9,
+            "block_order": 9,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    350.0,
+                    2209.0
+                ],
+                [
+                    2191.0,
+                    2209.0
+                ],
+                [
+                    2191.0,
+                    2471.0
+                ],
+                [
+                    350.0,
+                    2471.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "More than 750 university students were involved in DEC Outreach in 2024. Students spoke to DEC employees at numerous graduate recruitment events at regional universities, more than doubling the number of applications for the HMT graduate programme this year.",
+            "block_bbox": [
+                350,
+                2486,
+                2110,
+                2700
+            ],
+            "block_id": 10,
+            "block_order": 10,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    350.0,
+                    2486.0
+                ],
+                [
+                    2110.0,
+                    2486.0
+                ],
+                [
+                    2110.0,
+                    2700.0
+                ],
+                [
+                    350.0,
+                    2700.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "DEC also runs a series of 'policy challenges', which give students at schools and regional universities the opportunity to engage with economic policy questions during their studies. In particular, they are designed to give students real life experience of careers in policy.",
+            "block_bbox": [
+                349,
+                2715,
+                2073,
+                2930
+            ],
+            "block_id": 11,
+            "block_order": 11,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    349.0,
+                    2731.0
+                ],
+                [
+                    2072.0,
+                    2731.0
+                ],
+                [
+                    2072.0,
+                    2929.0
+                ],
+                [
+                    349.0,
+                    2929.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                1450,
+                3206,
+                2226,
+                3245
+            ],
+            "block_id": 12,
+            "block_order": null,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    1450.0,
+                    3206.0
+                ],
+                [
+                    2226.0,
+                    3206.0
+                ],
+                [
+                    2226.0,
+                    3245.0
+                ],
+                [
+                    1450.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "41",
+            "block_bbox": [
+                2285,
+                3206,
+                2325,
+                3246
+            ],
+            "block_id": 13,
+            "block_order": null,
+            "group_id": 13,
+            "block_polygon_points": [
+                [
+                    2285.0,
+                    3206.0
+                ],
+                [
+                    2325.0,
+                    3206.0
+                ],
+                [
+                    2325.0,
+                    3246.0
+                ],
+                [
+                    2285.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.7619730234146118,
+                "coordinate": [
+                    1792,
+                    50,
+                    2144,
+                    88
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1792.0,
+                        50.0
+                    ],
+                    [
+                        2144.0,
+                        50.0
+                    ],
+                    [
+                        2144.0,
+                        88.0
+                    ],
+                    [
+                        1792.0,
+                        88.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9194239377975464,
+                "coordinate": [
+                    320,
+                    156,
+                    1172,
+                    315
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        320.0,
+                        156.0
+                    ],
+                    [
+                        1172.0,
+                        156.0
+                    ],
+                    [
+                        1172.0,
+                        315.0
+                    ],
+                    [
+                        320.0,
+                        315.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9526921510696411,
+                "coordinate": [
+                    319,
+                    354,
+                    1231,
+                    1035
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        319.0,
+                        354.0
+                    ],
+                    [
+                        1231.0,
+                        354.0
+                    ],
+                    [
+                        1231.0,
+                        1035.0
+                    ],
+                    [
+                        319.0,
+                        1035.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8643378615379333,
+                "coordinate": [
+                    1299,
+                    158,
+                    1884,
+                    210
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        1299.0,
+                        158.0
+                    ],
+                    [
+                        1884.0,
+                        158.0
+                    ],
+                    [
+                        1884.0,
+                        210.0
+                    ],
+                    [
+                        1299.0,
+                        210.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9567775130271912,
+                "coordinate": [
+                    1294,
+                    227,
+                    2193,
+                    1008
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        1294.0,
+                        227.0
+                    ],
+                    [
+                        2193.0,
+                        227.0
+                    ],
+                    [
+                        2193.0,
+                        1008.0
+                    ],
+                    [
+                        1294.0,
+                        1008.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8755246996879578,
+                "coordinate": [
+                    353,
+                    1137,
+                    1608,
+                    1196
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        353.0,
+                        1137.0
+                    ],
+                    [
+                        1608.0,
+                        1137.0
+                    ],
+                    [
+                        1608.0,
+                        1196.0
+                    ],
+                    [
+                        353.0,
+                        1196.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9537551999092102,
+                "coordinate": [
+                    348,
+                    1210,
+                    2172,
+                    1679
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        348.0,
+                        1210.0
+                    ],
+                    [
+                        2172.0,
+                        1210.0
+                    ],
+                    [
+                        2172.0,
+                        1679.0
+                    ],
+                    [
+                        348.0,
+                        1679.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9427072405815125,
+                "coordinate": [
+                    349,
+                    1698,
+                    2182,
+                    1910
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        349.0,
+                        1698.0
+                    ],
+                    [
+                        2182.0,
+                        1698.0
+                    ],
+                    [
+                        2182.0,
+                        1910.0
+                    ],
+                    [
+                        349.0,
+                        1910.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9460234045982361,
+                "coordinate": [
+                    349,
+                    1926,
+                    2145,
+                    2189
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        349.0,
+                        1926.0
+                    ],
+                    [
+                        2145.0,
+                        1926.0
+                    ],
+                    [
+                        2145.0,
+                        2189.0
+                    ],
+                    [
+                        349.0,
+                        2189.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.951786458492279,
+                "coordinate": [
+                    350,
+                    2209,
+                    2191,
+                    2471
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        350.0,
+                        2209.0
+                    ],
+                    [
+                        2191.0,
+                        2209.0
+                    ],
+                    [
+                        2191.0,
+                        2471.0
+                    ],
+                    [
+                        350.0,
+                        2471.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9482339024543762,
+                "coordinate": [
+                    350,
+                    2486,
+                    2110,
+                    2700
+                ],
+                "order": 10,
+                "polygon_points": [
+                    [
+                        350.0,
+                        2486.0
+                    ],
+                    [
+                        2110.0,
+                        2486.0
+                    ],
+                    [
+                        2110.0,
+                        2700.0
+                    ],
+                    [
+                        350.0,
+                        2700.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9374709129333496,
+                "coordinate": [
+                    349,
+                    2715,
+                    2073,
+                    2930
+                ],
+                "order": 11,
+                "polygon_points": [
+                    [
+                        349.0,
+                        2731.0
+                    ],
+                    [
+                        2072.0,
+                        2731.0
+                    ],
+                    [
+                        2072.0,
+                        2929.0
+                    ],
+                    [
+                        349.0,
+                        2929.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8124629259109497,
+                "coordinate": [
+                    1450,
+                    3206,
+                    2226,
+                    3245
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1450.0,
+                        3206.0
+                    ],
+                    [
+                        2226.0,
+                        3206.0
+                    ],
+                    [
+                        2226.0,
+                        3245.0
+                    ],
+                    [
+                        1450.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6551098227500916,
+                "coordinate": [
+                    2285,
+                    3206,
+                    2325,
+                    3246
+                ],
+                "order": 12,
+                "polygon_points": [
+                    [
+                        2285.0,
+                        3206.0
+                    ],
+                    [
+                        2325.0,
+                        3206.0
+                    ],
+                    [
+                        2325.0,
+                        3246.0
+                    ],
+                    [
+                        2285.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

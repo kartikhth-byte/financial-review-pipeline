@@ -1,0 +1,553 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p008.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "doc_title",
+            "block_content": "Statement by the Permanent Secretary",
+            "block_bbox": [
+                321,
+                157,
+                2029,
+                251
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    157.0
+                ],
+                [
+                    2029.0,
+                    157.0
+                ],
+                [
+                    2029.0,
+                    251.0
+                ],
+                [
+                    321.0,
+                    251.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                326,
+                484,
+                1134,
+                955
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    326.0,
+                    484.0
+                ],
+                [
+                    1134.0,
+                    484.0
+                ],
+                [
+                    1134.0,
+                    955.0
+                ],
+                [
+                    326.0,
+                    955.0
+                ]
+            ]
+        },
+        {
+            "block_label": "vision_footnote",
+            "block_content": "James Bowler CB\nPermanent Secretary to the Treasury",
+            "block_bbox": [
+                323,
+                968,
+                991,
+                1061
+            ],
+            "block_id": 2,
+            "block_order": null,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    323.0,
+                    968.0
+                ],
+                [
+                    991.0,
+                    968.0
+                ],
+                [
+                    991.0,
+                    1061.0
+                ],
+                [
+                    323.0,
+                    1061.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "“HM Treasury concluded the delivery of the 2025 Spending Review in July for all departments setting out 3-year budgets and 5-year capital budgets alongside a 10-year Infrastructure Strategy. This has been a significant endeavour, reflecting the culmination of an extensive planning process that began last July.”\nThis year, HM Treasury has demonstrated professionalism and adaptability in managing a sound transition to a new government and ensuring stability for the nation's finances and public services. Our staff have responded with commitment and agility, maintaining focus on delivering the government's objectives through a period of significant change and ongoing economic uncertainty.",
+            "block_bbox": [
+                220,
+                1179,
+                1244,
+                1945
+            ],
+            "block_id": 3,
+            "block_order": 2,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    220.0,
+                    1179.0
+                ],
+                [
+                    1244.0,
+                    1179.0
+                ],
+                [
+                    1244.0,
+                    1945.0
+                ],
+                [
+                    220.0,
+                    1945.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "",
+            "block_bbox": [
+                1297,
+                479,
+                2212,
+                1054
+            ],
+            "block_id": 4,
+            "block_order": 3,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    1297.0,
+                    479.0
+                ],
+                [
+                    2212.0,
+                    479.0
+                ],
+                [
+                    2212.0,
+                    1054.0
+                ],
+                [
+                    1297.0,
+                    1054.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "HM Treasury’s central mission has been to drive economic growth and raise living standards enhanced through the Chancellor’s leadership of the government’s Growth Mission. In addition, we have an objective to build and maintain strong public finances and deliver economic and financial stability. This was underpinned by several key moments in 2024-25. In July the government looked to reset public finances: then the Autumn Budget set out a responsible fiscal path, prioritising investment while maintaining fiscal discipline; Spending Review phase 1 provided clarity and certainty for departmental budgets, supporting delivery of government priorities; and the Mansion House reforms advanced our vision for a more dynamic and internationally competitive financial services sector. We are developing the first-ever Financial Services Growth and Competitiveness Strategy outlining how the financial services sector will drive innovation, growth, and new opportunities across the UK as part of the Industrial Strategy. The Chancellor’s interventions on growth articulated the government’s strategic approach to unlocking investment, boosting productivity, and ensuring the benefits of growth are felt across every region of the UK—providing clear direction for the Growth Mission going forward. Progress on key manifesto commitments, such as the creation of a National Wealth Fund and the launch of a",
+            "block_bbox": [
+                1296,
+                1092,
+                2240,
+                3013
+            ],
+            "block_id": 5,
+            "block_order": 4,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    1296.0,
+                    1092.0
+                ],
+                [
+                    2240.0,
+                    1092.0
+                ],
+                [
+                    2240.0,
+                    3013.0
+                ],
+                [
+                    1296.0,
+                    3013.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                1451,
+                3205,
+                2225,
+                3245
+            ],
+            "block_id": 6,
+            "block_order": null,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    1451.0,
+                    3205.0
+                ],
+                [
+                    2225.0,
+                    3205.0
+                ],
+                [
+                    2225.0,
+                    3245.0
+                ],
+                [
+                    1451.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "7",
+            "block_bbox": [
+                2288,
+                3204,
+                2317,
+                3243
+            ],
+            "block_id": 7,
+            "block_order": null,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    2288.0,
+                    3204.0
+                ],
+                [
+                    2316.0,
+                    3204.0
+                ],
+                [
+                    2316.0,
+                    3242.0
+                ],
+                [
+                    2288.0,
+                    3242.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 6,
+                "label": "doc_title",
+                "score": 0.7813366055488586,
+                "coordinate": [
+                    321,
+                    157,
+                    2029,
+                    251
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        321.0,
+                        157.0
+                    ],
+                    [
+                        2029.0,
+                        157.0
+                    ],
+                    [
+                        2029.0,
+                        251.0
+                    ],
+                    [
+                        321.0,
+                        251.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9378817081451416,
+                "coordinate": [
+                    326,
+                    484,
+                    1134,
+                    955
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        326.0,
+                        484.0
+                    ],
+                    [
+                        1134.0,
+                        484.0
+                    ],
+                    [
+                        1134.0,
+                        955.0
+                    ],
+                    [
+                        326.0,
+                        955.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 24,
+                "label": "vision_footnote",
+                "score": 0.671272873878479,
+                "coordinate": [
+                    323,
+                    968,
+                    991,
+                    1061
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        323.0,
+                        968.0
+                    ],
+                    [
+                        991.0,
+                        968.0
+                    ],
+                    [
+                        991.0,
+                        1061.0
+                    ],
+                    [
+                        323.0,
+                        1061.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9168640971183777,
+                "coordinate": [
+                    220,
+                    1179,
+                    1244,
+                    1945
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        220.0,
+                        1179.0
+                    ],
+                    [
+                        1244.0,
+                        1179.0
+                    ],
+                    [
+                        1244.0,
+                        1945.0
+                    ],
+                    [
+                        220.0,
+                        1945.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9540096521377563,
+                "coordinate": [
+                    1297,
+                    479,
+                    2212,
+                    1054
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        1297.0,
+                        479.0
+                    ],
+                    [
+                        2212.0,
+                        479.0
+                    ],
+                    [
+                        2212.0,
+                        1054.0
+                    ],
+                    [
+                        1297.0,
+                        1054.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.3409240245819092,
+                "coordinate": [
+                    1798,
+                    799,
+                    1840,
+                    846
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        1798.0,
+                        799.0
+                    ],
+                    [
+                        1840.0,
+                        799.0
+                    ],
+                    [
+                        1840.0,
+                        846.0
+                    ],
+                    [
+                        1798.0,
+                        846.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9647831320762634,
+                "coordinate": [
+                    1296,
+                    1092,
+                    2240,
+                    3013
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        1296.0,
+                        1092.0
+                    ],
+                    [
+                        2240.0,
+                        1092.0
+                    ],
+                    [
+                        2240.0,
+                        3013.0
+                    ],
+                    [
+                        1296.0,
+                        3013.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8194950819015503,
+                "coordinate": [
+                    1451,
+                    3205,
+                    2225,
+                    3245
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1451.0,
+                        3205.0
+                    ],
+                    [
+                        2225.0,
+                        3205.0
+                    ],
+                    [
+                        2225.0,
+                        3245.0
+                    ],
+                    [
+                        1451.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6121008992195129,
+                "coordinate": [
+                    2288,
+                    3204,
+                    2317,
+                    3243
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        2288.0,
+                        3204.0
+                    ],
+                    [
+                        2316.0,
+                        3204.0
+                    ],
+                    [
+                        2316.0,
+                        3242.0
+                    ],
+                    [
+                        2288.0,
+                        3242.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

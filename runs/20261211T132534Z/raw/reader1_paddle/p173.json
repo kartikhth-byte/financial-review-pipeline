@@ -1,0 +1,462 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p173.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "text",
+            "block_content": "For the purposes of valuation, HM Treasury has adopted a set of assumptions that a hypothetical market participant might reasonably make in the current circumstances. These assumptions do not represent the position of the UK Government on the renewal of EU sanctions or anticipated outcomes regarding the war or related sanctions. Rather, they reflect HM Treasury's assessment that the level of uncertainty beyond the short term is so significant that a market participant would be unlikely to ascribe value to longer-term cashflows. In determining the assumed timing for the resolution of the war and associated sanctions, HM Treasury has relied on publicly available assessments, for example that produced by IMF, which presents a ‘base case scenario’ assuming resolution of the conflict by the end of 2025.",
+            "block_bbox": [
+                352,
+                190,
+                2169,
+                766
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    352.0,
+                    190.0
+                ],
+                [
+                    2169.0,
+                    190.0
+                ],
+                [
+                    2169.0,
+                    766.0
+                ],
+                [
+                    352.0,
+                    766.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "No ‘market’ currently exists for such assets; one would only arise if the UK or other participants in the ULCM began to trade these or similar loans. Therefore, it is assumed that a theoretical market participant would apply an income approach to fair value measurement. The market approach is not applicable due to the absence of comparable market data, and the cost approach is not appropriate given the nature of the asset as a non-recourse loan. Other government debt instruments, such as gilts and bonds, are not comparable due to their different terms and direct recourse to the issuing government.",
+            "block_bbox": [
+                351,
+                784,
+                2151,
+                1202
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    351.0,
+                    784.0
+                ],
+                [
+                    2151.0,
+                    784.0
+                ],
+                [
+                    2151.0,
+                    1202.0
+                ],
+                [
+                    351.0,
+                    1202.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Sensitivity analysis relating to these assumptions can be found in the Financial Risks from Loans and Investment Securities section below.",
+            "block_bbox": [
+                351,
+                1220,
+                2170,
+                1326
+            ],
+            "block_id": 2,
+            "block_order": 3,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    351.0,
+                    1220.0
+                ],
+                [
+                    2170.0,
+                    1220.0
+                ],
+                [
+                    2170.0,
+                    1326.0
+                ],
+                [
+                    351.0,
+                    1326.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The above assumptions lead to a fair value for the advanced loan that is significantly lower than the transaction price (cash advanced). HM Treasury consider this difference to be a government grant and in line with the FReM interpretation is recognised in the Statement of Comprehensive Net Expenditure (SoCNE) immediately. This can be seen in Note 6. Operating Costs.",
+            "block_bbox": [
+                351,
+                1346,
+                2168,
+                1609
+            ],
+            "block_id": 3,
+            "block_order": 4,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    351.0,
+                    1346.0
+                ],
+                [
+                    2168.0,
+                    1346.0
+                ],
+                [
+                    2168.0,
+                    1609.0
+                ],
+                [
+                    351.0,
+                    1609.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The fair value upon entering the commitment to advance future loans is reflected in the SoFP as a liability at year end and associated expense is reflected in Note 6: Operating Costs. In line with the above assumptions, the liability and expense represent the expected loss on the April 2025 and April 2026 commitment.",
+            "block_bbox": [
+                351,
+                1626,
+                2115,
+                1838
+            ],
+            "block_id": 4,
+            "block_order": 5,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    351.0,
+                    1626.0
+                ],
+                [
+                    2115.0,
+                    1626.0
+                ],
+                [
+                    2115.0,
+                    1838.0
+                ],
+                [
+                    351.0,
+                    1838.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "172",
+            "block_bbox": [
+                218,
+                3205,
+                273,
+                3243
+            ],
+            "block_id": 5,
+            "block_order": null,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    218.0,
+                    3205.0
+                ],
+                [
+                    273.0,
+                    3205.0
+                ],
+                [
+                    273.0,
+                    3243.0
+                ],
+                [
+                    218.0,
+                    3243.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                327,
+                3207,
+                1100,
+                3245
+            ],
+            "block_id": 6,
+            "block_order": null,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    3207.0
+                ],
+                [
+                    1100.0,
+                    3207.0
+                ],
+                [
+                    1100.0,
+                    3245.0
+                ],
+                [
+                    327.0,
+                    3245.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9592369794845581,
+                "coordinate": [
+                    352,
+                    190,
+                    2169,
+                    766
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        352.0,
+                        190.0
+                    ],
+                    [
+                        2169.0,
+                        190.0
+                    ],
+                    [
+                        2169.0,
+                        766.0
+                    ],
+                    [
+                        352.0,
+                        766.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9557170867919922,
+                "coordinate": [
+                    351,
+                    784,
+                    2151,
+                    1202
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        351.0,
+                        784.0
+                    ],
+                    [
+                        2151.0,
+                        784.0
+                    ],
+                    [
+                        2151.0,
+                        1202.0
+                    ],
+                    [
+                        351.0,
+                        1202.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9161922931671143,
+                "coordinate": [
+                    351,
+                    1220,
+                    2170,
+                    1326
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        351.0,
+                        1220.0
+                    ],
+                    [
+                        2170.0,
+                        1220.0
+                    ],
+                    [
+                        2170.0,
+                        1326.0
+                    ],
+                    [
+                        351.0,
+                        1326.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9475769400596619,
+                "coordinate": [
+                    351,
+                    1346,
+                    2168,
+                    1609
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        351.0,
+                        1346.0
+                    ],
+                    [
+                        2168.0,
+                        1346.0
+                    ],
+                    [
+                        2168.0,
+                        1609.0
+                    ],
+                    [
+                        351.0,
+                        1609.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9434131383895874,
+                "coordinate": [
+                    351,
+                    1626,
+                    2115,
+                    1838
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        351.0,
+                        1626.0
+                    ],
+                    [
+                        2115.0,
+                        1626.0
+                    ],
+                    [
+                        2115.0,
+                        1838.0
+                    ],
+                    [
+                        351.0,
+                        1838.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6937445998191833,
+                "coordinate": [
+                    218,
+                    3205,
+                    273,
+                    3243
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        218.0,
+                        3205.0
+                    ],
+                    [
+                        273.0,
+                        3205.0
+                    ],
+                    [
+                        273.0,
+                        3243.0
+                    ],
+                    [
+                        218.0,
+                        3243.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8119443655014038,
+                "coordinate": [
+                    327,
+                    3207,
+                    1100,
+                    3245
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        3207.0
+                    ],
+                    [
+                        1100.0,
+                        3207.0
+                    ],
+                    [
+                        1100.0,
+                        3245.0
+                    ],
+                    [
+                        327.0,
+                        3245.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

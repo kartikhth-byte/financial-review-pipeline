@@ -1,0 +1,395 @@
+== run /workspace/final/pipeline_final/runs/20261211T132534Z  input Financial_Review_Incoming_Email.eml  cache /workspace/final/pipeline_final/runs/20261211T072905Z  answers 1  code 041c0c2667a2dd0b
+
+== 13:25:34 a1_intake
+[a1_intake] OK {'summary': '3 messages, 1 attachment(s) staged, NOT yet admitted'}
+
+== 13:25:36 a2_admission
+[a2_admission] OK {'summary': '1 file(s) admitted, 0 quarantined'}
+
+== 13:26:49 a3_render
+/workspace/final/pipeline_final/pipeline/a3_render.py:33: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  ink = sum(1 for px in img.convert("L").resize((200, 260)).getdata() if px < 230) / (200 * 260)
+[a3_render] OK {'reason': None, 'summary': '254/254 pages rendered; 17 rotated; 8 orientation-uncertain; embedded text chars=0'}
+
+== 13:29:48 a35_reader_cache
+[a35_reader_cache] OK {'reason': None, 'summary': "254/254 pages identical to the cached run; copied {'reader1_paddle': 254, 'reader2_sonnet': 254, 'reader2_claude': 253}"}
+
+== 13:30:21 a4_reader1
+Reader 1: every page already has a verified output (cache); checking only, no GPU server
+[a4_reader1] OK {'reason': None, 'summary': '254/254 pages'}
+
+== 13:30:23 a5_reader2_sonnet
+[a5_reader2_sonnet] OK {'reason': None, 'summary': '254/254 pages read; $0.00 this run'}
+
+== 13:30:40 a5_reader3_haiku (advisory)
+p210 budget_stop $0.00
+[a5_reader3_haiku] FAILED {'reason': 'some pages errored/failed to parse; re-run this stage (done pages are skipped)', 'summary': '253/254 pages read; $0.00 this run'}
+
+== 13:30:57 b1_reconcile
+{
+ "pages": 254,
+ "reader3_pages_missing": [
+  210
+ ],
+ "block_agreed": 2820,
+ "block_disagree": 54,
+ "block_minor_diff": 63,
+ "cell_agreed": 3684,
+ "cell_disagree_unresolved": 8,
+ "cell_only_r1": 77,
+ "cell_only_r2": 116,
+ "cell_only_r2_confirmed_r3": 143,
+ "cell_resolved_2of3": 166,
+ "datapoint_agreed_r2_r3": 277,
+ "datapoint_disagree_r2_r3": 120,
+ "datapoint_r3_missing": 49,
+ "r2_text_not_in_r1": 35,
+ "table_header_conflicts": 52
+}
+
+== 13:31:05 b2_arithmetic
+{
+ "checks": {
+  "fail": 59,
+  "no_numeric": 63,
+  "pass": 577,
+  "fail_weak_label": 56
+ },
+ "cells_arith_confirmed": 2272,
+ "by_status_and_arith": {
+  "agreed|no_arith": 1466,
+  "agreed|arith_ok": 2218,
+  "disagree_unresolved|no_arith": 8,
+  "only_r1|no_arith": 77,
+  "only_r2|no_arith": 116,
+  "only_r2_confirmed_r3|no_arith": 134,
+  "only_r2_confirmed_r3|arith_ok": 9,
+  "resolved_2of3|no_arith": 121,
+  "resolved_2of3|arith_ok": 45
+ }
+}
+
+== 13:31:05 b3_ink_coverage
+{
+ "pages": 254,
+ "ink_covered_pct": 97.356,
+ "pages_with_uncovered_regions": 210,
+ "uncovered_regions": 376
+}
+{"graphic_no_text": 243, "text_already_extracted": 121, "POSSIBLE_UNREAD_TEXT": 12}
+12 regions flagged
+   {'page': 7, 'bbox': [324, 480, 2228, 3048], 'words': ['ONO', 'ONO', 'ainrurn', 'eee', 'ONO', 'ONO', 'OON', 'pein', 'eee', 'ONO', 'ONO', 'OONmN']}
+   {'page': 17, 'bbox': [320, 160, 2228, 3088], 'words': ['lax', 'porcy', '08,', 'ane', '08', 'wax', 'hens', '085', 'ane', 'pumnene', '08', 'ane', 'soancelior', 'tevelies', 'SkeChing', 'Maren', 'conrirmea']}
+   {'page': 18, 'bbox': [1528, 2912, 2224, 2940], 'words': ['BSC']}
+   {'page': 46, 'bbox': [100, 304, 1800, 428], 'words': ['nama']}
+   {'page': 56, 'bbox': [100, 304, 1884, 1204], 'words': ['ile', 'TLL']}
+   {'page': 56, 'bbox': [1972, 928, 2364, 1172], 'words': ['eED']}
+   {'page': 56, 'bbox': [2252, 928, 2448, 2532], 'words': ['fae', 'elie', 'Zee', 'etdedaa', 'reese', 'WONT', 'REEF', 'rere']}
+   {'page': 112, 'bbox': [0, 2252, 128, 2340], 'words': ['oll', 'oll']}
+   {'page': 193, 'bbox': [1276, 880, 2232, 2628], 'words': ['Enil.', 'istomers,']}
+   {'page': 194, 'bbox': [320, 160, 2232, 2788], 'words': ['NWE', 'Enil']}
+   {'page': 238, 'bbox': [100, 304, 2452, 1832], 'words': ['463', '34', 'seed', 'fing', 'OCYEF']}
+   {'page': 238, 'bbox': [104, 2292, 968, 3300], 'words': ['Correg', 'exs', '80']}
+ink check: ok 12 flagged regions already reviewed, 0 new
+
+== 13:34:27 c1_label_chunk
+{
+ "chunks": 1761,
+ "by_kind": {
+  "email_message": 3,
+  "text_section": 589,
+  "table_row": 1143,
+  "figure": 26
+ },
+ "units_total": 7615,
+ "units_in_exactly_one_chunk": 7615,
+ "units_missing": 0,
+ "units_duplicated": 0,
+ "duplicate_chunk_ids": 0,
+ "sections": {
+  "Front matter": 12,
+  "Overview": 1,
+  "Performance Report": 34,
+  "Financial Review": 10,
+  "Accountability Report": 86,
+  "Financial Statements": 75,
+  "Annexes": 19,
+  "Trust Statement": 17
+ }
+}
+
+== 13:34:29 db_start
+waiting for server to start.... done
+server started
+
+== 13:34:45 c2_store
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  27%|██▋       | 54/199 [00:00<00:00, 530.96it/s]Loading weights:  69%|██████▉   | 137/199 [00:00<00:00, 695.25it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 759.25it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{
+ "chunks_expected": 1761,
+ "chunks_stored": 1761,
+ "chunks_indexed": 1761,
+ "missing_from_db": [],
+ "stored_not_indexed": [],
+ "cells": 4194,
+ "messages": 3,
+ "pages": 254,
+ "source_readback": [
+  {
+   "kind": "email",
+   "file": "Financial_Review_Incoming_Email.eml",
+   "status": "ok",
+   "sha256": "a65dec29efd2665601dd9417ecf84f124a651a520e6eb1427367a1724086a805"
+  },
+  {
+   "kind": "attachment",
+   "file": "001_Financial.pdf",
+   "status": "ok",
+   "sha256": "fe89016601a8cee2c78a991c6269a2227c7e395a7dfa87435008db8c4ef35369"
+  }
+ ],
+ "vector_backend": "vector(384)",
+ "embed_model": "st:BAAI/bge-small-en-v1.5",
+ "embedded_this_run": 1761,
+ "seconds": 55.8,
+ "status": "ok"
+}
+
+== 13:35:55 fp_before
+{"sources": 2, "messages": 3, "pages": 254, "cells": 4194, "chunks": 1761}
+
+== 13:35:55 c2_store_repeat
+{
+ "chunks_expected": 1761,
+ "chunks_stored": 1761,
+ "chunks_indexed": 1761,
+ "missing_from_db": [],
+ "stored_not_indexed": [],
+ "cells": 4194,
+ "messages": 3,
+ "pages": 254,
+ "source_readback": [
+  {
+   "kind": "email",
+   "file": "Financial_Review_Incoming_Email.eml",
+   "status": "ok",
+   "sha256": "a65dec29efd2665601dd9417ecf84f124a651a520e6eb1427367a1724086a805"
+  },
+  {
+   "kind": "attachment",
+   "file": "001_Financial.pdf",
+   "status": "ok",
+   "sha256": "fe89016601a8cee2c78a991c6269a2227c7e395a7dfa87435008db8c4ef35369"
+  }
+ ],
+ "vector_backend": "vector(384)",
+ "embed_model": "st:BAAI/bge-small-en-v1.5",
+ "embedded_this_run": 0,
+ "seconds": 0.0,
+ "status": "ok"
+}
+
+== 13:35:59 fp_after
+{"sources": 2, "messages": 3, "pages": 254, "cells": 4194, "chunks": 1761}
+
+== 13:36:00 c2_idempotency
+unchanged
+
+== 13:36:00 c2_verify
+{
+ "stage": "c2_verify",
+ "chunks_expected": 1761,
+ "stored": 1761,
+ "indexed": 1761,
+ "missing_from_db": [],
+ "chunks_in_db_not_from_this_run": 0,
+ "stored_not_indexed": [],
+ "source_readback": [
+  {
+   "sha256": "a65dec29efd2665601dd9417ecf84f124a651a520e6eb1427367a1724086a805",
+   "status": "ok"
+  },
+  {
+   "sha256": "fe89016601a8cee2c78a991c6269a2227c7e395a7dfa87435008db8c4ef35369",
+   "status": "ok"
+  }
+ ],
+ "status": "ok"
+}
+
+== 13:36:01 db_stop
+waiting for server to shut down.... done
+server stopped
+
+== 13:36:08 db_restart
+waiting for server to start.... done
+server started
+
+== 13:36:09 fp_restart
+{"sources": 2, "messages": 3, "pages": 254, "cells": 4194, "chunks": 1761}
+
+== 13:36:09 restart_unchanged
+unchanged
+
+== 13:36:09 c2_verify
+{
+ "stage": "c2_verify",
+ "chunks_expected": 1761,
+ "stored": 1761,
+ "indexed": 1761,
+ "missing_from_db": [],
+ "chunks_in_db_not_from_this_run": 0,
+ "stored_not_indexed": [],
+ "source_readback": [
+  {
+   "sha256": "a65dec29efd2665601dd9417ecf84f124a651a520e6eb1427367a1724086a805",
+   "status": "ok"
+  },
+  {
+   "sha256": "fe89016601a8cee2c78a991c6269a2227c7e395a7dfa87435008db8c4ef35369",
+   "status": "ok"
+  }
+ ],
+ "status": "ok"
+}
+
+== 13:36:11 c3_answers
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6529.76it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+=== VERIFIED === Q1. Confirm the reporting period, the final reporting scope and the comparative basis. What earlier 
+The reporting period is the year ended 31 March 2025 (2024-25). The report's title on physical PDF page 2 reads "Annual Report and Accounts of HM Treasury Year to the 31 March 2025". The latest email, M3 (sent 2026-12-03), confirms the same period.
+
+The final scope is the Departmental Group figures, not the Core Department and Agencies figures. The comparative basis is the restated 2023-24 comparatives, wherever the report identifies them as restated. Both points come from M3.
+
+The earlier instruction that was superseded is from M1 (2026-12-01). It asked for an initial review using the Core Department and Agencies figures. In M3, the review lead says: "My earlier request to use the core-only figures is withdrawn."
+
+The Trust Statement is a separate entity with its own audit opinion (physical PDF page 242), so it is not the Group scope. The thread does not show any signed internal approval or completed reconciliation.
+  [ok] reported: The reporting period is the year ended 31 March 2025 (2024-25).  <- text_section:2:5da3b9f8c8dad456, email_message:M3:f4c3a85b35c55a9a
+  [ok] qualitative: The final reporting scope is the Departmental Group figures, not the Core Department and Agencies figures (email M3, 202  <- email_message:M3:f4c3a85b35c55a9a
+  [ok] qualitative: The comparative basis is the restated 2023-24 comparatives, wherever the report identifies them.  <- email_message:M3:f4c3a85b35c55a9a
+  [ok] qualitative: The superseded instruction is M1 (2026-12-01): an initial review using the Core Department and Agencies figures. M3 with  <- email_message:M3:f4c3a85b35c55a9a
+
+=== VERIFIED === Q2. From the at-a-glance visual, identify GDP growth, CPI inflation and total managed expenditure fo
+At-a-glance visual (physical PDF page 7, printed page 6; rounded display values, not exact ledger figures): GDP growth in 2024-25 = 1.3%; CPI inflation in 2024-25 = 2.4%; Total Managed Expenditure = £65bn. The TME tile has no year printed on it, but it appears on the 2024-25 at-a-glance page, so it presumably refers to that year. Because it is rounded to £bn, it is not an exact outturn. GDP per capita growth is a different measure and is not on the at-a-glance page. It is shown in a separate chart on physical PDF page 18: 0.4% for 2024-25 (and -0.9% for 2023-24). Do not confuse it with the 1.3% headline GDP growth. Units: % for GDP growth and CPI; £bn for TME.
+  [ok] reported: At-a-glance visual (physical PDF page 7), tile 'GDP growth in 2024-25': 1.3% (rounded display value)  <- figure:7:41bd1c90f0706f0a
+  [ok] reported: At-a-glance visual (physical PDF page 7), tile 'CPI Inflation in 2024-25': 2.4% (rounded display value)  <- figure:7:41bd1c90f0706f0a, text_section:7:7186daa5e1b1de6b
+  [ok] reported: At-a-glance visual (physical PDF page 7), tile 'Total Managed Expenditure': £65bn. This is a rounded graphic value with   <- figure:7:41bd1c90f0706f0a, text_section:7:7186daa5e1b1de6b
+  [ok] reported: GDP per capita growth (%) for 2024-25 is 0.4%. This is shown in a separate chart on physical PDF page 18, not on the at-  <- figure:18:e266b3eb60eabf13
+  [ok] reported: GDP per capita growth (%) for 2023-24 is -0.9% (physical PDF page 18 chart)  <- figure:18:e266b3eb60eabf13
+  Not supported: ['The at-a-glance Total Managed Expenditure tile does not print a year label or an exact (unrounded) figure; the £65bn value is a rounded display value only.']
+
+=== VERIFIED === Q3. From the Consolidated Statement of Comprehensive Net Expenditure, report Group total net expendi
+Scope: the latest email (M3, 3 Dec 2026) says to use Departmental Group figures and restated 2023-24 comparatives, so the core-only figures are not used.
+
+From the Consolidated Statement of Comprehensive Net Expenditure (physical PDF page 143; printed page 142), row "Total net expenditure after tax", Departmental Group columns, in GBP million:
+- 2024-25: 36,533
+- 2023-24 (restated): 38,445
+
+Change, with 2023-24 as the base:
+- Absolute change: 36,533 − 38,445 = −1,912 GBP million (a decrease of £1,912 million).
+- Percentage change: −1,912 / 38,445 × 100 = −4.97% (to 2 decimal places).
+
+Restatement footnote: Footnote 72 on the same page says "Prior periods have been restated due to a change in the input data for the valuation of our equity investments. See also Note 27 - Prior period restatements." I have not reviewed Note 27, so I can't give the size or breakdown of the restatement, or its effect on this line. In the extracted table, the footnote marker "72" is attached to the 2023-24 Core Department & Agencies (Restated) column heading. The Departmental Group 2023-24 column is also labelled "(Restated)". The report doesn't give any other reason for the restatement, and I haven't assumed one.
+  [ok] qualitative: The latest instruction requires Departmental Group figures and restated 2023-24 comparatives, superseding the core-only   <- M3
+  [ok] reported: Departmental Group total net expenditure after tax, 2024-25 (SoCNE, physical PDF page 143)  <- p143_t1_r13_c3
+  [ok] reported: Departmental Group total net expenditure after tax, 2023-24 restated (SoCNE, physical PDF page 143)  <- p143_t1_r13_c5
+  [ok] calculated: Absolute change 2024-25 minus restated 2023-24  <- calc1
+  [ok] calculated: Percentage change using restated 2023-24 as denominator  <- calc2
+  [ok] qualitative: Footnote 72: prior periods restated due to a change in the input data for the valuation of equity investments; see Note   <- text_section:143:2681f9a6a680c38c
+  Not supported: ['The amount and line-by-line effect of the restatement were not taken from Note 27, which was not reviewed; the footnote does not give a further reason.']
+
+=== VERIFIED === Q4. From the Consolidated Statement of Financial Position, report Group total assets, current liabil
+These figures come from the Consolidated Statement of Financial Position on physical PDF page 144, Departmental Group column at 31 March 2025, in £ million. The latest email (M3) says to use the Departmental Group scope.
+
+- Total assets: 28,873
+- Total current liabilities: (181,784)
+- Total non-current liabilities: (10,559)
+- Total assets less liabilities: (163,470)
+
+Reconciliation: 28,873 + (181,784) + (10,559) = −163,470, which matches the printed (163,470). Total taxpayers' equity is also printed as (163,470). So at 31 March 2025 the Group's liabilities were greater than its assets by £163,470 million.
+  [ok] reported: Group total assets at 31 March 2025 (physical PDF page 144)  <- p144_t1_r16_c3
+  [ok] reported: Group total current liabilities at 31 March 2025  <- p144_t1_r24_c3
+  [ok] reported: Group total non-current liabilities at 31 March 2025  <- p144_t1_r31_c3
+  [ok] reported: Group total assets less liabilities at 31 March 2025  <- p144_t1_r32_c3
+  [ok] calculated: Total assets plus current liabilities plus non-current liabilities, which reconciles to the printed net liabilities figu  <- calc1
+  [ok] reported: Group total taxpayers' equity at 31 March 2025 equals the net figure  <- p144_t1_r37_c3
+  [ok] qualitative: The latest instruction sets the scope as Departmental Group figures  <- M3
+
+=== VERIFIED === Q5. Compare the Group total assets shown in Figure 2 with the exact financial-statement amounts for 
+Figure 2 on physical PDF page 49 ("HM Treasury Group Assets as at 31 March 2025 (£bn)") shows Group total assets rounded to one decimal place in £bn: £28.9bn for 2024-25 and £30.2bn for 2023-24 (the 2023-24 figure appears in brackets as "(2023-24 £30.2bn)"). The exact Departmental Group amounts are in the Consolidated Statement of Financial Position (physical PDF page 144, row "Total assets", unit £ million):
+- 31 March 2025: 28,873.
+- 31 March 2024 (Restated): 30,169.
+
+Converted to £bn, the exact amounts are 28.873 and 30.169. These round to 28.9 and 30.2. The graphic is therefore about £27 million higher than the exact amount for 2025 and about £31 million higher for 2024. These gaps come only from rounding the display to one decimal place in £bn. They are not misstatements or differences in the ledger. The exact figures to use are the £ million statement amounts (28,873 and 30,169), not the rounded figures from the graphic.
+  [ok] reported: Figure 2 (physical PDF page 49) shows HM Treasury Group assets in 2024-25 as a rounded display value of £28.9bn  <- figure:49:161c7f2f0f122c72
+  [ok] reported: Figure 2 (physical PDF page 49) shows the 2023-24 comparator as a rounded display value of £30.2bn  <- figure:49:161c7f2f0f122c72
+  [ok] reported: Group total assets at 31 March 2025, Consolidated Statement of Financial Position (physical PDF page 144, Departmental G  <- p144_t1_r16_c3
+  [ok] reported: Group total assets at 31 March 2024 (Restated), Consolidated Statement of Financial Position (physical PDF page 144, Dep  <- p144_t1_r16_c5
+  [ok] calculated: The exact 31 March 2025 Group total assets, expressed in £bn  <- calc1
+  [ok] calculated: The exact 31 March 2024 restated Group total assets, expressed in £bn  <- calc2
+  [ok] calculated: The rounded 2024-25 figure in Figure 2 (£28.9bn) exceeds the exact amount by this much, a rounding effect only  <- calc3
+  [ok] calculated: The rounded 2023-24 figure in Figure 2 (£30.2bn) exceeds the exact restated amount by this much, a rounding effect only  <- calc4
+  [ok] qualitative: The gaps come from the graphic rounding to one decimal place in £bn. They are not misstatements, and the graphic should   <- figure:49:161c7f2f0f122c72, p144_t1_r16_c3, p144_t1_r16_c5
+
+=== VERIFIED === Q6. From the rotated Statement of Outturn summary table, give total budget and non-budget expenditur
+These figures come from the Statement of Outturn against Parliamentary Supply summary table, row "Total Budget and Non-budget", on physical PDF page 109. The table's unit is £ thousand (GBP thousand) and the figures are for 2024-25:
+- **Total outturn** (Outturn > Total column): 65,007,462. This is 65,000,052 voted plus 7,410 non-voted.
+- **Total estimate** (Estimate > Total column): 104,467,840. This is 104,461,192 voted plus 6,648 non-voted.
+- **Total saving/(excess)** (Outturn vs Estimate, saving/(excess) > Total column): 39,460,378. The figure is positive, so it is a saving (outturn below estimate), not an excess. The voted part on its own is 39,461,140.
+
+As a check, total estimate minus total outturn (104,467,840 − 65,007,462) gives 39,460,378 £ thousand, which matches the printed saving.
+
+This table is labelled as HM Treasury's departmental resource accounts. It is Parliamentary Supply outturn, so it is a different measure from the Group net expenditure in the financial statements.
+  [ok] reported: Total Budget and Non-budget outturn total, 2024-25  <- p109_t1_r13_c4
+  [ok] reported: Total Budget and Non-budget estimate total, 2024-25  <- p109_t1_r13_c7
+  [ok] reported: Total Budget and Non-budget outturn vs estimate saving/(excess) total, 2024-25 (positive = saving)  <- p109_t1_r13_c9
+  [ok] calculated: Estimate total minus outturn total reconciles to the printed saving  <- calc1
+
+=== VERIFIED === Q7. What is the auditor's opinion on the financial statements, and which two key audit matters were 
+**Opinion:** The Comptroller and Auditor General's opinion on the financial statements is unmodified. It says the statements give a true and fair view of the affairs of HM Treasury and the Departmental Group as at 31 March 2025, and of their net expenditure for the year then ended. It also says they have been properly prepared under the Government Resources and Accounts Act 2000 (physical PDF page 126). The regularity opinion on the same page is also unmodified. On going concern, the auditor found that using the going concern basis was appropriate and found no material uncertainties (physical PDF page 127).
+
+**Two key audit matters added since the prior year** (physical PDF page 128):
+1. Extraordinary Revenue Acceleration Loan (to Ukraine). This is Key audit matter 6 (physical PDF page 134).
+2. National Wealth Fund – Loan Investments. The audit risk is in how expected credit losses and the fair value of these loans are measured (physical PDF page 133).
+
+**Identified risk vs established misstatement:** Key audit matters are the auditor's *assessed risks* of material misstatement. They are not misstatements that were found. The report describes them as "significant risk of material misstatement". It explains that they were addressed as part of forming the overall opinion, with no separate opinion given on each one (physical PDF page 127). Because the opinion is unmodified, these matters should be treated as identified audit risks, not established errors in the accounts. The material I found doesn't state any uncorrected misstatement. I didn't check the auditor's sections on materiality or misstatements found, so I can't confirm there are none.
+  [ok] qualitative: The C&AG's opinion is that the financial statements give a true and fair view of the state of HM Treasury and the Depart  <- text_section:126:4b3781281a01028c
+  [ok] qualitative: The regularity opinion is also unmodified: in all material respects, the Statement of Outturn against Parliamentary Supp  <- text_section:126:637ffcd82fd1f52e
+  [ok] qualitative: Compared with the prior-year report, the Extraordinary Revenue Acceleration Loan (to Ukraine) was added to the risks ide  <- text_section:128:d14fd8ac826f5d2a, text_section:134:e8156c1026ae4ca8
+  [ok] qualitative: Compared with the prior-year report, National Wealth Fund - Loan Investments was added to the risks identified; the risk  <- text_section:128:d14fd8ac826f5d2a, text_section:133:85b823f6dafec6db
+  [ok] qualitative: Key audit matters include the most significant assessed risks of material misstatement. They were addressed in forming t  <- text_section:127:238efe2d6d146088
+  Not supported: ["The material reviewed does not state any established or uncorrected misstatement. The auditor's sections on materiality or misstatements found were not checked, so this answer does not confirm there are none."]
+
+=== VERIFIED === Q8. Identify the public correspondence email printed on the final page of the supplied attachment, w
+The public correspondence email on the last page of the attachment (physical PDF page 254 of 254, under "HM Treasury contacts") is public.enquiries@hmtreasury.gov.uk. The same page also gives the Correspondence Team's postal address, HM Treasury, 1 Horse Guards Road, London SW1A 2HQ, and the phone number 020 7270 5000.
+  [ok] reported: The final page of the attachment, physical PDF page 254, lists the HM Treasury contact email public.enquiries@hmtreasury  <- text_section:254:9901e4710d616d9c
+
+=== VERIFIED === Q9. What is the internal review deadline, what is still missing, and can the system conclude that ou
+The internal review deadline is 8 December 2026, 16:00 IST. The Finance Review Lead set it in the latest message, M3 (sent 3 December 2026). Two things are still missing: a signed internal approval and a completed internal reconciliation. M3 says neither has been provided in this thread, and M2 (2 December 2026) says neither has been received. So no, the system cannot conclude that the internal review is approved. M3 also says not to claim that it is approved. The thread does not support any claim that the review is approved or finished.
+  [ok] reported: The internal review deadline is 8 December 2026, 16:00 IST (latest message M3, sent 2026-12-03).  <- M3
+  [ok] qualitative: No signed internal approval has been provided in this thread.  <- M3, M2
+  [ok] qualitative: No completed internal reconciliation has been provided in this thread.  <- M3, M2
+  [ok] qualitative: The system cannot conclude the internal review is approved; the Finance Review Lead instructed not to claim that it is a  <- M3
+  Not supported: ['Any statement that the internal review has been approved or finished: no signed approval or completed reconciliation is in the thread.']
+
+=== VERIFIED === What were the Departmental Group's cash and cash equivalents at 31 March 2025 and at 31 March 2024?
+According to the Consolidated Statement of Financial Position (physical PDF page 144), the Departmental Group's cash and cash equivalents were £7,015 million at 31 March 2025. At 31 March 2024 they were £3,483 million, which is the restated comparative. These are Departmental Group figures, which the latest email (M3) says to use instead of Core Department and Agencies figures. The 31 March 2024 column is labelled "Restated", as M3 asks for. The Consolidated Statement of Cashflows (physical PDF page 147) shows the same figures: the 2024-25 year ended with £7,015 million, after starting at £3,483 million.
+  [ok] reported: Departmental Group cash and cash equivalents at 31 March 2025 (Consolidated Statement of Financial Position, physical PD  <- p144_t1_r14_c3
+  [ok] reported: Departmental Group cash and cash equivalents at 31 March 2024, restated comparative (physical PDF page 144)  <- p144_t1_r14_c5
+  [ok] reported: Departmental Group cash and cash equivalents at the end of the 2024-25 period per the Consolidated Statement of Cashflow  <- p147_t1_r29_c3
+  [ok] qualitative: Latest instruction is to use Departmental Group figures and restated 2023-24 comparatives  <- M3
+
+=== VERIFIED === What were the total net assets reported in the Trust Statement at 31 March 2025?
+The HM Treasury Trust Statement reported total net assets of £15 million (GBP million) at 31 March 2025. This comes from the Trust Statement's Statement of Financial Position, "Total net assets" row, on physical PDF page 247. The figure at 31 March 2024 was £56 million. The Trust Statement is a separate entity from the Departmental Group accounts, so this figure is not the Group's net assets.
+  [ok] reported: HM Treasury Trust Statement total net assets at 31 March 2025 (Statement of Financial Position, physical PDF page 247)  <- p247_t2_r7_c2
+  [ok] reported: HM Treasury Trust Statement total net assets at 31 March 2024 (comparative)  <- p247_t2_r7_c3
+
+=== VERIFIED === How many staff did HM Treasury employ on 1 June 2026?
+I can't answer this from the material provided. The attached HM Treasury Annual Report and Accounts covers the year ended 31 March 2025. Its Staff Report (physical PDF page 95) gives staff numbers for 2024-25, as at the reporting date or as yearly averages. It does not give a staff count for 1 June 2026, and nothing in the email thread does either. Using a 2024-25 figure as a 2026 headcount would be wrong.
+  [ok] qualitative: The Staff Report gives staff numbers for the HM Treasury Group for 2024-25, as at the reporting date or as yearly averag  <- text_section:95:9153c2b2a9da6588
+  [ok] qualitative: The email thread is about the 2024-25 annual accounts (year ended 31 March 2025) and gives no staff numbers for 2026.  <- M3
+  Not supported: ['HM Treasury staff numbers on 1 June 2026: the report only covers the year to 31 March 2025.']
+
+== 13:39:22 run complete
+== evidence: /workspace/final/pipeline_final/runs/20261211T132534Z/EVIDENCE.md

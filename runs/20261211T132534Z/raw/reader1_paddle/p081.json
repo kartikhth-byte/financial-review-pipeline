@@ -1,0 +1,523 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p081.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "text",
+            "block_content": "The security team has continued to provide support and guidance to HM Treasury and our ALBs on sensitive policy matters and service delivery, including campaigns to support staff identifying suspicious online activity. We are enhancing our departmental Business Continuity plans, further increasing our expertise and testing scenarios to ensure that HM Treasury can continue to operate effectively during any business continuity event.",
+            "block_bbox": [
+                321,
+                157,
+                1166,
+                787
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    157.0
+                ],
+                [
+                    1166.0,
+                    157.0
+                ],
+                [
+                    1166.0,
+                    787.0
+                ],
+                [
+                    321.0,
+                    787.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "The Corporate Governance Code",
+            "block_bbox": [
+                322,
+                834,
+                896,
+                974
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    322.0,
+                    834.0
+                ],
+                [
+                    896.0,
+                    834.0
+                ],
+                [
+                    896.0,
+                    974.0
+                ],
+                [
+                    322.0,
+                    974.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "As part of the preparation of this report, the department has undertaken an assessment of its compliance with the Corporate Governance Code for Central Government Departments. This assessment has provided assurances that the department complies with the principles of the code.",
+            "block_bbox": [
+                320,
+                987,
+                1229,
+                1411
+            ],
+            "block_id": 2,
+            "block_order": 3,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    987.0
+                ],
+                [
+                    1229.0,
+                    987.0
+                ],
+                [
+                    1229.0,
+                    1411.0
+                ],
+                [
+                    320.0,
+                    1411.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Conclusion",
+            "block_bbox": [
+                1303,
+                158,
+                1664,
+                222
+            ],
+            "block_id": 3,
+            "block_order": 4,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    1303.0,
+                    158.0
+                ],
+                [
+                    1664.0,
+                    158.0
+                ],
+                [
+                    1664.0,
+                    222.0
+                ],
+                [
+                    1303.0,
+                    222.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "I have considered the evidence that supports this Governance Statement, including from the department's governance structures and the independent advice provided by the ARC. I conclude that HM Treasury has satisfactory governance and risk management systems in place with effective plans to ensure continuous improvement to address weaknesses identified.",
+            "block_bbox": [
+                1297,
+                238,
+                2110,
+                814
+            ],
+            "block_id": 4,
+            "block_order": 5,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    1297.0,
+                    238.0
+                ],
+                [
+                    2110.0,
+                    238.0
+                ],
+                [
+                    2110.0,
+                    814.0
+                ],
+                [
+                    1297.0,
+                    814.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "James Bowler CB\nPermanent Secretary\n17 July 2025",
+            "block_bbox": [
+                1302,
+                953,
+                1779,
+                1114
+            ],
+            "block_id": 5,
+            "block_order": 6,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    1302.0,
+                    953.0
+                ],
+                [
+                    1779.0,
+                    953.0
+                ],
+                [
+                    1779.0,
+                    1114.0
+                ],
+                [
+                    1302.0,
+                    1114.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "80",
+            "block_bbox": [
+                220,
+                3205,
+                270,
+                3245
+            ],
+            "block_id": 6,
+            "block_order": null,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    220.0,
+                    3205.0
+                ],
+                [
+                    270.0,
+                    3205.0
+                ],
+                [
+                    270.0,
+                    3245.0
+                ],
+                [
+                    220.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                328,
+                3205,
+                1100,
+                3246
+            ],
+            "block_id": 7,
+            "block_order": null,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    328.0,
+                    3205.0
+                ],
+                [
+                    1100.0,
+                    3205.0
+                ],
+                [
+                    1100.0,
+                    3246.0
+                ],
+                [
+                    328.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9508734941482544,
+                "coordinate": [
+                    321,
+                    157,
+                    1166,
+                    787
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        321.0,
+                        157.0
+                    ],
+                    [
+                        1166.0,
+                        157.0
+                    ],
+                    [
+                        1166.0,
+                        787.0
+                    ],
+                    [
+                        321.0,
+                        787.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.846309244632721,
+                "coordinate": [
+                    322,
+                    834,
+                    896,
+                    974
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        322.0,
+                        834.0
+                    ],
+                    [
+                        896.0,
+                        834.0
+                    ],
+                    [
+                        896.0,
+                        974.0
+                    ],
+                    [
+                        322.0,
+                        974.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9247131943702698,
+                "coordinate": [
+                    320,
+                    987,
+                    1229,
+                    1411
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        320.0,
+                        987.0
+                    ],
+                    [
+                        1229.0,
+                        987.0
+                    ],
+                    [
+                        1229.0,
+                        1411.0
+                    ],
+                    [
+                        320.0,
+                        1411.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8437982797622681,
+                "coordinate": [
+                    1303,
+                    158,
+                    1664,
+                    222
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        1303.0,
+                        158.0
+                    ],
+                    [
+                        1664.0,
+                        158.0
+                    ],
+                    [
+                        1664.0,
+                        222.0
+                    ],
+                    [
+                        1303.0,
+                        222.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9420616626739502,
+                "coordinate": [
+                    1297,
+                    238,
+                    2110,
+                    814
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        1297.0,
+                        238.0
+                    ],
+                    [
+                        2110.0,
+                        238.0
+                    ],
+                    [
+                        2110.0,
+                        814.0
+                    ],
+                    [
+                        1297.0,
+                        814.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7022994756698608,
+                "coordinate": [
+                    1302,
+                    953,
+                    1779,
+                    1114
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        1302.0,
+                        953.0
+                    ],
+                    [
+                        1779.0,
+                        953.0
+                    ],
+                    [
+                        1779.0,
+                        1114.0
+                    ],
+                    [
+                        1302.0,
+                        1114.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.707190990447998,
+                "coordinate": [
+                    220,
+                    3205,
+                    270,
+                    3245
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        220.0,
+                        3205.0
+                    ],
+                    [
+                        270.0,
+                        3205.0
+                    ],
+                    [
+                        270.0,
+                        3245.0
+                    ],
+                    [
+                        220.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.795800507068634,
+                "coordinate": [
+                    328,
+                    3205,
+                    1100,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        328.0,
+                        3205.0
+                    ],
+                    [
+                        1100.0,
+                        3205.0
+                    ],
+                    [
+                        1100.0,
+                        3246.0
+                    ],
+                    [
+                        328.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

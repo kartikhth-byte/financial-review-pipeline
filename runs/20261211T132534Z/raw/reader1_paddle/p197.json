@@ -1,0 +1,706 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p197.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td rowspan=\"2\">Project</td><td rowspan=\"2\">Description</td><td colspan=\"3\">Maximum exposure £m $ ^{{94}} $</td></tr><tr><td>March 2025</td><td>March 2024</td><td>Projected end date</td></tr><tr><td>University of Northampton</td><td>Guarantee for public bonds and Local Authority loans raised to finance the construction of the University&#x27;s campus at the Waterside site near Northampton town centre. The guarantee was issued in November 2014.</td><td>267</td><td>269</td><td>Mar-2056</td></tr><tr><td></td><td>Total for UK Guarantees Scheme</td><td>572</td><td>575</td><td></td></tr><tr><td>National Wealth Fund guarantees</td><td>Guarantees qualifying infrastructure projects that support its objectives of driving regional and local economic growth and tackling climate change. These guarantees are ultimately backed by HM Treasury through the SIG.</td><td>1,640</td><td>240</td><td>Sept-2046</td></tr><tr><td></td><td>Total for NWF Guarantees with HM Treasury backing</td><td>1,640</td><td>240</td><td></td></tr><tr><td>Other</td><td>HM Treasury has two further guarantees, providing indefinite support for a Royal Mint Financing Facility and a guarantee expiring in March 2026 for the No Interest Loans Scheme to Fair4All Finance.</td><td>37</td><td>39</td><td>Various</td></tr><tr><td></td><td>Total for other guarantees</td><td>37</td><td>39</td><td></td></tr></table>",
+            "block_bbox": [
+                324,
+                169,
+                2225,
+                1411
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    324.0,
+                    169.0
+                ],
+                [
+                    2225.0,
+                    169.0
+                ],
+                [
+                    2225.0,
+                    1411.0
+                ],
+                [
+                    324.0,
+                    1411.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "17. Financial and insurance risk: management objectives, policies and sensitivity analysis",
+            "block_bbox": [
+                321,
+                1460,
+                2074,
+                1636
+            ],
+            "block_id": 1,
+            "block_order": 1,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    1460.0
+                ],
+                [
+                    2074.0,
+                    1460.0
+                ],
+                [
+                    2074.0,
+                    1636.0
+                ],
+                [
+                    321.0,
+                    1636.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "17.1 Introduction",
+            "block_bbox": [
+                320,
+                1652,
+                889,
+                1720
+            ],
+            "block_id": 2,
+            "block_order": 2,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    1652.0
+                ],
+                [
+                    889.0,
+                    1652.0
+                ],
+                [
+                    889.0,
+                    1720.0
+                ],
+                [
+                    320.0,
+                    1720.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "HM Treasury's financial statements include multiple financial assets and liabilities. These financial assets and liabilities expose the HM Treasury Group to financial risks, which are: market risk, liquidity risk, insurance risk and credit risk. These risks are discussed below.",
+            "block_bbox": [
+                317,
+                1732,
+                2224,
+                1896
+            ],
+            "block_id": 3,
+            "block_order": 3,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    1732.0
+                ],
+                [
+                    2224.0,
+                    1732.0
+                ],
+                [
+                    2224.0,
+                    1896.0
+                ],
+                [
+                    317.0,
+                    1896.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Credit risk is the risk that arises from the failure of a counterparty to perform its financial obligations, including a failure to perform those obligations in a timely manner.",
+            "block_bbox": [
+                317,
+                1931,
+                2232,
+                2042
+            ],
+            "block_id": 4,
+            "block_order": 4,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    1931.0
+                ],
+                [
+                    2232.0,
+                    1931.0
+                ],
+                [
+                    2232.0,
+                    2042.0
+                ],
+                [
+                    317.0,
+                    2042.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Market risk is the risk that the fair value or future cash flows of a financial instrument will fluctuate because of changes in market prices.",
+            "block_bbox": [
+                319,
+                2079,
+                2154,
+                2187
+            ],
+            "block_id": 5,
+            "block_order": 5,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    2079.0
+                ],
+                [
+                    2154.0,
+                    2079.0
+                ],
+                [
+                    2154.0,
+                    2187.0
+                ],
+                [
+                    319.0,
+                    2187.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Insurance risk under an insurance contract is the possibility that the insured event occurs and the uncertainty of the amount of the resulting claim.",
+            "block_bbox": [
+                319,
+                2225,
+                2107,
+                2336
+            ],
+            "block_id": 6,
+            "block_order": 6,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    2225.0
+                ],
+                [
+                    2107.0,
+                    2225.0
+                ],
+                [
+                    2107.0,
+                    2336.0
+                ],
+                [
+                    319.0,
+                    2336.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Liquidity risk is the risk that the Group is unable to meet its payment obligations associated with its financial liabilities as they fall due.",
+            "block_bbox": [
+                319,
+                2371,
+                2066,
+                2481
+            ],
+            "block_id": 7,
+            "block_order": 7,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    2371.0
+                ],
+                [
+                    2066.0,
+                    2371.0
+                ],
+                [
+                    2066.0,
+                    2481.0
+                ],
+                [
+                    319.0,
+                    2481.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The HM Treasury Board is responsible for the establishment and oversight of the HM Treasury Group's risk management programme. Risk management forms a core part of day-to-day operations for HM Treasury's policy teams, sub-committees and UK Government Investments Limited (UKGI) – which managed the government's investment in the NatWest Group. More information on how HM Treasury manages risk can be found in the Accountability Report on page 74.",
+            "block_bbox": [
+                319,
+                2519,
+                2136,
+                2836
+            ],
+            "block_id": 8,
+            "block_order": 8,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    2519.0
+                ],
+                [
+                    2136.0,
+                    2519.0
+                ],
+                [
+                    2136.0,
+                    2836.0
+                ],
+                [
+                    319.0,
+                    2836.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "196",
+            "block_bbox": [
+                216,
+                3204,
+                277,
+                3246
+            ],
+            "block_id": 9,
+            "block_order": null,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    216.0,
+                    3204.0
+                ],
+                [
+                    277.0,
+                    3204.0
+                ],
+                [
+                    277.0,
+                    3246.0
+                ],
+                [
+                    216.0,
+                    3246.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                327,
+                3204,
+                1101,
+                3246
+            ],
+            "block_id": 10,
+            "block_order": null,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    3204.0
+                ],
+                [
+                    1101.0,
+                    3204.0
+                ],
+                [
+                    1101.0,
+                    3246.0
+                ],
+                [
+                    327.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9775585532188416,
+                "coordinate": [
+                    324,
+                    169,
+                    2225,
+                    1411
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        324.0,
+                        169.0
+                    ],
+                    [
+                        2225.0,
+                        169.0
+                    ],
+                    [
+                        2225.0,
+                        1411.0
+                    ],
+                    [
+                        324.0,
+                        1411.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9335980415344238,
+                "coordinate": [
+                    321,
+                    1460,
+                    2074,
+                    1636
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        321.0,
+                        1460.0
+                    ],
+                    [
+                        2074.0,
+                        1460.0
+                    ],
+                    [
+                        2074.0,
+                        1636.0
+                    ],
+                    [
+                        321.0,
+                        1636.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8612109422683716,
+                "coordinate": [
+                    320,
+                    1652,
+                    889,
+                    1720
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        320.0,
+                        1652.0
+                    ],
+                    [
+                        889.0,
+                        1652.0
+                    ],
+                    [
+                        889.0,
+                        1720.0
+                    ],
+                    [
+                        320.0,
+                        1720.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.938014566898346,
+                "coordinate": [
+                    317,
+                    1732,
+                    2224,
+                    1896
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        317.0,
+                        1732.0
+                    ],
+                    [
+                        2224.0,
+                        1732.0
+                    ],
+                    [
+                        2224.0,
+                        1896.0
+                    ],
+                    [
+                        317.0,
+                        1896.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.923022985458374,
+                "coordinate": [
+                    317,
+                    1931,
+                    2232,
+                    2042
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        317.0,
+                        1931.0
+                    ],
+                    [
+                        2232.0,
+                        1931.0
+                    ],
+                    [
+                        2232.0,
+                        2042.0
+                    ],
+                    [
+                        317.0,
+                        2042.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9207473993301392,
+                "coordinate": [
+                    319,
+                    2079,
+                    2154,
+                    2187
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        319.0,
+                        2079.0
+                    ],
+                    [
+                        2154.0,
+                        2079.0
+                    ],
+                    [
+                        2154.0,
+                        2187.0
+                    ],
+                    [
+                        319.0,
+                        2187.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9293921589851379,
+                "coordinate": [
+                    319,
+                    2225,
+                    2107,
+                    2336
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        319.0,
+                        2225.0
+                    ],
+                    [
+                        2107.0,
+                        2225.0
+                    ],
+                    [
+                        2107.0,
+                        2336.0
+                    ],
+                    [
+                        319.0,
+                        2336.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9316053986549377,
+                "coordinate": [
+                    319,
+                    2371,
+                    2066,
+                    2481
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        319.0,
+                        2371.0
+                    ],
+                    [
+                        2066.0,
+                        2371.0
+                    ],
+                    [
+                        2066.0,
+                        2481.0
+                    ],
+                    [
+                        319.0,
+                        2481.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9570297598838806,
+                "coordinate": [
+                    319,
+                    2519,
+                    2136,
+                    2836
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        319.0,
+                        2519.0
+                    ],
+                    [
+                        2136.0,
+                        2519.0
+                    ],
+                    [
+                        2136.0,
+                        2836.0
+                    ],
+                    [
+                        319.0,
+                        2836.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7413768172264099,
+                "coordinate": [
+                    216,
+                    3204,
+                    277,
+                    3246
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        216.0,
+                        3204.0
+                    ],
+                    [
+                        277.0,
+                        3204.0
+                    ],
+                    [
+                        277.0,
+                        3246.0
+                    ],
+                    [
+                        216.0,
+                        3246.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8424627780914307,
+                "coordinate": [
+                    327,
+                    3204,
+                    1101,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        3204.0
+                    ],
+                    [
+                        1101.0,
+                        3204.0
+                    ],
+                    [
+                        1101.0,
+                        3246.0
+                    ],
+                    [
+                        327.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

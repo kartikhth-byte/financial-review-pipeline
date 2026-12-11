@@ -1,0 +1,20 @@
+{
+ "checks": {
+  "fail": 59,
+  "no_numeric": 63,
+  "pass": 577,
+  "fail_weak_label": 56
+ },
+ "cells_arith_confirmed": 2272,
+ "by_status_and_arith": {
+  "agreed|no_arith": 1466,
+  "agreed|arith_ok": 2218,
+  "disagree_unresolved|no_arith": 8,
+  "only_r1|no_arith": 77,
+  "only_r2|no_arith": 116,
+  "only_r2_confirmed_r3|no_arith": 134,
+  "only_r2_confirmed_r3|arith_ok": 9,
+  "resolved_2of3|no_arith": 121,
+  "resolved_2of3|arith_ok": 45
+ }
+}

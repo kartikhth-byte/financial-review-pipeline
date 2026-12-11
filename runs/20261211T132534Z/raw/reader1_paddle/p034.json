@@ -1,0 +1,889 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p034.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "Performance Report",
+            "block_bbox": [
+                1792,
+                49,
+                2144,
+                89
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    1792.0,
+                    49.0
+                ],
+                [
+                    2144.0,
+                    49.0
+                ],
+                [
+                    2144.0,
+                    89.0
+                ],
+                [
+                    1792.0,
+                    89.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "The plan",
+            "block_bbox": [
+                324,
+                158,
+                607,
+                225
+            ],
+            "block_id": 1,
+            "block_order": 1,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    324.0,
+                    158.0
+                ],
+                [
+                    607.0,
+                    158.0
+                ],
+                [
+                    607.0,
+                    225.0
+                ],
+                [
+                    324.0,
+                    225.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The Government’s plan to deliver economic and financial stability focuses on maintaining low and stable inflation, supporting sustainable growth, and strengthening the resilience of the UK’s financial system. By working closely with the Bank of England, regulatory bodies, and international partners, the government aims to ensure that firms and households can operate with greater certainty, even in the face of global challenges.",
+            "block_bbox": [
+                318,
+                237,
+                1195,
+                868
+            ],
+            "block_id": 2,
+            "block_order": 2,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    237.0
+                ],
+                [
+                    1195.0,
+                    237.0
+                ],
+                [
+                    1195.0,
+                    868.0
+                ],
+                [
+                    318.0,
+                    868.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The approach includes robust macroeconomic management, advancing international standards, targeted regulatory reforms, and proactive measures to address emerging risks. Through ongoing monitoring and agile policy responses, HM Treasury remains committed to safeguarding economic security and promoting confidence across the UK economy.",
+            "block_bbox": [
+                318,
+                901,
+                1246,
+                1428
+            ],
+            "block_id": 3,
+            "block_order": 3,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    901.0
+                ],
+                [
+                    1246.0,
+                    901.0
+                ],
+                [
+                    1246.0,
+                    1428.0
+                ],
+                [
+                    318.0,
+                    1428.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "What we are doing to achieve the plan\nMacroeconomic Framework Management",
+            "block_bbox": [
+                318,
+                1474,
+                1054,
+                1754
+            ],
+            "block_id": 4,
+            "block_order": 4,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    1474.0
+                ],
+                [
+                    1054.0,
+                    1474.0
+                ],
+                [
+                    1054.0,
+                    1754.0
+                ],
+                [
+                    318.0,
+                    1754.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "During 2024-25, inflation fell to its lowest rate since April 2021 (1.7% in September 2024), before rising slightly due to external and one-off domestic factors. Overall, inflation was significantly lower than in 2023-24, indicating progress towards economic stability.\nThe Bank of England's Monetary Policy Committee responded to moderating inflationary pressures by reducing the Bank Rate. GDP growth resumed after the 2023 recession, though remained modest, reflecting both domestic and global challenges.",
+            "block_bbox": [
+                318,
+                1767,
+                1241,
+                2138
+            ],
+            "block_id": 5,
+            "block_order": 5,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    1767.0
+                ],
+                [
+                    1241.0,
+                    1767.0
+                ],
+                [
+                    1241.0,
+                    2138.0
+                ],
+                [
+                    318.0,
+                    2138.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "",
+            "block_bbox": [
+                1297,
+                155,
+                2150,
+                528
+            ],
+            "block_id": 6,
+            "block_order": 6,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    1297.0,
+                    155.0
+                ],
+                [
+                    2150.0,
+                    155.0
+                ],
+                [
+                    2150.0,
+                    528.0
+                ],
+                [
+                    1297.0,
+                    528.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "While these trends indicate improved stability, continued global risks and subdued growth suggest ongoing uncertainty for firms and households. The government will continue to monitor these risks and adapt policy as needed.",
+            "block_bbox": [
+                1297,
+                560,
+                2199,
+                880
+            ],
+            "block_id": 7,
+            "block_order": 7,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    1297.0,
+                    560.0
+                ],
+                [
+                    2199.0,
+                    560.0
+                ],
+                [
+                    2199.0,
+                    880.0
+                ],
+                [
+                    1297.0,
+                    880.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "International Leadership",
+            "block_bbox": [
+                1299,
+                917,
+                1849,
+                970
+            ],
+            "block_id": 8,
+            "block_order": 8,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    1299.0,
+                    917.0
+                ],
+                [
+                    1849.0,
+                    917.0
+                ],
+                [
+                    1849.0,
+                    970.0
+                ],
+                [
+                    1299.0,
+                    970.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "In 2024-25, HM Treasury collaborated with other departments and major economies to promote UK growth and monitor global economic policy changes to address emerging risks — helping to provide certainty for UK firms and households and enhance economic and financial stability. HM Treasury holds regular Economic and Financial Dialogues (EFDs) with key economies, at Ministerial and senior official level, as well as dialogues on financial services regulatory issues.",
+            "block_bbox": [
+                1294,
+                982,
+                2221,
+                1612
+            ],
+            "block_id": 9,
+            "block_order": 9,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    1294.0,
+                    982.0
+                ],
+                [
+                    2221.0,
+                    982.0
+                ],
+                [
+                    2221.0,
+                    1612.0
+                ],
+                [
+                    1294.0,
+                    1612.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "In the G7 and G20, HM Treasury has advanced UK priorities and advocated for a focus on the levers relevant to achieving global growth, working with the Bank of England and as co-chair of the G20 Framework Working Group. In the G20 HM Treasury promoted the Capital Adequacy Framework which is expected to unlock significant Multilateral",
+            "block_bbox": [
+                1294,
+                1648,
+                2211,
+                2122
+            ],
+            "block_id": 10,
+            "block_order": 10,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    1294.0,
+                    1648.0
+                ],
+                [
+                    2211.0,
+                    1648.0
+                ],
+                [
+                    2211.0,
+                    2122.0
+                ],
+                [
+                    1294.0,
+                    2122.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                322,
+                2215,
+                2226,
+                3121
+            ],
+            "block_id": 11,
+            "block_order": null,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    322.0,
+                    2215.0
+                ],
+                [
+                    2226.0,
+                    2215.0
+                ],
+                [
+                    2226.0,
+                    3121.0
+                ],
+                [
+                    322.0,
+                    3121.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                1450,
+                3205,
+                2227,
+                3245
+            ],
+            "block_id": 12,
+            "block_order": null,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    1450.0,
+                    3205.0
+                ],
+                [
+                    2227.0,
+                    3205.0
+                ],
+                [
+                    2227.0,
+                    3245.0
+                ],
+                [
+                    1450.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "33",
+            "block_bbox": [
+                2279,
+                3205,
+                2328,
+                3245
+            ],
+            "block_id": 13,
+            "block_order": null,
+            "group_id": 13,
+            "block_polygon_points": [
+                [
+                    2279.0,
+                    3205.0
+                ],
+                [
+                    2328.0,
+                    3205.0
+                ],
+                [
+                    2328.0,
+                    3245.0
+                ],
+                [
+                    2279.0,
+                    3245.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.7620368599891663,
+                "coordinate": [
+                    1792,
+                    49,
+                    2144,
+                    89
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1792.0,
+                        49.0
+                    ],
+                    [
+                        2144.0,
+                        49.0
+                    ],
+                    [
+                        2144.0,
+                        89.0
+                    ],
+                    [
+                        1792.0,
+                        89.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8648585081100464,
+                "coordinate": [
+                    324,
+                    158,
+                    607,
+                    225
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        324.0,
+                        158.0
+                    ],
+                    [
+                        607.0,
+                        158.0
+                    ],
+                    [
+                        607.0,
+                        225.0
+                    ],
+                    [
+                        324.0,
+                        225.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9538110494613647,
+                "coordinate": [
+                    318,
+                    237,
+                    1195,
+                    868
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        318.0,
+                        237.0
+                    ],
+                    [
+                        1195.0,
+                        237.0
+                    ],
+                    [
+                        1195.0,
+                        868.0
+                    ],
+                    [
+                        318.0,
+                        868.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9424585700035095,
+                "coordinate": [
+                    318,
+                    901,
+                    1246,
+                    1428
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        318.0,
+                        901.0
+                    ],
+                    [
+                        1246.0,
+                        901.0
+                    ],
+                    [
+                        1246.0,
+                        1428.0
+                    ],
+                    [
+                        318.0,
+                        1428.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.35359281301498413,
+                "coordinate": [
+                    318,
+                    1474,
+                    1054,
+                    1754
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        318.0,
+                        1474.0
+                    ],
+                    [
+                        1054.0,
+                        1474.0
+                    ],
+                    [
+                        1054.0,
+                        1754.0
+                    ],
+                    [
+                        318.0,
+                        1754.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9455785155296326,
+                "coordinate": [
+                    318,
+                    1767,
+                    1241,
+                    2138
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        318.0,
+                        1767.0
+                    ],
+                    [
+                        1241.0,
+                        1767.0
+                    ],
+                    [
+                        1241.0,
+                        2138.0
+                    ],
+                    [
+                        318.0,
+                        2138.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9558636546134949,
+                "coordinate": [
+                    1297,
+                    155,
+                    2150,
+                    528
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        1297.0,
+                        155.0
+                    ],
+                    [
+                        2150.0,
+                        155.0
+                    ],
+                    [
+                        2150.0,
+                        528.0
+                    ],
+                    [
+                        1297.0,
+                        528.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9418827295303345,
+                "coordinate": [
+                    1297,
+                    560,
+                    2199,
+                    880
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        1297.0,
+                        560.0
+                    ],
+                    [
+                        2199.0,
+                        560.0
+                    ],
+                    [
+                        2199.0,
+                        880.0
+                    ],
+                    [
+                        1297.0,
+                        880.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8306590914726257,
+                "coordinate": [
+                    1299,
+                    917,
+                    1849,
+                    970
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        1299.0,
+                        917.0
+                    ],
+                    [
+                        1849.0,
+                        917.0
+                    ],
+                    [
+                        1849.0,
+                        970.0
+                    ],
+                    [
+                        1299.0,
+                        970.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9565010666847229,
+                "coordinate": [
+                    1294,
+                    982,
+                    2221,
+                    1612
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        1294.0,
+                        982.0
+                    ],
+                    [
+                        2221.0,
+                        982.0
+                    ],
+                    [
+                        2221.0,
+                        1612.0
+                    ],
+                    [
+                        1294.0,
+                        1612.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9577865600585938,
+                "coordinate": [
+                    1294,
+                    1648,
+                    2211,
+                    2122
+                ],
+                "order": 10,
+                "polygon_points": [
+                    [
+                        1294.0,
+                        1648.0
+                    ],
+                    [
+                        2211.0,
+                        1648.0
+                    ],
+                    [
+                        2211.0,
+                        2122.0
+                    ],
+                    [
+                        1294.0,
+                        2122.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9779272079467773,
+                "coordinate": [
+                    322,
+                    2215,
+                    2226,
+                    3121
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        322.0,
+                        2215.0
+                    ],
+                    [
+                        2226.0,
+                        2215.0
+                    ],
+                    [
+                        2226.0,
+                        3121.0
+                    ],
+                    [
+                        322.0,
+                        3121.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8040068745613098,
+                "coordinate": [
+                    1450,
+                    3205,
+                    2227,
+                    3245
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1450.0,
+                        3205.0
+                    ],
+                    [
+                        2227.0,
+                        3205.0
+                    ],
+                    [
+                        2227.0,
+                        3245.0
+                    ],
+                    [
+                        1450.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6659200191497803,
+                "coordinate": [
+                    2279,
+                    3205,
+                    2328,
+                    3245
+                ],
+                "order": 11,
+                "polygon_points": [
+                    [
+                        2279.0,
+                        3205.0
+                    ],
+                    [
+                        2328.0,
+                        3205.0
+                    ],
+                    [
+                        2328.0,
+                        3245.0
+                    ],
+                    [
+                        2279.0,
+                        3245.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

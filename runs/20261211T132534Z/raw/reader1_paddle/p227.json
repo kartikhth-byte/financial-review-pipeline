@@ -1,0 +1,950 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p227.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "text",
+            "block_content": "- Development of the Carbon Budget and Growth Delivery Plan, providing further detail on how carbon budgets will be met and outlining decarbonisation plans for industry.",
+            "block_bbox": [
+                356,
+                188,
+                2143,
+                353
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    356.0,
+                    188.0
+                ],
+                [
+                    2143.0,
+                    188.0
+                ],
+                [
+                    2143.0,
+                    353.0
+                ],
+                [
+                    356.0,
+                    353.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Metrics and Targets",
+            "block_bbox": [
+                325,
+                450,
+                1069,
+                525
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    325.0,
+                    450.0
+                ],
+                [
+                    1069.0,
+                    450.0
+                ],
+                [
+                    1069.0,
+                    525.0
+                ],
+                [
+                    325.0,
+                    525.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Currently the department tracks climate-related metrics in line with the HM Treasury Sustainability Reporting Guidance, which includes:",
+            "block_bbox": [
+                321,
+                539,
+                2149,
+                647
+            ],
+            "block_id": 2,
+            "block_order": 3,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    539.0
+                ],
+                [
+                    2149.0,
+                    539.0
+                ],
+                [
+                    2149.0,
+                    647.0
+                ],
+                [
+                    321.0,
+                    647.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Greenhouse gas emissions (Scope 1, 2, and selected Scope 3 categories such as travel)",
+            "block_bbox": [
+                326,
+                685,
+                2226,
+                740
+            ],
+            "block_id": 3,
+            "block_order": 4,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    326.0,
+                    685.0
+                ],
+                [
+                    2226.0,
+                    685.0
+                ],
+                [
+                    2226.0,
+                    740.0
+                ],
+                [
+                    326.0,
+                    740.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "• Energy consumption, waste generation, and water use",
+            "block_bbox": [
+                325,
+                760,
+                1571,
+                814
+            ],
+            "block_id": 4,
+            "block_order": 5,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    325.0,
+                    760.0
+                ],
+                [
+                    1571.0,
+                    760.0
+                ],
+                [
+                    1571.0,
+                    814.0
+                ],
+                [
+                    325.0,
+                    814.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Performance against the Greening Government Commitments (GGCs)",
+            "block_bbox": [
+                326,
+                834,
+                1905,
+                887
+            ],
+            "block_id": 5,
+            "block_order": 6,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    326.0,
+                    834.0
+                ],
+                [
+                    1905.0,
+                    834.0
+                ],
+                [
+                    1905.0,
+                    887.0
+                ],
+                [
+                    326.0,
+                    887.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "As part of the CASE-Ops Strategy, the department is in the process of delivering a Transition Plan, setting out the pathway to becoming a net-zero department, and an Adaptation Plan, the department's approach to working in a changed climate.",
+            "block_bbox": [
+                320,
+                929,
+                2138,
+                1089
+            ],
+            "block_id": 6,
+            "block_order": 7,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    929.0
+                ],
+                [
+                    2138.0,
+                    929.0
+                ],
+                [
+                    2138.0,
+                    1089.0
+                ],
+                [
+                    320.0,
+                    1089.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Taking a phased approach, these Plans clearly set out how the department and the wider Treasury Group will meet public sector and legal obligations. Metrics, targets, and actions are being structured around 5 principles and progress reporting will become part of future TCFD-aligned disclosure reports. The department will aim to achieve the best outcomes possible within its control.",
+            "block_bbox": [
+                320,
+                1127,
+                2209,
+                1390
+            ],
+            "block_id": 7,
+            "block_order": 8,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    1127.0
+                ],
+                [
+                    2209.0,
+                    1127.0
+                ],
+                [
+                    2209.0,
+                    1390.0
+                ],
+                [
+                    320.0,
+                    1390.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>Principle</td><td>Target</td></tr><tr><td>Be future minded</td><td>Aiming for net zero, while adapting to work in a  $ +2^{\\circ} $ and  $ +4^{\\circ} $ climate</td></tr><tr><td>Be resource minded</td><td>Looking at what we use as we do our jobs and determinedly reducing it</td></tr><tr><td>Be asset minded</td><td>Exploiting opportunities arising from our estate and our equipment</td></tr><tr><td>Be skills minded</td><td>Thinking of every Treasury Group job as a green job</td></tr><tr><td>Be change minded</td><td>Seeking chances to be vocal about climate in work and at work</td></tr></table>",
+            "block_bbox": [
+                324,
+                1419,
+                2223,
+                1802
+            ],
+            "block_id": 8,
+            "block_order": null,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    324.0,
+                    1419.0
+                ],
+                [
+                    2223.0,
+                    1419.0
+                ],
+                [
+                    2223.0,
+                    1802.0
+                ],
+                [
+                    324.0,
+                    1802.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Recognising the importance of reliable data, in 2024-25 the department reviewed all relevant data sources, data assurance processes and carbon accounting practices. Aligned with the strategy's principles and targets, the review recommendations included:",
+            "block_bbox": [
+                319,
+                1858,
+                2147,
+                2070
+            ],
+            "block_id": 9,
+            "block_order": 9,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    1858.0
+                ],
+                [
+                    2147.0,
+                    1858.0
+                ],
+                [
+                    2147.0,
+                    2070.0
+                ],
+                [
+                    319.0,
+                    2070.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "- Establishing a continuous improvement programme for all sustainability related data (Be future minded; Be skills minded). Covering collection, analysis and reporting across the Treasury Group, this will align with cross-government standards and best practice, drawing on guidance and input from the finance, data science, and statistical professions. This approach aims to improve the accuracy, consistency, and interpretability of sustainability data over time. Additionally, the department will look to establish a mutual data quality assurance arrangement with another government department to provide independent review and challenge",
+            "block_bbox": [
+                325,
+                2110,
+                2212,
+                2529
+            ],
+            "block_id": 10,
+            "block_order": 10,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    325.0,
+                    2110.0
+                ],
+                [
+                    2212.0,
+                    2110.0
+                ],
+                [
+                    2212.0,
+                    2529.0
+                ],
+                [
+                    325.0,
+                    2529.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Increasing data transparency (Be future minded; Be change minded). This will exploit existing internal data sources to expand reported metrics to all relevant Scope 3 greenhouse gas emissions, mirroring best practice in the financial services sector and preparing for a net zero operational model",
+            "block_bbox": [
+                327,
+                2546,
+                2217,
+                2757
+            ],
+            "block_id": 11,
+            "block_order": 11,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    2546.0
+                ],
+                [
+                    2217.0,
+                    2546.0
+                ],
+                [
+                    2217.0,
+                    2757.0
+                ],
+                [
+                    327.0,
+                    2757.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "- Utilising sustainability data to improve decision making (Be resource minded; Be asset minded) Sharing travel and procurement data at a business unit level will assist financial management and planning and lay the groundwork for trialling shadow carbon budgets from 2026-27.",
+            "block_bbox": [
+                326,
+                2774,
+                2157,
+                2985
+            ],
+            "block_id": 12,
+            "block_order": 12,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    326.0,
+                    2774.0
+                ],
+                [
+                    2157.0,
+                    2774.0
+                ],
+                [
+                    2157.0,
+                    2985.0
+                ],
+                [
+                    326.0,
+                    2985.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "226",
+            "block_bbox": [
+                215,
+                3204,
+                278,
+                3244
+            ],
+            "block_id": 13,
+            "block_order": null,
+            "group_id": 13,
+            "block_polygon_points": [
+                [
+                    215.0,
+                    3204.0
+                ],
+                [
+                    278.0,
+                    3204.0
+                ],
+                [
+                    278.0,
+                    3244.0
+                ],
+                [
+                    215.0,
+                    3244.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                327,
+                3205,
+                1100,
+                3246
+            ],
+            "block_id": 14,
+            "block_order": null,
+            "group_id": 14,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    3205.0
+                ],
+                [
+                    1100.0,
+                    3205.0
+                ],
+                [
+                    1100.0,
+                    3246.0
+                ],
+                [
+                    327.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8413378596305847,
+                "coordinate": [
+                    356,
+                    188,
+                    2143,
+                    353
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        356.0,
+                        188.0
+                    ],
+                    [
+                        2143.0,
+                        188.0
+                    ],
+                    [
+                        2143.0,
+                        353.0
+                    ],
+                    [
+                        356.0,
+                        353.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8910099267959595,
+                "coordinate": [
+                    325,
+                    450,
+                    1069,
+                    525
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        325.0,
+                        450.0
+                    ],
+                    [
+                        1069.0,
+                        450.0
+                    ],
+                    [
+                        1069.0,
+                        525.0
+                    ],
+                    [
+                        325.0,
+                        525.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9206247925758362,
+                "coordinate": [
+                    321,
+                    539,
+                    2149,
+                    647
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        321.0,
+                        539.0
+                    ],
+                    [
+                        2149.0,
+                        539.0
+                    ],
+                    [
+                        2149.0,
+                        647.0
+                    ],
+                    [
+                        321.0,
+                        647.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8529065251350403,
+                "coordinate": [
+                    326,
+                    685,
+                    2226,
+                    740
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        326.0,
+                        685.0
+                    ],
+                    [
+                        2226.0,
+                        685.0
+                    ],
+                    [
+                        2226.0,
+                        740.0
+                    ],
+                    [
+                        326.0,
+                        740.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8451359272003174,
+                "coordinate": [
+                    325,
+                    760,
+                    1571,
+                    814
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        325.0,
+                        760.0
+                    ],
+                    [
+                        1571.0,
+                        760.0
+                    ],
+                    [
+                        1571.0,
+                        814.0
+                    ],
+                    [
+                        325.0,
+                        814.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8444624543190002,
+                "coordinate": [
+                    326,
+                    834,
+                    1905,
+                    887
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        326.0,
+                        834.0
+                    ],
+                    [
+                        1905.0,
+                        834.0
+                    ],
+                    [
+                        1905.0,
+                        887.0
+                    ],
+                    [
+                        326.0,
+                        887.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9372649192810059,
+                "coordinate": [
+                    320,
+                    929,
+                    2138,
+                    1089
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        320.0,
+                        929.0
+                    ],
+                    [
+                        2138.0,
+                        929.0
+                    ],
+                    [
+                        2138.0,
+                        1089.0
+                    ],
+                    [
+                        320.0,
+                        1089.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9558801054954529,
+                "coordinate": [
+                    320,
+                    1127,
+                    2209,
+                    1390
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        320.0,
+                        1127.0
+                    ],
+                    [
+                        2209.0,
+                        1127.0
+                    ],
+                    [
+                        2209.0,
+                        1390.0
+                    ],
+                    [
+                        320.0,
+                        1390.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9673715829849243,
+                "coordinate": [
+                    324,
+                    1419,
+                    2223,
+                    1802
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        324.0,
+                        1419.0
+                    ],
+                    [
+                        2223.0,
+                        1419.0
+                    ],
+                    [
+                        2223.0,
+                        1802.0
+                    ],
+                    [
+                        324.0,
+                        1802.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9441319108009338,
+                "coordinate": [
+                    319,
+                    1858,
+                    2147,
+                    2070
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        319.0,
+                        1858.0
+                    ],
+                    [
+                        2147.0,
+                        1858.0
+                    ],
+                    [
+                        2147.0,
+                        2070.0
+                    ],
+                    [
+                        319.0,
+                        2070.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9665058851242065,
+                "coordinate": [
+                    325,
+                    2110,
+                    2212,
+                    2529
+                ],
+                "order": 10,
+                "polygon_points": [
+                    [
+                        325.0,
+                        2110.0
+                    ],
+                    [
+                        2212.0,
+                        2110.0
+                    ],
+                    [
+                        2212.0,
+                        2529.0
+                    ],
+                    [
+                        325.0,
+                        2529.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9553758502006531,
+                "coordinate": [
+                    327,
+                    2546,
+                    2217,
+                    2757
+                ],
+                "order": 11,
+                "polygon_points": [
+                    [
+                        327.0,
+                        2546.0
+                    ],
+                    [
+                        2217.0,
+                        2546.0
+                    ],
+                    [
+                        2217.0,
+                        2757.0
+                    ],
+                    [
+                        327.0,
+                        2757.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9480627179145813,
+                "coordinate": [
+                    326,
+                    2774,
+                    2157,
+                    2985
+                ],
+                "order": 12,
+                "polygon_points": [
+                    [
+                        326.0,
+                        2774.0
+                    ],
+                    [
+                        2157.0,
+                        2774.0
+                    ],
+                    [
+                        2157.0,
+                        2985.0
+                    ],
+                    [
+                        326.0,
+                        2985.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7321485280990601,
+                "coordinate": [
+                    215,
+                    3204,
+                    278,
+                    3244
+                ],
+                "order": 13,
+                "polygon_points": [
+                    [
+                        215.0,
+                        3204.0
+                    ],
+                    [
+                        278.0,
+                        3204.0
+                    ],
+                    [
+                        278.0,
+                        3244.0
+                    ],
+                    [
+                        215.0,
+                        3244.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8456771373748779,
+                "coordinate": [
+                    327,
+                    3205,
+                    1100,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        3205.0
+                    ],
+                    [
+                        1100.0,
+                        3205.0
+                    ],
+                    [
+                        1100.0,
+                        3246.0
+                    ],
+                    [
+                        327.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

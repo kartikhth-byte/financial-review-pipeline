@@ -1,0 +1,1 @@
+{"page_orientation_seen":"upright","printed_page_number":"45","blocks":[{"id":"b1","type":"title","bbox":[130,115,505,152],"text":"Financial Review"},{"id":"b2","type":"footer","bbox":[890,975,912,990],"text":"45"}],"tables":[],"figures":[],"uncertain":[]}

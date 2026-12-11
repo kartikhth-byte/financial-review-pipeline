@@ -1,0 +1,53 @@
+{"page_orientation_seen": "upright", "printed_page_number": "195", "blocks": [
+{"id": "b1", "type": "header", "bbox": [700, 5, 870, 30], "text": "Financial Statements"},
+{"id": "b2", "type": "heading", "bbox": [128, 47, 562, 66], "text": "UK Guarantees Scheme (Core Department)"},
+{"id": "b3", "type": "paragraph", "bbox": [128, 70, 860, 133], "text": "The UK Guarantees scheme, announced in 2012, is a scheme now closed to new entrants aimed at supporting infrastructure projects that may have stalled because of adverse credit conditions limiting the ability to raise finance in the financial markets. As at 31 March 2025, three projects were guaranteed (2023-24: three projects)."},
+{"id": "b4", "type": "paragraph", "bbox": [128, 145, 860, 255], "text": "If a guaranteed obligor defaults under an obligation which is guaranteed, HM Treasury will have to pay in full, the guaranteed obligations including any unpaid interest (depending on the terms of the guaranteed obligation). As a secured guarantor, HM Treasury would try to recover as much as possible from the security and is legally entitled to recover as much as possible from the borrower. The NWF are responsible for monitoring the UK Guarantees Scheme portfolio and providing regular risk updates on projects to HM Treasury."},
+{"id": "b5", "type": "heading", "bbox": [128, 268, 728, 305], "text": "NWF Guarantees under Sovereign Infrastructure Guarantee (Core Department and National Wealth Fund)"},
+{"id": "b6", "type": "paragraph", "bbox": [128, 309, 830, 375], "text": "The NWF is an arm's length body of HM Treasury. Under the framework agreement, NWF is authorised to provide guarantees to enable investment in infrastructure up to a total of £10 billion. As at 31 March 2025, six projects were guaranteed. (31 March 2024: one)"},
+{"id": "b7", "type": "paragraph", "bbox": [128, 386, 866, 455], "text": "The Sovereign Infrastructure Guarantee (SIG) agreement was signed between NWF and HM Treasury on 2 February 2023. This agreement sets out the terms under which HM Treasury backs NWF's guarantees. The purpose of the agreement is to enable NWF to be provided a sovereign credit rating by rating agencies. No fees are charged to NWF for this guarantee."},
+{"id": "b8", "type": "paragraph", "bbox": [128, 473, 872, 580], "text": "HM Treasury core, under the SIG arrangement, is exposed to credit risk that NWF cannot fund. Any possible outflow is considered remote for HM Treasury core, given that NWF will manage its capital position through its economic capital framework with an appropriate buffer, as well as through the institution's wider liquidity and operational risk management. As per NWF's framework agreement, the default position is for NWF to meet any calls on its guarantees from its existing funded capacity. This liability eliminates at group level, as NWF is consolidated into the HM Treasury group."},
+{"id": "b9", "type": "paragraph", "bbox": [128, 598, 610, 614], "text": "Maximum exposure for financial guarantees is as follows:"},
+{"id": "b10", "type": "table", "bbox": [128, 626, 872, 886], "text": ""},
+{"id": "b11", "type": "footnote", "bbox": [128, 938, 835, 952], "text": "94 Maximum exposure is calculated at the principal amount of the borrowing guaranteed, plus one year's interest."},
+{"id": "b12", "type": "footer", "bbox": [572, 975, 922, 992], "text": "HM Treasury Annual Report & Accounts 2024–25"},
+{"id": "b13", "type": "footer", "bbox": [900, 975, 922, 992], "text": "195"}
+],
+"tables": [
+{"block_id": "b10", "title": null, "unit_text": "Maximum exposure £m94", "stub_header": "Project",
+"columns": [
+{"col_id": "c1", "header_path": ["Project"]},
+{"col_id": "c2", "header_path": ["Description"]},
+{"col_id": "c3", "header_path": ["Maximum exposure £m94", "March 2025"]},
+{"col_id": "c4", "header_path": ["Maximum exposure £m94", "March 2024"]},
+{"col_id": "c5", "header_path": ["Projected end date"]}],
+"rows": [
+{"row_id": "r1", "label": "Mortgage guarantees", "note_ref": null, "is_section_heading": false},
+{"row_id": "r2", "label": "Total for mortgage guarantee schemes", "note_ref": null, "is_section_heading": false},
+{"row_id": "r3", "label": "Mersey Gateway", "note_ref": null, "is_section_heading": false},
+{"row_id": "r4", "label": "“Uliving@ Gloucestershire”", "note_ref": null, "is_section_heading": false}],
+"cells": [
+{"row_id": "r1", "col_id": "c1", "raw": "Mortgage guarantees"},
+{"row_id": "r1", "col_id": "c2", "raw": "Guarantees eligible household mortgages."},
+{"row_id": "r1", "col_id": "c3", "raw": "1,149"},
+{"row_id": "r1", "col_id": "c4", "raw": "949"},
+{"row_id": "r1", "col_id": "c5", "raw": "Jun-2032"},
+{"row_id": "r2", "col_id": "c1", "raw": ""},
+{"row_id": "r2", "col_id": "c2", "raw": "Total for mortgage guarantee schemes"},
+{"row_id": "r2", "col_id": "c3", "raw": "1,149"},
+{"row_id": "r2", "col_id": "c4", "raw": "949"},
+{"row_id": "r2", "col_id": "c5", "raw": ""},
+{"row_id": "r3", "col_id": "c1", "raw": "Mersey Gateway"},
+{"row_id": "r3", "col_id": "c2", "raw": "Guarantee that underpins the issuance of bonds to fund the construction of a bridge over the River Mersey. The guarantee was issued in April 2014."},
+{"row_id": "r3", "col_id": "c3", "raw": "266"},
+{"row_id": "r3", "col_id": "c4", "raw": "266"},
+{"row_id": "r3", "col_id": "c5", "raw": "Mar-2043"},
+{"row_id": "r4", "col_id": "c1", "raw": "“Uliving@ Gloucestershire”"},
+{"row_id": "r4", "col_id": "c2", "raw": "Guarantees debt issued to finance the construction of a student village at the University of Gloucestershire's Pittville Campus and the refurbishment of existing student facilities at the site. The guarantee was issued in January 2016."},
+{"row_id": "r4", "col_id": "c3", "raw": "39"},
+{"row_id": "r4", "col_id": "c4", "raw": "40"},
+{"row_id": "r4", "col_id": "c5", "raw": "Sep-2051"}]}
+],
+"figures": [],
+"uncertain": []
+}

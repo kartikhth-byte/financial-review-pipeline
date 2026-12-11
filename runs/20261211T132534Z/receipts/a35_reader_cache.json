@@ -1,0 +1,20 @@
+{
+ "stage": "a35_reader_cache",
+ "status": "ok",
+ "written_at": "2026-12-11T13:30:21+0000",
+ "host": "49db84f9b41a",
+ "reason": null,
+ "cache": "/workspace/final/pipeline_final/runs/20261211T072905Z",
+ "pages": 254,
+ "identical_pages": 254,
+ "pages_differing": [],
+ "match_method": {
+  "pixel_hash": 254
+ },
+ "outputs_copied": {
+  "reader1_paddle": 254,
+  "reader2_sonnet": 254,
+  "reader2_claude": 253
+ },
+ "summary": "254/254 pages identical to the cached run; copied {'reader1_paddle': 254, 'reader2_sonnet': 254, 'reader2_claude': 253}"
+}

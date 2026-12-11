@@ -1,0 +1,401 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p147.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Consolidated Statement of Cashflows (SoCF)",
+            "block_bbox": [
+                321,
+                151,
+                2253,
+                253
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    151.0
+                ],
+                [
+                    2253.0,
+                    151.0
+                ],
+                [
+                    2253.0,
+                    253.0
+                ],
+                [
+                    321.0,
+                    253.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "For the period ended 31 March 2025",
+            "block_bbox": [
+                325,
+                478,
+                1255,
+                539
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    325.0,
+                    478.0
+                ],
+                [
+                    1255.0,
+                    478.0
+                ],
+                [
+                    1255.0,
+                    539.0
+                ],
+                [
+                    325.0,
+                    539.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td rowspan=\"2\">In £m</td><td rowspan=\"2\">Note</td><td colspan=\"2\">2024-25</td><td colspan=\"2\">2023-24</td></tr><tr><td>Core Department &amp; Agencies</td><td>Departmental Group</td><td>Core Department &amp; Agencies</td><td>Departmental Group</td></tr><tr><td>Cash flows from operating activities</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Net operating income/(expenditure) before financing</td><td>SoCNE</td><td>(2,599)</td><td>(2,641)</td><td>567</td><td>668</td></tr><tr><td>Adjustments for non-cash transactions</td><td>26</td><td>1,941</td><td>2,147</td><td>(786)</td><td>(597)</td></tr><tr><td>Changes in working capital</td><td></td><td>952</td><td>1,154</td><td>(661)</td><td>(802)</td></tr><tr><td>Corporation tax paid</td><td></td><td>–</td><td>(79)</td><td>–</td><td>(71)</td></tr><tr><td>Use of provisions</td><td>19</td><td>(1,903)</td><td>(2,073)</td><td>(7,094)</td><td>(7,208)</td></tr><tr><td>Net cash flows from operating activities</td><td></td><td>(1,609)</td><td>(1,492)</td><td>(7,974)</td><td>(8,010)</td></tr><tr><td>Cash flows from investing activities</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Proceeds/(payments): derivatives</td><td>13</td><td>(36,323)</td><td>(36,271)</td><td>(44,549)</td><td>(44,395)</td></tr><tr><td>Proceeds: sale of shares</td><td>11</td><td>8,156</td><td>8,156</td><td>3,484</td><td>3,484</td></tr><tr><td>UK listed entities</td><td></td><td>–</td><td>552</td><td>–</td><td>356</td></tr><tr><td>Proceeds: sale of investment securities and other assets</td><td></td><td>465</td><td>645</td><td>676</td><td>923</td></tr><tr><td>Proceeds: interest, dividend and other finance income</td><td></td><td>(1,589)</td><td>(9,037)</td><td>(968)</td><td>(6,186)</td></tr><tr><td>Purchases: financial assets</td><td></td><td>230</td><td>6,775</td><td>387</td><td>5,285</td></tr><tr><td>Proceeds: repayment of financial assets</td><td></td><td>(7)</td><td>42</td><td>(9)</td><td>(18)</td></tr><tr><td>Other investing activities</td><td></td><td>(29,068)</td><td>(29,138)</td><td>(40,979)</td><td>(40,551)</td></tr><tr><td>Net cash inflow from investing activities</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Cash flows from financing activities</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Cash from the Consolidated Fund (non-supply)</td><td></td><td>5</td><td>5</td><td>5</td><td>5</td></tr><tr><td>Cash from the Consolidated Fund (supply) – current year</td><td></td><td>34,950</td><td>34,950</td><td>50,350</td><td>50,350</td></tr><tr><td>Advances from the Contingencies Fund</td><td></td><td>753</td><td>753</td><td>–</td><td>–</td></tr><tr><td>Repayments to the Contingencies Fund</td><td></td><td>(753)</td><td>(753)</td><td>–</td><td>–</td></tr><tr><td>Dividends paid</td><td></td><td>–</td><td>(97)</td><td>–</td><td>(33)</td></tr><tr><td>Capital element of leases</td><td></td><td>(6)</td><td>(8)</td><td>(8)</td><td>(12)</td></tr><tr><td>Net cash flows from financing</td><td></td><td>34,949</td><td>34,850</td><td>50,347</td><td>50,310</td></tr><tr><td>Net increase in cash and cash equivalents before adjustments</td><td></td><td>4,272</td><td>4,220</td><td>1,394</td><td>1,749</td></tr><tr><td>Payments of receipts due to the Consolidated Fund</td><td>SoCTE</td><td>(172)</td><td>(172)</td><td>(245)</td><td>(245)</td></tr><tr><td>Supply returned to the Consolidated Fund</td><td>SoCTE</td><td>(516)</td><td>(516)</td><td>–</td><td>–</td></tr><tr><td>Net increase/(decrease) in cash and cash equivalents after adjustments</td><td>8</td><td>3,584</td><td>3,532</td><td>1,149</td><td>1,504</td></tr><tr><td>Cash and cash equivalents at the beginning of the period</td><td>8</td><td>2,545</td><td>3,483</td><td>1,396</td><td>1,979</td></tr><tr><td>Cash and cash equivalents at the end of the period</td><td>8</td><td>6,129</td><td>7,015</td><td>2,545</td><td>3,483</td></tr></table>",
+            "block_bbox": [
+                324,
+                547,
+                2226,
+                2962
+            ],
+            "block_id": 2,
+            "block_order": null,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    324.0,
+                    547.0
+                ],
+                [
+                    2226.0,
+                    547.0
+                ],
+                [
+                    2226.0,
+                    2962.0
+                ],
+                [
+                    324.0,
+                    2962.0
+                ]
+            ]
+        },
+        {
+            "block_label": "vision_footnote",
+            "block_content": "The notes on pages 147 to 215 and Annex C form part of these accounts.",
+            "block_bbox": [
+                320,
+                3007,
+                1867,
+                3065
+            ],
+            "block_id": 3,
+            "block_order": null,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    3007.0
+                ],
+                [
+                    1867.0,
+                    3007.0
+                ],
+                [
+                    1867.0,
+                    3065.0
+                ],
+                [
+                    320.0,
+                    3065.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "146",
+            "block_bbox": [
+                216,
+                3205,
+                277,
+                3245
+            ],
+            "block_id": 4,
+            "block_order": null,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    216.0,
+                    3205.0
+                ],
+                [
+                    277.0,
+                    3205.0
+                ],
+                [
+                    277.0,
+                    3245.0
+                ],
+                [
+                    216.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                328,
+                3203,
+                1101,
+                3247
+            ],
+            "block_id": 5,
+            "block_order": null,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    328.0,
+                    3203.0
+                ],
+                [
+                    1101.0,
+                    3203.0
+                ],
+                [
+                    1101.0,
+                    3247.0
+                ],
+                [
+                    328.0,
+                    3247.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.7922393083572388,
+                "coordinate": [
+                    321,
+                    151,
+                    2253,
+                    253
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        321.0,
+                        151.0
+                    ],
+                    [
+                        2253.0,
+                        151.0
+                    ],
+                    [
+                        2253.0,
+                        253.0
+                    ],
+                    [
+                        321.0,
+                        253.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.7687621712684631,
+                "coordinate": [
+                    325,
+                    478,
+                    1255,
+                    539
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        325.0,
+                        478.0
+                    ],
+                    [
+                        1255.0,
+                        478.0
+                    ],
+                    [
+                        1255.0,
+                        539.0
+                    ],
+                    [
+                        325.0,
+                        539.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9815576076507568,
+                "coordinate": [
+                    324,
+                    547,
+                    2226,
+                    2962
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        324.0,
+                        547.0
+                    ],
+                    [
+                        2226.0,
+                        547.0
+                    ],
+                    [
+                        2226.0,
+                        2962.0
+                    ],
+                    [
+                        324.0,
+                        2962.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 24,
+                "label": "vision_footnote",
+                "score": 0.5771729350090027,
+                "coordinate": [
+                    320,
+                    3007,
+                    1867,
+                    3065
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        320.0,
+                        3007.0
+                    ],
+                    [
+                        1867.0,
+                        3007.0
+                    ],
+                    [
+                        1867.0,
+                        3065.0
+                    ],
+                    [
+                        320.0,
+                        3065.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7276129722595215,
+                "coordinate": [
+                    216,
+                    3205,
+                    277,
+                    3245
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        216.0,
+                        3205.0
+                    ],
+                    [
+                        277.0,
+                        3205.0
+                    ],
+                    [
+                        277.0,
+                        3245.0
+                    ],
+                    [
+                        216.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8334096074104309,
+                "coordinate": [
+                    328,
+                    3203,
+                    1101,
+                    3247
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        328.0,
+                        3203.0
+                    ],
+                    [
+                        1101.0,
+                        3203.0
+                    ],
+                    [
+                        1101.0,
+                        3247.0
+                    ],
+                    [
+                        328.0,
+                        3247.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

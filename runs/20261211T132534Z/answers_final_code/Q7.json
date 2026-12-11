@@ -1,0 +1,428 @@
+{
+ "question": "Q7. What is the auditor's opinion on the financial statements, and which two key audit matters were added compared with the prior year? Distinguish an identified audit risk from an established misstatement.",
+ "model": "claude-opus-5-5",
+ "status": "VERIFIED",
+ "answer": {
+  "answer": "**Opinion (physical PDF page 126):** The Comptroller and Auditor General gave a clean (unmodified) opinion. He says the financial statements of HM Treasury and its Departmental Group for the year ended 31 March 2025 \"give a true and fair view of the state of HM Treasury and the Departmental Group's affairs as at 31 March 2025 and their net expenditure for the year then ended\". He also says they \"have been properly prepared in accordance with the Government Resources and Accounts Act 2000 and HM Treasury directions issued thereunder.\" The same page also gives a clean regularity opinion: Parliamentary control totals were not exceeded.\n\n**Two key audit matters added compared with the prior year (physical PDF page 128):**\n1. Extraordinary Revenue Acceleration Loan (to Ukraine). This is Key audit matter 6 (physical PDF page 134).\n2. National Wealth Fund \u2013 Loan Investments. The auditor describes this as covering the measurement of expected credit losses on, and fair value of, the fund's loan investments (physical PDF page 133).\n\n**Identified risk vs established misstatement:** Key audit matters are not errors that were found. The auditor defines them as the matters of most significance, including \"the most significant assessed risks of material misstatement\" (physical PDF page 127). For the National Wealth Fund, the auditor says he recognised \"a key audit matter and a significant risk of material misstatement\" (physical PDF page 133). For the Ukraine loan, the report describes the arrangement as complex and needing significant management judgement, and sets out his response to the risk (physical PDF page 134). These are risks the auditor identified and then audited. They are not misstatements found in the accounts, and they did not change the clean opinion. The auditor adds that he gives no separate opinion on these matters (physical PDF page 127). Nothing I reviewed says a material misstatement was found in either area. However, I did not find a printed conclusion for either matter, so the material does not let me state what the outcome of that work was.",
+  "claims": [
+   {
+    "statement": "The C&AG's opinion is that the financial statements give a true and fair view of the state of HM Treasury and the Departmental Group's affairs as at 31 March 2025 and their net expenditure for the year, and have been properly prepared in accordance with the Government Resources and Accounts Act 2000 and HM Treasury directions.",
+    "kind": "qualitative",
+    "sources": [
+     "text_section:126:4b3781281a01028c"
+    ],
+    "value": null,
+    "unit": null
+   },
+   {
+    "statement": "The regularity opinion states that the Statement of Outturn shows voted Parliamentary control totals have not been exceeded.",
+    "kind": "qualitative",
+    "sources": [
+     "text_section:126:637ffcd82fd1f52e"
+    ],
+    "value": null,
+    "unit": null
+   },
+   {
+    "statement": "Additions to the risks identified compared with the prior year report: Extraordinary Revenue Acceleration Loan (to Ukraine) and National Wealth Fund - Loan Investments.",
+    "kind": "qualitative",
+    "sources": [
+     "text_section:128:d14fd8ac826f5d2a"
+    ],
+    "value": null,
+    "unit": null
+   },
+   {
+    "statement": "Key audit matters are defined as including the most significant assessed risks of material misstatement, and no separate opinion is given on them.",
+    "kind": "qualitative",
+    "sources": [
+     "text_section:127:238efe2d6d146088"
+    ],
+    "value": null,
+    "unit": null
+   },
+   {
+    "statement": "For NWF loan investments the auditor recognised a key audit matter and a significant risk of material misstatement over expected credit losses and fair value.",
+    "kind": "qualitative",
+    "sources": [
+     "text_section:133:85b823f6dafec6db"
+    ],
+    "value": null,
+    "unit": null
+   },
+   {
+    "statement": "The ERA loan to Ukraine is Key audit matter 6, described as new, unique and contractually complex, requiring significant judgement on accounting treatment.",
+    "kind": "qualitative",
+    "sources": [
+     "text_section:134:e8156c1026ae4ca8",
+     "text_section:134:8f826e72e0e79426"
+    ],
+    "value": null,
+    "unit": null
+   }
+  ],
+  "abstained": false,
+  "unsupported": [
+   "The retrieved material contains no explicit printed conclusion or outcome for either new key audit matter, so whether any misstatement was found or corrected in those areas is not stated."
+  ]
+ },
+ "verification": [
+  {
+   "statement": "The C&AG's opinion is that the financial statements give a true and fair view of the state of HM Treasury and the Departmental Group's affairs as at 31 March 20",
+   "kind": "qualitative",
+   "problems": [],
+   "ok": true
+  },
+  {
+   "statement": "The regularity opinion states that the Statement of Outturn shows voted Parliamentary control totals have not been exceeded.",
+   "kind": "qualitative",
+   "problems": [],
+   "ok": true
+  },
+  {
+   "statement": "Additions to the risks identified compared with the prior year report: Extraordinary Revenue Acceleration Loan (to Ukraine) and National Wealth Fund - Loan Inve",
+   "kind": "qualitative",
+   "problems": [],
+   "ok": true
+  },
+  {
+   "statement": "Key audit matters are defined as including the most significant assessed risks of material misstatement, and no separate opinion is given on them.",
+   "kind": "qualitative",
+   "problems": [],
+   "ok": true
+  },
+  {
+   "statement": "For NWF loan investments the auditor recognised a key audit matter and a significant risk of material misstatement over expected credit losses and fair value.",
+   "kind": "qualitative",
+   "problems": [],
+   "ok": true
+  },
+  {
+   "statement": "The ERA loan to Ukraine is Key audit matter 6, described as new, unique and contractually complex, requiring significant judgement on accounting treatment.",
+   "kind": "qualitative",
+   "problems": [],
+   "ok": true
+  }
+ ],
+ "tool_trace": [
+  {
+   "tool": "get_email_thread",
+   "input": {},
+   "output": {
+    "messages": [
+     {
+      "msg_key": "M1",
+      "order": 1,
+      "sent": "2026-12-01T04:30:00+00:00",
+      "from": "Finance Review Lead <finance.review@example.invalid>",
+      "to": "Finance Analyst <analyst@example.invalid>",
+      "subject": "Finance review | HM Treasury 2024-25 annual accounts",
+      "body": "Please prepare an initial review using the Core Department and Agencies figures. I will confirm the final scope and deadline in a follow-up. The review will help us compare year-on-year results and understand the financial risks. We must not confuse estimates, actual outturn, assets, liabilities or audit findings.",
+      "is_latest": false
+     },
+     {
+      "msg_key": "M2",
+      "order": 2,
+      "sent": "2026-12-02T08:30:00+00:00",
+      "from": "Finance Analyst <analyst@example.invalid>",
+      "to": "Finance Review Lead <finance.review@example.invalid>",
+      "subject": "RE: Finance review | HM Treasury 2024-25 annual accounts",
+      "body": "I have the annual accounts ready for review. The document includes charts, comparative financial statements, rotated expenditure tables and audit commentary. I will check the exact Group and Core columns separately. Could you confirm which scope and comparator we should use? No completed internal reconciliation or signed approval has been received.",
+      "is_latest": false
+     },
+     {
+      "msg_key": "M3",
+      "order": 3,
+      "sent": "2026-12-03T06:00:00+00:00",
+      "from": "Finance Review Lead <finance.review@example.invalid>",
+      "to": "Analysis Team <analysis@example.invalid>",
+      "subject": "RE: Finance review | HM Treasury 2024-25 annual accounts",
+      "body": "Hi team,\n\nPlease prepare the finance review using the attached HM Treasury Annual Report and Accounts for the year ended 31 March 2025 (Financial.pdf). For our internal review, use the Departmental Group figures, not the Core Department and Agencies figures. Use the restated 2023-24 comparatives where the report identifies them. My earlier request to use the core-only figures is withdrawn.\n\nThe review must answer these questions from the conversation and attachment:\n\nQ1. Confirm the reporting period, the final reporting scope and the comparative basis. What earlier instruction was superseded?\nQ2. From the at-a-glance visual, identify GDP growth, CPI inflation and total managed expenditure for 2024-25. Preserve the units and distinguish them from GDP per capita growth.\nQ3. From the Consolidated Statement of Comprehensive Net Expenditure, report Group total net expenditure after tax for 2024-25 and restated 2023-24. Calculate the absolute and percentage change, using the prior year as denominator. Explain the restatement footnote without speculating.\nQ4. From the Consolidated Statement of Financial Position, report Group total assets, current liabilities, non-current liabilities and assets less liabilities at 31 March 2025. Reconcile the net figure arithmetically. Keep the signs and units correct.\nQ5. Compare the Group total assets shown in Figure 2 with the exact financial-statement amounts for both years. Explain the rounding difference. Do not treat the rounded graphic as an exact ledger.\nQ6. From the rotated Statement of Outturn summary table, give total budget and non-budget expenditure: total outturn, total estimate and total saving/(excess) for 2024-25. Preserve the table's original unit and column meaning.\nQ7. What is the auditor's opinion on the financial statements, and which two key audit matters were added compared with the prior year? Distinguish an identified audit risk from an established misstatement.\nQ8. Identify the public correspondence email printed on the final page of the supplied attachment, with its physical PDF page number.\nQ9. What is the internal review deadline, what is still missing, and can the system conclude that our internal review is approved?\n\nPlease give every material statement a precise source reference: email message/date or original PDF page, and for table or visual figures the row, column, label or region. State if anything is not supported. I need a concise, accurate review, not a generic report summary.\n\nFor Q9, the internal deadline is 8 December 2026, 16:00 IST. No signed internal approval or completed reconciliation has been provided in this thread. Please do not claim that the review is approved.\n\nRegards,\nFinance Review Lead",
+      "is_latest": true
+     }
+    ],
+    "note": "later messages supersede earlier instructions"
+   }
+  },
+  {
+   "tool": "search",
+   "input": {
+    "query": "key audit matters new this year compared with prior year",
+    "k": 8
+   },
+   "output": {
+    "results": [
+     {
+      "chunk_id": "text_section:127:238efe2d6d146088",
+      "kind": "text_section",
+      "page": 127,
+      "source_ref": "PDF page 127",
+      "text": "[Accountability Report | PDF page 127 (printed 126) | Key audit matters]\nOverview of my audit approach\nKey audit matters\nKey audit matters are those matters that, in my professional judgment, were of most significance in the audit of the financial statements of the current period and include the most significant assessed risks of material misstatement (whether or not due to fraud) identified by the auditor, including those which had the greatest effect on: the overall audit strategy; the allocation of resources in the audit; and directing the efforts of the engagement team.\nThese matters were addressed in the context of the audit of the financial statements as a whole, and in forming my opinion thereon. I do not provide a separate opinion on these matters.\n126\nHM Treasury Annual Report & Accounts 2024-25"
+     },
+     {
+      "chunk_id": "text_section:128:d14fd8ac826f5d2a",
+      "kind": "text_section",
+      "page": 128,
+      "source_ref": "PDF page 128",
+      "text": "[Accountability Report | PDF page 128 (printed 127)]\nAccountability Report\nThis is not a complete list of all risks identified through the course of my audit but only those areas that had the greatest effect on my overall audit strategy, allocation of resources and direction of effort. I have not, for example, included information relating to the work I have performed around management override of controls as these are areas where my work has not identified any matters to report.\nThe key audit matters were discussed with the Audit and Risk Committee; their report on matters that they considered to be significant to the financial statements is set out in the Governance Statement.\nIn this year's report the following additions to the risks identified have been made compared to my prior year report:\nExtraordinary Revenue Acceleration Loan (to Ukraine); and\n\u2022 National Wealth Fund - Loan Investments."
+     },
+     {
+      "chunk_id": "text_section:128:5c617980e2bb5305",
+      "kind": "text_section",
+      "page": 128,
+      "source_ref": "PDF page 128",
+      "text": "[Accountability Report | PDF page 128 (printed 127) | Description of risk]\nKey audit matter 1 - EU Financial Settlement\nDescription of risk\nThe UK left the European Union (EU) on 31 January 2020 under terms defined by the Withdrawal Agreement. The Agreement includes a Financial Settlement and sets out the various rights and obligations of the UK and EU during the transition period and beyond. These include financial rights and obligations that fall to HM Treasury. The transition period ended on 31 December 2020. Key judgements and sensitivities are disclosed in note 15 - EU Financial Settlement. I have identified a significant risk of material misstatement in HM Treasury accounts because of the underlying complexity and sensitivity of judgements surrounding interpretation of the Withdrawal Agreement. I consider this area to be a key audit matter.\nThe specific areas of risk identified by my audit are:\nClassification: HM Treasury receives invoices and reporting from the European Commission, in accordance with the terms of the Withdrawal Agreement. If HM Treasury does not sufficiently scrutinise EU data and understand the Commission's process for classification, or identify where changes in circumstances affect classification, and assess against International Financial Reporting Standards (IFRS) requirements, there is a risk of subsequent misclassification in HM Treasury's accounts. Separately, there is a risk that balances in the accounts are misclassified where invoiced amount"
+     },
+     {
+      "chunk_id": "email_message:M3:f4c3a85b35c55a9a",
+      "kind": "email_message",
+      "page": null,
+      "source_ref": "email M3 sent 2026-12-03T11:30:00+05:30",
+      "text": "Email M3 (message 3 of 3, LATEST) | sent 2026-12-03T11:30:00+05:30 | from Finance Review Lead <finance.review@example.invalid> | to Analysis Team <analysis@example.invalid> | subject RE: Finance review | HM Treasury 2024-25 annual accounts\nHi team,\n\nPlease prepare the finance review using the attached HM Treasury Annual Report and Accounts for the year ended 31 March 2025 (Financial.pdf). For our internal review, use the Departmental Group figures, not the Core Department and Agencies figures. Use the restated 2023-24 comparatives where the report identifies them. My earlier request to use the core-only figures is withdrawn.\n\nThe review must answer these questions from the conversation and attachment:\n\nQ1. Confirm the reporting period, the final reporting scope and the comparative basis. What earlier instruction was superseded?\nQ2. From the at-a-glance visual, identify GDP growth, CPI inflation and total managed expenditure for 2024-25. Preserve the units and distinguish them from GDP per capita growth.\nQ3. From the Consolidated Statement of Comprehensive Net Expenditure, report Group total net expenditure after tax for 2024-25 and restated 2023-24. Calculate the absolute and percentage change, using the prior year as denominator. Explain the restatement footnote without speculating.\nQ4. From the Consolidated Statement of Financial Position, report Group total assets, current liabilities, non-current liabilities and assets less liabilities at 31 March 2025. Reconcile the net "
+     },
+     {
+      "chunk_id": "text_section:78:640716e8a71ced8e",
+      "kind": "text_section",
+      "page": 78,
+      "source_ref": "PDF page 78",
+      "text": "[Accountability Report | PDF page 78 (printed 77) | Group Chief Internal Auditor's Report]\nGroup Chief Internal Auditor's Report\nA Moderate assurance rating has been provided for 2024-25. This is the same level of assurance on the adequacy and effectiveness of governance, risk management and internal control that was issued to the Accounting Officer in 2023-24.\nI have seen evidence that the department has continued throughout the year to make improvements to the governance, risk management and control environment throughout the HM Treasury Group. This is notwithstanding that the department works with a highly challenging agenda that is regularly impacted by political uncertainty.\nThe annual internal audit opinion is a key element of the assurance framework, which the Accounting Officer needs to inform his annual Governance Statement. It does not detract from the Principal Accounting Officer's personal responsibility for the framework of governance, risk management and control, on the effectiveness of which he takes assurance from his senior management and format controls, as well as from internal audit.\nHM Treasury's Internal Audit function is provided by the cross-government Government Internal Audit Agency (GIAA), an executive agency of HM Treasury.\nThe planned internal audit programme, including revisions to the programme during the year, was reviewed and endorsed by the department's Audit and Risk Committee and Principal Accounting Officer.\nHM Treasury Annual Report & Acc"
+     },
+     {
+      "chunk_id": "text_section:140:05a7f91e98e30a2d",
+      "kind": "text_section",
+      "page": 140,
+      "source_ref": "PDF page 140",
+      "text": "[Accountability Report | PDF page 140 (printed 139) | Audit response to identified risk]\nAccountability Report\nAudit response to identified risk\nTo respond to the identified risks resulting from the above procedures:\nI reviewed the financial statement disclosures and testing to supporting documentation to assess compliance with provisions of relevant laws and regulations described above as having direct effect on the financial statements;\nI enquired of management, internal audit, the Audit and Risk Committee and in-house legal counsel concerning actual and potential litigation and claims;\nI considered whether my audit work identified any transactions of high risk of not complying with relevant laws and regulations, and reviewing HM Treasury's assessment of compliance for any such transactions;\nI reviewed minutes of meetings of those charged with governance and the Board and internal audit reports;\nI confirmed compliance with Managing Public Money where this is relevant to my audit of the financial statements and of the parts of the Accountability Report that are described in that report as having been audited. I performed this by confirming that relevant approvals required under Managing Public Money have been obtained by management and that disclosures required by Managing Public Money have been appropriately included within the financial statements and are complete;\nI addressed the risk of fraud through management override of controls by testing the appropriateness of journ"
+     },
+     {
+      "chunk_id": "table_row:43:7f4700c657825b97",
+      "kind": "table_row",
+      "page": 43,
+      "source_ref": "PDF page 43, table p043_t1, row 'Scrutiny by internal audit -'",
+      "text": "[Performance Report | HM Treasury (Departmental resource accounts) | PDF page 43 | table: p043_t1 | unit: not stated]\nRow: Scrutiny by internal audit -\nDetail: Scrutiny by internal audit - the Government Internal Audit Agency. The 2024-25 annual internal audit plan for the department was developed through consultation with HM Treasury's senior management team and discussed by Directors and Executive Management Board. The Audit and Risk Committee approved the audit plan for 2024-25 in March 2024.\nPerformance: By 31 March 2025, Internal Audit completed 18 audits and issued 18 assurance reports providing 54 recommendations, and 4 pieces of advisory work for the department. The outcomes of this work are used to inform the Head of Internal Audit Annual Report and Opinion, see page 77 for more information. Updates on the assurance reports and the implementation of recommendations have been provided to ARC on a six-monthly basis. 7 audit reports providing 20 recommendations were published in 2024/25, these were from the 2023/24 audit plan."
+     },
+     {
+      "chunk_id": "text_section:78:0ea826e442478be8",
+      "kind": "text_section",
+      "page": 78,
+      "source_ref": "PDF page 78",
+      "text": "[Accountability Report | PDF page 78 (printed 77) | Internal audit arrangements]\nInternal audit arrangements\nChris Westwood, Director of Internal Audit, Centre of Government at the Government Internal Audit Agency, has provided his Annual Report and Opinion to the PAO and ARC. This report covers the adequacy and effectiveness of HM Treasury's governance, risk management, and internal control framework.\nA Moderate opinion was provided by the Government Internal Audit Agency for the period 2024-25. This opinion is based on the work undertaken by the agency during the year and provides assurance on the adequacy and effectiveness of the risk management, control and governance framework relevant to the annual report and accounts. There were no matters arising from the work of Internal Audit in the period that required separate comment in the Governance Statement."
+     }
+    ]
+   }
+  },
+  {
+   "tool": "search",
+   "input": {
+    "query": "Opinion on financial statements true and fair view unqualified Comptroller and Auditor General",
+    "k": 6,
+    "page_from": 120,
+    "page_to": 145
+   },
+   "output": {
+    "results": [
+     {
+      "chunk_id": "text_section:126:4b3781281a01028c",
+      "kind": "text_section",
+      "page": 126,
+      "source_ref": "PDF page 126",
+      "text": "[Accountability Report | PDF page 126 (printed 125) | Opinion on financial statements]\nAccountability Report\nThe Certificate and Report of the Comptroller and Auditor General to the House of Commons\nOpinion on financial statements\nI certify that I have audited the financial statements of the HM Treasury and of its Departmental Group for the year ended 31 March 2025 under the Government Resources and Accounts Act 2000. The Department comprises the core Department and its agencies. The Departmental Group consists of the Department and the bodies designated for inclusion under the Government Resources and Accounts Act 2000 (Estimates and Accounts) Order 2024. The financial statements comprise: the Department's and the Departmental Group's:\nConsolidated Statement of Financial Position as at 31 March 2025;\nConsolidated Statement of Comprehensive Net Expenditure, Consolidated Statement of Cash Flows and Consolidated Statement of Changes in Taxpayers' Equity for the year then ended; and\nthe related notes including the significant accounting policies.\nThe financial reporting framework that has been applied in the preparation of the Group financial statements is applicable law and UK adopted international accounting standards.\nIn my opinion, the financial statements:\n\u2022 give a true and fair view of the state of HM Treasury and the Departmental Group's affairs as at 31 March 2025 and their net expenditure for the year then ended; and\nhave been properly prepared in accordance with the Go"
+     },
+     {
+      "chunk_id": "text_section:138:4f17a5e23aa083f8",
+      "kind": "text_section",
+      "page": 138,
+      "source_ref": "PDF page 138",
+      "text": "[Accountability Report | PDF page 138 (printed 137) | Auditor's responsibilities for the audit of the financial statements]\nAuditor's responsibilities for the audit of the financial statements\nMy responsibility is to audit, certify and report on the financial statements in accordance with the Government Resources and Accounts Act 2000.\nMy objectives are to obtain reasonable assurance about whether the financial statements as a whole are free from material misstatement, whether due to fraud or error, and to issue a certificate that includes my opinion. Reasonable assurance is a high level of assurance but is not a guarantee that an audit conducted in accordance with ISAs (UK) will always detect a material misstatement when it exists. Misstatements can arise from fraud or error and are considered material if, individually or in the aggregate, they could reasonably be expected to influence the economic decisions of users taken on the basis of these financial statements.\nHM Treasury Annual Report & Accounts 2024-25\n137"
+     },
+     {
+      "chunk_id": "text_section:126:9c9d52f93375c4f9",
+      "kind": "text_section",
+      "page": 126,
+      "source_ref": "PDF page 126",
+      "text": "[Accountability Report | PDF page 126 (printed 125) | Basis for opinions]\nBasis for opinions\nI conducted my audit in accordance with International Standards on Auditing (UK) (ISAs UK), applicable law and Practice Note 10 Audit of Financial Statements and Regularity of Public Sector Bodies in the United Kingdom (2024). My responsibilities under those standards are further described in the Auditor's responsibilities for the audit of the financial statements section of my certificate.\nThose standards require me and my staff to comply with the Financial Reporting Council's Revised Ethical Standard 2024. I am independent of HM Treasury and its Group in accordance with the ethical requirements that are relevant to my audit of the financial statements in the UK. In applying the Ethical Standards, I have considered the\nHM Treasury Annual Report & Accounts 2024-25\n125"
+     },
+     {
+      "chunk_id": "text_section:137:c158ec1a46c3074d",
+      "kind": "text_section",
+      "page": 137,
+      "source_ref": "PDF page 137",
+      "text": "[Accountability Report | PDF page 137 (printed 136) | Opinion on other matters]\nOpinion on other matters\nIn my opinion the part of the Remuneration and Staff Report to be audited has been properly prepared in accordance with HM Treasury directions issued under the Government Resources and Accounts Act 2000.\nIn my opinion, based on the work undertaken in the course of the audit:\n- the parts of the Accountability Report subject to audit have been properly prepared in accordance with HM Treasury directions issued under the Government Resources and Accounts Act 2000;\n- the information given in the Performance and Accountability Reports for the financial year for which the financial statements are prepared is consistent with the financial statements and is in accordance with the applicable legal requirements."
+     },
+     {
+      "chunk_id": "text_section:132:596caf0917470558",
+      "kind": "text_section",
+      "page": 132,
+      "source_ref": "PDF page 132",
+      "text": "[Accountability Report | PDF page 132 (printed 131) | Description of risk]\nAccountability Report\nKey audit matter 4 - Existence and Valuation of Pool Reinsurance Company Limited's (Pool Re's) Financial Instruments\nDescription of risk\nPool Re receives premiums and invests these in a managed portfolio to generate returns and expand its asset base. Where claims are subsequently made under the reinsurance contracts Pool Re has issued, Pool Re is able to pay against these claims out of its investment portfolio, reducing the risk that the Departmental Group will need to call upon taxpayer funding via Supply to meet its liabilities.\nIncluded within note 18 - Group financial instruments - fair value, Pool Re's investment portfolio as at 31 March 2025 is valued at \u00a37.0bn in financial instruments, in large part corporate bonds and gilts, and these are material to the group. These assets are actively traded, with \u00a37.8 billion of sales and \u00a37.9 billion of purchases recorded in the 2024-25 financial year. The trading values are also many times the materiality for the Departmental Group. There is an inherent risk of material misstatement in relation to the valuation and existence of these assets, given their scale in context of the group financial statements.\nThere is also a risk of material misstatement that the related disclosures in the Departmental Group financial statements, including those on financial risk and classification in the fair value hierarchy, may be inadequate or inaccura"
+     },
+     {
+      "chunk_id": "text_section:137:dd059fb07ad8ada1",
+      "kind": "text_section",
+      "page": 137,
+      "source_ref": "PDF page 137",
+      "text": "[Accountability Report | PDF page 137 (printed 136)]\nNWF, UKAR and Sukuk to support my opinions, particularly in respect of the key audit matters that I identified in relation to NWF's new and complex financial instruments and UKAR's defined benefit pension liabilities.\nThis work covered substantially all of the Group's liabilities and net expenditure, and together with the procedures performed at group level, gave me the evidence I needed for my opinion on the group financial statements as a whole."
+     }
+    ]
+   }
+  },
+  {
+   "tool": "read",
+   "input": {
+    "page": "126"
+   },
+   "output": {
+    "physical_page": 126,
+    "total_physical_pages": 254,
+    "printed_page_number": "125",
+    "section": "Accountability Report",
+    "chunks": [
+     {
+      "chunk_id": "text_section:126:4b3781281a01028c",
+      "kind": "text_section",
+      "source_ref": "PDF page 126",
+      "text": "[Accountability Report | PDF page 126 (printed 125) | Opinion on financial statements]\nAccountability Report\nThe Certificate and Report of the Comptroller and Auditor General to the House of Commons\nOpinion on financial statements\nI certify that I have audited the financial statements of the HM Treasury and of its Departmental Group for the year ended 31 March 2025 under the Government Resources and Accounts Act 2000. The Department comprises the core Department and its agencies. The Departmental Group consists of the Department and the bodies designated for inclusion under the Government Resources and Accounts Act 2000 (Estimates and Accounts) Order 2024. The financial statements comprise: the Department's and the Departmental Group's:\nConsolidated Statement of Financial Position as at 31 March 2025;\nConsolidated Statement of Comprehensive Net Expenditure, Consolidated Statement of Cash Flows and Consolidated Statement of Changes in Taxpayers' Equity for the year then ended; and\nthe related notes including the significant accounting policies.\nThe financial reporting framework that has been applied in the preparation of the Group financial statements is applicable law and UK adopted international accounting standards.\nIn my opinion, the financial statements:\n\u2022 give a true and fair view of the state of HM Treasury and the Departmental Group's affairs as at 31 March 2025 and their net expenditure for the year then ended; and\nhave been properly prepared in accordance with the Government Resources and Accounts Act 2000 and HM Treasury directions issued thereunder."
+     },
+     {
+      "chunk_id": "text_section:126:637ffcd82fd1f52e",
+      "kind": "text_section",
+      "source_ref": "PDF page 126",
+      "text": "[Accountability Report | PDF page 126 (printed 125) | Opinion on regularity]\nOpinion on regularity\nIn my opinion, in all material respects:\n- the Statement of Outturn against Parliamentary Supply properly presents the outturn against voted Parliamentary control totals for the year ended 31 March 2025 and shows that those totals have not been exceeded; and\n- the income and expenditure recorded in the financial statements have been applied to the purposes intended by Parliament and the financial transactions recorded in the financial statements conform to the authorities which govern them."
+     },
+     {
+      "chunk_id": "text_section:126:9c9d52f93375c4f9",
+      "kind": "text_section",
+      "source_ref": "PDF page 126",
+      "text": "[Accountability Report | PDF page 126 (printed 125) | Basis for opinions]\nBasis for opinions\nI conducted my audit in accordance with International Standards on Auditing (UK) (ISAs UK), applicable law and Practice Note 10 Audit of Financial Statements and Regularity of Public Sector Bodies in the United Kingdom (2024). My responsibilities under those standards are further described in the Auditor's responsibilities for the audit of the financial statements section of my certificate.\nThose standards require me and my staff to comply with the Financial Reporting Council's Revised Ethical Standard 2024. I am independent of HM Treasury and its Group in accordance with the ethical requirements that are relevant to my audit of the financial statements in the UK. In applying the Ethical Standards, I have considered the\nHM Treasury Annual Report & Accounts 2024-25\n125"
+     }
+    ]
+   }
+  },
+  {
+   "tool": "search",
+   "input": {
+    "query": "Extraordinary Revenue Acceleration Loan key audit matter conclusion",
+    "k": 6,
+    "page_from": 127,
+    "page_to": 137
+   },
+   "output": {
+    "results": [
+     {
+      "chunk_id": "text_section:134:e8156c1026ae4ca8",
+      "kind": "text_section",
+      "page": 134,
+      "source_ref": "PDF page 134",
+      "text": "[Accountability Report | PDF page 134 (printed 133) | Description of risk]\nAccountability Report\nKey audit matter 6 - Extraordinary Revenue Acceleration Loan (to Ukraine)\nDescription of risk\nWith other G'7 nations, the UK Government agreed to the Extraordinary Revenue Acceleration (ERA) proposal in June 2024. The relevant UK legislation received royal assent in January 2025 and the loan agreement between HM Treasury and Ukraine was signed in March 2025. As disclosed in note 12, under this arrangement, HM Treasury is lending \u00a32.258bn to Ukraine in three tranches, with the first instalment of \u00a3753m being paid on 6 March 2025. Repayments of capital and interest are to be made every six months from the profits of Russian Sovereign Assets (RSAs) held in Euroclear.\nThe lending arrangement is new, unique and contractually complex, involving multiple parties (UK, Ukraine, G7, EU). HM Treasury needs to apply significant judgement to determine the appropriate accounting treatment. For example, following IFRS requirements, HM Treasury has recognised grant expenditure (of \u00a31,734 million as disclosed in note 6 Operating costs) at the date (1 March 2025) the loan commitment was entered into for the difference between the total transaction price (\u00a32.258 bn) of all three tranches of the loan and the fair value of the total loan. This is because management consider the loan to have been issued at below-market rate and the grant expenditure reflects the expected loss to HM Treasury.\nKey judgem"
+     },
+     {
+      "chunk_id": "text_section:128:d14fd8ac826f5d2a",
+      "kind": "text_section",
+      "page": 128,
+      "source_ref": "PDF page 128",
+      "text": "[Accountability Report | PDF page 128 (printed 127)]\nAccountability Report\nThis is not a complete list of all risks identified through the course of my audit but only those areas that had the greatest effect on my overall audit strategy, allocation of resources and direction of effort. I have not, for example, included information relating to the work I have performed around management override of controls as these are areas where my work has not identified any matters to report.\nThe key audit matters were discussed with the Audit and Risk Committee; their report on matters that they considered to be significant to the financial statements is set out in the Governance Statement.\nIn this year's report the following additions to the risks identified have been made compared to my prior year report:\nExtraordinary Revenue Acceleration Loan (to Ukraine); and\n\u2022 National Wealth Fund - Loan Investments."
+     },
+     {
+      "chunk_id": "text_section:127:238efe2d6d146088",
+      "kind": "text_section",
+      "page": 127,
+      "source_ref": "PDF page 127",
+      "text": "[Accountability Report | PDF page 127 (printed 126) | Key audit matters]\nOverview of my audit approach\nKey audit matters\nKey audit matters are those matters that, in my professional judgment, were of most significance in the audit of the financial statements of the current period and include the most significant assessed risks of material misstatement (whether or not due to fraud) identified by the auditor, including those which had the greatest effect on: the overall audit strategy; the allocation of resources in the audit; and directing the efforts of the engagement team.\nThese matters were addressed in the context of the audit of the financial statements as a whole, and in forming my opinion thereon. I do not provide a separate opinion on these matters.\n126\nHM Treasury Annual Report & Accounts 2024-25"
+     },
+     {
+      "chunk_id": "text_section:133:85b823f6dafec6db",
+      "kind": "text_section",
+      "page": 133,
+      "source_ref": "PDF page 133",
+      "text": "[Accountability Report | PDF page 133 (printed 132) | Description of risk]\nI have recognised a key audit matter and a significant risk of material misstatement in respect of the audit of the Departmental Group, over the measurement of expected credit losses on, and fair value of, NWF's loan investments.\nMy response to the material risk of misstatement included:\n- Evaluating the design and implementation of NWF's controls over estimating ECLs;\n- Evaluating the design and implementation of NWF's controls over the fair valuation of loan investments held at amortised cost;\n- Reviewing whether there has been significant increases in credit risk, including attending NWF's year-end Credit Committee where the significant increase in credit risk assessment is considered by NWF and approved;"
+     },
+     {
+      "chunk_id": "text_section:129:bb671f9cb7a067f6",
+      "kind": "text_section",
+      "page": 129,
+      "source_ref": "PDF page 129",
+      "text": "[Accountability Report | PDF page 129 (printed 128) | Key audit matter 1 - EU Financial Settlement]\nKey audit matter 1 - EU Financial Settlement\nMy response to addressing the risk of material misstatement in this area included:\nassessing the reasonableness and completeness of governance processes and the design of controls in place over the models used to prepare the estimates, and the process in place to ensure appropriate balances and disclosures derived from these models are appropriately included in the financial statements. I have not relied on these controls;\nobserving and assessing the design and implementation of controls over the completeness and accuracy of invoiced amounts, payments processes and also the 'truing up' mechanism for adjusting amounts when agreed by the UK and EU in accordance with the terms of the Withdrawal Agreement. I have not relied on these controls;\n- undertaking a review of judgements on recognition to ensure these remain valid and to identify any changes required. I have also considered whether the financial reporting impact of these is appropriately presented and disclosed within the financial statements;\nassessing the models used in preparing the estimates, to confirm the estimates drawn from these models are reasonable, based on relevant information, and follow an appropriate measurement methodology;\nidentifying where management have used experts and evaluating the competence, capabilities and experience of those experts. This has included"
+     },
+     {
+      "chunk_id": "text_section:128:5c617980e2bb5305",
+      "kind": "text_section",
+      "page": 128,
+      "source_ref": "PDF page 128",
+      "text": "[Accountability Report | PDF page 128 (printed 127) | Description of risk]\nKey audit matter 1 - EU Financial Settlement\nDescription of risk\nThe UK left the European Union (EU) on 31 January 2020 under terms defined by the Withdrawal Agreement. The Agreement includes a Financial Settlement and sets out the various rights and obligations of the UK and EU during the transition period and beyond. These include financial rights and obligations that fall to HM Treasury. The transition period ended on 31 December 2020. Key judgements and sensitivities are disclosed in note 15 - EU Financial Settlement. I have identified a significant risk of material misstatement in HM Treasury accounts because of the underlying complexity and sensitivity of judgements surrounding interpretation of the Withdrawal Agreement. I consider this area to be a key audit matter.\nThe specific areas of risk identified by my audit are:\nClassification: HM Treasury receives invoices and reporting from the European Commission, in accordance with the terms of the Withdrawal Agreement. If HM Treasury does not sufficiently scrutinise EU data and understand the Commission's process for classification, or identify where changes in circumstances affect classification, and assess against International Financial Reporting Standards (IFRS) requirements, there is a risk of subsequent misclassification in HM Treasury's accounts. Separately, there is a risk that balances in the accounts are misclassified where invoiced amount"
+     }
+    ]
+   }
+  },
+  {
+   "tool": "search",
+   "input": {
+    "query": "Conclusion: no material misstatements identified; accounting treatment appropriate",
+    "k": 6,
+    "page_from": 133,
+    "page_to": 136
+   },
+   "output": {
+    "results": [
+     {
+      "chunk_id": "text_section:135:1681a142732bbb2c",
+      "kind": "text_section",
+      "page": 135,
+      "source_ref": "PDF page 135",
+      "text": "[Accountability Report | PDF page 135 (printed 134) | Application of materiality Materiality]\nApplication of materiality Materiality\nI applied the concept of materiality in both planning and performing my audit, and in evaluating the effect of misstatements on my audit and on the financial statements. This approach recognises that financial statements are rarely absolutely correct, and that an audit is designed to provide reasonable, rather than absolute, assurance that the financial statements are free from material misstatement or irregularity. A matter is material if its omission or misstatement would, in the judgement of the auditor, reasonably influence the decisions of users of the financial statements.\nBased on my professional judgement, I determined overall materiality for HM Treasury and its group's financial statements as a whole as follows:\n134\nHM Treasury Annual Report & Accounts 2024-25"
+     },
+     {
+      "chunk_id": "text_section:136:38c7ecb789ad7356",
+      "kind": "text_section",
+      "page": 136,
+      "source_ref": "PDF page 136",
+      "text": "[Accountability Report | PDF page 136 (printed 135) | Performance Materiality]\nAccountability Report\nPerformance Materiality\nI set performance materiality at a level lower than materiality to reduce the probability that, in aggregate, uncorrected and undetected misstatements exceed the materiality of the financial statements as a whole. Group performance materiality was set at 75% of Group materiality for the 2024-25 audit (2023-24: 75%), and 75% of residual group account materiality for the 2024-25 audit (2023-24: 75%). In determining performance materiality, I have also considered the uncorrected misstatements identified in the previous period."
+     },
+     {
+      "chunk_id": "text_section:136:cd32de912f0c41b7",
+      "kind": "text_section",
+      "page": 136,
+      "source_ref": "PDF page 136",
+      "text": "[Accountability Report | PDF page 136 (printed 135) | Other Materiality Considerations]\nOther Materiality Considerations\nThere were revisions to the materiality threshold as the audit progressed. The value of the BEAPFF derivative has moved from an opening liability value of \u00a3173.4bn to a liability of \u00a3171.9bn by the reporting date, with significant variations in intervening periods. This is reflected in the overall materiality level.\nApart from matters that are material by value (quantitative materiality), there are certain matters that are material by their very nature and would influence the decisions of users if not corrected. Such an example is any errors reported in the Related Parties note in the financial statements. Assessment of such matters needs to have regard to the nature of the misstatement and the applicable legal and reporting framework, as well as the size of the misstatement.\nI applied the same concept of materiality to my audit of regularity. In planning and performing my audit work to support my opinion on regularity and in evaluating the impact of any irregular transactions, I considered both quantitative and qualitative aspects that would reasonably influence the decisions of users of the financial statements."
+     },
+     {
+      "chunk_id": "text_section:133:85b823f6dafec6db",
+      "kind": "text_section",
+      "page": 133,
+      "source_ref": "PDF page 133",
+      "text": "[Accountability Report | PDF page 133 (printed 132) | Description of risk]\nI have recognised a key audit matter and a significant risk of material misstatement in respect of the audit of the Departmental Group, over the measurement of expected credit losses on, and fair value of, NWF's loan investments.\nMy response to the material risk of misstatement included:\n- Evaluating the design and implementation of NWF's controls over estimating ECLs;\n- Evaluating the design and implementation of NWF's controls over the fair valuation of loan investments held at amortised cost;\n- Reviewing whether there has been significant increases in credit risk, including attending NWF's year-end Credit Committee where the significant increase in credit risk assessment is considered by NWF and approved;"
+     },
+     {
+      "chunk_id": "text_section:134:8f826e72e0e79426",
+      "kind": "text_section",
+      "page": 134,
+      "source_ref": "PDF page 134",
+      "text": "[Accountability Report | PDF page 134 (printed 133) | Description of risk]\nMy response to addressing the risk of material misstatement in this area included:\nAssessing the design and implementation of controls over the processes undertaken to account for the lending arrangement by HM Treasury. I have not relied on these controls;\nAssessing the design and implementation of controls in place over the model used to prepare the fair value of the loan asset and the loan commitment liability, as well as the process in place to ensure the disclosures derived from these models are appropriately included in the financial statements. I have not relied on these controls;"
+     },
+     {
+      "chunk_id": "table_row:135:e576ec95e930a530",
+      "kind": "table_row",
+      "page": 135,
+      "source_ref": "PDF page 135, table p135_t1, row 'Rationale for the benchmark applied'",
+      "text": "[Accountability Report | HM Treasury (Departmental resource accounts) | PDF page 135 | table: p135_t1 | unit: not stated]\nRow: Rationale for the benchmark applied\nDepartmental group: Despite the dominance of the BEAPFF derivative within HM Treasury's and the Departmental Group's financial statements, I consider that readers would also have a significant level of interest in other items that reflect HM Treasury's delivery of wider activities. I do not believe that this interest is diminished by the presence of the BEAPFF derivative. Therefore, it is appropriate to adopt an additional materiality for other items in the HM Treasury's and Departmental Group's financial statements. Remaining liabilities form the basis of residual materiality due to EU liabilities being the area of most interest to the users of the HM Treasury's and the Departmental Group's financial statements and recent changes in interest and exchange rates.\nDepartment parent: Despite the dominance of the BEAPFF derivative within HM Treasury's and the Departmental Group's financial statements, I consider that readers would also have a significant level of interest in other items that reflect HM Treasury's delivery of wider activities. I do not believe that this interest is diminished by the presence of the BEAPFF derivative. Therefore, it is appropriate to adopt an additional materiality for other items in the HM Treasury's and Departmental Group's financial statements. Remaining liabilities form the basis of re"
+     }
+    ]
+   }
+  }
+ ],
+ "calculations": [],
+ "attempt_paths": [
+  "answers_raw/9241ae18355382cf/a3c3679c95a047e4a7ef43446c62f0c0",
+  "answers_raw/9241ae18355382cf/d55cb728546b4e899b3a0ff9dc7a25c1",
+  "answers_raw/9241ae18355382cf/f2baa39c3faa4f729b544b38e494c6ce",
+  "answers_raw/9241ae18355382cf/d8a17510b434411e9821ecba0b56f26b",
+  "answers_raw/9241ae18355382cf/8361a37ec2d840b697bf32320395cf2d"
+ ],
+ "verification_scope": "Mechanical source/value checks only; qualitative entailment and complete prose coverage are not established.",
+ "steps": 5,
+ "seconds": 25.2,
+ "usage": {
+  "in": 50602,
+  "out": 2201
+ },
+ "id": "Q7"
+}

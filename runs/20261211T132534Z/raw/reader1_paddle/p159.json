@@ -1,0 +1,401 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p159.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Working Capital",
+            "block_bbox": [
+                324,
+                152,
+                952,
+                239
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    324.0,
+                    152.0
+                ],
+                [
+                    952.0,
+                    152.0
+                ],
+                [
+                    952.0,
+                    239.0
+                ],
+                [
+                    324.0,
+                    239.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Accounting Policies: Financial assets and liabilities – Policies relevant to trade and other receivables and trade and other payables are set out on pages 164 and 176.",
+            "block_bbox": [
+                350,
+                299,
+                2055,
+                463
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    350.0,
+                    299.0
+                ],
+                [
+                    2055.0,
+                    299.0
+                ],
+                [
+                    2055.0,
+                    463.0
+                ],
+                [
+                    350.0,
+                    463.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "7. Trade and other receivables",
+            "block_bbox": [
+                323,
+                558,
+                1524,
+                637
+            ],
+            "block_id": 2,
+            "block_order": 3,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    323.0,
+                    558.0
+                ],
+                [
+                    1524.0,
+                    558.0
+                ],
+                [
+                    1524.0,
+                    637.0
+                ],
+                [
+                    323.0,
+                    637.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td rowspan=\"2\">In £m</td><td colspan=\"2\">2024-25</td><td colspan=\"2\">2023-24</td></tr><tr><td>Core Department &amp; Agencies</td><td>Departmental Group</td><td>Core Department &amp; Agencies</td><td>Departmental Group</td></tr><tr><td>Amounts falling due within one year:</td><td></td><td></td><td></td><td></td></tr><tr><td>Trade receivables</td><td>22</td><td>78</td><td>15</td><td>79</td></tr><tr><td>Accrued interest and dividend income</td><td>108</td><td>166</td><td>347</td><td>399</td></tr><tr><td>Reinsurance asset</td><td>-</td><td>47</td><td>-</td><td>41</td></tr><tr><td>Pool Re accrued income</td><td>269</td><td>-</td><td>193</td><td>-</td></tr><tr><td>Guarantee fees receivable</td><td>-</td><td>-</td><td>2</td><td>2</td></tr><tr><td>EU financial settlement</td><td>1,010</td><td>1,010</td><td>1,798</td><td>1,798</td></tr><tr><td>Other</td><td>12</td><td>55</td><td>30</td><td>132</td></tr><tr><td>Total current</td><td>1,421</td><td>1,356</td><td>2,385</td><td>2,451</td></tr><tr><td>Amounts falling due after more than one year:</td><td></td><td></td><td></td><td></td></tr><tr><td>Pool Re accrued income</td><td>288</td><td>-</td><td>273</td><td>-</td></tr><tr><td>Guarantee fees receivable</td><td>-</td><td>-</td><td>40</td><td>87</td></tr><tr><td>EU financial settlement</td><td>2,101</td><td>2,101</td><td>2,572</td><td>2,572</td></tr><tr><td>Sukuk deposit</td><td>-</td><td>500</td><td>-</td><td>500</td></tr><tr><td>Other</td><td>-</td><td>49</td><td>-</td><td>-</td></tr><tr><td>Total non-current</td><td>2,389</td><td>2,650</td><td>2,885</td><td>3,159</td></tr><tr><td>Total receivables</td><td>3,810</td><td>4,006</td><td>5,270</td><td>5,610</td></tr></table>",
+            "block_bbox": [
+                325,
+                646,
+                2226,
+                2044
+            ],
+            "block_id": 3,
+            "block_order": null,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    325.0,
+                    646.0
+                ],
+                [
+                    2226.0,
+                    646.0
+                ],
+                [
+                    2226.0,
+                    2044.0
+                ],
+                [
+                    325.0,
+                    2044.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "158",
+            "block_bbox": [
+                217,
+                3204,
+                275,
+                3245
+            ],
+            "block_id": 4,
+            "block_order": null,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    217.0,
+                    3204.0
+                ],
+                [
+                    275.0,
+                    3204.0
+                ],
+                [
+                    275.0,
+                    3245.0
+                ],
+                [
+                    217.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                327,
+                3205,
+                1100,
+                3247
+            ],
+            "block_id": 5,
+            "block_order": null,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    3205.0
+                ],
+                [
+                    1100.0,
+                    3205.0
+                ],
+                [
+                    1100.0,
+                    3247.0
+                ],
+                [
+                    327.0,
+                    3247.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.7256227731704712,
+                "coordinate": [
+                    324,
+                    152,
+                    952,
+                    239
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        324.0,
+                        152.0
+                    ],
+                    [
+                        952.0,
+                        152.0
+                    ],
+                    [
+                        952.0,
+                        239.0
+                    ],
+                    [
+                        324.0,
+                        239.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8968525528907776,
+                "coordinate": [
+                    350,
+                    299,
+                    2055,
+                    463
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        350.0,
+                        299.0
+                    ],
+                    [
+                        2055.0,
+                        299.0
+                    ],
+                    [
+                        2055.0,
+                        463.0
+                    ],
+                    [
+                        350.0,
+                        463.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.7177037000656128,
+                "coordinate": [
+                    323,
+                    558,
+                    1524,
+                    637
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        323.0,
+                        558.0
+                    ],
+                    [
+                        1524.0,
+                        558.0
+                    ],
+                    [
+                        1524.0,
+                        637.0
+                    ],
+                    [
+                        323.0,
+                        637.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9769846200942993,
+                "coordinate": [
+                    325,
+                    646,
+                    2226,
+                    2044
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        325.0,
+                        646.0
+                    ],
+                    [
+                        2226.0,
+                        646.0
+                    ],
+                    [
+                        2226.0,
+                        2044.0
+                    ],
+                    [
+                        325.0,
+                        2044.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7282649278640747,
+                "coordinate": [
+                    217,
+                    3204,
+                    275,
+                    3245
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        217.0,
+                        3204.0
+                    ],
+                    [
+                        275.0,
+                        3204.0
+                    ],
+                    [
+                        275.0,
+                        3245.0
+                    ],
+                    [
+                        217.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8304254412651062,
+                "coordinate": [
+                    327,
+                    3205,
+                    1100,
+                    3247
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        3205.0
+                    ],
+                    [
+                        1100.0,
+                        3205.0
+                    ],
+                    [
+                        1100.0,
+                        3247.0
+                    ],
+                    [
+                        327.0,
+                        3247.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

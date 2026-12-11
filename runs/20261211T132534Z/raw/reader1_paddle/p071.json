@@ -1,0 +1,461 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p071.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Board interests",
+            "block_bbox": [
+                324,
+                157,
+                731,
+                213
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    324.0,
+                    157.0
+                ],
+                [
+                    731.0,
+                    157.0
+                ],
+                [
+                    731.0,
+                    213.0
+                ],
+                [
+                    324.0,
+                    213.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Other Board member interests are shown below. Non-Executive Board Members (NEBMs) interests are set out in this document.",
+            "block_bbox": [
+                321,
+                229,
+                2070,
+                337
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    229.0
+                ],
+                [
+                    2070.0,
+                    229.0
+                ],
+                [
+                    2070.0,
+                    337.0
+                ],
+                [
+                    321.0,
+                    337.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>Non-Executive Board Members</td><td>Other roles</td></tr><tr><td>Lord Jonathan Hill $ ^{20} $</td><td>Chairman, Council of Management, Ditchley Foundation (from 1 November 2017).\\nSenior Adviser, Freshfields Bruckhaus Deringer.\\nDirectorship Supervisory Board Ice Endex.\\nAdviser, Banco Santander SA and Santander SA.\\nMember of International Advisory Panel to Iberdrola.\\nDirector, Centre for Policy Studies.\\nAdviser to VisaEurope and Member of Advisory Board of Visa Economic Empowerment Institute.\\nAdviser to Ice Endex.\\nTrustee, Axiom Maths.\\nMember of the Lords Financial Services Regulation Committee.</td></tr><tr><td>Zarin Patel</td><td>Non-Executive Director (NED) and Senior Independent Director; Chair of ARC; Member of Environment, Social and Governance, Remuneration and Nominations Committees at Pets at Home Group PLC (2021 to date).\\nNon-Executive Director and Chair of ARC at Hays plc (2023 to date).\\nNon-Executive Director, Chair of ARC, Member of Nominations and Remuneration Committee and Senior Independent Director $ ^{21} $ Anglian Water Services Limited (2018 to date).\\nTrustee and Chair of Audit and Risk Committee at National Trust (2018 to date).</td></tr><tr><td>Sir Edward Braham</td><td>Chair of M&amp;G plc (14 March 2022 to date).\\nChair, Lord Mayors Appeal (2025 – date).\\nTrustee and Chair-elect, Charities Aid Foundation (2025-date).\\nWarden, Goldsmith&#x27;s Company (date tbc).\\nTrustee of the Goldsmiths&#x27; Charity (2018 to 2025).\\nThe City UK:\\nChair of its International Trade and Investment Group and member of its Nominations and Remuneration Committee (2018 to date).\\nChair, Next Generation Leadership Council, (2025-date).\\nDirector (2018-2024).\\nCommissioner, Global Commission on Modern Slavery and Human Trafficking (2023 to date).\\nCity of London Corporation:\\nMember, competitiveness Advisory Board (2021-date).\\nMayoral and Shrieval Independent Panel for (2021 to date).\\nMember of the Advisory Council at Capital as a Force for Good (2021 to date).\\nMember, European Financial Services Roundtable (2022-date).\\nMember of the Court of the Goldsmiths Company (2011 to date).</td></tr></table>",
+            "block_bbox": [
+                324,
+                383,
+                2231,
+                2778
+            ],
+            "block_id": 2,
+            "block_order": null,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    324.0,
+                    383.0
+                ],
+                [
+                    2231.0,
+                    383.0
+                ],
+                [
+                    2231.0,
+                    2778.0
+                ],
+                [
+                    324.0,
+                    2778.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "20 Term came to an end 5 September 2024\n21 Zarin Patel became Senior Independent Director from 23 Jan 2024.",
+            "block_bbox": [
+                315,
+                3047,
+                1427,
+                3133
+            ],
+            "block_id": 3,
+            "block_order": null,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    315.0,
+                    3047.0
+                ],
+                [
+                    1427.0,
+                    3047.0
+                ],
+                [
+                    1427.0,
+                    3133.0
+                ],
+                [
+                    315.0,
+                    3133.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "70",
+            "block_bbox": [
+                219,
+                3204,
+                270,
+                3244
+            ],
+            "block_id": 4,
+            "block_order": null,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    219.0,
+                    3204.0
+                ],
+                [
+                    270.0,
+                    3204.0
+                ],
+                [
+                    270.0,
+                    3244.0
+                ],
+                [
+                    219.0,
+                    3244.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                327,
+                3205,
+                1101,
+                3246
+            ],
+            "block_id": 5,
+            "block_order": null,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    3205.0
+                ],
+                [
+                    1101.0,
+                    3205.0
+                ],
+                [
+                    1101.0,
+                    3246.0
+                ],
+                [
+                    327.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.7968139052391052,
+                "coordinate": [
+                    324,
+                    157,
+                    731,
+                    213
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        324.0,
+                        157.0
+                    ],
+                    [
+                        731.0,
+                        157.0
+                    ],
+                    [
+                        731.0,
+                        213.0
+                    ],
+                    [
+                        324.0,
+                        213.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8949450254440308,
+                "coordinate": [
+                    321,
+                    229,
+                    2070,
+                    337
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        321.0,
+                        229.0
+                    ],
+                    [
+                        2070.0,
+                        229.0
+                    ],
+                    [
+                        2070.0,
+                        337.0
+                    ],
+                    [
+                        321.0,
+                        337.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9792218804359436,
+                "coordinate": [
+                    324,
+                    383,
+                    2231,
+                    2778
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        324.0,
+                        383.0
+                    ],
+                    [
+                        2231.0,
+                        383.0
+                    ],
+                    [
+                        2231.0,
+                        2778.0
+                    ],
+                    [
+                        324.0,
+                        2778.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.6367406845092773,
+                "coordinate": [
+                    318,
+                    3055,
+                    1016,
+                    3096
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        318.0,
+                        3055.0
+                    ],
+                    [
+                        1016.0,
+                        3055.0
+                    ],
+                    [
+                        1016.0,
+                        3096.0
+                    ],
+                    [
+                        318.0,
+                        3096.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.3265913128852844,
+                "coordinate": [
+                    315,
+                    3047,
+                    1427,
+                    3133
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        315.0,
+                        3047.0
+                    ],
+                    [
+                        1427.0,
+                        3047.0
+                    ],
+                    [
+                        1427.0,
+                        3133.0
+                    ],
+                    [
+                        315.0,
+                        3133.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.70651775598526,
+                "coordinate": [
+                    321,
+                    3094,
+                    1429,
+                    3136
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        321.0,
+                        3094.0
+                    ],
+                    [
+                        1429.0,
+                        3094.0
+                    ],
+                    [
+                        1429.0,
+                        3136.0
+                    ],
+                    [
+                        321.0,
+                        3136.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7344100475311279,
+                "coordinate": [
+                    219,
+                    3204,
+                    270,
+                    3244
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        219.0,
+                        3204.0
+                    ],
+                    [
+                        270.0,
+                        3204.0
+                    ],
+                    [
+                        270.0,
+                        3244.0
+                    ],
+                    [
+                        219.0,
+                        3244.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8457364439964294,
+                "coordinate": [
+                    327,
+                    3205,
+                    1101,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        3205.0
+                    ],
+                    [
+                        1101.0,
+                        3205.0
+                    ],
+                    [
+                        1101.0,
+                        3246.0
+                    ],
+                    [
+                        327.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,1011 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p176.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "Financial Statements",
+            "block_bbox": [
+                1792,
+                48,
+                2154,
+                90
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    1792.0,
+                    48.0
+                ],
+                [
+                    2154.0,
+                    48.0
+                ],
+                [
+                    2154.0,
+                    90.0
+                ],
+                [
+                    1792.0,
+                    90.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "the present value of cash inflows that HM Treasury expects to receive based on current modelled profit expectations at a number of different EU sanction receipt dates; and",
+            "block_bbox": [
+                328,
+                158,
+                2142,
+                315
+            ],
+            "block_id": 1,
+            "block_order": 1,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    328.0,
+                    158.0
+                ],
+                [
+                    2142.0,
+                    158.0
+                ],
+                [
+                    2142.0,
+                    315.0
+                ],
+                [
+                    328.0,
+                    315.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "- the present value of cash expected to be paid in respect of year end loan commitments.",
+            "block_bbox": [
+                326,
+                334,
+                1850,
+                439
+            ],
+            "block_id": 2,
+            "block_order": 2,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    326.0,
+                    334.0
+                ],
+                [
+                    1850.0,
+                    334.0
+                ],
+                [
+                    1850.0,
+                    439.0
+                ],
+                [
+                    326.0,
+                    439.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "There remains a high level of uncertainty in the assigned risk-weighted probabilities, and the valuation of the loan asset and liability are highly sensitive to changes in these.",
+            "block_bbox": [
+                318,
+                479,
+                2187,
+                590
+            ],
+            "block_id": 3,
+            "block_order": 3,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    479.0
+                ],
+                [
+                    2187.0,
+                    479.0
+                ],
+                [
+                    2187.0,
+                    590.0
+                ],
+                [
+                    318.0,
+                    590.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The table below shows the present value of cumulative expected cashflows, assuming that between now and the date shown, current EU sanctions continue, all loans are advanced and no other status changes occur.",
+            "block_bbox": [
+                319,
+                628,
+                2180,
+                787
+            ],
+            "block_id": 4,
+            "block_order": 4,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    628.0
+                ],
+                [
+                    2180.0,
+                    628.0
+                ],
+                [
+                    2180.0,
+                    787.0
+                ],
+                [
+                    319.0,
+                    787.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Based on current predicted returns on immobilised Russian Sovereign assets, if no further loan commitments are paid out, HM Treasury may reasonably expect full repayment of the £753m advanced in year and the £753m in April 2025 within approximately eight years. If the third loan tranche is provided to Ukraine, based on current predicted returns, HM Treasury may reasonably expect full repayment within approximately twelve years.",
+            "block_bbox": [
+                318,
+                826,
+                2143,
+                1145
+            ],
+            "block_id": 5,
+            "block_order": 5,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    826.0
+                ],
+                [
+                    2143.0,
+                    826.0
+                ],
+                [
+                    2143.0,
+                    1145.0
+                ],
+                [
+                    318.0,
+                    1145.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td></td><td colspan=\"6\">EU Sanctions not renewed in:</td></tr><tr><td>£m</td><td>July 2025</td><td>January 2026</td><td>January 2027</td><td>January 2031</td><td>January 2036</td><td>January 2041</td></tr><tr><td>Cash inflow</td><td>91</td><td>162</td><td>306</td><td>1,019</td><td>1,975</td><td>2,216</td></tr><tr><td>Cash outflow</td><td>(753)</td><td>(753)</td><td>(1,488)</td><td>(1,488)</td><td>(1,488)</td><td>(1,488)</td></tr></table>",
+            "block_bbox": [
+                330,
+                1178,
+                2222,
+                1467
+            ],
+            "block_id": 6,
+            "block_order": null,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    330.0,
+                    1178.0
+                ],
+                [
+                    2222.0,
+                    1178.0
+                ],
+                [
+                    2222.0,
+                    1467.0
+                ],
+                [
+                    330.0,
+                    1467.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "1. Loan Commitments are assumed to not be advanced if EU sanctions discontinue before drawdown, but it is possible that a decision could be made to advance the loan in this scenario.",
+            "block_bbox": [
+                320,
+                1518,
+                2200,
+                1602
+            ],
+            "block_id": 7,
+            "block_order": 6,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    1518.0
+                ],
+                [
+                    2200.0,
+                    1518.0
+                ],
+                [
+                    2200.0,
+                    1602.0
+                ],
+                [
+                    320.0,
+                    1602.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "2. The timing and value of actual cashflows received by HM Treasury may differ from the above due to rate of return, see market risk discussion below, and the interest rate assigned to the loan to be advanced in April 2026, currently modelled at 6%.",
+            "block_bbox": [
+                319,
+                1631,
+                2166,
+                1753
+            ],
+            "block_id": 8,
+            "block_order": 7,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    1631.0
+                ],
+                [
+                    2166.0,
+                    1631.0
+                ],
+                [
+                    2166.0,
+                    1753.0
+                ],
+                [
+                    319.0,
+                    1753.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "3. The mismatch in the cumulative values is due to the fact that the first tranche of cash outflow occurred in March 2025. As a result, this tranche is not affected by any future dates for the renewal of EU sanctions.",
+            "block_bbox": [
+                318,
+                1783,
+                2141,
+                1867
+            ],
+            "block_id": 9,
+            "block_order": 8,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    1783.0
+                ],
+                [
+                    2141.0,
+                    1783.0
+                ],
+                [
+                    2141.0,
+                    1867.0
+                ],
+                [
+                    318.0,
+                    1867.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Market Risk",
+            "block_bbox": [
+                324,
+                1905,
+                594,
+                1954
+            ],
+            "block_id": 10,
+            "block_order": 9,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    324.0,
+                    1905.0
+                ],
+                [
+                    594.0,
+                    1905.0
+                ],
+                [
+                    594.0,
+                    1954.0
+                ],
+                [
+                    324.0,
+                    1954.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The timing and amount of interest and principal repayments will depend on the return generated on immobilised Russian Sovereign assets. This would impact the present value of the cash inflows to which the risk-weighted average probability method is applied. Modelling an expected return rate that was 1 basis point lower, would change the value of the loan asset recognised at 31 $ ^{st} $ March 2025 to £190m (a decrease of £107m).",
+            "block_bbox": [
+                316,
+                1974,
+                2228,
+                2237
+            ],
+            "block_id": 11,
+            "block_order": 10,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    316.0,
+                    1974.0
+                ],
+                [
+                    2228.0,
+                    1974.0
+                ],
+                [
+                    2228.0,
+                    2237.0
+                ],
+                [
+                    316.0,
+                    2237.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Reparation payments",
+            "block_bbox": [
+                323,
+                2276,
+                810,
+                2328
+            ],
+            "block_id": 12,
+            "block_order": 11,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    323.0,
+                    2276.0
+                ],
+                [
+                    810.0,
+                    2276.0
+                ],
+                [
+                    810.0,
+                    2328.0
+                ],
+                [
+                    323.0,
+                    2328.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The agreement of reparation payments could lead to a range of possible future income amounts, including full repayment of the accrued interest and the cash value advanced as a loan. HM Treasury would be entitled to reparation payments from the point they are provided to Ukraine.",
+            "block_bbox": [
+                319,
+                2342,
+                2222,
+                2553
+            ],
+            "block_id": 13,
+            "block_order": 12,
+            "group_id": 13,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    2342.0
+                ],
+                [
+                    2222.0,
+                    2342.0
+                ],
+                [
+                    2222.0,
+                    2553.0
+                ],
+                [
+                    319.0,
+                    2553.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                1450,
+                3206,
+                2226,
+                3245
+            ],
+            "block_id": 14,
+            "block_order": null,
+            "group_id": 14,
+            "block_polygon_points": [
+                [
+                    1450.0,
+                    3206.0
+                ],
+                [
+                    2226.0,
+                    3206.0
+                ],
+                [
+                    2226.0,
+                    3245.0
+                ],
+                [
+                    1450.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "175",
+            "block_bbox": [
+                2276,
+                3204,
+                2332,
+                3245
+            ],
+            "block_id": 15,
+            "block_order": null,
+            "group_id": 15,
+            "block_polygon_points": [
+                [
+                    2276.0,
+                    3204.0
+                ],
+                [
+                    2332.0,
+                    3204.0
+                ],
+                [
+                    2332.0,
+                    3245.0
+                ],
+                [
+                    2276.0,
+                    3245.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.7983732223510742,
+                "coordinate": [
+                    1792,
+                    48,
+                    2154,
+                    90
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1792.0,
+                        48.0
+                    ],
+                    [
+                        2154.0,
+                        48.0
+                    ],
+                    [
+                        2154.0,
+                        90.0
+                    ],
+                    [
+                        1792.0,
+                        90.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9340264201164246,
+                "coordinate": [
+                    328,
+                    158,
+                    2142,
+                    315
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        328.0,
+                        158.0
+                    ],
+                    [
+                        2142.0,
+                        158.0
+                    ],
+                    [
+                        2142.0,
+                        315.0
+                    ],
+                    [
+                        328.0,
+                        315.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9013416171073914,
+                "coordinate": [
+                    326,
+                    334,
+                    1850,
+                    439
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        326.0,
+                        334.0
+                    ],
+                    [
+                        1850.0,
+                        334.0
+                    ],
+                    [
+                        1850.0,
+                        439.0
+                    ],
+                    [
+                        326.0,
+                        439.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9080653786659241,
+                "coordinate": [
+                    318,
+                    479,
+                    2187,
+                    590
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        318.0,
+                        479.0
+                    ],
+                    [
+                        2187.0,
+                        479.0
+                    ],
+                    [
+                        2187.0,
+                        590.0
+                    ],
+                    [
+                        318.0,
+                        590.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9288197755813599,
+                "coordinate": [
+                    319,
+                    628,
+                    2180,
+                    787
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        319.0,
+                        628.0
+                    ],
+                    [
+                        2180.0,
+                        628.0
+                    ],
+                    [
+                        2180.0,
+                        787.0
+                    ],
+                    [
+                        319.0,
+                        787.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9572497010231018,
+                "coordinate": [
+                    318,
+                    826,
+                    2143,
+                    1145
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        318.0,
+                        826.0
+                    ],
+                    [
+                        2143.0,
+                        826.0
+                    ],
+                    [
+                        2143.0,
+                        1145.0
+                    ],
+                    [
+                        318.0,
+                        1145.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9641779065132141,
+                "coordinate": [
+                    330,
+                    1178,
+                    2222,
+                    1467
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        330.0,
+                        1178.0
+                    ],
+                    [
+                        2222.0,
+                        1178.0
+                    ],
+                    [
+                        2222.0,
+                        1467.0
+                    ],
+                    [
+                        330.0,
+                        1467.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7761856913566589,
+                "coordinate": [
+                    320,
+                    1518,
+                    2200,
+                    1602
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        320.0,
+                        1518.0
+                    ],
+                    [
+                        2200.0,
+                        1518.0
+                    ],
+                    [
+                        2200.0,
+                        1602.0
+                    ],
+                    [
+                        320.0,
+                        1602.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8533390760421753,
+                "coordinate": [
+                    319,
+                    1631,
+                    2166,
+                    1753
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        319.0,
+                        1631.0
+                    ],
+                    [
+                        2166.0,
+                        1631.0
+                    ],
+                    [
+                        2166.0,
+                        1753.0
+                    ],
+                    [
+                        319.0,
+                        1753.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8789724707603455,
+                "coordinate": [
+                    318,
+                    1783,
+                    2141,
+                    1867
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        318.0,
+                        1783.0
+                    ],
+                    [
+                        2141.0,
+                        1783.0
+                    ],
+                    [
+                        2141.0,
+                        1867.0
+                    ],
+                    [
+                        318.0,
+                        1867.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8446271419525146,
+                "coordinate": [
+                    324,
+                    1905,
+                    594,
+                    1954
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        324.0,
+                        1905.0
+                    ],
+                    [
+                        594.0,
+                        1905.0
+                    ],
+                    [
+                        594.0,
+                        1954.0
+                    ],
+                    [
+                        324.0,
+                        1954.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9545593857765198,
+                "coordinate": [
+                    316,
+                    1974,
+                    2228,
+                    2237
+                ],
+                "order": 10,
+                "polygon_points": [
+                    [
+                        316.0,
+                        1974.0
+                    ],
+                    [
+                        2228.0,
+                        1974.0
+                    ],
+                    [
+                        2228.0,
+                        2237.0
+                    ],
+                    [
+                        316.0,
+                        2237.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8537182211875916,
+                "coordinate": [
+                    323,
+                    2276,
+                    810,
+                    2328
+                ],
+                "order": 11,
+                "polygon_points": [
+                    [
+                        323.0,
+                        2276.0
+                    ],
+                    [
+                        810.0,
+                        2276.0
+                    ],
+                    [
+                        810.0,
+                        2328.0
+                    ],
+                    [
+                        323.0,
+                        2328.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9453881978988647,
+                "coordinate": [
+                    319,
+                    2342,
+                    2222,
+                    2553
+                ],
+                "order": 12,
+                "polygon_points": [
+                    [
+                        319.0,
+                        2342.0
+                    ],
+                    [
+                        2222.0,
+                        2342.0
+                    ],
+                    [
+                        2222.0,
+                        2553.0
+                    ],
+                    [
+                        319.0,
+                        2553.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.821442186832428,
+                "coordinate": [
+                    1450,
+                    3206,
+                    2226,
+                    3245
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1450.0,
+                        3206.0
+                    ],
+                    [
+                        2226.0,
+                        3206.0
+                    ],
+                    [
+                        2226.0,
+                        3245.0
+                    ],
+                    [
+                        1450.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.680112361907959,
+                "coordinate": [
+                    2276,
+                    3204,
+                    2332,
+                    3245
+                ],
+                "order": 13,
+                "polygon_points": [
+                    [
+                        2276.0,
+                        3204.0
+                    ],
+                    [
+                        2332.0,
+                        3204.0
+                    ],
+                    [
+                        2332.0,
+                        3245.0
+                    ],
+                    [
+                        2276.0,
+                        3245.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

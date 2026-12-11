@@ -1,0 +1,767 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p149.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>Entity name</td><td>Principal activity</td></tr><tr><td colspan=\"2\">Core Department and Executive Agencies</td></tr><tr><td>HM Treasury</td><td>Core department (includes the Office of Financial Sanctions Implementation and the Office for Value for Money)</td></tr><tr><td>UK Debt Management Office</td><td>Supporting government financing activities</td></tr><tr><td>National Infrastructure Commission $ ^{79} $</td><td>Independent advice on infrastructure</td></tr><tr><td>Government Internal Audit Agency</td><td>Internal audit services to government bodies</td></tr><tr><td colspan=\"2\">Additional entities consolidated into the Departmental Group</td></tr><tr><td>National Wealth Fund Ltd (NWF) $ ^{80} $</td><td>Investment in infrastructure projects</td></tr><tr><td>Pool Reinsurance Company Ltd $ ^{81} $ (Pool Re)</td><td>Reinsuring terrorism risk</td></tr><tr><td>Reclaim Fund Ltd (RFL)</td><td>Distribution of dormant assets</td></tr><tr><td>UK Asset Resolution Ltd (UKAR)</td><td>Asset and liability management</td></tr><tr><td>Royal Household Sovereign Grant</td><td>Public funding for the Royal Household</td></tr><tr><td>UK Government Investments Ltd (UKGI)</td><td>Manage government shareholdings</td></tr><tr><td>Office for Budget Responsibility (OBR)</td><td>Independent fiscal watchdog</td></tr><tr><td>HM Treasury UK Sovereign Sukuk plc</td><td>Issue of Sukuk</td></tr><tr><td>IUK Investments Holdings Ltd $ ^{82} $</td><td>Investment in Private Finance 2 projects</td></tr><tr><td>Royal Mint Advisory Committee</td><td>Advice on design of coins, seals &amp; medals</td></tr><tr><td>Financial Reporting Advisory Board</td><td>Advice on government financial reporting</td></tr></table>",
+            "block_bbox": [
+                331,
+                167,
+                2224,
+                1508
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    331.0,
+                    167.0
+                ],
+                [
+                    2224.0,
+                    167.0
+                ],
+                [
+                    2224.0,
+                    1508.0
+                ],
+                [
+                    331.0,
+                    1508.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "For details on HM Treasury's ownership interests in other entities which are not consolidated, refer to Note 11 – Equity Investments. See also page 58 of the Governance Statement.",
+            "block_bbox": [
+                319,
+                1562,
+                2022,
+                1722
+            ],
+            "block_id": 1,
+            "block_order": 1,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    1562.0
+                ],
+                [
+                    2022.0,
+                    1562.0
+                ],
+                [
+                    2022.0,
+                    1722.0
+                ],
+                [
+                    319.0,
+                    1722.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "1.4 Going concern",
+            "block_bbox": [
+                320,
+                1775,
+                953,
+                1836
+            ],
+            "block_id": 2,
+            "block_order": 2,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    1775.0
+                ],
+                [
+                    953.0,
+                    1775.0
+                ],
+                [
+                    953.0,
+                    1836.0
+                ],
+                [
+                    320.0,
+                    1836.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "In common with other government departments, the financing of the department is to be met by future grants of Supply and the application of future income, approved annually by Parliament. Parliament has authorised spending for 2025-26 in the Central Government Main Supply Estimates and there is no reason to believe that future approvals will not be made. It has been considered appropriate to adopt a going concern basis for the preparation of these financial statements.",
+            "block_bbox": [
+                316,
+                1854,
+                2182,
+                2169
+            ],
+            "block_id": 3,
+            "block_order": 3,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    316.0,
+                    1854.0
+                ],
+                [
+                    2182.0,
+                    1854.0
+                ],
+                [
+                    2182.0,
+                    2169.0
+                ],
+                [
+                    316.0,
+                    2169.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "1.5 Standards in issue but not yet effective",
+            "block_bbox": [
+                318,
+                2217,
+                1719,
+                2283
+            ],
+            "block_id": 4,
+            "block_order": 4,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    2217.0
+                ],
+                [
+                    1719.0,
+                    2217.0
+                ],
+                [
+                    1719.0,
+                    2283.0
+                ],
+                [
+                    318.0,
+                    2283.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Several new accounting standards have been issued but are not yet effective. The HM Treasury Group will apply new and revised standards once they have been adopted by the public sector as set out in the Government Financial Reporting Manual (FReM). Management has already begun an assessment of their impact. Dates for adoption by the public sector of IFRS 18 Presentation and Disclosure of Financial Statements and 19 Subsidiaries without Public Accountability: Disclosures have not yet been published.",
+            "block_bbox": [
+                317,
+                2299,
+                2192,
+                2614
+            ],
+            "block_id": 5,
+            "block_order": 5,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    2299.0
+                ],
+                [
+                    2192.0,
+                    2299.0
+                ],
+                [
+                    2192.0,
+                    2614.0
+                ],
+                [
+                    317.0,
+                    2614.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "79 National infrastructure and service transformation authority (NISTA) was formed on 1 April 2025 when it brought together the functions of the National Infrastructure Commission and the Infrastructure and Projects Authority.",
+            "block_bbox": [
+                318,
+                2906,
+                2150,
+                2977
+            ],
+            "block_id": 6,
+            "block_order": null,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    2906.0
+                ],
+                [
+                    2150.0,
+                    2906.0
+                ],
+                [
+                    2150.0,
+                    2977.0
+                ],
+                [
+                    318.0,
+                    2977.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "80 Formerly UK Infrastructure Bank Ltd (UKIB). NWF expands UKIB's remit beyond infrastructure, in support of the Government's industrial strategy. NWF has additional financial capacity and an enhanced risk budget.",
+            "block_bbox": [
+                321,
+                2989,
+                2146,
+                3057
+            ],
+            "block_id": 7,
+            "block_order": null,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    2989.0
+                ],
+                [
+                    2146.0,
+                    2989.0
+                ],
+                [
+                    2146.0,
+                    3057.0
+                ],
+                [
+                    321.0,
+                    3057.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "81 Including Pool Re's subsidiaries Pool Re Services Ltd and Pool Re Solutions Ltd.",
+            "block_bbox": [
+                318,
+                3056,
+                1625,
+                3097
+            ],
+            "block_id": 8,
+            "block_order": null,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    3056.0
+                ],
+                [
+                    1625.0,
+                    3056.0
+                ],
+                [
+                    1625.0,
+                    3097.0
+                ],
+                [
+                    318.0,
+                    3097.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "82 Including IUK Investments Holdings Ltd's subsidiary, IUK Investments Ltd",
+            "block_bbox": [
+                319,
+                3097,
+                1549,
+                3136
+            ],
+            "block_id": 9,
+            "block_order": null,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    3097.0
+                ],
+                [
+                    1549.0,
+                    3097.0
+                ],
+                [
+                    1549.0,
+                    3136.0
+                ],
+                [
+                    319.0,
+                    3136.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "148",
+            "block_bbox": [
+                215,
+                3207,
+                276,
+                3245
+            ],
+            "block_id": 10,
+            "block_order": null,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    215.0,
+                    3207.0
+                ],
+                [
+                    276.0,
+                    3207.0
+                ],
+                [
+                    276.0,
+                    3245.0
+                ],
+                [
+                    215.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                327,
+                3206,
+                1101,
+                3245
+            ],
+            "block_id": 11,
+            "block_order": null,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    3206.0
+                ],
+                [
+                    1101.0,
+                    3206.0
+                ],
+                [
+                    1101.0,
+                    3245.0
+                ],
+                [
+                    327.0,
+                    3245.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9756929278373718,
+                "coordinate": [
+                    331,
+                    167,
+                    2224,
+                    1508
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        331.0,
+                        167.0
+                    ],
+                    [
+                        2224.0,
+                        167.0
+                    ],
+                    [
+                        2224.0,
+                        1508.0
+                    ],
+                    [
+                        331.0,
+                        1508.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8786726593971252,
+                "coordinate": [
+                    319,
+                    1562,
+                    2022,
+                    1722
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        319.0,
+                        1562.0
+                    ],
+                    [
+                        2022.0,
+                        1562.0
+                    ],
+                    [
+                        2022.0,
+                        1722.0
+                    ],
+                    [
+                        319.0,
+                        1722.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8524139523506165,
+                "coordinate": [
+                    320,
+                    1775,
+                    953,
+                    1836
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        320.0,
+                        1775.0
+                    ],
+                    [
+                        953.0,
+                        1775.0
+                    ],
+                    [
+                        953.0,
+                        1836.0
+                    ],
+                    [
+                        320.0,
+                        1836.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9507034420967102,
+                "coordinate": [
+                    316,
+                    1854,
+                    2182,
+                    2169
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        316.0,
+                        1854.0
+                    ],
+                    [
+                        2182.0,
+                        1854.0
+                    ],
+                    [
+                        2182.0,
+                        2169.0
+                    ],
+                    [
+                        316.0,
+                        2169.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8806426525115967,
+                "coordinate": [
+                    318,
+                    2217,
+                    1719,
+                    2283
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        318.0,
+                        2217.0
+                    ],
+                    [
+                        1719.0,
+                        2217.0
+                    ],
+                    [
+                        1719.0,
+                        2283.0
+                    ],
+                    [
+                        318.0,
+                        2283.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9553837776184082,
+                "coordinate": [
+                    317,
+                    2299,
+                    2192,
+                    2614
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        317.0,
+                        2299.0
+                    ],
+                    [
+                        2192.0,
+                        2299.0
+                    ],
+                    [
+                        2192.0,
+                        2614.0
+                    ],
+                    [
+                        317.0,
+                        2614.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.69456946849823,
+                "coordinate": [
+                    318,
+                    2906,
+                    2150,
+                    2977
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        318.0,
+                        2906.0
+                    ],
+                    [
+                        2150.0,
+                        2906.0
+                    ],
+                    [
+                        2150.0,
+                        2977.0
+                    ],
+                    [
+                        318.0,
+                        2977.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.738265872001648,
+                "coordinate": [
+                    321,
+                    2989,
+                    2146,
+                    3057
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        321.0,
+                        2989.0
+                    ],
+                    [
+                        2146.0,
+                        2989.0
+                    ],
+                    [
+                        2146.0,
+                        3057.0
+                    ],
+                    [
+                        321.0,
+                        3057.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.7179597616195679,
+                "coordinate": [
+                    318,
+                    3056,
+                    1625,
+                    3097
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        318.0,
+                        3056.0
+                    ],
+                    [
+                        1625.0,
+                        3056.0
+                    ],
+                    [
+                        1625.0,
+                        3097.0
+                    ],
+                    [
+                        318.0,
+                        3097.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.726747989654541,
+                "coordinate": [
+                    319,
+                    3097,
+                    1549,
+                    3136
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        319.0,
+                        3097.0
+                    ],
+                    [
+                        1549.0,
+                        3097.0
+                    ],
+                    [
+                        1549.0,
+                        3136.0
+                    ],
+                    [
+                        319.0,
+                        3136.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7167132496833801,
+                "coordinate": [
+                    215,
+                    3207,
+                    276,
+                    3245
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        215.0,
+                        3207.0
+                    ],
+                    [
+                        276.0,
+                        3207.0
+                    ],
+                    [
+                        276.0,
+                        3245.0
+                    ],
+                    [
+                        215.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.860500156879425,
+                "coordinate": [
+                    327,
+                    3206,
+                    1101,
+                    3245
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        3206.0
+                    ],
+                    [
+                        1101.0,
+                        3206.0
+                    ],
+                    [
+                        1101.0,
+                        3245.0
+                    ],
+                    [
+                        327.0,
+                        3245.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

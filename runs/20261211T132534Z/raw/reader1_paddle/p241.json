@@ -1,0 +1,584 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p241.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "chart",
+            "block_content": "",
+            "block_bbox": [
+                352,
+                186,
+                2205,
+                1355
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    352.0,
+                    186.0
+                ],
+                [
+                    2205.0,
+                    186.0
+                ],
+                [
+                    2205.0,
+                    1355.0
+                ],
+                [
+                    352.0,
+                    1355.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Fine income is dependent on penalties imposed on financial services firms, other bodies and individuals. This leads to large changes in the fines collected each financial year.",
+            "block_bbox": [
+                320,
+                1444,
+                1234,
+                1709
+            ],
+            "block_id": 1,
+            "block_order": 1,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    1444.0
+                ],
+                [
+                    1234.0,
+                    1444.0
+                ],
+                [
+                    1234.0,
+                    1709.0
+                ],
+                [
+                    320.0,
+                    1709.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Levy income is based on the Money and Pensions Advice Service Levy and Devolved Administrations Debt Advice Levy, which is calculated by the FCA and imposed on the relevant financial services firms every year. The amount charged and the number of firms in the scope of the levy don't change by large amounts every year, leading small changes from this income source.",
+            "block_bbox": [
+                317,
+                1747,
+                1243,
+                2272
+            ],
+            "block_id": 2,
+            "block_order": 2,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    1747.0
+                ],
+                [
+                    1243.0,
+                    1747.0
+                ],
+                [
+                    1243.0,
+                    2272.0
+                ],
+                [
+                    317.0,
+                    2272.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The costs of running HM Treasury are reported in the Core Treasury and Agencies' balances in the financial statements on pages 142 to 215 of this document. The governance statement and statement of Accounting Officer responsibilities applicable to both the Trust Statement and HM Treasury's financial statements is included within the main body of the report from page 58.",
+            "block_bbox": [
+                318,
+                2309,
+                1174,
+                2521
+            ],
+            "block_id": 3,
+            "block_order": 3,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    2309.0
+                ],
+                [
+                    1174.0,
+                    2309.0
+                ],
+                [
+                    1174.0,
+                    2521.0
+                ],
+                [
+                    318.0,
+                    2521.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "",
+            "block_bbox": [
+                1295,
+                1445,
+                2230,
+                1764
+            ],
+            "block_id": 4,
+            "block_order": 4,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    1295.0,
+                    1445.0
+                ],
+                [
+                    2230.0,
+                    1445.0
+                ],
+                [
+                    2230.0,
+                    1764.0
+                ],
+                [
+                    1295.0,
+                    1764.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Auditor",
+            "block_bbox": [
+                1299,
+                1815,
+                1593,
+                1888
+            ],
+            "block_id": 5,
+            "block_order": 5,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    1299.0,
+                    1815.0
+                ],
+                [
+                    1593.0,
+                    1815.0
+                ],
+                [
+                    1593.0,
+                    1888.0
+                ],
+                [
+                    1299.0,
+                    1888.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The Trust Statement is audited by the Comptroller and Auditor General under the Exchequer and Audit Departments Act 1921. The auditor's remuneration for this is included in HM Treasury's Annual Report and Accounts above. No non-audit work was carried out by the auditor for HM Treasury on the Trust Statement.",
+            "block_bbox": [
+                1294,
+                1902,
+                2224,
+                2325
+            ],
+            "block_id": 6,
+            "block_order": 6,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    1294.0,
+                    1902.0
+                ],
+                [
+                    2224.0,
+                    1902.0
+                ],
+                [
+                    2224.0,
+                    2325.0
+                ],
+                [
+                    1294.0,
+                    2325.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "240",
+            "block_bbox": [
+                212,
+                3203,
+                279,
+                3244
+            ],
+            "block_id": 7,
+            "block_order": null,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    212.0,
+                    3203.0
+                ],
+                [
+                    279.0,
+                    3203.0
+                ],
+                [
+                    279.0,
+                    3244.0
+                ],
+                [
+                    212.0,
+                    3244.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                327,
+                3204,
+                1100,
+                3246
+            ],
+            "block_id": 8,
+            "block_order": null,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    3204.0
+                ],
+                [
+                    1100.0,
+                    3204.0
+                ],
+                [
+                    1100.0,
+                    3246.0
+                ],
+                [
+                    327.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 3,
+                "label": "chart",
+                "score": 0.9420709013938904,
+                "coordinate": [
+                    352,
+                    186,
+                    2205,
+                    1355
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        352.0,
+                        186.0
+                    ],
+                    [
+                        2205.0,
+                        186.0
+                    ],
+                    [
+                        2205.0,
+                        1355.0
+                    ],
+                    [
+                        352.0,
+                        1355.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9405619502067566,
+                "coordinate": [
+                    320,
+                    1444,
+                    1234,
+                    1709
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        320.0,
+                        1444.0
+                    ],
+                    [
+                        1234.0,
+                        1444.0
+                    ],
+                    [
+                        1234.0,
+                        1709.0
+                    ],
+                    [
+                        320.0,
+                        1709.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9554300308227539,
+                "coordinate": [
+                    317,
+                    1747,
+                    1243,
+                    2272
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        317.0,
+                        1747.0
+                    ],
+                    [
+                        1243.0,
+                        1747.0
+                    ],
+                    [
+                        1243.0,
+                        2272.0
+                    ],
+                    [
+                        317.0,
+                        2272.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9393165707588196,
+                "coordinate": [
+                    318,
+                    2309,
+                    1174,
+                    2521
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        318.0,
+                        2309.0
+                    ],
+                    [
+                        1174.0,
+                        2309.0
+                    ],
+                    [
+                        1174.0,
+                        2521.0
+                    ],
+                    [
+                        318.0,
+                        2521.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9490941166877747,
+                "coordinate": [
+                    1295,
+                    1445,
+                    2230,
+                    1764
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        1295.0,
+                        1445.0
+                    ],
+                    [
+                        2230.0,
+                        1445.0
+                    ],
+                    [
+                        2230.0,
+                        1764.0
+                    ],
+                    [
+                        1295.0,
+                        1764.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8399010896682739,
+                "coordinate": [
+                    1299,
+                    1815,
+                    1593,
+                    1888
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        1299.0,
+                        1815.0
+                    ],
+                    [
+                        1593.0,
+                        1815.0
+                    ],
+                    [
+                        1593.0,
+                        1888.0
+                    ],
+                    [
+                        1299.0,
+                        1888.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9540503621101379,
+                "coordinate": [
+                    1294,
+                    1902,
+                    2224,
+                    2325
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        1294.0,
+                        1902.0
+                    ],
+                    [
+                        2224.0,
+                        1902.0
+                    ],
+                    [
+                        2224.0,
+                        2325.0
+                    ],
+                    [
+                        1294.0,
+                        2325.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6771393418312073,
+                "coordinate": [
+                    212,
+                    3203,
+                    279,
+                    3244
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        212.0,
+                        3203.0
+                    ],
+                    [
+                        279.0,
+                        3203.0
+                    ],
+                    [
+                        279.0,
+                        3244.0
+                    ],
+                    [
+                        212.0,
+                        3244.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.809446394443512,
+                "coordinate": [
+                    327,
+                    3204,
+                    1100,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        3204.0
+                    ],
+                    [
+                        1100.0,
+                        3204.0
+                    ],
+                    [
+                        1100.0,
+                        3246.0
+                    ],
+                    [
+                        327.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

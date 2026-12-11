@@ -1,0 +1,462 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p223.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 3301,
+    "height": 2550,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "aside_text",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                53,
+                321,
+                97,
+                1101
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    53.0,
+                    321.0
+                ],
+                [
+                    97.0,
+                    321.0
+                ],
+                [
+                    97.0,
+                    1101.0
+                ],
+                [
+                    53.0,
+                    1101.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "222",
+            "block_bbox": [
+                57,
+                211,
+                100,
+                278
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    57.0,
+                    211.0
+                ],
+                [
+                    100.0,
+                    211.0
+                ],
+                [
+                    100.0,
+                    278.0
+                ],
+                [
+                    57.0,
+                    278.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Disaggregated information on arm's length bodies",
+            "block_bbox": [
+                167,
+                318,
+                1776,
+                391
+            ],
+            "block_id": 2,
+            "block_order": 1,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    167.0,
+                    318.0
+                ],
+                [
+                    1776.0,
+                    318.0
+                ],
+                [
+                    1776.0,
+                    391.0
+                ],
+                [
+                    167.0,
+                    391.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The following table provides a breakdown of total operating income, total operating expenditure, net expenditure for the year, staff numbers and staff costs in respect to arm's length bodies. $ ^{96} $",
+            "block_bbox": [
+                165,
+                400,
+                2969,
+                511
+            ],
+            "block_id": 3,
+            "block_order": 2,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    165.0,
+                    400.0
+                ],
+                [
+                    2969.0,
+                    400.0
+                ],
+                [
+                    2969.0,
+                    511.0
+                ],
+                [
+                    165.0,
+                    511.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td rowspan=\"2\">In £m</td><td rowspan=\"2\">Total operating income</td><td rowspan=\"2\">Total operating expenditure</td><td rowspan=\"2\">Net expenditure for the year (including financing)</td><td colspan=\"2\">Permanently employed staff</td><td colspan=\"2\">Other staff</td></tr><tr><td>Number of employees</td><td>Staff costs</td><td>Number of employees</td><td>Staff costs</td></tr><tr><td>Debt Management Office</td><td>(8)</td><td>28</td><td>20</td><td>109</td><td>12</td><td>26</td><td>4</td></tr><tr><td>Government Internal Audit Agency</td><td>(47)</td><td>45</td><td>(2)</td><td>460</td><td>37</td><td>2</td><td>-</td></tr><tr><td>National Infrastructure Commission</td><td>-</td><td>5</td><td>5</td><td>41</td><td>4</td><td>1</td><td>-</td></tr><tr><td>UK Asset Resolution Ltd</td><td>-</td><td>9</td><td>9</td><td>-</td><td>(10)</td><td>-</td><td>-</td></tr><tr><td>UK Government Investments Ltd</td><td>(7)</td><td>25</td><td>18</td><td>123</td><td>16</td><td>25</td><td>2</td></tr><tr><td>National Wealth Fund Ltd</td><td>(5)</td><td>14</td><td>83</td><td>254</td><td>39</td><td>36</td><td>5</td></tr><tr><td>Office for Budget Responsibility</td><td>-</td><td>5</td><td>5</td><td>48</td><td>4</td><td>-</td><td>-</td></tr><tr><td>Pool Reinsurance Company Ltd</td><td>(263)</td><td>178</td><td>(537)</td><td>47</td><td>10</td><td>2</td><td>-</td></tr><tr><td>Reclaim Fund Ltd</td><td>173</td><td>195</td><td>(14)</td><td>18</td><td>2</td><td>1</td><td>-</td></tr><tr><td>Royal Household Sovereign Grant</td><td>(21)</td><td>106</td><td>85</td><td>514</td><td>30</td><td>25</td><td>3</td></tr><tr><td>HM Treasury UK Sovereign Sukuk</td><td>(2)</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Total</td><td>(180)</td><td>610</td><td>(328)</td><td>1,614</td><td>144</td><td>118</td><td>14</td></tr></table>",
+            "block_bbox": [
+                156,
+                540,
+                3142,
+                1477
+            ],
+            "block_id": 4,
+            "block_order": null,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    156.0,
+                    540.0
+                ],
+                [
+                    3142.0,
+                    540.0
+                ],
+                [
+                    3142.0,
+                    1477.0
+                ],
+                [
+                    156.0,
+                    1477.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Figures may not agree directly to the published ALB accounts, due to FReM alignment, intergroup eliminations, timing differences and other consolidation adjustments.",
+            "block_bbox": [
+                164,
+                1524,
+                3063,
+                1635
+            ],
+            "block_id": 5,
+            "block_order": 3,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    164.0,
+                    1524.0
+                ],
+                [
+                    3063.0,
+                    1524.0
+                ],
+                [
+                    3063.0,
+                    1635.0
+                ],
+                [
+                    164.0,
+                    1635.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "96 Financial Reporting Advisory Board, IUK Investments Holdings Ltd, IUK Investments Ltd and Royal Mint Advisory Committee are excluded from the table as nil for all columns.",
+            "block_bbox": [
+                163,
+                2188,
+                2968,
+                2234
+            ],
+            "block_id": 6,
+            "block_order": null,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    163.0,
+                    2188.0
+                ],
+                [
+                    2968.0,
+                    2188.0
+                ],
+                [
+                    2968.0,
+                    2234.0
+                ],
+                [
+                    163.0,
+                    2234.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 2,
+                "label": "aside_text",
+                "score": 0.8434746861457825,
+                "coordinate": [
+                    53,
+                    321,
+                    97,
+                    1101
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        53.0,
+                        321.0
+                    ],
+                    [
+                        97.0,
+                        321.0
+                    ],
+                    [
+                        97.0,
+                        1101.0
+                    ],
+                    [
+                        53.0,
+                        1101.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6071767210960388,
+                "coordinate": [
+                    57,
+                    211,
+                    100,
+                    278
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        57.0,
+                        211.0
+                    ],
+                    [
+                        100.0,
+                        211.0
+                    ],
+                    [
+                        100.0,
+                        278.0
+                    ],
+                    [
+                        57.0,
+                        278.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8885321617126465,
+                "coordinate": [
+                    167,
+                    318,
+                    1776,
+                    391
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        167.0,
+                        318.0
+                    ],
+                    [
+                        1776.0,
+                        318.0
+                    ],
+                    [
+                        1776.0,
+                        391.0
+                    ],
+                    [
+                        167.0,
+                        391.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9086018204689026,
+                "coordinate": [
+                    165,
+                    400,
+                    2969,
+                    511
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        165.0,
+                        400.0
+                    ],
+                    [
+                        2969.0,
+                        400.0
+                    ],
+                    [
+                        2969.0,
+                        511.0
+                    ],
+                    [
+                        165.0,
+                        511.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9730403423309326,
+                "coordinate": [
+                    156,
+                    540,
+                    3142,
+                    1477
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        156.0,
+                        540.0
+                    ],
+                    [
+                        3142.0,
+                        540.0
+                    ],
+                    [
+                        3142.0,
+                        1477.0
+                    ],
+                    [
+                        156.0,
+                        1477.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8409354090690613,
+                "coordinate": [
+                    164,
+                    1524,
+                    3063,
+                    1635
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        164.0,
+                        1524.0
+                    ],
+                    [
+                        3063.0,
+                        1524.0
+                    ],
+                    [
+                        3063.0,
+                        1635.0
+                    ],
+                    [
+                        164.0,
+                        1635.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.8150177597999573,
+                "coordinate": [
+                    163,
+                    2188,
+                    2968,
+                    2234
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        163.0,
+                        2188.0
+                    ],
+                    [
+                        2968.0,
+                        2188.0
+                    ],
+                    [
+                        2968.0,
+                        2234.0
+                    ],
+                    [
+                        163.0,
+                        2234.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

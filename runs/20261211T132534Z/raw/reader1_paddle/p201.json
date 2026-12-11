@@ -1,0 +1,645 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p201.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>In £m</td><td>At 31 March 2025</td><td>At 31 March 2024</td></tr><tr><td>Short-term deposits</td><td>305</td><td>226</td></tr><tr><td>Cash at bank and in hand</td><td>42</td><td>46</td></tr><tr><td>Other debtors</td><td>36</td><td>91</td></tr><tr><td>Total assets bearing credit risk</td><td>6,583</td><td>6,573</td></tr></table>",
+            "block_bbox": [
+                324,
+                167,
+                2226,
+                469
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    324.0,
+                    167.0
+                ],
+                [
+                    2226.0,
+                    167.0
+                ],
+                [
+                    2226.0,
+                    469.0
+                ],
+                [
+                    324.0,
+                    469.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>In £m</td><td colspan=\"2\">At 31 March 2025</td><td colspan=\"2\">At 31 March 2024</td></tr><tr><td>AAA</td><td>940</td><td>14%</td><td>1,152</td><td>18%</td></tr><tr><td>AA</td><td>1,314</td><td>20%</td><td>2,356</td><td>36%</td></tr><tr><td>A</td><td>2,079</td><td>32%</td><td>1,485</td><td>23%</td></tr><tr><td>BBB</td><td>941</td><td>14%</td><td>722</td><td>11%</td></tr><tr><td>BB</td><td>162</td><td>2%</td><td>145</td><td>2%</td></tr><tr><td>B</td><td>305</td><td>5%</td><td>272</td><td>4%</td></tr><tr><td>CCC and below</td><td>58</td><td>1%</td><td>24</td><td>0%</td></tr><tr><td>Not rated</td><td>784</td><td>12%</td><td>417</td><td>6%</td></tr><tr><td>Total assets bearing credit risk</td><td>6,583</td><td>100%</td><td>6,573</td><td>100%</td></tr></table>",
+            "block_bbox": [
+                326,
+                524,
+                2223,
+                1128
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    326.0,
+                    524.0
+                ],
+                [
+                    2223.0,
+                    524.0
+                ],
+                [
+                    2223.0,
+                    1128.0
+                ],
+                [
+                    326.0,
+                    1128.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "At the reporting date, excluding UK government gilts and US Government Securities, the maximum credit risk exposure to a single counterparty amounted to 1.38% (2023-24: 2.0%) of the net asset value of Pool Re's investments.",
+            "block_bbox": [
+                319,
+                1181,
+                2151,
+                1342
+            ],
+            "block_id": 2,
+            "block_order": 1,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    1181.0
+                ],
+                [
+                    2151.0,
+                    1181.0
+                ],
+                [
+                    2151.0,
+                    1342.0
+                ],
+                [
+                    319.0,
+                    1342.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Liquidity risk - Pool Re",
+            "block_bbox": [
+                323,
+                1379,
+                830,
+                1432
+            ],
+            "block_id": 3,
+            "block_order": 2,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    323.0,
+                    1379.0
+                ],
+                [
+                    830.0,
+                    1379.0
+                ],
+                [
+                    830.0,
+                    1432.0
+                ],
+                [
+                    323.0,
+                    1432.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Pool Re's overall financial risk management objective is to invest the assets against the contingency that they may be required in the short term to deal with a claim or series of claims, but with recognition that they may not be called upon for long periods. In respect of short-term liquidity, the benchmark investment portfolio provides for 33% of the Pool Re's total investment assets to be self-liquidating within 18 months, comprising bonds with maturities of less than 18 months. At 31 March 2025, 20% (2023-24: 28%) of the Company's investment assets were held in bonds with maturities of less than 18 months. The contractual maturity profile of the fair value of these securities is as follows:",
+            "block_bbox": [
+                316,
+                1449,
+                2205,
+                1921
+            ],
+            "block_id": 4,
+            "block_order": 3,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    316.0,
+                    1449.0
+                ],
+                [
+                    2205.0,
+                    1449.0
+                ],
+                [
+                    2205.0,
+                    1921.0
+                ],
+                [
+                    316.0,
+                    1921.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>In £m</td><td>Within 1 year</td><td>1 to 2 years</td><td>2 to 5 years</td><td>Over 5 years</td><td>At 31 March 2025</td><td>At 31 March 2024</td></tr><tr><td>Debt and fixed income holdings</td><td>654</td><td>819</td><td>3,108</td><td>831</td><td>5,412</td><td>5,545</td></tr><tr><td>Short-term deposits</td><td>304</td><td>-</td><td>-</td><td>-</td><td>304</td><td>226</td></tr><tr><td>Cash at bank and in hand</td><td>41</td><td>-</td><td>-</td><td>-</td><td>41</td><td>47</td></tr><tr><td>Total</td><td>999</td><td>819</td><td>3,108</td><td>831</td><td>5,757</td><td>5,818</td></tr></table>",
+            "block_bbox": [
+                327,
+                1955,
+                2225,
+                2397
+            ],
+            "block_id": 5,
+            "block_order": null,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    1955.0
+                ],
+                [
+                    2225.0,
+                    1955.0
+                ],
+                [
+                    2225.0,
+                    2397.0
+                ],
+                [
+                    327.0,
+                    2397.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Pool Re has financial liabilities in respect of creditors, foreign exchange derivatives, equity derivatives, bond futures, interest rate derivatives and credit default swaps. The table below is a maturity analysis of Pool Re's financial liabilities. Cash flows in respect of derivative liabilities are shown on an undiscounted basis.",
+            "block_bbox": [
+                319,
+                2453,
+                2095,
+                2667
+            ],
+            "block_id": 6,
+            "block_order": 4,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    2453.0
+                ],
+                [
+                    2095.0,
+                    2453.0
+                ],
+                [
+                    2095.0,
+                    2667.0
+                ],
+                [
+                    319.0,
+                    2667.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>In £m</td><td>Within 1 year</td><td>1 to 2 years</td><td>2 to 5 years</td><td>Over 5 years</td><td>At 31 March 2025</td><td>At 31 March 2024</td></tr><tr><td>Derivatives</td><td>21</td><td>-</td><td>-</td><td>-</td><td>21</td><td>25</td></tr><tr><td>Claims outstanding</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Deferred tax</td><td>-</td><td>40</td><td>24</td><td>-</td><td>64</td><td>60</td></tr></table>",
+            "block_bbox": [
+                329,
+                2703,
+                2223,
+                3037
+            ],
+            "block_id": 7,
+            "block_order": null,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    329.0,
+                    2703.0
+                ],
+                [
+                    2223.0,
+                    2703.0
+                ],
+                [
+                    2223.0,
+                    3037.0
+                ],
+                [
+                    329.0,
+                    3037.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "200",
+            "block_bbox": [
+                212,
+                3204,
+                279,
+                3245
+            ],
+            "block_id": 8,
+            "block_order": null,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    212.0,
+                    3204.0
+                ],
+                [
+                    279.0,
+                    3204.0
+                ],
+                [
+                    279.0,
+                    3245.0
+                ],
+                [
+                    212.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                328,
+                3204,
+                1101,
+                3246
+            ],
+            "block_id": 9,
+            "block_order": null,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    328.0,
+                    3204.0
+                ],
+                [
+                    1101.0,
+                    3204.0
+                ],
+                [
+                    1101.0,
+                    3246.0
+                ],
+                [
+                    328.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9476335048675537,
+                "coordinate": [
+                    324,
+                    167,
+                    2226,
+                    469
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        324.0,
+                        167.0
+                    ],
+                    [
+                        2226.0,
+                        167.0
+                    ],
+                    [
+                        2226.0,
+                        469.0
+                    ],
+                    [
+                        324.0,
+                        469.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9678313136100769,
+                "coordinate": [
+                    326,
+                    524,
+                    2223,
+                    1128
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        326.0,
+                        524.0
+                    ],
+                    [
+                        2223.0,
+                        524.0
+                    ],
+                    [
+                        2223.0,
+                        1128.0
+                    ],
+                    [
+                        326.0,
+                        1128.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9192619323730469,
+                "coordinate": [
+                    319,
+                    1181,
+                    2151,
+                    1342
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        319.0,
+                        1181.0
+                    ],
+                    [
+                        2151.0,
+                        1181.0
+                    ],
+                    [
+                        2151.0,
+                        1342.0
+                    ],
+                    [
+                        319.0,
+                        1342.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8476057052612305,
+                "coordinate": [
+                    323,
+                    1379,
+                    830,
+                    1432
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        323.0,
+                        1379.0
+                    ],
+                    [
+                        830.0,
+                        1379.0
+                    ],
+                    [
+                        830.0,
+                        1432.0
+                    ],
+                    [
+                        323.0,
+                        1432.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9583846926689148,
+                "coordinate": [
+                    316,
+                    1449,
+                    2205,
+                    1921
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        316.0,
+                        1449.0
+                    ],
+                    [
+                        2205.0,
+                        1449.0
+                    ],
+                    [
+                        2205.0,
+                        1921.0
+                    ],
+                    [
+                        316.0,
+                        1921.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9670196175575256,
+                "coordinate": [
+                    327,
+                    1955,
+                    2225,
+                    2397
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        1955.0
+                    ],
+                    [
+                        2225.0,
+                        1955.0
+                    ],
+                    [
+                        2225.0,
+                        2397.0
+                    ],
+                    [
+                        327.0,
+                        2397.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9462224245071411,
+                "coordinate": [
+                    319,
+                    2453,
+                    2095,
+                    2667
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        319.0,
+                        2453.0
+                    ],
+                    [
+                        2095.0,
+                        2453.0
+                    ],
+                    [
+                        2095.0,
+                        2667.0
+                    ],
+                    [
+                        319.0,
+                        2667.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9613349437713623,
+                "coordinate": [
+                    329,
+                    2703,
+                    2223,
+                    3037
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        329.0,
+                        2703.0
+                    ],
+                    [
+                        2223.0,
+                        2703.0
+                    ],
+                    [
+                        2223.0,
+                        3037.0
+                    ],
+                    [
+                        329.0,
+                        3037.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7333996891975403,
+                "coordinate": [
+                    212,
+                    3204,
+                    279,
+                    3245
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        212.0,
+                        3204.0
+                    ],
+                    [
+                        279.0,
+                        3204.0
+                    ],
+                    [
+                        279.0,
+                        3245.0
+                    ],
+                    [
+                        212.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8270856738090515,
+                "coordinate": [
+                    328,
+                    3204,
+                    1101,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        328.0,
+                        3204.0
+                    ],
+                    [
+                        1101.0,
+                        3204.0
+                    ],
+                    [
+                        1101.0,
+                        3246.0
+                    ],
+                    [
+                        328.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

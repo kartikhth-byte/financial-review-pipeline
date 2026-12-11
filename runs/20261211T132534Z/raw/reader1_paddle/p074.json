@@ -1,0 +1,1133 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p074.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "Accountability Report",
+            "block_bbox": [
+                1794,
+                49,
+                2167,
+                89
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    1794.0,
+                    49.0
+                ],
+                [
+                    2167.0,
+                    49.0
+                ],
+                [
+                    2167.0,
+                    89.0
+                ],
+                [
+                    1794.0,
+                    89.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>Total number of leavers from the Civil Service</td><td>242</td></tr><tr><td>Total number of BARs applications received</td><td>40</td></tr><tr><td>Total number of BARs with conditions</td><td>40</td></tr></table>",
+            "block_bbox": [
+                330,
+                170,
+                2229,
+                352
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    330.0,
+                    170.0
+                ],
+                [
+                    2229.0,
+                    170.0
+                ],
+                [
+                    2229.0,
+                    352.0
+                ],
+                [
+                    330.0,
+                    352.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Number of breaches",
+            "block_bbox": [
+                331,
+                359,
+                769,
+                408
+            ],
+            "block_id": 2,
+            "block_order": 1,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    331.0,
+                    359.0
+                ],
+                [
+                    769.0,
+                    359.0
+                ],
+                [
+                    769.0,
+                    408.0
+                ],
+                [
+                    331.0,
+                    408.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The total number of applications assessed under BARS by grade is as follows:",
+            "block_bbox": [
+                323,
+                449,
+                1985,
+                504
+            ],
+            "block_id": 3,
+            "block_order": 2,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    323.0,
+                    449.0
+                ],
+                [
+                    1985.0,
+                    449.0
+                ],
+                [
+                    1985.0,
+                    504.0
+                ],
+                [
+                    323.0,
+                    504.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td></td><td>Number of BAR applications</td><td>Number of BAR applications with set conditions</td><td>Unsuitable applications</td><td>Breaches of rules</td></tr><tr><td>Executive Officer</td><td>1</td><td>1</td><td>-</td><td>-</td></tr><tr><td>Higher Executive Officer/Senior Executive Officer</td><td>9</td><td>9</td><td>-</td><td>-</td></tr><tr><td>Grade 7</td><td>11</td><td>11</td><td>-</td><td>-</td></tr><tr><td>Grade 6</td><td>7</td><td>7</td><td>-</td><td>-</td></tr><tr><td>Special Advisor</td><td>5</td><td>5</td><td>-</td><td>-</td></tr><tr><td>SCS 1</td><td>2</td><td>2</td><td>-</td><td>-</td></tr><tr><td>SCS 2</td><td>5</td><td>5</td><td>-</td><td>-</td></tr><tr><td>SCS 3</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>SCS 4</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Total</td><td>40</td><td>40</td><td>-</td><td>-</td></tr></table>",
+            "block_bbox": [
+                325,
+                545,
+                2225,
+                1443
+            ],
+            "block_id": 4,
+            "block_order": null,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    325.0,
+                    545.0
+                ],
+                [
+                    2225.0,
+                    545.0
+                ],
+                [
+                    2225.0,
+                    1443.0
+                ],
+                [
+                    325.0,
+                    1443.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "OpCo regularly reviews the BARs and ARC provides annual scrutiny of the process.",
+            "block_bbox": [
+                320,
+                1483,
+                1243,
+                1594
+            ],
+            "block_id": 5,
+            "block_order": 3,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    1483.0
+                ],
+                [
+                    1243.0,
+                    1483.0
+                ],
+                [
+                    1243.0,
+                    1594.0
+                ],
+                [
+                    320.0,
+                    1594.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "In accordance with the BARs, the department is transparent in the advice given to individual applications for senior staff, including special advisers. Advice regarding specific business appointments has been published on  $ \\underline{\\text{HM Treasury's website}} $.",
+            "block_bbox": [
+                318,
+                1629,
+                1242,
+                2000
+            ],
+            "block_id": 6,
+            "block_order": 4,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    1629.0
+                ],
+                [
+                    1242.0,
+                    1629.0
+                ],
+                [
+                    1242.0,
+                    2000.0
+                ],
+                [
+                    318.0,
+                    2000.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "For reasons of data protection, decisions are not published for applications made by junior officials.",
+            "block_bbox": [
+                319,
+                2036,
+                1203,
+                2197
+            ],
+            "block_id": 7,
+            "block_order": 5,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    2036.0
+                ],
+                [
+                    1203.0,
+                    2036.0
+                ],
+                [
+                    1203.0,
+                    2197.0
+                ],
+                [
+                    319.0,
+                    2197.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Risk Management",
+            "block_bbox": [
+                325,
+                2247,
+                911,
+                2312
+            ],
+            "block_id": 8,
+            "block_order": 6,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    325.0,
+                    2247.0
+                ],
+                [
+                    911.0,
+                    2247.0
+                ],
+                [
+                    911.0,
+                    2312.0
+                ],
+                [
+                    325.0,
+                    2312.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Managing risks to our objectives",
+            "block_bbox": [
+                323,
+                2329,
+                1167,
+                2391
+            ],
+            "block_id": 9,
+            "block_order": 7,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    323.0,
+                    2329.0
+                ],
+                [
+                    1167.0,
+                    2329.0
+                ],
+                [
+                    1167.0,
+                    2391.0
+                ],
+                [
+                    323.0,
+                    2391.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The department faces both macro and micro level risks in its dual role as the UK's economics and finance ministry, and as a central government department and employer. These risks are varied in nature and severity and often shaped by external factors over which the department may have some influence but are ultimately beyond its direct control.",
+            "block_bbox": [
+                318,
+                2402,
+                1240,
+                2878
+            ],
+            "block_id": 10,
+            "block_order": 8,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    2402.0
+                ],
+                [
+                    1240.0,
+                    2402.0
+                ],
+                [
+                    1240.0,
+                    2878.0
+                ],
+                [
+                    318.0,
+                    2878.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The department must respond to domestic and international events, leading cross-government efforts to safeguard UK prosperity and ensure the sustainability of the public finances. Operationally, the department is committed to allocating its budget effectively to meet its objectives, deliver value for money and uphold its duty of care to both staff and stakeholders.",
+            "block_bbox": [
+                319,
+                2912,
+                1115,
+                3124
+            ],
+            "block_id": 11,
+            "block_order": 9,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    2912.0
+                ],
+                [
+                    1115.0,
+                    2912.0
+                ],
+                [
+                    1115.0,
+                    3124.0
+                ],
+                [
+                    319.0,
+                    3124.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "",
+            "block_bbox": [
+                1294,
+                1483,
+                2175,
+                1801
+            ],
+            "block_id": 12,
+            "block_order": 10,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    1294.0,
+                    1483.0
+                ],
+                [
+                    2175.0,
+                    1483.0
+                ],
+                [
+                    2175.0,
+                    1801.0
+                ],
+                [
+                    1294.0,
+                    1801.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "A robust system is in place to identify and assess risks, challenge underlying assumptions, and provide advice on appropriate mitigation measures. Specific accountabilities for risk management are assigned to key roles within this structure.",
+            "block_bbox": [
+                1296,
+                1836,
+                2217,
+                2157
+            ],
+            "block_id": 13,
+            "block_order": 11,
+            "group_id": 13,
+            "block_polygon_points": [
+                [
+                    1296.0,
+                    1836.0
+                ],
+                [
+                    2217.0,
+                    1836.0
+                ],
+                [
+                    2217.0,
+                    2157.0
+                ],
+                [
+                    1296.0,
+                    2157.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "HM Treasury's approach to risk management is guided by the principles set out in The Orange Book. In accordance with this guidance, risk management is embedded in the department's governance, leadership, and activities. The ARC supports the Accounting Officer in overseeing the Risk Management Framework.",
+            "block_bbox": [
+                1296,
+                2190,
+                2231,
+                2666
+            ],
+            "block_id": 14,
+            "block_order": 12,
+            "group_id": 14,
+            "block_polygon_points": [
+                [
+                    1296.0,
+                    2190.0
+                ],
+                [
+                    2231.0,
+                    2190.0
+                ],
+                [
+                    2231.0,
+                    2666.0
+                ],
+                [
+                    1296.0,
+                    2666.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The ARC provides independent, objective and constructive challenge on HM Treasury's internal control and evidence of assurance. This includes oversight of key publications such as the HM Treasury Annual Report and Accounts, Central Funds Accounts and Whole of Government Accounts.",
+            "block_bbox": [
+                1295,
+                2699,
+                2117,
+                3120
+            ],
+            "block_id": 15,
+            "block_order": 13,
+            "group_id": 15,
+            "block_polygon_points": [
+                [
+                    1295.0,
+                    2699.0
+                ],
+                [
+                    2117.0,
+                    2699.0
+                ],
+                [
+                    2117.0,
+                    3120.0
+                ],
+                [
+                    1295.0,
+                    3120.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                1451,
+                3205,
+                2227,
+                3245
+            ],
+            "block_id": 16,
+            "block_order": null,
+            "group_id": 16,
+            "block_polygon_points": [
+                [
+                    1451.0,
+                    3205.0
+                ],
+                [
+                    2227.0,
+                    3205.0
+                ],
+                [
+                    2227.0,
+                    3245.0
+                ],
+                [
+                    1451.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "73",
+            "block_bbox": [
+                2279,
+                3205,
+                2327,
+                3245
+            ],
+            "block_id": 17,
+            "block_order": null,
+            "group_id": 17,
+            "block_polygon_points": [
+                [
+                    2279.0,
+                    3205.0
+                ],
+                [
+                    2327.0,
+                    3205.0
+                ],
+                [
+                    2327.0,
+                    3245.0
+                ],
+                [
+                    2279.0,
+                    3245.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.8169522881507874,
+                "coordinate": [
+                    1794,
+                    49,
+                    2167,
+                    89
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1794.0,
+                        49.0
+                    ],
+                    [
+                        2167.0,
+                        49.0
+                    ],
+                    [
+                        2167.0,
+                        89.0
+                    ],
+                    [
+                        1794.0,
+                        89.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.8999724388122559,
+                "coordinate": [
+                    330,
+                    170,
+                    2229,
+                    352
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        330.0,
+                        170.0
+                    ],
+                    [
+                        2229.0,
+                        170.0
+                    ],
+                    [
+                        2229.0,
+                        352.0
+                    ],
+                    [
+                        330.0,
+                        352.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.30782774090766907,
+                "coordinate": [
+                    331,
+                    359,
+                    769,
+                    408
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        331.0,
+                        359.0
+                    ],
+                    [
+                        769.0,
+                        359.0
+                    ],
+                    [
+                        769.0,
+                        408.0
+                    ],
+                    [
+                        331.0,
+                        408.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.6028071045875549,
+                "coordinate": [
+                    323,
+                    449,
+                    1985,
+                    504
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        323.0,
+                        449.0
+                    ],
+                    [
+                        1985.0,
+                        449.0
+                    ],
+                    [
+                        1985.0,
+                        504.0
+                    ],
+                    [
+                        323.0,
+                        504.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9769595861434937,
+                "coordinate": [
+                    325,
+                    545,
+                    2225,
+                    1443
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        325.0,
+                        545.0
+                    ],
+                    [
+                        2225.0,
+                        545.0
+                    ],
+                    [
+                        2225.0,
+                        1443.0
+                    ],
+                    [
+                        325.0,
+                        1443.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.92308509349823,
+                "coordinate": [
+                    320,
+                    1483,
+                    1243,
+                    1594
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        320.0,
+                        1483.0
+                    ],
+                    [
+                        1243.0,
+                        1483.0
+                    ],
+                    [
+                        1243.0,
+                        1594.0
+                    ],
+                    [
+                        320.0,
+                        1594.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9471081495285034,
+                "coordinate": [
+                    318,
+                    1629,
+                    1242,
+                    2000
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        318.0,
+                        1629.0
+                    ],
+                    [
+                        1242.0,
+                        1629.0
+                    ],
+                    [
+                        1242.0,
+                        2000.0
+                    ],
+                    [
+                        318.0,
+                        2000.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9307859539985657,
+                "coordinate": [
+                    319,
+                    2036,
+                    1203,
+                    2197
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        319.0,
+                        2036.0
+                    ],
+                    [
+                        1203.0,
+                        2036.0
+                    ],
+                    [
+                        1203.0,
+                        2197.0
+                    ],
+                    [
+                        319.0,
+                        2197.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8662750124931335,
+                "coordinate": [
+                    325,
+                    2247,
+                    911,
+                    2312
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        325.0,
+                        2247.0
+                    ],
+                    [
+                        911.0,
+                        2247.0
+                    ],
+                    [
+                        911.0,
+                        2312.0
+                    ],
+                    [
+                        325.0,
+                        2312.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8400886058807373,
+                "coordinate": [
+                    323,
+                    2329,
+                    1167,
+                    2391
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        323.0,
+                        2329.0
+                    ],
+                    [
+                        1167.0,
+                        2329.0
+                    ],
+                    [
+                        1167.0,
+                        2391.0
+                    ],
+                    [
+                        323.0,
+                        2391.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9538966417312622,
+                "coordinate": [
+                    318,
+                    2402,
+                    1240,
+                    2878
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        318.0,
+                        2402.0
+                    ],
+                    [
+                        1240.0,
+                        2402.0
+                    ],
+                    [
+                        1240.0,
+                        2878.0
+                    ],
+                    [
+                        318.0,
+                        2878.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9470712542533875,
+                "coordinate": [
+                    319,
+                    2912,
+                    1115,
+                    3124
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        319.0,
+                        2912.0
+                    ],
+                    [
+                        1115.0,
+                        2912.0
+                    ],
+                    [
+                        1115.0,
+                        3124.0
+                    ],
+                    [
+                        319.0,
+                        3124.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9533405900001526,
+                "coordinate": [
+                    1294,
+                    1483,
+                    2175,
+                    1801
+                ],
+                "order": 10,
+                "polygon_points": [
+                    [
+                        1294.0,
+                        1483.0
+                    ],
+                    [
+                        2175.0,
+                        1483.0
+                    ],
+                    [
+                        2175.0,
+                        1801.0
+                    ],
+                    [
+                        1294.0,
+                        1801.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9499200582504272,
+                "coordinate": [
+                    1296,
+                    1836,
+                    2217,
+                    2157
+                ],
+                "order": 11,
+                "polygon_points": [
+                    [
+                        1296.0,
+                        1836.0
+                    ],
+                    [
+                        2217.0,
+                        1836.0
+                    ],
+                    [
+                        2217.0,
+                        2157.0
+                    ],
+                    [
+                        1296.0,
+                        2157.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.949852466583252,
+                "coordinate": [
+                    1296,
+                    2190,
+                    2231,
+                    2666
+                ],
+                "order": 12,
+                "polygon_points": [
+                    [
+                        1296.0,
+                        2190.0
+                    ],
+                    [
+                        2231.0,
+                        2190.0
+                    ],
+                    [
+                        2231.0,
+                        2666.0
+                    ],
+                    [
+                        1296.0,
+                        2666.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9533332586288452,
+                "coordinate": [
+                    1295,
+                    2699,
+                    2117,
+                    3120
+                ],
+                "order": 13,
+                "polygon_points": [
+                    [
+                        1295.0,
+                        2699.0
+                    ],
+                    [
+                        2117.0,
+                        2699.0
+                    ],
+                    [
+                        2117.0,
+                        3120.0
+                    ],
+                    [
+                        1295.0,
+                        3120.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8219195604324341,
+                "coordinate": [
+                    1451,
+                    3205,
+                    2227,
+                    3245
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1451.0,
+                        3205.0
+                    ],
+                    [
+                        2227.0,
+                        3205.0
+                    ],
+                    [
+                        2227.0,
+                        3245.0
+                    ],
+                    [
+                        1451.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.687946081161499,
+                "coordinate": [
+                    2279,
+                    3205,
+                    2327,
+                    3245
+                ],
+                "order": 14,
+                "polygon_points": [
+                    [
+                        2279.0,
+                        3205.0
+                    ],
+                    [
+                        2327.0,
+                        3205.0
+                    ],
+                    [
+                        2327.0,
+                        3245.0
+                    ],
+                    [
+                        2279.0,
+                        3245.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

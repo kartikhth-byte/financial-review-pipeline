@@ -1,0 +1,889 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p104.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "Accountability Report",
+            "block_bbox": [
+                1793,
+                48,
+                2166,
+                90
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    1793.0,
+                    48.0
+                ],
+                [
+                    2166.0,
+                    48.0
+                ],
+                [
+                    2166.0,
+                    90.0
+                ],
+                [
+                    1793.0,
+                    90.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Core Treasury and Agencies – Figures for the period ending 31 March 2024 are shown in brackets.",
+            "block_bbox": [
+                322,
+                157,
+                2178,
+                262
+            ],
+            "block_id": 1,
+            "block_order": 1,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    322.0,
+                    157.0
+                ],
+                [
+                    2178.0,
+                    157.0
+                ],
+                [
+                    2178.0,
+                    262.0
+                ],
+                [
+                    322.0,
+                    262.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>Exit package cost band</td><td>Compulsory redundancies</td><td>Other departures</td><td>Total</td></tr><tr><td>&lt;£10,000</td><td>- (1)</td><td>5 (3)</td><td>5 (4)</td></tr><tr><td>£10,000 - £25,000</td><td>-</td><td>-</td><td>-</td></tr><tr><td>£25,000 - £50,000</td><td>-</td><td>-</td><td>-</td></tr><tr><td>£50,000 - £100,000</td><td>-</td><td>-</td><td>-</td></tr><tr><td>£100,000 - £150,000</td><td>-</td><td>1 (-)</td><td>1 (-)</td></tr><tr><td>£150,000 - £200,000</td><td>-</td><td>-</td><td>-</td></tr><tr><td>&gt;£200,000</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Total number of exit packages</td><td>- (1)</td><td>6 (3)</td><td>6 (4)</td></tr><tr><td>Total cost (£&#x27;000)</td><td>- (9)</td><td>126 (13)</td><td>126 (22)</td></tr></table>",
+            "block_bbox": [
+                326,
+                276,
+                2222,
+                931
+            ],
+            "block_id": 2,
+            "block_order": null,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    326.0,
+                    276.0
+                ],
+                [
+                    2222.0,
+                    276.0
+                ],
+                [
+                    2222.0,
+                    931.0
+                ],
+                [
+                    326.0,
+                    931.0
+                ]
+            ]
+        },
+        {
+            "block_label": "figure_title",
+            "block_content": "Group $ ^{63} $ – Figures for the period ending 31 March 2024 are shown in brackets.",
+            "block_bbox": [
+                322,
+                964,
+                2003,
+                1024
+            ],
+            "block_id": 3,
+            "block_order": null,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    322.0,
+                    964.0
+                ],
+                [
+                    2003.0,
+                    964.0
+                ],
+                [
+                    2003.0,
+                    1024.0
+                ],
+                [
+                    322.0,
+                    1024.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>Exit package cost band</td><td>Compulsory redundancies</td><td>Other departures</td><td>Total</td></tr><tr><td>&lt;£10,000</td><td>- (1)</td><td>5 (3)</td><td>5 (4)</td></tr><tr><td>£10,000 – £25,000</td><td>-</td><td>-</td><td>-</td></tr><tr><td>£25,000 – £50,000</td><td>-</td><td>-</td><td>-</td></tr><tr><td>£50,000 – £100,000</td><td>-</td><td>-</td><td>-</td></tr><tr><td>£100,000 – £150,000</td><td>-</td><td>1 (-)</td><td>1 (-)</td></tr><tr><td>£150,000 – £200,000</td><td>-</td><td>-</td><td>-</td></tr><tr><td>&gt;£200,000</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Total number of exit packages</td><td>- (1)</td><td>6 (3)</td><td>6 (4)</td></tr><tr><td>Total cost (£&#x27;000)</td><td>- (9)</td><td>126 (13)</td><td>126 (22)</td></tr></table>",
+            "block_bbox": [
+                325,
+                1038,
+                2220,
+                1689
+            ],
+            "block_id": 4,
+            "block_order": null,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    325.0,
+                    1038.0
+                ],
+                [
+                    2220.0,
+                    1038.0
+                ],
+                [
+                    2220.0,
+                    1689.0
+                ],
+                [
+                    325.0,
+                    1689.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Special Adviser termination benefits",
+            "block_bbox": [
+                319,
+                1729,
+                1270,
+                1788
+            ],
+            "block_id": 5,
+            "block_order": 2,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    1729.0
+                ],
+                [
+                    1270.0,
+                    1729.0
+                ],
+                [
+                    1270.0,
+                    1788.0
+                ],
+                [
+                    319.0,
+                    1788.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "In accordance with the Constitutional Reform and Governance Act 2010 and the Model Contract for Special Advisers, the appointment of a special adviser automatically ends when their appointing Minister leaves office. Special advisers are not entitled to a notice period; however, they receive contractual termination benefits in recognition of this arrangement. These termination benefits are determined by length of service and are capped at a maximum of six months' salary.",
+            "block_bbox": [
+                316,
+                1802,
+                2213,
+                2121
+            ],
+            "block_id": 6,
+            "block_order": 3,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    316.0,
+                    1802.0
+                ],
+                [
+                    2213.0,
+                    1802.0
+                ],
+                [
+                    2213.0,
+                    2121.0
+                ],
+                [
+                    316.0,
+                    2121.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Should a special adviser return to employment with HM Government after receiving a severance payment, they are required to repay the amount received less a deduction equivalent to wages for the period until their return. Termination costs for special advisers are reported in the Cabinet Office Annual Report and Accounts.",
+            "block_bbox": [
+                316,
+                2154,
+                2171,
+                2370
+            ],
+            "block_id": 7,
+            "block_order": 4,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    316.0,
+                    2154.0
+                ],
+                [
+                    2171.0,
+                    2154.0
+                ],
+                [
+                    2171.0,
+                    2370.0
+                ],
+                [
+                    316.0,
+                    2370.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Consultancy",
+            "block_bbox": [
+                322,
+                2417,
+                731,
+                2485
+            ],
+            "block_id": 8,
+            "block_order": 5,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    322.0,
+                    2417.0
+                ],
+                [
+                    731.0,
+                    2417.0
+                ],
+                [
+                    731.0,
+                    2485.0
+                ],
+                [
+                    322.0,
+                    2485.0
+                ]
+            ]
+        },
+        {
+            "block_label": "figure_title",
+            "block_content": "Consultancy and contingent labour",
+            "block_bbox": [
+                323,
+                2500,
+                1241,
+                2563
+            ],
+            "block_id": 9,
+            "block_order": null,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    323.0,
+                    2500.0
+                ],
+                [
+                    1241.0,
+                    2500.0
+                ],
+                [
+                    1241.0,
+                    2563.0
+                ],
+                [
+                    323.0,
+                    2563.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td></td><td colspan=\"2\">2024-25</td><td colspan=\"2\">2023-24</td></tr><tr><td>In £m</td><td>Core Treasury and agencies</td><td>Group</td><td>Core Treasury and agencies</td><td>Group</td></tr><tr><td>Consultancy</td><td>4</td><td>15</td><td>6</td><td>33</td></tr><tr><td>Contingent labour</td><td>4</td><td>14</td><td>4</td><td>21</td></tr><tr><td>Total</td><td>8</td><td>29</td><td>10</td><td>54</td></tr></table>",
+            "block_bbox": [
+                328,
+                2579,
+                2223,
+                2923
+            ],
+            "block_id": 10,
+            "block_order": null,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    328.0,
+                    2579.0
+                ],
+                [
+                    2223.0,
+                    2579.0
+                ],
+                [
+                    2223.0,
+                    2923.0
+                ],
+                [
+                    328.0,
+                    2923.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "63 Exit packages are paid, where applicable, in accordance with the terms of the Civil Service Compensation Scheme. Some group entities, such as UKAR do not make payments under the above scheme but under other schemes.",
+            "block_bbox": [
+                319,
+                3054,
+                2180,
+                3138
+            ],
+            "block_id": 11,
+            "block_order": null,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    3054.0
+                ],
+                [
+                    2180.0,
+                    3054.0
+                ],
+                [
+                    2180.0,
+                    3138.0
+                ],
+                [
+                    319.0,
+                    3138.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                1451,
+                3205,
+                2226,
+                3245
+            ],
+            "block_id": 12,
+            "block_order": null,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    1451.0,
+                    3205.0
+                ],
+                [
+                    2226.0,
+                    3205.0
+                ],
+                [
+                    2226.0,
+                    3245.0
+                ],
+                [
+                    1451.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "103",
+            "block_bbox": [
+                2275,
+                3204,
+                2332,
+                3244
+            ],
+            "block_id": 13,
+            "block_order": null,
+            "group_id": 13,
+            "block_polygon_points": [
+                [
+                    2275.0,
+                    3204.0
+                ],
+                [
+                    2332.0,
+                    3204.0
+                ],
+                [
+                    2332.0,
+                    3244.0
+                ],
+                [
+                    2275.0,
+                    3244.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.8195269107818604,
+                "coordinate": [
+                    1793,
+                    48,
+                    2166,
+                    90
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1793.0,
+                        48.0
+                    ],
+                    [
+                        2166.0,
+                        48.0
+                    ],
+                    [
+                        2166.0,
+                        90.0
+                    ],
+                    [
+                        1793.0,
+                        90.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.6532765030860901,
+                "coordinate": [
+                    322,
+                    157,
+                    2178,
+                    262
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        322.0,
+                        157.0
+                    ],
+                    [
+                        2178.0,
+                        157.0
+                    ],
+                    [
+                        2178.0,
+                        262.0
+                    ],
+                    [
+                        322.0,
+                        262.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9694492816925049,
+                "coordinate": [
+                    326,
+                    276,
+                    2222,
+                    931
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        326.0,
+                        276.0
+                    ],
+                    [
+                        2222.0,
+                        276.0
+                    ],
+                    [
+                        2222.0,
+                        931.0
+                    ],
+                    [
+                        326.0,
+                        931.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "figure_title",
+                "score": 0.49374666810035706,
+                "coordinate": [
+                    322,
+                    964,
+                    2003,
+                    1024
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        322.0,
+                        964.0
+                    ],
+                    [
+                        2003.0,
+                        964.0
+                    ],
+                    [
+                        2003.0,
+                        1024.0
+                    ],
+                    [
+                        322.0,
+                        1024.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9684586524963379,
+                "coordinate": [
+                    325,
+                    1038,
+                    2220,
+                    1689
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        325.0,
+                        1038.0
+                    ],
+                    [
+                        2220.0,
+                        1038.0
+                    ],
+                    [
+                        2220.0,
+                        1689.0
+                    ],
+                    [
+                        325.0,
+                        1689.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8660640716552734,
+                "coordinate": [
+                    319,
+                    1729,
+                    1270,
+                    1788
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        319.0,
+                        1729.0
+                    ],
+                    [
+                        1270.0,
+                        1729.0
+                    ],
+                    [
+                        1270.0,
+                        1788.0
+                    ],
+                    [
+                        319.0,
+                        1788.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9539896249771118,
+                "coordinate": [
+                    316,
+                    1802,
+                    2213,
+                    2121
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        316.0,
+                        1802.0
+                    ],
+                    [
+                        2213.0,
+                        1802.0
+                    ],
+                    [
+                        2213.0,
+                        2121.0
+                    ],
+                    [
+                        316.0,
+                        2121.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9526836276054382,
+                "coordinate": [
+                    316,
+                    2154,
+                    2171,
+                    2370
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        316.0,
+                        2154.0
+                    ],
+                    [
+                        2171.0,
+                        2154.0
+                    ],
+                    [
+                        2171.0,
+                        2370.0
+                    ],
+                    [
+                        316.0,
+                        2370.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.7974027395248413,
+                "coordinate": [
+                    322,
+                    2417,
+                    731,
+                    2485
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        322.0,
+                        2417.0
+                    ],
+                    [
+                        731.0,
+                        2417.0
+                    ],
+                    [
+                        731.0,
+                        2485.0
+                    ],
+                    [
+                        322.0,
+                        2485.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "figure_title",
+                "score": 0.6762298941612244,
+                "coordinate": [
+                    323,
+                    2500,
+                    1241,
+                    2563
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        323.0,
+                        2500.0
+                    ],
+                    [
+                        1241.0,
+                        2500.0
+                    ],
+                    [
+                        1241.0,
+                        2563.0
+                    ],
+                    [
+                        323.0,
+                        2563.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9622777104377747,
+                "coordinate": [
+                    328,
+                    2579,
+                    2223,
+                    2923
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        328.0,
+                        2579.0
+                    ],
+                    [
+                        2223.0,
+                        2579.0
+                    ],
+                    [
+                        2223.0,
+                        2923.0
+                    ],
+                    [
+                        328.0,
+                        2923.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.441228449344635,
+                "coordinate": [
+                    319,
+                    3054,
+                    2180,
+                    3138
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        319.0,
+                        3054.0
+                    ],
+                    [
+                        2180.0,
+                        3054.0
+                    ],
+                    [
+                        2180.0,
+                        3138.0
+                    ],
+                    [
+                        319.0,
+                        3138.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8244656920433044,
+                "coordinate": [
+                    1451,
+                    3205,
+                    2226,
+                    3245
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1451.0,
+                        3205.0
+                    ],
+                    [
+                        2226.0,
+                        3205.0
+                    ],
+                    [
+                        2226.0,
+                        3245.0
+                    ],
+                    [
+                        1451.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6975283026695251,
+                "coordinate": [
+                    2275,
+                    3204,
+                    2332,
+                    3244
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        2275.0,
+                        3204.0
+                    ],
+                    [
+                        2332.0,
+                        3204.0
+                    ],
+                    [
+                        2332.0,
+                        3244.0
+                    ],
+                    [
+                        2275.0,
+                        3244.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,24 @@
+{
+ "stage": "b1_reconcile",
+ "status": "ok",
+ "summary": {
+  "pages": 254,
+  "reader3_pages_missing": [
+   210
+  ],
+  "block_agreed": 2820,
+  "block_disagree": 54,
+  "block_minor_diff": 63,
+  "cell_agreed": 3684,
+  "cell_disagree_unresolved": 8,
+  "cell_only_r1": 77,
+  "cell_only_r2": 116,
+  "cell_only_r2_confirmed_r3": 143,
+  "cell_resolved_2of3": 166,
+  "datapoint_agreed_r2_r3": 277,
+  "datapoint_disagree_r2_r3": 120,
+  "datapoint_r3_missing": 49,
+  "r2_text_not_in_r1": 35,
+  "table_header_conflicts": 52
+ }
+}

@@ -1,0 +1,462 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p211.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>Help to Buy (HTB) ISA</td><td>The Help to Buy ISA scheme commenced on 1 December 2015 and offers first time buyers government bonuses to be claimed on completion of a successful property purchase. The government will award a 25% bonus based on an individual&#x27;s total savings in an HTB ISA account. There is a minimum £400 bonus and a maximum £3,000 bonus. The scheme closed to new entrants in November 2019, and all bonuses must be claimed by December 2030. The value of the provision of £350m (2023-24: £460m) represents the best estimate of the outstanding cost to settle the HTB ISA provision. This is based on forecast utilisations in future years. It has been calculated from forecast utilisations in future years. The year-on-year reduction primarily reflects the orderly run-off of the scheme. Since the scheme closed to new applicants in 2019, the participant base has both aged and remained fixed in size, leading to lower expected utilisations and, consequently, a smaller provision. There is significant uncertainty in relation to forecast bonus volumes which drive the forecast utilisations and the HTB ISA provision. For the 2024-25 provision, HM Treasury has estimated that approximately 30% of current eligible deposits will be utilised. As an indication of sensitivity on the provision, if 40% of eligible deposit were utilised, the provision would increase by an estimated £154m. Alternatively, if only 20% of eligible deposits were utilised, the provision would reduce by an estimated £98m. Notwithstanding the uncertainties noted above, this sensitivity covers the range of scenarios HM Treasury considers could potentially arise. There is significant variability over the timing of when the provided funds would be drawn on by homebuyers, dependent on factors including the housing market and the level of savings accrued prior to joining the scheme. Although homebuyers can draw on the bonus at any point, this is likely to be spread over the lifetime of the scheme.</td></tr><tr><td>Reclaim Fund Ltd (RFL)</td><td>Upon transfer of dormant account monies from UK financial institutions to the Reclaim Fund Ltd (RFL), the obligation to repay dormant account holders who subsequently reclaim their money is also transferred to the Fund. The element of the provision relating to dormant account holders is £187m (2023-24: £175m). Although account holders can reclaim their dormant balances at any point, in practice this is likely to be spread over several years. The Dormant Bank and Building Society Accounts Act 2008 dictates that the RFL is obliged to pay over the excess of dormant account monies received, after deduction of running costs, to the National Lottery Community Fund (NLCF) for ongoing distribution to the benefit of the community. The element of the provision relating to future distributions to the NLCF is £143m (2023-24: £143m). Further details on the estimates can be found in the RFL&#x27;s Annual Report and Accounts, within the accounting policies note.</td></tr></table>",
+            "block_bbox": [
+                332,
+                169,
+                2233,
+                2188
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    332.0,
+                    169.0
+                ],
+                [
+                    2233.0,
+                    169.0
+                ],
+                [
+                    2233.0,
+                    2188.0
+                ],
+                [
+                    332.0,
+                    2188.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "20. Contingent assets",
+            "block_bbox": [
+                321,
+                2258,
+                1167,
+                2331
+            ],
+            "block_id": 1,
+            "block_order": 1,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    2258.0
+                ],
+                [
+                    1167.0,
+                    2258.0
+                ],
+                [
+                    1167.0,
+                    2331.0
+                ],
+                [
+                    321.0,
+                    2331.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Contingent assets are not recognised in the financial statements but require disclosure under IAS 37 Provisions, Contingent Liabilities and Contingent Assets where an inflow of economic benefit is probable. Once the realisation of income is certain, the asset is no longer a contingent asset and is recognised in the Statement of Financial Position at that point.",
+            "block_bbox": [
+                317,
+                2346,
+                2201,
+                2609
+            ],
+            "block_id": 2,
+            "block_order": 2,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    2346.0
+                ],
+                [
+                    2201.0,
+                    2346.0
+                ],
+                [
+                    2201.0,
+                    2609.0
+                ],
+                [
+                    317.0,
+                    2609.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "EU financial Settlement",
+            "block_bbox": [
+                324,
+                2655,
+                1083,
+                2723
+            ],
+            "block_id": 3,
+            "block_order": 3,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    324.0,
+                    2655.0
+                ],
+                [
+                    1083.0,
+                    2655.0
+                ],
+                [
+                    1083.0,
+                    2723.0
+                ],
+                [
+                    324.0,
+                    2723.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "As a result of the UK's withdrawal from the European Union, the following Article 141 within the Withdrawal Agreement is considered to meet the definition of a contingent asset for HM Treasury. See Note 15 – EU Financial Settlement (Article 141) for details.",
+            "block_bbox": [
+                316,
+                2737,
+                2187,
+                2897
+            ],
+            "block_id": 4,
+            "block_order": 4,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    316.0,
+                    2737.0
+                ],
+                [
+                    2187.0,
+                    2737.0
+                ],
+                [
+                    2187.0,
+                    2897.0
+                ],
+                [
+                    316.0,
+                    2897.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "210",
+            "block_bbox": [
+                216,
+                3204,
+                275,
+                3245
+            ],
+            "block_id": 5,
+            "block_order": null,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    216.0,
+                    3204.0
+                ],
+                [
+                    275.0,
+                    3204.0
+                ],
+                [
+                    275.0,
+                    3245.0
+                ],
+                [
+                    216.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                327,
+                3205,
+                1101,
+                3246
+            ],
+            "block_id": 6,
+            "block_order": null,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    3205.0
+                ],
+                [
+                    1101.0,
+                    3205.0
+                ],
+                [
+                    1101.0,
+                    3246.0
+                ],
+                [
+                    327.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9851976037025452,
+                "coordinate": [
+                    332,
+                    169,
+                    2233,
+                    2188
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        332.0,
+                        169.0
+                    ],
+                    [
+                        2233.0,
+                        169.0
+                    ],
+                    [
+                        2233.0,
+                        2188.0
+                    ],
+                    [
+                        332.0,
+                        2188.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8751351237297058,
+                "coordinate": [
+                    321,
+                    2258,
+                    1167,
+                    2331
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        321.0,
+                        2258.0
+                    ],
+                    [
+                        1167.0,
+                        2258.0
+                    ],
+                    [
+                        1167.0,
+                        2331.0
+                    ],
+                    [
+                        321.0,
+                        2331.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.952379584312439,
+                "coordinate": [
+                    317,
+                    2346,
+                    2201,
+                    2609
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        317.0,
+                        2346.0
+                    ],
+                    [
+                        2201.0,
+                        2346.0
+                    ],
+                    [
+                        2201.0,
+                        2609.0
+                    ],
+                    [
+                        317.0,
+                        2609.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8846346139907837,
+                "coordinate": [
+                    324,
+                    2655,
+                    1083,
+                    2723
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        324.0,
+                        2655.0
+                    ],
+                    [
+                        1083.0,
+                        2655.0
+                    ],
+                    [
+                        1083.0,
+                        2723.0
+                    ],
+                    [
+                        324.0,
+                        2723.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9290559887886047,
+                "coordinate": [
+                    316,
+                    2737,
+                    2187,
+                    2897
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        316.0,
+                        2737.0
+                    ],
+                    [
+                        2187.0,
+                        2737.0
+                    ],
+                    [
+                        2187.0,
+                        2897.0
+                    ],
+                    [
+                        316.0,
+                        2897.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7330974340438843,
+                "coordinate": [
+                    216,
+                    3204,
+                    275,
+                    3245
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        216.0,
+                        3204.0
+                    ],
+                    [
+                        275.0,
+                        3204.0
+                    ],
+                    [
+                        275.0,
+                        3245.0
+                    ],
+                    [
+                        216.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8364894986152649,
+                "coordinate": [
+                    327,
+                    3205,
+                    1101,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        3205.0
+                    ],
+                    [
+                        1101.0,
+                        3205.0
+                    ],
+                    [
+                        1101.0,
+                        3246.0
+                    ],
+                    [
+                        327.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

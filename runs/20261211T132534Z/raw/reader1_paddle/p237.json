@@ -1,0 +1,706 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p237.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 3301,
+    "height": 2550,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "aside_text",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                54,
+                325,
+                96,
+                1098
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    54.0,
+                    325.0
+                ],
+                [
+                    96.0,
+                    325.0
+                ],
+                [
+                    96.0,
+                    1098.0
+                ],
+                [
+                    54.0,
+                    1098.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "236",
+            "block_bbox": [
+                57,
+                212,
+                98,
+                282
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    57.0,
+                    212.0
+                ],
+                [
+                    98.0,
+                    212.0
+                ],
+                [
+                    98.0,
+                    282.0
+                ],
+                [
+                    57.0,
+                    282.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The table below shows the life expectancy assumptions from age 60:",
+            "block_bbox": [
+                167,
+                318,
+                1658,
+                377
+            ],
+            "block_id": 2,
+            "block_order": 1,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    167.0,
+                    318.0
+                ],
+                [
+                    1658.0,
+                    318.0
+                ],
+                [
+                    1658.0,
+                    377.0
+                ],
+                [
+                    167.0,
+                    377.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Life expectancy assumptions from age 60",
+            "block_bbox": [
+                167,
+                413,
+                1116,
+                473
+            ],
+            "block_id": 3,
+            "block_order": 2,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    167.0,
+                    413.0
+                ],
+                [
+                    1116.0,
+                    413.0
+                ],
+                [
+                    1116.0,
+                    473.0
+                ],
+                [
+                    167.0,
+                    473.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td rowspan=\"3\"></td><td colspan=\"4\">2024-25</td><td colspan=\"4\">2023-24</td></tr><tr><td colspan=\"2\">Pensioner</td><td colspan=\"2\">Non-retired member</td><td colspan=\"2\">Pensioner</td><td colspan=\"2\">Non-retired member</td></tr><tr><td>Heritage B&amp;B</td><td>Heritage NRAM</td><td>Heritage B&amp;B</td><td>Heritage NRAM</td><td>Heritage B&amp;B</td><td>Heritage NRAM</td><td>Heritage B&amp;B</td><td>Heritage NRAM</td></tr><tr><td>Male</td><td>26.4</td><td>26.7</td><td>27.0</td><td>28.1</td><td>27.1</td><td>27.5</td><td>28.6</td><td>29.0</td></tr><tr><td>Female</td><td>28.7</td><td>29.2</td><td>29.7</td><td>30.5</td><td>29.9</td><td>29.9</td><td>31.3</td><td>31.2</td></tr></table>",
+            "block_bbox": [
+                170,
+                503,
+                3133,
+                852
+            ],
+            "block_id": 4,
+            "block_order": null,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    170.0,
+                    503.0
+                ],
+                [
+                    3133.0,
+                    503.0
+                ],
+                [
+                    3133.0,
+                    852.0
+                ],
+                [
+                    170.0,
+                    852.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Maturity profile of the obligation",
+            "block_bbox": [
+                166,
+                902,
+                908,
+                961
+            ],
+            "block_id": 5,
+            "block_order": 3,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    166.0,
+                    902.0
+                ],
+                [
+                    908.0,
+                    902.0
+                ],
+                [
+                    908.0,
+                    961.0
+                ],
+                [
+                    166.0,
+                    961.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "At 31 March 2025 the defined benefit obligations UKAR holds responsibility for had an overall weighted average maturity of around 12 years (2023-24: 13 years).",
+            "block_bbox": [
+                162,
+                997,
+                3031,
+                1109
+            ],
+            "block_id": 6,
+            "block_order": 4,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    162.0,
+                    997.0
+                ],
+                [
+                    3031.0,
+                    997.0
+                ],
+                [
+                    3031.0,
+                    1109.0
+                ],
+                [
+                    162.0,
+                    1109.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Sensitivity",
+            "block_bbox": [
+                163,
+                1146,
+                416,
+                1201
+            ],
+            "block_id": 7,
+            "block_order": 5,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    163.0,
+                    1146.0
+                ],
+                [
+                    416.0,
+                    1146.0
+                ],
+                [
+                    416.0,
+                    1201.0
+                ],
+                [
+                    163.0,
+                    1201.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The following table illustrates the sensitivity of the defined benefit pension scheme obligations to three key assumptions:",
+            "block_bbox": [
+                164,
+                1239,
+                2779,
+                1299
+            ],
+            "block_id": 8,
+            "block_order": 6,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    164.0,
+                    1239.0
+                ],
+                [
+                    2779.0,
+                    1239.0
+                ],
+                [
+                    2779.0,
+                    1299.0
+                ],
+                [
+                    164.0,
+                    1299.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td rowspan=\"2\">Assumption</td><td rowspan=\"2\">Change in assumption</td><td>Heritage B&amp;B</td><td>Heritage NRAM</td><td colspan=\"3\">Unfunded and PMI</td></tr><tr><td>Impact on obligation</td><td>£m</td><td>Impact on obligation</td><td>£m</td><td>£m</td></tr><tr><td>Discount rate</td><td>Decrease by 0.5%</td><td>Increase by 5%</td><td>32.4</td><td>Increase by 6%</td><td>18.1</td><td>Increase by 5%</td></tr><tr><td>Inflation</td><td>Increase by 0.5%</td><td>Increase by 5%</td><td>26.9</td><td>Increase by 3%</td><td>7.5</td><td>Increase by 3%</td></tr><tr><td>Mortality</td><td>Increase life expectancy by 1 year</td><td>Increase by 3%</td><td>17.2</td><td>Increase by 3%</td><td>8.8</td><td>Increase by 4%</td></tr></table>",
+            "block_bbox": [
+                170,
+                1329,
+                3135,
+                1673
+            ],
+            "block_id": 9,
+            "block_order": null,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    170.0,
+                    1329.0
+                ],
+                [
+                    3135.0,
+                    1329.0
+                ],
+                [
+                    3135.0,
+                    1673.0
+                ],
+                [
+                    170.0,
+                    1673.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "In each case, the impact is calculated by applying the one change, with all other assumptions unchanged. If the assumptions were to change by the same amount in the opposite direction to those illustrated, the obligations would decrease by a similar percentage to those shown in the table in each case.",
+            "block_bbox": [
+                164,
+                1731,
+                3132,
+                1892
+            ],
+            "block_id": 10,
+            "block_order": 7,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    164.0,
+                    1731.0
+                ],
+                [
+                    3132.0,
+                    1731.0
+                ],
+                [
+                    3132.0,
+                    1892.0
+                ],
+                [
+                    164.0,
+                    1892.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 2,
+                "label": "aside_text",
+                "score": 0.8436321020126343,
+                "coordinate": [
+                    54,
+                    325,
+                    96,
+                    1098
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        54.0,
+                        325.0
+                    ],
+                    [
+                        96.0,
+                        325.0
+                    ],
+                    [
+                        96.0,
+                        1098.0
+                    ],
+                    [
+                        54.0,
+                        1098.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6286122798919678,
+                "coordinate": [
+                    57,
+                    212,
+                    98,
+                    282
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        57.0,
+                        212.0
+                    ],
+                    [
+                        98.0,
+                        212.0
+                    ],
+                    [
+                        98.0,
+                        282.0
+                    ],
+                    [
+                        57.0,
+                        282.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8548851013183594,
+                "coordinate": [
+                    167,
+                    318,
+                    1658,
+                    377
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        167.0,
+                        318.0
+                    ],
+                    [
+                        1658.0,
+                        318.0
+                    ],
+                    [
+                        1658.0,
+                        377.0
+                    ],
+                    [
+                        167.0,
+                        377.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.82475745677948,
+                "coordinate": [
+                    167,
+                    413,
+                    1116,
+                    473
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        167.0,
+                        413.0
+                    ],
+                    [
+                        1116.0,
+                        413.0
+                    ],
+                    [
+                        1116.0,
+                        473.0
+                    ],
+                    [
+                        167.0,
+                        473.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9637042284011841,
+                "coordinate": [
+                    170,
+                    503,
+                    3133,
+                    852
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        170.0,
+                        503.0
+                    ],
+                    [
+                        3133.0,
+                        503.0
+                    ],
+                    [
+                        3133.0,
+                        852.0
+                    ],
+                    [
+                        170.0,
+                        852.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.7879863977432251,
+                "coordinate": [
+                    166,
+                    902,
+                    908,
+                    961
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        166.0,
+                        902.0
+                    ],
+                    [
+                        908.0,
+                        902.0
+                    ],
+                    [
+                        908.0,
+                        961.0
+                    ],
+                    [
+                        166.0,
+                        961.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9204023480415344,
+                "coordinate": [
+                    162,
+                    997,
+                    3031,
+                    1109
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        162.0,
+                        997.0
+                    ],
+                    [
+                        3031.0,
+                        997.0
+                    ],
+                    [
+                        3031.0,
+                        1109.0
+                    ],
+                    [
+                        162.0,
+                        1109.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.7881364822387695,
+                "coordinate": [
+                    163,
+                    1146,
+                    416,
+                    1201
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        163.0,
+                        1146.0
+                    ],
+                    [
+                        416.0,
+                        1146.0
+                    ],
+                    [
+                        416.0,
+                        1201.0
+                    ],
+                    [
+                        163.0,
+                        1201.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8714011907577515,
+                "coordinate": [
+                    164,
+                    1239,
+                    2779,
+                    1299
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        164.0,
+                        1239.0
+                    ],
+                    [
+                        2779.0,
+                        1239.0
+                    ],
+                    [
+                        2779.0,
+                        1299.0
+                    ],
+                    [
+                        164.0,
+                        1299.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9566506147384644,
+                "coordinate": [
+                    170,
+                    1329,
+                    3135,
+                    1673
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        170.0,
+                        1329.0
+                    ],
+                    [
+                        3135.0,
+                        1329.0
+                    ],
+                    [
+                        3135.0,
+                        1673.0
+                    ],
+                    [
+                        170.0,
+                        1673.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.868022084236145,
+                "coordinate": [
+                    164,
+                    1731,
+                    3132,
+                    1892
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        164.0,
+                        1731.0
+                    ],
+                    [
+                        3132.0,
+                        1731.0
+                    ],
+                    [
+                        3132.0,
+                        1892.0
+                    ],
+                    [
+                        164.0,
+                        1892.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

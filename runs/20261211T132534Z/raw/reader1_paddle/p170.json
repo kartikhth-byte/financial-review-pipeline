@@ -1,0 +1,767 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p170.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "Financial Statements",
+            "block_bbox": [
+                1793,
+                48,
+                2153,
+                90
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    1793.0,
+                    48.0
+                ],
+                [
+                    2153.0,
+                    48.0
+                ],
+                [
+                    2153.0,
+                    90.0
+                ],
+                [
+                    1793.0,
+                    90.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                362,
+                191,
+                447,
+                276
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    362.0,
+                    191.0
+                ],
+                [
+                    447.0,
+                    191.0
+                ],
+                [
+                    447.0,
+                    276.0
+                ],
+                [
+                    362.0,
+                    276.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "HM Treasury purchased shares in NatWest as part of the financial stability interventions made during the global financial crisis in 2008 and 2009. The shares in NatWest were not purchased for commercial reasons. The purchase of the shares and the resulting injection of capital were necessary to ensure the financial survival of the entity and to avoid a collapse of the UK banking sector. HM Treasury has been reducing the shareholdings in NatWest in line with a trading plan.",
+            "block_bbox": [
+                464,
+                208,
+                2180,
+                580
+            ],
+            "block_id": 2,
+            "block_order": 1,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    464.0,
+                    208.0
+                ],
+                [
+                    2180.0,
+                    208.0
+                ],
+                [
+                    2180.0,
+                    580.0
+                ],
+                [
+                    464.0,
+                    580.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "A trading plan involves selling shares in the market through an appointed broker, in an orderly way at market prices over the duration of the plan. UKGI, under the UKGI Framework Agreement, was responsible for the development and execution of an investment strategy for disposing of the investment in the NatWest Group, within the context of protecting and creating value for the taxpayer. The final shares were sold through the trading plan on 30 May 2025 for details of related events after the end of the reporting period, see Note 28 – Events after the reporting period.",
+            "block_bbox": [
+                462,
+                616,
+                2166,
+                1039
+            ],
+            "block_id": 3,
+            "block_order": 2,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    462.0,
+                    616.0
+                ],
+                [
+                    2166.0,
+                    616.0
+                ],
+                [
+                    2166.0,
+                    1039.0
+                ],
+                [
+                    462.0,
+                    1039.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "As a result of sales made during the financial year, the shareholding of HM Treasury has reduced from 29.3% of the ordinary share capital (2,556m shares) of NatWest Group at 31 March 2024, to approximately 3.6% of the ordinary share capital (291m shares) at 31 March 2025.",
+            "block_bbox": [
+                461,
+                1073,
+                2066,
+                1292
+            ],
+            "block_id": 4,
+            "block_order": 3,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    461.0,
+                    1073.0
+                ],
+                [
+                    2066.0,
+                    1073.0
+                ],
+                [
+                    2066.0,
+                    1292.0
+                ],
+                [
+                    461.0,
+                    1292.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The £4.0bn cumulative lifetime loss on disposal of these shares has been released from the fair value reserve to the General Fund (see Statement of Changes in Taxpayers' Equity).",
+            "block_bbox": [
+                462,
+                1324,
+                2072,
+                1490
+            ],
+            "block_id": 5,
+            "block_order": 4,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    462.0,
+                    1324.0
+                ],
+                [
+                    2072.0,
+                    1324.0
+                ],
+                [
+                    2072.0,
+                    1490.0
+                ],
+                [
+                    462.0,
+                    1490.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The fair value in the remaining NatWest shareholding has increased due to\nfavourable market moves, which saw the closing share price (which reflects\nthe most recent trade at market close) increase from 265.5p on 31 March 2024\nto 451.8p on 31 March 2025.",
+            "block_bbox": [
+                461,
+                1523,
+                2149,
+                1740
+            ],
+            "block_id": 6,
+            "block_order": 5,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    461.0,
+                    1523.0
+                ],
+                [
+                    2149.0,
+                    1523.0
+                ],
+                [
+                    2149.0,
+                    1740.0
+                ],
+                [
+                    461.0,
+                    1740.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "HM Treasury, alongside other shareholders, have subscribed for additional ‘paid in capital’ in the European Bank for Reconstruction and Development (EBRD) to be paid in five annual instalments until 2029. See Note 22 – Commitments. The investment is designed to improve the EBRD’s financial capacity in order to increase lending to support Ukraine’s resilience and reconstruction while maintaining activity in all its countries of operation.",
+            "block_bbox": [
+                462,
+                1773,
+                2182,
+                2097
+            ],
+            "block_id": 7,
+            "block_order": 6,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    462.0,
+                    1773.0
+                ],
+                [
+                    2182.0,
+                    1773.0
+                ],
+                [
+                    2182.0,
+                    2097.0
+                ],
+                [
+                    462.0,
+                    2097.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Group portfolio investments contain the portfolios of equity investment holdings held by Pool Re and the National Wealth Fund and are measured at fair value through profit or loss (FVTPL). Most of the Pool Re's equity portfolio is public traded shares, plus mutual funds and venture capital, and the National Wealth Fund's portfolio consists of investments in limited life funds, direct equity investments and convertible debt instruments.",
+            "block_bbox": [
+                463,
+                2129,
+                2177,
+                2453
+            ],
+            "block_id": 8,
+            "block_order": 7,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    463.0,
+                    2129.0
+                ],
+                [
+                    2177.0,
+                    2129.0
+                ],
+                [
+                    2177.0,
+                    2453.0
+                ],
+                [
+                    463.0,
+                    2453.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "See Note 4 – Finance income and expenses for dividends generated by equity investments.",
+            "block_bbox": [
+                465,
+                2482,
+                2028,
+                2595
+            ],
+            "block_id": 9,
+            "block_order": 8,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    465.0,
+                    2482.0
+                ],
+                [
+                    2028.0,
+                    2482.0
+                ],
+                [
+                    2028.0,
+                    2595.0
+                ],
+                [
+                    465.0,
+                    2595.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                1451,
+                3206,
+                2226,
+                3245
+            ],
+            "block_id": 10,
+            "block_order": null,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    1451.0,
+                    3206.0
+                ],
+                [
+                    2226.0,
+                    3206.0
+                ],
+                [
+                    2226.0,
+                    3245.0
+                ],
+                [
+                    1451.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "169",
+            "block_bbox": [
+                2275,
+                3204,
+                2331,
+                3245
+            ],
+            "block_id": 11,
+            "block_order": null,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    2275.0,
+                    3204.0
+                ],
+                [
+                    2331.0,
+                    3204.0
+                ],
+                [
+                    2331.0,
+                    3245.0
+                ],
+                [
+                    2275.0,
+                    3245.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.8074113130569458,
+                "coordinate": [
+                    1793,
+                    48,
+                    2153,
+                    90
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1793.0,
+                        48.0
+                    ],
+                    [
+                        2153.0,
+                        48.0
+                    ],
+                    [
+                        2153.0,
+                        90.0
+                    ],
+                    [
+                        1793.0,
+                        90.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.6556872129440308,
+                "coordinate": [
+                    362,
+                    191,
+                    447,
+                    276
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        362.0,
+                        191.0
+                    ],
+                    [
+                        447.0,
+                        191.0
+                    ],
+                    [
+                        447.0,
+                        276.0
+                    ],
+                    [
+                        362.0,
+                        276.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9368694424629211,
+                "coordinate": [
+                    464,
+                    208,
+                    2180,
+                    580
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        464.0,
+                        208.0
+                    ],
+                    [
+                        2180.0,
+                        208.0
+                    ],
+                    [
+                        2180.0,
+                        580.0
+                    ],
+                    [
+                        464.0,
+                        580.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9330215454101562,
+                "coordinate": [
+                    462,
+                    616,
+                    2166,
+                    1039
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        462.0,
+                        616.0
+                    ],
+                    [
+                        2166.0,
+                        616.0
+                    ],
+                    [
+                        2166.0,
+                        1039.0
+                    ],
+                    [
+                        462.0,
+                        1039.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9237080216407776,
+                "coordinate": [
+                    461,
+                    1073,
+                    2066,
+                    1292
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        461.0,
+                        1073.0
+                    ],
+                    [
+                        2066.0,
+                        1073.0
+                    ],
+                    [
+                        2066.0,
+                        1292.0
+                    ],
+                    [
+                        461.0,
+                        1292.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9034783840179443,
+                "coordinate": [
+                    462,
+                    1324,
+                    2072,
+                    1490
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        462.0,
+                        1324.0
+                    ],
+                    [
+                        2072.0,
+                        1324.0
+                    ],
+                    [
+                        2072.0,
+                        1490.0
+                    ],
+                    [
+                        462.0,
+                        1490.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9249467849731445,
+                "coordinate": [
+                    461,
+                    1523,
+                    2149,
+                    1740
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        461.0,
+                        1523.0
+                    ],
+                    [
+                        2149.0,
+                        1523.0
+                    ],
+                    [
+                        2149.0,
+                        1740.0
+                    ],
+                    [
+                        461.0,
+                        1740.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9397673606872559,
+                "coordinate": [
+                    462,
+                    1773,
+                    2182,
+                    2097
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        462.0,
+                        1773.0
+                    ],
+                    [
+                        2182.0,
+                        1773.0
+                    ],
+                    [
+                        2182.0,
+                        2097.0
+                    ],
+                    [
+                        462.0,
+                        2097.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9428719282150269,
+                "coordinate": [
+                    463,
+                    2129,
+                    2177,
+                    2453
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        463.0,
+                        2129.0
+                    ],
+                    [
+                        2177.0,
+                        2129.0
+                    ],
+                    [
+                        2177.0,
+                        2453.0
+                    ],
+                    [
+                        463.0,
+                        2453.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8748319745063782,
+                "coordinate": [
+                    465,
+                    2482,
+                    2028,
+                    2595
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        465.0,
+                        2482.0
+                    ],
+                    [
+                        2028.0,
+                        2482.0
+                    ],
+                    [
+                        2028.0,
+                        2595.0
+                    ],
+                    [
+                        465.0,
+                        2595.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8292873501777649,
+                "coordinate": [
+                    1451,
+                    3206,
+                    2226,
+                    3245
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1451.0,
+                        3206.0
+                    ],
+                    [
+                        2226.0,
+                        3206.0
+                    ],
+                    [
+                        2226.0,
+                        3245.0
+                    ],
+                    [
+                        1451.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6808644533157349,
+                "coordinate": [
+                    2275,
+                    3204,
+                    2331,
+                    3245
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        2275.0,
+                        3204.0
+                    ],
+                    [
+                        2331.0,
+                        3204.0
+                    ],
+                    [
+                        2331.0,
+                        3245.0
+                    ],
+                    [
+                        2275.0,
+                        3245.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

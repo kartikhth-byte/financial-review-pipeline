@@ -1,0 +1,828 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p192.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "Financial Statements",
+            "block_bbox": [
+                1792,
+                47,
+                2154,
+                90
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    1792.0,
+                    47.0
+                ],
+                [
+                    2154.0,
+                    47.0
+                ],
+                [
+                    2154.0,
+                    90.0
+                ],
+                [
+                    1792.0,
+                    90.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "financial instruments as outlined above. Such sensitivities would affect the price a hypothetical market participant would pay for such instruments, and as such create exposure to market risk. Sensitivities for market risk are set out on page 189.",
+            "block_bbox": [
+                317,
+                156,
+                2131,
+                320
+            ],
+            "block_id": 1,
+            "block_order": 1,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    156.0
+                ],
+                [
+                    2131.0,
+                    156.0
+                ],
+                [
+                    2131.0,
+                    320.0
+                ],
+                [
+                    317.0,
+                    320.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The EU is responsible for managing the financial risks associated with their exposures arising from the underlying instruments. This includes lending and guarantees in regions with heightened geopolitical tensions, and which determine the UK's exposure to financial operations approved before the UK's withdrawal. The EU is required to manage such risks in accordance with the requirements of the “EU's Financial Regulation applicable to the general budget of the Union (2018)”.",
+            "block_bbox": [
+                316,
+                356,
+                2199,
+                675
+            ],
+            "block_id": 2,
+            "block_order": 2,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    316.0,
+                    356.0
+                ],
+                [
+                    2199.0,
+                    356.0
+                ],
+                [
+                    2199.0,
+                    675.0
+                ],
+                [
+                    316.0,
+                    675.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The fair value of financial instruments and the value of provisions relating to the EU Financial Settlement within the accounts are calculated based on discounting expected cashflows by discount rates which are set by HM Treasury, in accordance with the Financial Reporting Manual. Sensitivity to the discounts rates are shown below:",
+            "block_bbox": [
+                320,
+                710,
+                2217,
+                922
+            ],
+            "block_id": 3,
+            "block_order": 3,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    710.0
+                ],
+                [
+                    2217.0,
+                    710.0
+                ],
+                [
+                    2217.0,
+                    922.0
+                ],
+                [
+                    320.0,
+                    922.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>Assumption</td><td>Change</td><td>Degree of uncertainty</td><td>Sensitivity of output to change in input</td><td>Financial impacts on receivables £m</td><td>Financial impacts on payables £m</td><td>Financial impacts on provision £m</td></tr><tr><td>Discount rate – as applied to future cash flows to account for the time value of money</td><td>A decrease of 0.1 percentage point</td><td>High</td><td>Moderate</td><td>An increase of £8m</td><td>An increase of less than £1m</td><td>An increase of £111m</td></tr></table>",
+            "block_bbox": [
+                331,
+                958,
+                2218,
+                1322
+            ],
+            "block_id": 4,
+            "block_order": null,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    331.0,
+                    958.0
+                ],
+                [
+                    2218.0,
+                    958.0
+                ],
+                [
+                    2218.0,
+                    1322.0
+                ],
+                [
+                    331.0,
+                    1322.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The interest rate intrinsic for EUFS financial instruments is judged to be zero and therefore the HM Treasury financial instrument rate of 2.15% is applied to future cash flows. Changes to this discount rate do not affect the amount the UK pays under the financial settlement, only the valuation of the financial instruments for financial reporting purposes. Excluding discounting would result in a financial asset of £3.3bn and financial liability of £0.6bn.",
+            "block_bbox": [
+                316,
+                1379,
+                2148,
+                1695
+            ],
+            "block_id": 5,
+            "block_order": 4,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    316.0,
+                    1379.0
+                ],
+                [
+                    2148.0,
+                    1379.0
+                ],
+                [
+                    2148.0,
+                    1695.0
+                ],
+                [
+                    316.0,
+                    1695.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Provisions discount rates are based on the yields of gilts issued by the government; cash flows within 5 years (4.03%), between 6-10 years (4.07%), between 11-40 years (4.81%) and more than 40 years (4.55%). The 0.1% sensitivity decrease illustrated above is based on application to each of the spot rates set for different time horizons. Changes to this discount rate do not affect the amount the UK pays under the financial settlement, only the valuation of the liability for financial reporting purposes. Excluding discounting would result in a provision of £20.3bn.",
+            "block_bbox": [
+                317,
+                1734,
+                2228,
+                2102
+            ],
+            "block_id": 6,
+            "block_order": 5,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    1734.0
+                ],
+                [
+                    2228.0,
+                    1734.0
+                ],
+                [
+                    2228.0,
+                    2102.0
+                ],
+                [
+                    317.0,
+                    2102.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Currency risk",
+            "block_bbox": [
+                321,
+                2138,
+                628,
+                2192
+            ],
+            "block_id": 7,
+            "block_order": 6,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    2138.0
+                ],
+                [
+                    628.0,
+                    2138.0
+                ],
+                [
+                    628.0,
+                    2192.0
+                ],
+                [
+                    321.0,
+                    2192.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Future cash flows arising from all financial instruments and provisions recognised are denominated in Euros. The sterling value of these instruments is sensitive to changes in the Sterling/Euro exchange rate. Cash outflows will be funded through Parliamentary Supply and inflows will be returned to the Exchequer.",
+            "block_bbox": [
+                317,
+                2204,
+                2210,
+                2420
+            ],
+            "block_id": 8,
+            "block_order": 7,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    2204.0
+                ],
+                [
+                    2210.0,
+                    2204.0
+                ],
+                [
+                    2210.0,
+                    2420.0
+                ],
+                [
+                    317.0,
+                    2420.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Sensitivity to exchange rate changes are set out below:",
+            "block_bbox": [
+                321,
+                2454,
+                1515,
+                2513
+            ],
+            "block_id": 9,
+            "block_order": 8,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    2454.0
+                ],
+                [
+                    1515.0,
+                    2454.0
+                ],
+                [
+                    1515.0,
+                    2513.0
+                ],
+                [
+                    321.0,
+                    2513.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>Assumption</td><td>Change</td><td>Degree of uncertainty</td><td>Sensitivity of output to change in input</td><td>Financial impacts on receivables £m</td><td>Financial impacts on payables £m</td><td>Financial impacts on provision £m</td></tr><tr><td>Exchange rate - The Sterling/Euro exchange rate</td><td>Sterling appreciation of 1%</td><td>High</td><td>Moderate</td><td>A decrease of £31m</td><td>A decrease of £6m</td><td>A decrease of £95m</td></tr></table>",
+            "block_bbox": [
+                330,
+                2544,
+                2218,
+                2870
+            ],
+            "block_id": 10,
+            "block_order": null,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    330.0,
+                    2544.0
+                ],
+                [
+                    2218.0,
+                    2544.0
+                ],
+                [
+                    2218.0,
+                    2870.0
+                ],
+                [
+                    330.0,
+                    2870.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                1450,
+                3206,
+                2226,
+                3245
+            ],
+            "block_id": 11,
+            "block_order": null,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    1450.0,
+                    3206.0
+                ],
+                [
+                    2226.0,
+                    3206.0
+                ],
+                [
+                    2226.0,
+                    3245.0
+                ],
+                [
+                    1450.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "191",
+            "block_bbox": [
+                2277,
+                3205,
+                2328,
+                3245
+            ],
+            "block_id": 12,
+            "block_order": null,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    2277.0,
+                    3205.0
+                ],
+                [
+                    2328.0,
+                    3205.0
+                ],
+                [
+                    2328.0,
+                    3245.0
+                ],
+                [
+                    2277.0,
+                    3245.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.8095600605010986,
+                "coordinate": [
+                    1792,
+                    47,
+                    2154,
+                    90
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1792.0,
+                        47.0
+                    ],
+                    [
+                        2154.0,
+                        47.0
+                    ],
+                    [
+                        2154.0,
+                        90.0
+                    ],
+                    [
+                        1792.0,
+                        90.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9345959424972534,
+                "coordinate": [
+                    317,
+                    156,
+                    2131,
+                    320
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        317.0,
+                        156.0
+                    ],
+                    [
+                        2131.0,
+                        156.0
+                    ],
+                    [
+                        2131.0,
+                        320.0
+                    ],
+                    [
+                        317.0,
+                        320.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9548841714859009,
+                "coordinate": [
+                    316,
+                    356,
+                    2199,
+                    675
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        316.0,
+                        356.0
+                    ],
+                    [
+                        2199.0,
+                        356.0
+                    ],
+                    [
+                        2199.0,
+                        675.0
+                    ],
+                    [
+                        316.0,
+                        675.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9357089400291443,
+                "coordinate": [
+                    320,
+                    710,
+                    2217,
+                    922
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        320.0,
+                        710.0
+                    ],
+                    [
+                        2217.0,
+                        710.0
+                    ],
+                    [
+                        2217.0,
+                        922.0
+                    ],
+                    [
+                        320.0,
+                        922.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9653383493423462,
+                "coordinate": [
+                    331,
+                    958,
+                    2218,
+                    1322
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        331.0,
+                        958.0
+                    ],
+                    [
+                        2218.0,
+                        958.0
+                    ],
+                    [
+                        2218.0,
+                        1322.0
+                    ],
+                    [
+                        331.0,
+                        1322.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9552136659622192,
+                "coordinate": [
+                    316,
+                    1379,
+                    2148,
+                    1695
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        316.0,
+                        1379.0
+                    ],
+                    [
+                        2148.0,
+                        1379.0
+                    ],
+                    [
+                        2148.0,
+                        1695.0
+                    ],
+                    [
+                        316.0,
+                        1695.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9575620293617249,
+                "coordinate": [
+                    317,
+                    1734,
+                    2228,
+                    2102
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        317.0,
+                        1734.0
+                    ],
+                    [
+                        2228.0,
+                        1734.0
+                    ],
+                    [
+                        2228.0,
+                        2102.0
+                    ],
+                    [
+                        317.0,
+                        2102.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8272420167922974,
+                "coordinate": [
+                    321,
+                    2138,
+                    628,
+                    2192
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        321.0,
+                        2138.0
+                    ],
+                    [
+                        628.0,
+                        2138.0
+                    ],
+                    [
+                        628.0,
+                        2192.0
+                    ],
+                    [
+                        321.0,
+                        2192.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9495481252670288,
+                "coordinate": [
+                    317,
+                    2204,
+                    2210,
+                    2420
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        317.0,
+                        2204.0
+                    ],
+                    [
+                        2210.0,
+                        2204.0
+                    ],
+                    [
+                        2210.0,
+                        2420.0
+                    ],
+                    [
+                        317.0,
+                        2420.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8407438397407532,
+                "coordinate": [
+                    321,
+                    2454,
+                    1515,
+                    2513
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        321.0,
+                        2454.0
+                    ],
+                    [
+                        1515.0,
+                        2454.0
+                    ],
+                    [
+                        1515.0,
+                        2513.0
+                    ],
+                    [
+                        321.0,
+                        2513.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9568203687667847,
+                "coordinate": [
+                    330,
+                    2544,
+                    2218,
+                    2870
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        330.0,
+                        2544.0
+                    ],
+                    [
+                        2218.0,
+                        2544.0
+                    ],
+                    [
+                        2218.0,
+                        2870.0
+                    ],
+                    [
+                        330.0,
+                        2870.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8307613134384155,
+                "coordinate": [
+                    1450,
+                    3206,
+                    2226,
+                    3245
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1450.0,
+                        3206.0
+                    ],
+                    [
+                        2226.0,
+                        3206.0
+                    ],
+                    [
+                        2226.0,
+                        3245.0
+                    ],
+                    [
+                        1450.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6990571618080139,
+                "coordinate": [
+                    2277,
+                    3205,
+                    2328,
+                    3245
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        2277.0,
+                        3205.0
+                    ],
+                    [
+                        2328.0,
+                        3205.0
+                    ],
+                    [
+                        2328.0,
+                        3245.0
+                    ],
+                    [
+                        2277.0,
+                        3245.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

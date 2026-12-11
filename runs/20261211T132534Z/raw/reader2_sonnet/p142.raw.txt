@@ -1,0 +1,1 @@
+{"page_orientation_seen":"upright","printed_page_number":"141","blocks":[{"id":"b1","type":"title","bbox":[130,115,602,152],"text":"Financial Statements"},{"id":"b2","type":"footer","bbox":[890,965,910,980],"text":"141"}],"tables":[],"figures":[],"uncertain":[]}

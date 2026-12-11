@@ -1,0 +1,706 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p101.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 3301,
+    "height": 2550,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "aside_text",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                52,
+                321,
+                96,
+                1095
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    52.0,
+                    321.0
+                ],
+                [
+                    96.0,
+                    321.0
+                ],
+                [
+                    96.0,
+                    1095.0
+                ],
+                [
+                    52.0,
+                    1095.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "100",
+            "block_bbox": [
+                56,
+                213,
+                101,
+                278
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    56.0,
+                    213.0
+                ],
+                [
+                    101.0,
+                    213.0
+                ],
+                [
+                    101.0,
+                    278.0
+                ],
+                [
+                    56.0,
+                    278.0
+                ]
+            ]
+        },
+        {
+            "block_label": "figure_title",
+            "block_content": "Disabled Employees",
+            "block_bbox": [
+                170,
+                320,
+                704,
+                382
+            ],
+            "block_id": 2,
+            "block_order": null,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    170.0,
+                    320.0
+                ],
+                [
+                    704.0,
+                    320.0
+                ],
+                [
+                    704.0,
+                    382.0
+                ],
+                [
+                    170.0,
+                    382.0
+                ]
+            ]
+        },
+        {
+            "block_label": "vision_footnote",
+            "block_content": "HMT and SCS as at 31 March 2025:",
+            "block_bbox": [
+                573,
+                531,
+                1008,
+                569
+            ],
+            "block_id": 3,
+            "block_order": null,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    573.0,
+                    531.0
+                ],
+                [
+                    1008.0,
+                    531.0
+                ],
+                [
+                    1008.0,
+                    569.0
+                ],
+                [
+                    573.0,
+                    569.0
+                ]
+            ]
+        },
+        {
+            "block_label": "chart",
+            "block_content": "",
+            "block_bbox": [
+                568,
+                573,
+                1627,
+                1084
+            ],
+            "block_id": 4,
+            "block_order": null,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    568.0,
+                    573.0
+                ],
+                [
+                    1627.0,
+                    573.0
+                ],
+                [
+                    1627.0,
+                    1084.0
+                ],
+                [
+                    568.0,
+                    1084.0
+                ]
+            ]
+        },
+        {
+            "block_label": "vision_footnote",
+            "block_content": "Disabled employees HMT and SCS trend:",
+            "block_bbox": [
+                1686,
+                398,
+                2204,
+                436
+            ],
+            "block_id": 5,
+            "block_order": null,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    1686.0,
+                    398.0
+                ],
+                [
+                    2204.0,
+                    398.0
+                ],
+                [
+                    2204.0,
+                    436.0
+                ],
+                [
+                    1686.0,
+                    436.0
+                ]
+            ]
+        },
+        {
+            "block_label": "chart",
+            "block_content": "",
+            "block_bbox": [
+                1690,
+                433,
+                2734,
+                1070
+            ],
+            "block_id": 6,
+            "block_order": null,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    1690.0,
+                    433.0
+                ],
+                [
+                    2734.0,
+                    433.0
+                ],
+                [
+                    2734.0,
+                    1070.0
+                ],
+                [
+                    1690.0,
+                    1070.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Lesbian, gay, bisexual, other (LGBO) employees",
+            "block_bbox": [
+                170,
+                1151,
+                1385,
+                1218
+            ],
+            "block_id": 7,
+            "block_order": 1,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    170.0,
+                    1151.0
+                ],
+                [
+                    1385.0,
+                    1151.0
+                ],
+                [
+                    1385.0,
+                    1218.0
+                ],
+                [
+                    170.0,
+                    1218.0
+                ]
+            ]
+        },
+        {
+            "block_label": "vision_footnote",
+            "block_content": "HMT and SCS as at 31 March 2025:",
+            "block_bbox": [
+                571,
+                1363,
+                1008,
+                1401
+            ],
+            "block_id": 8,
+            "block_order": null,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    571.0,
+                    1363.0
+                ],
+                [
+                    1008.0,
+                    1363.0
+                ],
+                [
+                    1008.0,
+                    1401.0
+                ],
+                [
+                    571.0,
+                    1401.0
+                ]
+            ]
+        },
+        {
+            "block_label": "chart",
+            "block_content": "",
+            "block_bbox": [
+                565,
+                1410,
+                1622,
+                1914
+            ],
+            "block_id": 9,
+            "block_order": null,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    565.0,
+                    1410.0
+                ],
+                [
+                    1622.0,
+                    1410.0
+                ],
+                [
+                    1622.0,
+                    1914.0
+                ],
+                [
+                    565.0,
+                    1914.0
+                ]
+            ]
+        },
+        {
+            "block_label": "chart",
+            "block_content": "",
+            "block_bbox": [
+                1687,
+                1224,
+                2738,
+                1906
+            ],
+            "block_id": 10,
+            "block_order": null,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    1687.0,
+                    1224.0
+                ],
+                [
+                    2738.0,
+                    1224.0
+                ],
+                [
+                    2738.0,
+                    1906.0
+                ],
+                [
+                    1687.0,
+                    1906.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 2,
+                "label": "aside_text",
+                "score": 0.8017635941505432,
+                "coordinate": [
+                    52,
+                    321,
+                    96,
+                    1095
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        52.0,
+                        321.0
+                    ],
+                    [
+                        96.0,
+                        321.0
+                    ],
+                    [
+                        96.0,
+                        1095.0
+                    ],
+                    [
+                        52.0,
+                        1095.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6119186282157898,
+                "coordinate": [
+                    56,
+                    213,
+                    101,
+                    278
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        56.0,
+                        213.0
+                    ],
+                    [
+                        101.0,
+                        213.0
+                    ],
+                    [
+                        101.0,
+                        278.0
+                    ],
+                    [
+                        56.0,
+                        278.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "figure_title",
+                "score": 0.3912948668003082,
+                "coordinate": [
+                    170,
+                    320,
+                    704,
+                    382
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        170.0,
+                        320.0
+                    ],
+                    [
+                        704.0,
+                        320.0
+                    ],
+                    [
+                        704.0,
+                        382.0
+                    ],
+                    [
+                        170.0,
+                        382.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 24,
+                "label": "vision_footnote",
+                "score": 0.4848882853984833,
+                "coordinate": [
+                    573,
+                    531,
+                    1008,
+                    569
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        573.0,
+                        531.0
+                    ],
+                    [
+                        1008.0,
+                        531.0
+                    ],
+                    [
+                        1008.0,
+                        569.0
+                    ],
+                    [
+                        573.0,
+                        569.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 3,
+                "label": "chart",
+                "score": 0.4656394422054291,
+                "coordinate": [
+                    568,
+                    573,
+                    1627,
+                    1084
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        568.0,
+                        573.0
+                    ],
+                    [
+                        1627.0,
+                        573.0
+                    ],
+                    [
+                        1627.0,
+                        1084.0
+                    ],
+                    [
+                        568.0,
+                        1084.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 24,
+                "label": "vision_footnote",
+                "score": 0.34530147910118103,
+                "coordinate": [
+                    1686,
+                    398,
+                    2204,
+                    436
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1686.0,
+                        398.0
+                    ],
+                    [
+                        2204.0,
+                        398.0
+                    ],
+                    [
+                        2204.0,
+                        436.0
+                    ],
+                    [
+                        1686.0,
+                        436.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 3,
+                "label": "chart",
+                "score": 0.8957074880599976,
+                "coordinate": [
+                    1690,
+                    433,
+                    2734,
+                    1070
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1690.0,
+                        433.0
+                    ],
+                    [
+                        2734.0,
+                        433.0
+                    ],
+                    [
+                        2734.0,
+                        1070.0
+                    ],
+                    [
+                        1690.0,
+                        1070.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.48909562826156616,
+                "coordinate": [
+                    170,
+                    1151,
+                    1385,
+                    1218
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        170.0,
+                        1151.0
+                    ],
+                    [
+                        1385.0,
+                        1151.0
+                    ],
+                    [
+                        1385.0,
+                        1218.0
+                    ],
+                    [
+                        170.0,
+                        1218.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 24,
+                "label": "vision_footnote",
+                "score": 0.5175775289535522,
+                "coordinate": [
+                    571,
+                    1363,
+                    1008,
+                    1401
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        571.0,
+                        1363.0
+                    ],
+                    [
+                        1008.0,
+                        1363.0
+                    ],
+                    [
+                        1008.0,
+                        1401.0
+                    ],
+                    [
+                        571.0,
+                        1401.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 3,
+                "label": "chart",
+                "score": 0.5866456627845764,
+                "coordinate": [
+                    565,
+                    1410,
+                    1622,
+                    1914
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        565.0,
+                        1410.0
+                    ],
+                    [
+                        1622.0,
+                        1410.0
+                    ],
+                    [
+                        1622.0,
+                        1914.0
+                    ],
+                    [
+                        565.0,
+                        1914.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 3,
+                "label": "chart",
+                "score": 0.9138734340667725,
+                "coordinate": [
+                    1687,
+                    1224,
+                    2738,
+                    1906
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1687.0,
+                        1224.0
+                    ],
+                    [
+                        2738.0,
+                        1224.0
+                    ],
+                    [
+                        2738.0,
+                        1906.0
+                    ],
+                    [
+                        1687.0,
+                        1906.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

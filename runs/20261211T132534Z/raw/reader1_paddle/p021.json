@@ -1,0 +1,492 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p021.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                322,
+                170,
+                2213,
+                899
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    322.0,
+                    170.0
+                ],
+                [
+                    2213.0,
+                    170.0
+                ],
+                [
+                    2213.0,
+                    899.0
+                ],
+                [
+                    322.0,
+                    899.0
+                ]
+            ]
+        },
+        {
+            "block_label": "vision_footnote",
+            "block_content": "Source: Office for National Statistics",
+            "block_bbox": [
+                323,
+                961,
+                909,
+                1007
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    323.0,
+                    961.0
+                ],
+                [
+                    909.0,
+                    961.0
+                ],
+                [
+                    909.0,
+                    1007.0
+                ],
+                [
+                    323.0,
+                    1007.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Related Issues and risks",
+            "block_bbox": [
+                324,
+                1056,
+                1089,
+                1120
+            ],
+            "block_id": 2,
+            "block_order": 1,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    324.0,
+                    1056.0
+                ],
+                [
+                    1089.0,
+                    1056.0
+                ],
+                [
+                    1089.0,
+                    1120.0
+                ],
+                [
+                    324.0,
+                    1120.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Alongside HM Treasury’s Risk Management Framework, the independent OBR is responsible for analysing “the sustainability of the public finances and the risks thereto”, as set out in the Charter for Budget Responsibility. In its latest Fiscal Risks and Sustainability report (FRS), published in July 2025, the OBR recognised that the UK economy has been hit by a succession of extraordinary shocks in the last two decades that have left the public finances under strain. The report includes analysis on:",
+            "block_bbox": [
+                318,
+                1135,
+                2200,
+                1454
+            ],
+            "block_id": 3,
+            "block_order": 2,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    1135.0
+                ],
+                [
+                    2200.0,
+                    1135.0
+                ],
+                [
+                    2200.0,
+                    1454.0
+                ],
+                [
+                    318.0,
+                    1454.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>Risk</td><td>Description</td><td>Mitigations</td></tr><tr><td>Pensions<img src=\"imgs/img_in_image_box_348_1688_526_1847.jpg\" alt=\"Image\"\" /></td><td>The FRS examines the potential fiscal risks from the UK&#x27;s pension system, noting the challenges presented by an ageing population.</td><td>The Final Report of the Pensions Investment Review was published in May, setting out the government&#x27;s plans to drive investment and higher returns through large Defined Contribution schemes and reforming the Local Government Pension Scheme to improve sustainability and support regional growth. The next phase of the Pensions Review will focus on the adequacy of pensions outcomes.</td></tr><tr><td>Public sector balance sheet</td><td>The OBR highlights the risks associated with the public sector balance sheet.</td><td>This is why it is more important than ever to have a robust fiscal framework which addresses long-term challenges and provides greater transparency of the public finances. The government announced the Financial Transaction Control Framework at Autumn Budget 2024, ensuring investments either generate a financial return or a clear benefit for taxpayers, and committed to publishing an annual report on the performance of government&#x27;s financial assets.</td></tr></table>",
+            "block_bbox": [
+                331,
+                1480,
+                2217,
+                2951
+            ],
+            "block_id": 4,
+            "block_order": null,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    331.0,
+                    1480.0
+                ],
+                [
+                    2217.0,
+                    1480.0
+                ],
+                [
+                    2217.0,
+                    2951.0
+                ],
+                [
+                    331.0,
+                    2951.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "20",
+            "block_bbox": [
+                220,
+                3202,
+                270,
+                3245
+            ],
+            "block_id": 5,
+            "block_order": null,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    220.0,
+                    3202.0
+                ],
+                [
+                    270.0,
+                    3202.0
+                ],
+                [
+                    270.0,
+                    3245.0
+                ],
+                [
+                    220.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                327,
+                3204,
+                1101,
+                3246
+            ],
+            "block_id": 6,
+            "block_order": null,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    3204.0
+                ],
+                [
+                    1101.0,
+                    3204.0
+                ],
+                [
+                    1101.0,
+                    3246.0
+                ],
+                [
+                    327.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.6292778253555298,
+                "coordinate": [
+                    322,
+                    170,
+                    2213,
+                    899
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        322.0,
+                        170.0
+                    ],
+                    [
+                        2213.0,
+                        170.0
+                    ],
+                    [
+                        2213.0,
+                        899.0
+                    ],
+                    [
+                        322.0,
+                        899.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 24,
+                "label": "vision_footnote",
+                "score": 0.47608497738838196,
+                "coordinate": [
+                    323,
+                    961,
+                    909,
+                    1007
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        323.0,
+                        961.0
+                    ],
+                    [
+                        909.0,
+                        961.0
+                    ],
+                    [
+                        909.0,
+                        1007.0
+                    ],
+                    [
+                        323.0,
+                        1007.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8673194646835327,
+                "coordinate": [
+                    324,
+                    1056,
+                    1089,
+                    1120
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        324.0,
+                        1056.0
+                    ],
+                    [
+                        1089.0,
+                        1056.0
+                    ],
+                    [
+                        1089.0,
+                        1120.0
+                    ],
+                    [
+                        324.0,
+                        1120.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9498210549354553,
+                "coordinate": [
+                    318,
+                    1135,
+                    2200,
+                    1454
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        318.0,
+                        1135.0
+                    ],
+                    [
+                        2200.0,
+                        1135.0
+                    ],
+                    [
+                        2200.0,
+                        1454.0
+                    ],
+                    [
+                        318.0,
+                        1454.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9791072607040405,
+                "coordinate": [
+                    331,
+                    1480,
+                    2217,
+                    2951
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        331.0,
+                        1480.0
+                    ],
+                    [
+                        2217.0,
+                        1480.0
+                    ],
+                    [
+                        2217.0,
+                        2951.0
+                    ],
+                    [
+                        331.0,
+                        2951.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.34256213903427124,
+                "coordinate": [
+                    348,
+                    1688,
+                    526,
+                    1847
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        348.0,
+                        1688.0
+                    ],
+                    [
+                        526.0,
+                        1688.0
+                    ],
+                    [
+                        526.0,
+                        1847.0
+                    ],
+                    [
+                        348.0,
+                        1847.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7100198864936829,
+                "coordinate": [
+                    220,
+                    3202,
+                    270,
+                    3245
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        220.0,
+                        3202.0
+                    ],
+                    [
+                        270.0,
+                        3202.0
+                    ],
+                    [
+                        270.0,
+                        3245.0
+                    ],
+                    [
+                        220.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8116586804389954,
+                "coordinate": [
+                    327,
+                    3204,
+                    1101,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        3204.0
+                    ],
+                    [
+                        1101.0,
+                        3204.0
+                    ],
+                    [
+                        1101.0,
+                        3246.0
+                    ],
+                    [
+                        327.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

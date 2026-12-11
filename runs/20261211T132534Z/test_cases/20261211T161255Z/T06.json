@@ -1,0 +1,219 @@
+{
+ "case": {
+  "id": "T06",
+  "type": "Follow-up",
+  "prompt": "And GDP growth?",
+  "followup_of": "T05",
+  "expect": {
+   "values": [
+    {
+     "value": "1.3%",
+     "page": 7
+    }
+   ],
+   "context_used": true
+  },
+  "source": "gold P7-D01 + rule"
+ },
+ "record": {
+  "question": "And GDP growth?",
+  "model": "claude-opus-5-5",
+  "status": "VERIFIED",
+  "answer": {
+   "answer": "The report shows GDP growth of 1.3% for 2024-25. This comes from the \"..at a glance\" graphic on physical PDF page 7. It's a rounded display value from a graphic, not an exact ledger figure, and I didn't find a matching figure in the report text. The text on physical PDF page 34 says only that \"GDP growth resumed after the 2023 recession, though remained modest\", with no number.\n\nGDP per capita growth is a separate measure. The report's two figures for it don't agree: the text on physical PDF page 18 says it \"increased slightly by 0.2%\" in 2024-25, but the graphic on the same page shows 0.4%. I can't tell from the material which one is right.",
+   "claims": [
+    {
+     "statement": "The at-a-glance graphic shows GDP growth in 2024-25 of 1.3% (rounded display value)",
+     "kind": "reported",
+     "value": "1.3%",
+     "unit": "%",
+     "sources": [
+      "figure:7:41bd1c90f0706f0a"
+     ]
+    },
+    {
+     "statement": "The report text says GDP growth resumed after the 2023 recession, though remained modest",
+     "kind": "qualitative",
+     "value": null,
+     "unit": null,
+     "sources": [
+      "text_section:34:a49d6248a686e945"
+     ]
+    },
+    {
+     "statement": "The report text says GDP per capita increased slightly by 0.2% in 2024-25",
+     "kind": "reported",
+     "value": "0.2%",
+     "unit": "%",
+     "sources": [
+      "text_section:18:50bf1dce1357efa9"
+     ]
+    },
+    {
+     "statement": "The graphic on physical PDF page 18 shows GDP per capita growth of 0.4% for 2024-25",
+     "kind": "reported",
+     "value": "0.4%",
+     "unit": "%",
+     "sources": [
+      "figure:18:e266b3eb60eabf13"
+     ]
+    }
+   ],
+   "abstained": false,
+   "unsupported": [
+    "I found no GDP growth figure for 2024-25 in the report text or tables, only in the graphic",
+    "The report doesn't explain why the text and the graphic give different figures for GDP per capita growth (0.2% vs 0.4%)"
+   ]
+  },
+  "verification": [
+   {
+    "statement": "The at-a-glance graphic shows GDP growth in 2024-25 of 1.3% (rounded display value)",
+    "kind": "reported",
+    "problems": [],
+    "ok": true
+   },
+   {
+    "statement": "The report text says GDP growth resumed after the 2023 recession, though remained modest",
+    "kind": "qualitative",
+    "problems": [],
+    "ok": true
+   },
+   {
+    "statement": "The report text says GDP per capita increased slightly by 0.2% in 2024-25",
+    "kind": "reported",
+    "problems": [],
+    "ok": true
+   },
+   {
+    "statement": "The graphic on physical PDF page 18 shows GDP per capita growth of 0.4% for 2024-25",
+    "kind": "reported",
+    "problems": [],
+    "ok": true
+   }
+  ],
+  "tool_trace": [
+   {
+    "tool": "search",
+    "input": {
+     "query": "GDP growth 2024-25",
+     "k": 6
+    },
+    "output": {
+     "results": [
+      {
+       "chunk_id": "text_section:18:50bf1dce1357efa9",
+       "kind": "text_section",
+       "page": 18,
+       "source_ref": "PDF page 18",
+       "text": "[Performance Report | PDF page 18 (printed 17) | SO1: Growth]\nGDP per capita fell by 0.9% in 2023-24, as population growth outpaced economic growth. In 2024-25, it increased slightly by 0.2%, meaning people are now a little better off than the previous year.\nSource: Office for National Statistics, Labour Force Survey, Office for Budget Responsibility\nHM Treasury Annual Report & Accounts 2024-25\n17"
+      },
+      {
+       "chunk_id": "figure:18:e266b3eb60eabf13",
+       "kind": "figure",
+       "page": 18,
+       "source_ref": "PDF page 18, figure",
+       "text": "[Performance Report | PDF page 18 | figure/visual: untitled | pipeline note: values copied from a graphic]\nReal Household Disposable Income (RHDI) per capita (%) 2024-25: 2.9%  (pipeline check: agreed_r2_r3)\nReal Household Disposable Income (RHDI) per capita (%) 2023-24: 1.6%  (pipeline check: agreed_r2_r3)\nGDP per capita growth (%) 2024-25: 0.4%  (pipeline check: agreed_r2_r3)\nGDP per capita growth (%) 2023-24: -0.9%  (pipeline check: agreed_r2_r3)"
+      },
+      {
+       "chunk_id": "figure:7:41bd1c90f0706f0a",
+       "kind": "figure",
+       "page": 7,
+       "source_ref": "PDF page 7, figure",
+       "text": "[Front matter | PDF page 7 | figure/visual: ..at a glance | pipeline note: values copied from a graphic]\nGDP growth in 2024-25: 1.3%  (pipeline check: agreed_r2_r3)\nCPI Inflation in 2024-25: 2.4%  (pipeline check: agreed_r2_r3)\nIncrease Real Household Disposable Income: 2.6%  (pipeline check: agreed_r2_r3)\nIncrease National minimum wage: 16.3%  (pipeline check: agreed_r2_r3)\nERA commitment to Ukraine: £2.26bn  (pipeline check: agreed_r2_r3)\nOf GDP committed to Defence Spending from April 2027: 2.5%  (pipeline check: agreed_r2_r3)\nCapacity for National Wealth Fund: £27.8bn  (pipeline check: agreed_r2_r3)\nIncrease In capital investment at Autumn Budget: £100bn  (pipeline check: agreed_r2_r3)\nTotal Managed Expenditure: £65bn  (pipeline check: agreed_r2_r3)\nParliamentary Questions answered: 3,393  (pipeline check: agreed_r2_r3)\nGender Pay Gap (mean gap HMT core): 4.1%  (pipeline check: agreed_r2_r3)\nDarlington employees against target (335): 340  (pipeline check: agreed_r2_r3)"
+      },
+      {
+       "chunk_id": "text_section:17:136f29605c3bc685",
+       "kind": "text_section",
+       "page": 17,
+       "source_ref": "PDF page 17",
+       "text": "[Performance Report | PDF page 17 (printed 16) | Snapshot of activity in 2024-25]\nSnapshot of activity in 2024-25\nSeries of statutory instruments laid on tariff policy since April.\nSale of NatWest shares via directed buyback, raising £1.24 billion.\nEarly growth announcement on National Wealth Fund and Pensions Review.\nSpending Review Phase 1 launched.\nInflation fell to 1.7%, lowest since April 2021.\nNational Wealth Fund officially launched. The Chancellor confirmed that she will be making changes to current fiscal rules in order to boost investment\nIntroduction of reforms to Treasury Approvals Process for public expenditure to ensure that all spending proposals demonstrate value for money and comply with guidance and parliamentary expectations regarding the use of public money.\nBudget 2024 the first of the new Labour Government. Call for Evidence on Financial Services Growth and Competitiveness Strategy published. Chancellor appoints Tom Hayhoe as new Covid Counter-Fraud Commissioner.\nChancellor travelled to Beijing and Shanghai for the 2025 UK-China Economic and Financial Dialogue.\nSpring Statement 2025 committed the UK to spend 2.5% of its GDP on defence by 2027 and indicated plans to further increase spending to 3% in the next Parliament.\nElection & new Labour government formed. New government launched Fixing the foundations: public spending audit 2024-25\nCharter for Budget Responsibility published. The Office for Value for Money (OVfM) was established.\nInvest 2035 Green P"
+      },
+      {
+       "chunk_id": "email_message:M3:f4c3a85b35c55a9a",
+       "kind": "email_message",
+       "page": null,
+       "source_ref": "email M3 sent 2026-12-03T11:30:00+05:30",
+       "text": "Email M3 (message 3 of 3, LATEST) | sent 2026-12-03T11:30:00+05:30 | from Finance Review Lead <finance.review@example.invalid> | to Analysis Team <analysis@example.invalid> | subject RE: Finance review | HM Treasury 2024-25 annual accounts\nHi team,\n\nPlease prepare the finance review using the attached HM Treasury Annual Report and Accounts for the year ended 31 March 2025 (Financial.pdf). For our internal review, use the Departmental Group figures, not the Core Department and Agencies figures. Use the restated 2023-24 comparatives where the report identifies them. My earlier request to use the core-only figures is withdrawn.\n\nThe review must answer these questions from the conversation and attachment:\n\nQ1. Confirm the reporting period, the final reporting scope and the comparative basis. What earlier instruction was superseded?\nQ2. From the at-a-glance visual, identify GDP growth, CPI inflation and total managed expenditure for 2024-25. Preserve the units and distinguish them from GDP per capita growth.\nQ3. From the Consolidated Statement of Comprehensive Net Expenditure, report Group total net expenditure after tax for 2024-25 and restated 2023-24. Calculate the absolute and percentage change, using the prior year as denominator. Explain the restatement footnote without speculating.\nQ4. From the Consolidated Statement of Financial Position, report Group total assets, current liabilities, non-current liabilities and assets less liabilities at 31 March 2025. Reconcile the net "
+      },
+      {
+       "chunk_id": "text_section:34:a49d6248a686e945",
+       "kind": "text_section",
+       "page": 34,
+       "source_ref": "PDF page 34",
+       "text": "[Performance Report | PDF page 34 (printed 33) | What we are doing to achieve the plan Macroeconomic Framework Management]\nWhat we are doing to achieve the plan Macroeconomic Framework Management\nDuring 2024-25, inflation fell to its lowest rate since April 2021 (1.7% in September 2024), before rising slightly due to external and one-off domestic factors. Overall, inflation was significantly lower than in 2023-24, indicating progress towards economic stability. The Bank of England's Monetary Policy Committee responded to moderating inflationary pressures by reducing the Bank Rate. GDP growth resumed after the 2023 recession, though remained modest, reflecting both domestic and global challenges.\nWhile these trends indicate improved stability, continued global risks and subdued growth suggest ongoing uncertainty for firms and households. The government will continue to monitor these risks and adapt policy as needed."
+      }
+     ]
+    }
+   },
+   {
+    "tool": "search",
+    "input": {
+     "query": "economy grew GDP 1.3% real GDP growth",
+     "k": 5
+    },
+    "output": {
+     "results": [
+      {
+       "chunk_id": "text_section:18:996cae3db8dc537c",
+       "kind": "text_section",
+       "page": 18,
+       "source_ref": "PDF page 18",
+       "text": "[Performance Report | PDF page 18 (printed 17) | SO1: Growth]\nPerformance Report\nOur performance against KPIs\nThis section highlights significant developments, achievements, and risks faced during the year, offering important context for the detailed performance and financial information that follows.\nSO1: Growth\nDeliver economic growth and raise living standards in every region and nation of the UK\nThe government is focused on taking long-term decisions to strengthen the economy, by boosting productivity and increasing the number of people in good jobs. Sustainable economic growth is at the heart of everything HM Treasury is working to achieve.\nHM Treasury supported the government at Autumn Budget 2024, Spring Statement 2025 and at Spending Review 2025 to deliver a substantial package of measures in support of growing the UK's economy. The OBR has confirmed that recent fiscal events, including Budget 2024, are forecast to have a lasting supply-side effect.\nWe have provided brief explanation of each key performance indicator (KPI) measure and why it is important for understanding the UK's economic performance.\nThis measures the average amount of money each person has available to spend or save after taxes and benefits, adjusted for inflation. This KPI shows real income of the average person in the UK. Rising RHDI per capita means real incomes are rising, giving households more money to spend and save in real terms, while a fall suggests living standards are under pressure. In"
+      },
+      {
+       "chunk_id": "figure:18:e266b3eb60eabf13",
+       "kind": "figure",
+       "page": 18,
+       "source_ref": "PDF page 18, figure",
+       "text": "[Performance Report | PDF page 18 | figure/visual: untitled | pipeline note: values copied from a graphic]\nReal Household Disposable Income (RHDI) per capita (%) 2024-25: 2.9%  (pipeline check: agreed_r2_r3)\nReal Household Disposable Income (RHDI) per capita (%) 2023-24: 1.6%  (pipeline check: agreed_r2_r3)\nGDP per capita growth (%) 2024-25: 0.4%  (pipeline check: agreed_r2_r3)\nGDP per capita growth (%) 2023-24: -0.9%  (pipeline check: agreed_r2_r3)"
+      },
+      {
+       "chunk_id": "figure:7:41bd1c90f0706f0a",
+       "kind": "figure",
+       "page": 7,
+       "source_ref": "PDF page 7, figure",
+       "text": "[Front matter | PDF page 7 | figure/visual: ..at a glance | pipeline note: values copied from a graphic]\nGDP growth in 2024-25: 1.3%  (pipeline check: agreed_r2_r3)\nCPI Inflation in 2024-25: 2.4%  (pipeline check: agreed_r2_r3)\nIncrease Real Household Disposable Income: 2.6%  (pipeline check: agreed_r2_r3)\nIncrease National minimum wage: 16.3%  (pipeline check: agreed_r2_r3)\nERA commitment to Ukraine: £2.26bn  (pipeline check: agreed_r2_r3)\nOf GDP committed to Defence Spending from April 2027: 2.5%  (pipeline check: agreed_r2_r3)\nCapacity for National Wealth Fund: £27.8bn  (pipeline check: agreed_r2_r3)\nIncrease In capital investment at Autumn Budget: £100bn  (pipeline check: agreed_r2_r3)\nTotal Managed Expenditure: £65bn  (pipeline check: agreed_r2_r3)\nParliamentary Questions answered: 3,393  (pipeline check: agreed_r2_r3)\nGender Pay Gap (mean gap HMT core): 4.1%  (pipeline check: agreed_r2_r3)\nDarlington employees against target (335): 340  (pipeline check: agreed_r2_r3)"
+      },
+      {
+       "chunk_id": "text_section:18:50bf1dce1357efa9",
+       "kind": "text_section",
+       "page": 18,
+       "source_ref": "PDF page 18",
+       "text": "[Performance Report | PDF page 18 (printed 17) | SO1: Growth]\nGDP per capita fell by 0.9% in 2023-24, as population growth outpaced economic growth. In 2024-25, it increased slightly by 0.2%, meaning people are now a little better off than the previous year.\nSource: Office for National Statistics, Labour Force Survey, Office for Budget Responsibility\nHM Treasury Annual Report & Accounts 2024-25\n17"
+      },
+      {
+       "chunk_id": "text_section:34:a49d6248a686e945",
+       "kind": "text_section",
+       "page": 34,
+       "source_ref": "PDF page 34",
+       "text": "[Performance Report | PDF page 34 (printed 33) | What we are doing to achieve the plan Macroeconomic Framework Management]\nWhat we are doing to achieve the plan Macroeconomic Framework Management\nDuring 2024-25, inflation fell to its lowest rate since April 2021 (1.7% in September 2024), before rising slightly due to external and one-off domestic factors. Overall, inflation was significantly lower than in 2023-24, indicating progress towards economic stability. The Bank of England's Monetary Policy Committee responded to moderating inflationary pressures by reducing the Bank Rate. GDP growth resumed after the 2023 recession, though remained modest, reflecting both domestic and global challenges.\nWhile these trends indicate improved stability, continued global risks and subdued growth suggest ongoing uncertainty for firms and households. The government will continue to monitor these risks and adapt policy as needed."
+      }
+     ]
+    }
+   }
+  ],
+  "calculations": [],
+  "attempt_paths": [
+   "answers_raw/8af4aa3931cc740f/2bd6cc984cae4a3fb82dc40e511eee62",
+   "answers_raw/8af4aa3931cc740f/515118d84b514351ba7324a129327cc4",
+   "answers_raw/8af4aa3931cc740f/0fca08ac1ec040bc9497d02f8fb63cdf"
+  ],
+  "verification_scope": "Mechanical source/value checks only; qualitative entailment and complete prose coverage are not established.",
+  "steps": 3,
+  "seconds": 12.0,
+  "usage": {
+   "in": 15873,
+   "out": 975
+  },
+  "session_id": "tests-38778f-T05",
+  "request_id": "tests-38778f-T06",
+  "context_turns": 1,
+  "context_dropped_changed_data": 0,
+  "corpus_fp": "5915f50a7a19295f"
+ },
+ "pass": true,
+ "checks": [
+  "1.3% p7: found",
+  "used earlier turn: yes"
+ ]
+}

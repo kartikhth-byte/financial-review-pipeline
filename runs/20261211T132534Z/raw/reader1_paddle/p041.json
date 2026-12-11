@@ -1,0 +1,1529 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p041.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "text",
+            "block_content": "HM Treasury has developed a capability and talent offer ringfenced to colleagues from underrepresented groups, including colleagues with disabilities. The offer, which combines HM Treasury specific and Civil Service wide programmes, is made available to staff annually.",
+            "block_bbox": [
+                320,
+                155,
+                1227,
+                526
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    155.0
+                ],
+                [
+                    1227.0,
+                    155.0
+                ],
+                [
+                    1227.0,
+                    526.0
+                ],
+                [
+                    320.0,
+                    526.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "HM Treasury's capability and talent offer looks to accommodate the accessibility requirements of staff with learning resources and e-learning modules presented in different formats, and a variety of facilitation styles and adjustments available for the facilitator-led sessions.",
+            "block_bbox": [
+                320,
+                561,
+                1197,
+                983
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    561.0
+                ],
+                [
+                    1197.0,
+                    561.0
+                ],
+                [
+                    1197.0,
+                    983.0
+                ],
+                [
+                    320.0,
+                    983.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Recruitment and Expanding Opportunities",
+            "block_bbox": [
+                321,
+                1021,
+                891,
+                1126
+            ],
+            "block_id": 2,
+            "block_order": 3,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    1021.0
+                ],
+                [
+                    891.0,
+                    1021.0
+                ],
+                [
+                    891.0,
+                    1126.0
+                ],
+                [
+                    321.0,
+                    1126.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Recruitment in the last year included\n365 recruitment campaigns launched\nbetween 6 April 2024 and 18 February\n2025, covering 408 available posts. 375 of\nthese posts were available in Darlington.",
+            "block_bbox": [
+                320,
+                1139,
+                1221,
+                1405
+            ],
+            "block_id": 3,
+            "block_order": 4,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    1139.0
+                ],
+                [
+                    1221.0,
+                    1139.0
+                ],
+                [
+                    1221.0,
+                    1405.0
+                ],
+                [
+                    320.0,
+                    1405.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "4 new permanent Director appointments at SCS2",
+            "block_bbox": [
+                327,
+                1444,
+                969,
+                1550
+            ],
+            "block_id": 4,
+            "block_order": 5,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    1444.0
+                ],
+                [
+                    969.0,
+                    1444.0
+                ],
+                [
+                    969.0,
+                    1550.0
+                ],
+                [
+                    327.0,
+                    1550.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "- 169 SEO posts advertised across 149 recruitment campaigns, following the introduction of the SEO grade",
+            "block_bbox": [
+                329,
+                1568,
+                1208,
+                1725
+            ],
+            "block_id": 5,
+            "block_order": 6,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    329.0,
+                    1568.0
+                ],
+                [
+                    1208.0,
+                    1568.0
+                ],
+                [
+                    1208.0,
+                    1725.0
+                ],
+                [
+                    329.0,
+                    1725.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "34 policy advisor graduates at HEO (62% placed in Darlington)",
+            "block_bbox": [
+                329,
+                1744,
+                1150,
+                1852
+            ],
+            "block_id": 6,
+            "block_order": 7,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    329.0,
+                    1744.0
+                ],
+                [
+                    1150.0,
+                    1744.0
+                ],
+                [
+                    1150.0,
+                    1852.0
+                ],
+                [
+                    329.0,
+                    1852.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "- 5 Fast streamers (100% placed in Darlington) and 12 other graduates",
+            "block_bbox": [
+                328,
+                1868,
+                1144,
+                1977
+            ],
+            "block_id": 7,
+            "block_order": 8,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    328.0,
+                    1868.0
+                ],
+                [
+                    1144.0,
+                    1868.0
+                ],
+                [
+                    1144.0,
+                    1977.0
+                ],
+                [
+                    328.0,
+                    1977.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The GDP (Graduate Development Programme) saw the highest level of applications on record with a 26% increase in applications to Darlington.",
+            "block_bbox": [
+                320,
+                2013,
+                1243,
+                2231
+            ],
+            "block_id": 8,
+            "block_order": 9,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    2013.0
+                ],
+                [
+                    1243.0,
+                    2013.0
+                ],
+                [
+                    1243.0,
+                    2231.0
+                ],
+                [
+                    320.0,
+                    2231.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The recruitment campaign for a third Second Permanent Secretary launched on 17 December 2024 and we have since appointed Jim O'Neil.",
+            "block_bbox": [
+                320,
+                2264,
+                1209,
+                2482
+            ],
+            "block_id": 9,
+            "block_order": 10,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    2264.0
+                ],
+                [
+                    1209.0,
+                    2264.0
+                ],
+                [
+                    1209.0,
+                    2482.0
+                ],
+                [
+                    320.0,
+                    2482.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Following the launch of the National Infrastructure and Service Transformation Authority (NISTA) on 1 April 2025, we announced the appointment of Becky Wood as the Chief Executive Officer.",
+            "block_bbox": [
+                319,
+                2515,
+                1229,
+                2782
+            ],
+            "block_id": 10,
+            "block_order": 11,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    2515.0
+                ],
+                [
+                    1229.0,
+                    2515.0
+                ],
+                [
+                    1229.0,
+                    2782.0
+                ],
+                [
+                    319.0,
+                    2782.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Investing in Skills and Development",
+            "block_bbox": [
+                322,
+                2817,
+                1119,
+                2873
+            ],
+            "block_id": 11,
+            "block_order": 12,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    322.0,
+                    2817.0
+                ],
+                [
+                    1119.0,
+                    2817.0
+                ],
+                [
+                    1119.0,
+                    2873.0
+                ],
+                [
+                    322.0,
+                    2873.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Learning, development and skills\nHM Treasury invests in its people to develop the skills and capabilities required to respond to the evolving needs of the organisation. Throughout 2024-25 a range of corporate Learning and Development initiatives were delivered. The department continues to invest in policy-making capability with flagship programmes including Policy Basecamp, the Policy Leadership Programme and the Graduate Development programme. The department offers a range of external qualifications in policy, economics and analytics.",
+            "block_bbox": [
+                321,
+                2889,
+                1243,
+                3098
+            ],
+            "block_id": 12,
+            "block_order": 13,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    2889.0
+                ],
+                [
+                    1243.0,
+                    2889.0
+                ],
+                [
+                    1243.0,
+                    3098.0
+                ],
+                [
+                    321.0,
+                    3098.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "",
+            "block_bbox": [
+                1297,
+                155,
+                2219,
+                732
+            ],
+            "block_id": 13,
+            "block_order": 14,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    1297.0,
+                    155.0
+                ],
+                [
+                    2219.0,
+                    155.0
+                ],
+                [
+                    2219.0,
+                    732.0
+                ],
+                [
+                    1297.0,
+                    732.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Approximately 6.9% of HM Treasury's\nheadcount is undertaking an\nApprenticeship, above the 5% target\ndepartments were set. HM Treasury will\ncontinue to invest in leadership and\nmanagement in 2025-26 and expand\nits Apprenticeship offer.",
+            "block_bbox": [
+                1297,
+                767,
+                2167,
+                1141
+            ],
+            "block_id": 14,
+            "block_order": 15,
+            "group_id": 14,
+            "block_polygon_points": [
+                [
+                    1297.0,
+                    767.0
+                ],
+                [
+                    2167.0,
+                    767.0
+                ],
+                [
+                    2167.0,
+                    1141.0
+                ],
+                [
+                    1297.0,
+                    1141.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Listening to Our People",
+            "block_bbox": [
+                1300,
+                1176,
+                1835,
+                1229
+            ],
+            "block_id": 15,
+            "block_order": 16,
+            "group_id": 15,
+            "block_polygon_points": [
+                [
+                    1300.0,
+                    1176.0
+                ],
+                [
+                    1835.0,
+                    1176.0
+                ],
+                [
+                    1835.0,
+                    1229.0
+                ],
+                [
+                    1300.0,
+                    1229.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "People survey HM Treasury uses the annual Civil Service People Survey results as an indicator of progress. The Employee Engagement Index, a key indicator of staff opinion, was 69% (67% in the prior year and 5% above the Civil Service benchmark of 64%). We continue to enjoy strong scores across key metrics when compared to the Civil Service benchmark. This year saw an increase in the Learning and Development scores, which correlates with the investment in leadership and management capability across the department. 65% of respondents also said that they feel involved in the decisions that affect their job, 5% higher than the Civil Service benchmark.",
+            "block_bbox": [
+                1296,
+                1242,
+                2225,
+                2130
+            ],
+            "block_id": 16,
+            "block_order": 17,
+            "group_id": 16,
+            "block_polygon_points": [
+                [
+                    1296.0,
+                    1242.0
+                ],
+                [
+                    2225.0,
+                    1242.0
+                ],
+                [
+                    2225.0,
+                    2130.0
+                ],
+                [
+                    1296.0,
+                    2130.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Expanding Decision-Making Beyond London",
+            "block_bbox": [
+                1301,
+                2172,
+                2038,
+                2291
+            ],
+            "block_id": 17,
+            "block_order": 18,
+            "group_id": 17,
+            "block_polygon_points": [
+                [
+                    1301.0,
+                    2172.0
+                ],
+                [
+                    2038.0,
+                    2172.0
+                ],
+                [
+                    2038.0,
+                    2291.0
+                ],
+                [
+                    1301.0,
+                    2291.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Building a Regional Presence",
+            "block_bbox": [
+                1302,
+                2304,
+                1959,
+                2359
+            ],
+            "block_id": 18,
+            "block_order": 19,
+            "group_id": 18,
+            "block_polygon_points": [
+                [
+                    1302.0,
+                    2304.0
+                ],
+                [
+                    1959.0,
+                    2304.0
+                ],
+                [
+                    1959.0,
+                    2359.0
+                ],
+                [
+                    1302.0,
+                    2359.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Over the 2024-25 financial year,\nHM Treasury has continued to make substantial progress towards our ambition of expanding decision-making outside of London. The Darlington Economic Campus (DEC) continues to grow with over 1,050 roles across seven departments and organisations, including HM Treasury.",
+            "block_bbox": [
+                1298,
+                2372,
+                2224,
+                2796
+            ],
+            "block_id": 19,
+            "block_order": 20,
+            "group_id": 19,
+            "block_polygon_points": [
+                [
+                    1298.0,
+                    2372.0
+                ],
+                [
+                    2224.0,
+                    2372.0
+                ],
+                [
+                    2224.0,
+                    2796.0
+                ],
+                [
+                    1298.0,
+                    2796.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Growing HM Treasury in Darlington",
+            "block_bbox": [
+                1301,
+                2830,
+                2084,
+                2885
+            ],
+            "block_id": 20,
+            "block_order": 21,
+            "group_id": 20,
+            "block_polygon_points": [
+                [
+                    1301.0,
+                    2830.0
+                ],
+                [
+                    2084.0,
+                    2830.0
+                ],
+                [
+                    2084.0,
+                    2885.0
+                ],
+                [
+                    1301.0,
+                    2885.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Significant progress has been made\nestablishing HM Treasury's own presence\nat DEC. As at the 31 March 2025 the\ndepartment had 340 Full-Time Equivalent",
+            "block_bbox": [
+                1296,
+                2899,
+                2214,
+                3110
+            ],
+            "block_id": 21,
+            "block_order": 22,
+            "group_id": 21,
+            "block_polygon_points": [
+                [
+                    1296.0,
+                    2899.0
+                ],
+                [
+                    2214.0,
+                    2899.0
+                ],
+                [
+                    2214.0,
+                    3110.0
+                ],
+                [
+                    1296.0,
+                    3110.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "40",
+            "block_bbox": [
+                223,
+                3205,
+                271,
+                3246
+            ],
+            "block_id": 22,
+            "block_order": null,
+            "group_id": 22,
+            "block_polygon_points": [
+                [
+                    223.0,
+                    3205.0
+                ],
+                [
+                    271.0,
+                    3205.0
+                ],
+                [
+                    271.0,
+                    3246.0
+                ],
+                [
+                    223.0,
+                    3246.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                327,
+                3205,
+                1100,
+                3246
+            ],
+            "block_id": 23,
+            "block_order": null,
+            "group_id": 23,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    3205.0
+                ],
+                [
+                    1100.0,
+                    3205.0
+                ],
+                [
+                    1100.0,
+                    3246.0
+                ],
+                [
+                    327.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9500847458839417,
+                "coordinate": [
+                    320,
+                    155,
+                    1227,
+                    526
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        320.0,
+                        155.0
+                    ],
+                    [
+                        1227.0,
+                        155.0
+                    ],
+                    [
+                        1227.0,
+                        526.0
+                    ],
+                    [
+                        320.0,
+                        526.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9481451511383057,
+                "coordinate": [
+                    320,
+                    561,
+                    1197,
+                    983
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        320.0,
+                        561.0
+                    ],
+                    [
+                        1197.0,
+                        561.0
+                    ],
+                    [
+                        1197.0,
+                        983.0
+                    ],
+                    [
+                        320.0,
+                        983.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.7665068507194519,
+                "coordinate": [
+                    321,
+                    1021,
+                    891,
+                    1126
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        321.0,
+                        1021.0
+                    ],
+                    [
+                        891.0,
+                        1021.0
+                    ],
+                    [
+                        891.0,
+                        1126.0
+                    ],
+                    [
+                        321.0,
+                        1126.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9432977437973022,
+                "coordinate": [
+                    320,
+                    1139,
+                    1221,
+                    1405
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        320.0,
+                        1139.0
+                    ],
+                    [
+                        1221.0,
+                        1139.0
+                    ],
+                    [
+                        1221.0,
+                        1405.0
+                    ],
+                    [
+                        320.0,
+                        1405.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8962458968162537,
+                "coordinate": [
+                    327,
+                    1444,
+                    969,
+                    1550
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        327.0,
+                        1444.0
+                    ],
+                    [
+                        969.0,
+                        1444.0
+                    ],
+                    [
+                        969.0,
+                        1550.0
+                    ],
+                    [
+                        327.0,
+                        1550.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9229137897491455,
+                "coordinate": [
+                    329,
+                    1568,
+                    1208,
+                    1725
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        329.0,
+                        1568.0
+                    ],
+                    [
+                        1208.0,
+                        1568.0
+                    ],
+                    [
+                        1208.0,
+                        1725.0
+                    ],
+                    [
+                        329.0,
+                        1725.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9033969640731812,
+                "coordinate": [
+                    329,
+                    1744,
+                    1150,
+                    1852
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        329.0,
+                        1744.0
+                    ],
+                    [
+                        1150.0,
+                        1744.0
+                    ],
+                    [
+                        1150.0,
+                        1852.0
+                    ],
+                    [
+                        329.0,
+                        1852.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.893639087677002,
+                "coordinate": [
+                    328,
+                    1868,
+                    1144,
+                    1977
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        328.0,
+                        1868.0
+                    ],
+                    [
+                        1144.0,
+                        1868.0
+                    ],
+                    [
+                        1144.0,
+                        1977.0
+                    ],
+                    [
+                        328.0,
+                        1977.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9361475706100464,
+                "coordinate": [
+                    320,
+                    2013,
+                    1243,
+                    2231
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        320.0,
+                        2013.0
+                    ],
+                    [
+                        1243.0,
+                        2013.0
+                    ],
+                    [
+                        1243.0,
+                        2231.0
+                    ],
+                    [
+                        320.0,
+                        2231.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9354711174964905,
+                "coordinate": [
+                    320,
+                    2264,
+                    1209,
+                    2482
+                ],
+                "order": 10,
+                "polygon_points": [
+                    [
+                        320.0,
+                        2264.0
+                    ],
+                    [
+                        1209.0,
+                        2264.0
+                    ],
+                    [
+                        1209.0,
+                        2482.0
+                    ],
+                    [
+                        320.0,
+                        2482.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9421074986457825,
+                "coordinate": [
+                    319,
+                    2515,
+                    1229,
+                    2782
+                ],
+                "order": 11,
+                "polygon_points": [
+                    [
+                        319.0,
+                        2515.0
+                    ],
+                    [
+                        1229.0,
+                        2515.0
+                    ],
+                    [
+                        1229.0,
+                        2782.0
+                    ],
+                    [
+                        319.0,
+                        2782.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8113806247711182,
+                "coordinate": [
+                    322,
+                    2817,
+                    1119,
+                    2873
+                ],
+                "order": 12,
+                "polygon_points": [
+                    [
+                        322.0,
+                        2817.0
+                    ],
+                    [
+                        1119.0,
+                        2817.0
+                    ],
+                    [
+                        1119.0,
+                        2873.0
+                    ],
+                    [
+                        322.0,
+                        2873.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.38512471318244934,
+                "coordinate": [
+                    323,
+                    2886,
+                    1078,
+                    2939
+                ],
+                "order": 13,
+                "polygon_points": [
+                    [
+                        323.0,
+                        2886.0
+                    ],
+                    [
+                        1078.0,
+                        2886.0
+                    ],
+                    [
+                        1078.0,
+                        2939.0
+                    ],
+                    [
+                        323.0,
+                        2939.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.881121039390564,
+                "coordinate": [
+                    321,
+                    2889,
+                    1243,
+                    3098
+                ],
+                "order": 14,
+                "polygon_points": [
+                    [
+                        321.0,
+                        2889.0
+                    ],
+                    [
+                        1243.0,
+                        2889.0
+                    ],
+                    [
+                        1243.0,
+                        3098.0
+                    ],
+                    [
+                        321.0,
+                        3098.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9633528590202332,
+                "coordinate": [
+                    1297,
+                    155,
+                    2219,
+                    732
+                ],
+                "order": 15,
+                "polygon_points": [
+                    [
+                        1297.0,
+                        155.0
+                    ],
+                    [
+                        2219.0,
+                        155.0
+                    ],
+                    [
+                        2219.0,
+                        732.0
+                    ],
+                    [
+                        1297.0,
+                        732.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9427500367164612,
+                "coordinate": [
+                    1297,
+                    767,
+                    2167,
+                    1141
+                ],
+                "order": 16,
+                "polygon_points": [
+                    [
+                        1297.0,
+                        767.0
+                    ],
+                    [
+                        2167.0,
+                        767.0
+                    ],
+                    [
+                        2167.0,
+                        1141.0
+                    ],
+                    [
+                        1297.0,
+                        1141.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8210710883140564,
+                "coordinate": [
+                    1300,
+                    1176,
+                    1835,
+                    1229
+                ],
+                "order": 17,
+                "polygon_points": [
+                    [
+                        1300.0,
+                        1176.0
+                    ],
+                    [
+                        1835.0,
+                        1176.0
+                    ],
+                    [
+                        1835.0,
+                        1229.0
+                    ],
+                    [
+                        1300.0,
+                        1229.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.964771568775177,
+                "coordinate": [
+                    1296,
+                    1242,
+                    2225,
+                    2130
+                ],
+                "order": 18,
+                "polygon_points": [
+                    [
+                        1296.0,
+                        1242.0
+                    ],
+                    [
+                        2225.0,
+                        1242.0
+                    ],
+                    [
+                        2225.0,
+                        2130.0
+                    ],
+                    [
+                        1296.0,
+                        2130.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8731972575187683,
+                "coordinate": [
+                    1301,
+                    2172,
+                    2038,
+                    2291
+                ],
+                "order": 19,
+                "polygon_points": [
+                    [
+                        1301.0,
+                        2172.0
+                    ],
+                    [
+                        2038.0,
+                        2172.0
+                    ],
+                    [
+                        2038.0,
+                        2291.0
+                    ],
+                    [
+                        1301.0,
+                        2291.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.7312549948692322,
+                "coordinate": [
+                    1302,
+                    2304,
+                    1959,
+                    2359
+                ],
+                "order": 20,
+                "polygon_points": [
+                    [
+                        1302.0,
+                        2304.0
+                    ],
+                    [
+                        1959.0,
+                        2304.0
+                    ],
+                    [
+                        1959.0,
+                        2359.0
+                    ],
+                    [
+                        1302.0,
+                        2359.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9474181532859802,
+                "coordinate": [
+                    1298,
+                    2372,
+                    2224,
+                    2796
+                ],
+                "order": 21,
+                "polygon_points": [
+                    [
+                        1298.0,
+                        2372.0
+                    ],
+                    [
+                        2224.0,
+                        2372.0
+                    ],
+                    [
+                        2224.0,
+                        2796.0
+                    ],
+                    [
+                        1298.0,
+                        2796.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8388476967811584,
+                "coordinate": [
+                    1301,
+                    2830,
+                    2084,
+                    2885
+                ],
+                "order": 22,
+                "polygon_points": [
+                    [
+                        1301.0,
+                        2830.0
+                    ],
+                    [
+                        2084.0,
+                        2830.0
+                    ],
+                    [
+                        2084.0,
+                        2885.0
+                    ],
+                    [
+                        1301.0,
+                        2885.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9301037788391113,
+                "coordinate": [
+                    1296,
+                    2899,
+                    2214,
+                    3110
+                ],
+                "order": 23,
+                "polygon_points": [
+                    [
+                        1296.0,
+                        2899.0
+                    ],
+                    [
+                        2214.0,
+                        2899.0
+                    ],
+                    [
+                        2214.0,
+                        3110.0
+                    ],
+                    [
+                        1296.0,
+                        3110.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7171991467475891,
+                "coordinate": [
+                    223,
+                    3205,
+                    271,
+                    3246
+                ],
+                "order": 24,
+                "polygon_points": [
+                    [
+                        223.0,
+                        3205.0
+                    ],
+                    [
+                        271.0,
+                        3205.0
+                    ],
+                    [
+                        271.0,
+                        3246.0
+                    ],
+                    [
+                        223.0,
+                        3246.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.830450177192688,
+                "coordinate": [
+                    327,
+                    3205,
+                    1100,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        3205.0
+                    ],
+                    [
+                        1100.0,
+                        3205.0
+                    ],
+                    [
+                        1100.0,
+                        3246.0
+                    ],
+                    [
+                        327.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

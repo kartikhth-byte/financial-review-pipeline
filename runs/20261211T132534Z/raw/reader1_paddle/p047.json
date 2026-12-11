@@ -1,0 +1,1072 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p047.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Financial review $ ^{7} $",
+            "block_bbox": [
+                325,
+                155,
+                962,
+                230
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    325.0,
+                    155.0
+                ],
+                [
+                    962.0,
+                    155.0
+                ],
+                [
+                    962.0,
+                    230.0
+                ],
+                [
+                    325.0,
+                    230.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "This section provides an overview of HM Treasury's finances for the 2024-25 financial year. It explains how public money has been managed, spent, and allocated within the department. The review highlights key financial results, major areas of expenditure, and how HM Treasury has worked to ensure value for money for taxpayers. Our aim is to present a clear picture of our financial position and performance, and to show how our resources have supported the department's priorities and the wider public good.",
+            "block_bbox": [
+                315,
+                247,
+                2211,
+                563
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    315.0,
+                    247.0
+                ],
+                [
+                    2211.0,
+                    247.0
+                ],
+                [
+                    2211.0,
+                    563.0
+                ],
+                [
+                    315.0,
+                    563.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "A Balance sheet",
+            "block_bbox": [
+                320,
+                612,
+                849,
+                676
+            ],
+            "block_id": 2,
+            "block_order": 3,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    612.0
+                ],
+                [
+                    849.0,
+                    612.0
+                ],
+                [
+                    849.0,
+                    676.0
+                ],
+                [
+                    320.0,
+                    676.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "- A balance sheet is a financial statement that shows what an organisation owns and owes at a specific point in time. It gives a snapshot of the organisation's financial position.",
+            "block_bbox": [
+                325,
+                691,
+                2178,
+                849
+            ],
+            "block_id": 3,
+            "block_order": 4,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    325.0,
+                    691.0
+                ],
+                [
+                    2178.0,
+                    691.0
+                ],
+                [
+                    2178.0,
+                    849.0
+                ],
+                [
+                    325.0,
+                    849.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "A balance sheet is divided into three main sections:",
+            "block_bbox": [
+                325,
+                868,
+                1498,
+                922
+            ],
+            "block_id": 4,
+            "block_order": 5,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    325.0,
+                    868.0
+                ],
+                [
+                    1498.0,
+                    868.0
+                ],
+                [
+                    1498.0,
+                    922.0
+                ],
+                [
+                    325.0,
+                    922.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "1. Assets – These are things HM Treasury owns or controls that have value. i.e. cash, buildings, equipment and money owed to HM Treasury.",
+            "block_bbox": [
+                377,
+                942,
+                2176,
+                1049
+            ],
+            "block_id": 5,
+            "block_order": 6,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    377.0,
+                    942.0
+                ],
+                [
+                    2176.0,
+                    942.0
+                ],
+                [
+                    2176.0,
+                    1049.0
+                ],
+                [
+                    377.0,
+                    1049.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "2. Liabilities – These are amounts HM Treasury owes to others. i.e. loans, unpaid bills, and money owed to suppliers.",
+            "block_bbox": [
+                376,
+                1066,
+                2196,
+                1173
+            ],
+            "block_id": 6,
+            "block_order": 7,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    376.0,
+                    1066.0
+                ],
+                [
+                    2196.0,
+                    1066.0
+                ],
+                [
+                    2196.0,
+                    1173.0
+                ],
+                [
+                    376.0,
+                    1173.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "3. Equity (referred to as “net assets” in Public sector) – This is the value left over after liabilities are subtracted from assets.",
+            "block_bbox": [
+                376,
+                1192,
+                2199,
+                1298
+            ],
+            "block_id": 7,
+            "block_order": 8,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    376.0,
+                    1192.0
+                ],
+                [
+                    2199.0,
+                    1192.0
+                ],
+                [
+                    2199.0,
+                    1298.0
+                ],
+                [
+                    376.0,
+                    1298.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "A balance sheet helps people understand the financial health of an organisation and is used to make informed decisions about managing money and resources.",
+            "block_bbox": [
+                317,
+                1337,
+                2192,
+                1447
+            ],
+            "block_id": 8,
+            "block_order": 9,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    1337.0
+                ],
+                [
+                    2192.0,
+                    1337.0
+                ],
+                [
+                    2192.0,
+                    1447.0
+                ],
+                [
+                    317.0,
+                    1447.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "HM Treasury's Balance sheet",
+            "block_bbox": [
+                322,
+                1497,
+                1238,
+                1561
+            ],
+            "block_id": 9,
+            "block_order": 10,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    322.0,
+                    1497.0
+                ],
+                [
+                    1238.0,
+                    1497.0
+                ],
+                [
+                    1238.0,
+                    1561.0
+                ],
+                [
+                    322.0,
+                    1561.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Over the past decade, HM Treasury's balance sheet has shifted from showing more assets than liabilities to a position where liabilities have increased. This change is mainly due to government actions taken to support economic stability and other policy decisions.",
+            "block_bbox": [
+                317,
+                1578,
+                2207,
+                1786
+            ],
+            "block_id": 10,
+            "block_order": 11,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    1578.0
+                ],
+                [
+                    2207.0,
+                    1578.0
+                ],
+                [
+                    2207.0,
+                    1786.0
+                ],
+                [
+                    317.0,
+                    1786.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Before the financial crisis, HM Treasury's balance sheet was relatively small, with assets between £1.5 billion and £2 billion, mostly made up of investments in the Bank of England. During the financial crisis, the government made large financial interventions, increasing assets to £125 billion by 2009-10. $ ^{8} $ Since then, most of these assets have been disposed of, with the final sale of HM Treasury's shares in NatWest Group taking place shortly after the end of this reporting period, on 30 $ ^{th} $ May 2025. At 31 March 2025 assets within the departmental group mostly consist of cash and cash equivalents, equity investments, loans and investment securities and trade and other receivables. For more information see the Statement of Financial Position and the associated notes.",
+            "block_bbox": [
+                316,
+                1827,
+                2214,
+                2301
+            ],
+            "block_id": 11,
+            "block_order": 12,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    316.0,
+                    1827.0
+                ],
+                [
+                    2214.0,
+                    1827.0
+                ],
+                [
+                    2214.0,
+                    2301.0
+                ],
+                [
+                    316.0,
+                    2301.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "A key factor affecting the balance sheet is the Bank of England Asset Purchase Facility Fund (BEAPFF), created in 2009 to support the Bank’s quantitative easing programme. HM Treasury guarantees the BEAPFF, meaning it is responsible for any financial gains or losses. Since 2015-16, the BEAPFF has been the largest single item on HM Treasury’s balance sheet, and from 2021-22, it moved from being an asset to a liability. At 31 March 2025 the derivative balance is £171.9bn, for more information see Note 13 – Derivatives.",
+            "block_bbox": [
+                317,
+                2335,
+                2218,
+                2653
+            ],
+            "block_id": 12,
+            "block_order": 13,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    2335.0
+                ],
+                [
+                    2218.0,
+                    2335.0
+                ],
+                [
+                    2218.0,
+                    2653.0
+                ],
+                [
+                    317.0,
+                    2653.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "7 The Financial review is not subject to audit.",
+            "block_bbox": [
+                318,
+                3018,
+                1048,
+                3060
+            ],
+            "block_id": 13,
+            "block_order": null,
+            "group_id": 13,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    3018.0
+                ],
+                [
+                    1048.0,
+                    3018.0
+                ],
+                [
+                    1048.0,
+                    3060.0
+                ],
+                [
+                    318.0,
+                    3060.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "8 This increase was largely due to the acquisition of shares in banks including, NatWest, Lloyds, Northern Rock, and Bradford & Bingley, as well as significant loans to some of these institutions.",
+            "block_bbox": [
+                318,
+                3055,
+                2149,
+                3136
+            ],
+            "block_id": 14,
+            "block_order": null,
+            "group_id": 14,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    3055.0
+                ],
+                [
+                    2149.0,
+                    3055.0
+                ],
+                [
+                    2149.0,
+                    3136.0
+                ],
+                [
+                    318.0,
+                    3136.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "46",
+            "block_bbox": [
+                223,
+                3206,
+                272,
+                3245
+            ],
+            "block_id": 15,
+            "block_order": null,
+            "group_id": 15,
+            "block_polygon_points": [
+                [
+                    223.0,
+                    3206.0
+                ],
+                [
+                    272.0,
+                    3206.0
+                ],
+                [
+                    272.0,
+                    3245.0
+                ],
+                [
+                    223.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                327,
+                3206,
+                1101,
+                3246
+            ],
+            "block_id": 16,
+            "block_order": null,
+            "group_id": 16,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    3206.0
+                ],
+                [
+                    1101.0,
+                    3206.0
+                ],
+                [
+                    1101.0,
+                    3246.0
+                ],
+                [
+                    327.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8906648755073547,
+                "coordinate": [
+                    325,
+                    155,
+                    962,
+                    230
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        325.0,
+                        155.0
+                    ],
+                    [
+                        962.0,
+                        155.0
+                    ],
+                    [
+                        962.0,
+                        230.0
+                    ],
+                    [
+                        325.0,
+                        230.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9556151628494263,
+                "coordinate": [
+                    315,
+                    247,
+                    2211,
+                    563
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        315.0,
+                        247.0
+                    ],
+                    [
+                        2211.0,
+                        247.0
+                    ],
+                    [
+                        2211.0,
+                        563.0
+                    ],
+                    [
+                        315.0,
+                        563.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8802961707115173,
+                "coordinate": [
+                    320,
+                    612,
+                    849,
+                    676
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        320.0,
+                        612.0
+                    ],
+                    [
+                        849.0,
+                        612.0
+                    ],
+                    [
+                        849.0,
+                        676.0
+                    ],
+                    [
+                        320.0,
+                        676.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9303979873657227,
+                "coordinate": [
+                    325,
+                    691,
+                    2178,
+                    849
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        325.0,
+                        691.0
+                    ],
+                    [
+                        2178.0,
+                        691.0
+                    ],
+                    [
+                        2178.0,
+                        849.0
+                    ],
+                    [
+                        325.0,
+                        849.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8538548350334167,
+                "coordinate": [
+                    325,
+                    868,
+                    1498,
+                    922
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        325.0,
+                        868.0
+                    ],
+                    [
+                        1498.0,
+                        868.0
+                    ],
+                    [
+                        1498.0,
+                        922.0
+                    ],
+                    [
+                        325.0,
+                        922.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9187890291213989,
+                "coordinate": [
+                    377,
+                    942,
+                    2176,
+                    1049
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        377.0,
+                        942.0
+                    ],
+                    [
+                        2176.0,
+                        942.0
+                    ],
+                    [
+                        2176.0,
+                        1049.0
+                    ],
+                    [
+                        377.0,
+                        1049.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.912654459476471,
+                "coordinate": [
+                    376,
+                    1066,
+                    2196,
+                    1173
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        376.0,
+                        1066.0
+                    ],
+                    [
+                        2196.0,
+                        1066.0
+                    ],
+                    [
+                        2196.0,
+                        1173.0
+                    ],
+                    [
+                        376.0,
+                        1173.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9097132682800293,
+                "coordinate": [
+                    376,
+                    1192,
+                    2199,
+                    1298
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        376.0,
+                        1192.0
+                    ],
+                    [
+                        2199.0,
+                        1192.0
+                    ],
+                    [
+                        2199.0,
+                        1298.0
+                    ],
+                    [
+                        376.0,
+                        1298.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9203968048095703,
+                "coordinate": [
+                    317,
+                    1337,
+                    2192,
+                    1447
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        317.0,
+                        1337.0
+                    ],
+                    [
+                        2192.0,
+                        1337.0
+                    ],
+                    [
+                        2192.0,
+                        1447.0
+                    ],
+                    [
+                        317.0,
+                        1447.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8849857449531555,
+                "coordinate": [
+                    322,
+                    1497,
+                    1238,
+                    1561
+                ],
+                "order": 10,
+                "polygon_points": [
+                    [
+                        322.0,
+                        1497.0
+                    ],
+                    [
+                        1238.0,
+                        1497.0
+                    ],
+                    [
+                        1238.0,
+                        1561.0
+                    ],
+                    [
+                        322.0,
+                        1561.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.947320282459259,
+                "coordinate": [
+                    317,
+                    1578,
+                    2207,
+                    1786
+                ],
+                "order": 11,
+                "polygon_points": [
+                    [
+                        317.0,
+                        1578.0
+                    ],
+                    [
+                        2207.0,
+                        1578.0
+                    ],
+                    [
+                        2207.0,
+                        1786.0
+                    ],
+                    [
+                        317.0,
+                        1786.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9665403962135315,
+                "coordinate": [
+                    316,
+                    1827,
+                    2214,
+                    2301
+                ],
+                "order": 12,
+                "polygon_points": [
+                    [
+                        316.0,
+                        1827.0
+                    ],
+                    [
+                        2214.0,
+                        1827.0
+                    ],
+                    [
+                        2214.0,
+                        2301.0
+                    ],
+                    [
+                        316.0,
+                        2301.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9653615951538086,
+                "coordinate": [
+                    317,
+                    2335,
+                    2218,
+                    2653
+                ],
+                "order": 13,
+                "polygon_points": [
+                    [
+                        317.0,
+                        2335.0
+                    ],
+                    [
+                        2218.0,
+                        2335.0
+                    ],
+                    [
+                        2218.0,
+                        2653.0
+                    ],
+                    [
+                        317.0,
+                        2653.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.8441030383110046,
+                "coordinate": [
+                    318,
+                    3018,
+                    1048,
+                    3060
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        318.0,
+                        3018.0
+                    ],
+                    [
+                        1048.0,
+                        3018.0
+                    ],
+                    [
+                        1048.0,
+                        3060.0
+                    ],
+                    [
+                        318.0,
+                        3060.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.8769277930259705,
+                "coordinate": [
+                    318,
+                    3055,
+                    2149,
+                    3136
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        318.0,
+                        3055.0
+                    ],
+                    [
+                        2149.0,
+                        3055.0
+                    ],
+                    [
+                        2149.0,
+                        3136.0
+                    ],
+                    [
+                        318.0,
+                        3136.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7411007285118103,
+                "coordinate": [
+                    223,
+                    3206,
+                    272,
+                    3245
+                ],
+                "order": 14,
+                "polygon_points": [
+                    [
+                        223.0,
+                        3206.0
+                    ],
+                    [
+                        272.0,
+                        3206.0
+                    ],
+                    [
+                        272.0,
+                        3245.0
+                    ],
+                    [
+                        223.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8526174426078796,
+                "coordinate": [
+                    327,
+                    3206,
+                    1101,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        3206.0
+                    ],
+                    [
+                        1101.0,
+                        3206.0
+                    ],
+                    [
+                        1101.0,
+                        3246.0
+                    ],
+                    [
+                        327.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

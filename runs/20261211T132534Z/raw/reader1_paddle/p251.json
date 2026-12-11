@@ -1,0 +1,523 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p251.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "paragraph_title",
+            "block_content": "4. Balance on Consolidated Fund Account",
+            "block_bbox": [
+                321,
+                156,
+                1967,
+                235
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    156.0
+                ],
+                [
+                    1967.0,
+                    156.0
+                ],
+                [
+                    1967.0,
+                    235.0
+                ],
+                [
+                    321.0,
+                    235.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>In £m</td><td>2024-25</td><td>2023-24</td></tr><tr><td>Balance on Consolidated Fund account as at 1 April</td><td>56</td><td>12</td></tr><tr><td>Net revenue for the Consolidated Fund</td><td>313</td><td>296</td></tr><tr><td>Less amount paid to the Consolidated Fund</td><td>(354)</td><td>(252)</td></tr><tr><td>Total</td><td>15</td><td>56</td></tr></table>",
+            "block_bbox": [
+                325,
+                259,
+                2226,
+                566
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    325.0,
+                    259.0
+                ],
+                [
+                    2226.0,
+                    259.0
+                ],
+                [
+                    2226.0,
+                    566.0
+                ],
+                [
+                    325.0,
+                    566.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "5. Events after the reporting period",
+            "block_bbox": [
+                319,
+                634,
+                1717,
+                716
+            ],
+            "block_id": 2,
+            "block_order": 2,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    634.0
+                ],
+                [
+                    1717.0,
+                    634.0
+                ],
+                [
+                    1717.0,
+                    716.0
+                ],
+                [
+                    319.0,
+                    716.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "There were no events after the reporting period.",
+            "block_bbox": [
+                319,
+                725,
+                1368,
+                781
+            ],
+            "block_id": 3,
+            "block_order": 3,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    725.0
+                ],
+                [
+                    1368.0,
+                    725.0
+                ],
+                [
+                    1368.0,
+                    781.0
+                ],
+                [
+                    319.0,
+                    781.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "6. Date authorised for issue",
+            "block_bbox": [
+                320,
+                836,
+                1424,
+                910
+            ],
+            "block_id": 4,
+            "block_order": 4,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    836.0
+                ],
+                [
+                    1424.0,
+                    836.0
+                ],
+                [
+                    1424.0,
+                    910.0
+                ],
+                [
+                    320.0,
+                    910.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The financial statements were authorised for issue on the date of the Comptroller and Auditor General's signature.",
+            "block_bbox": [
+                319,
+                924,
+                2077,
+                1032
+            ],
+            "block_id": 5,
+            "block_order": 5,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    924.0
+                ],
+                [
+                    2077.0,
+                    924.0
+                ],
+                [
+                    2077.0,
+                    1032.0
+                ],
+                [
+                    319.0,
+                    1032.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "250",
+            "block_bbox": [
+                214,
+                3204,
+                278,
+                3245
+            ],
+            "block_id": 6,
+            "block_order": null,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    214.0,
+                    3204.0
+                ],
+                [
+                    278.0,
+                    3204.0
+                ],
+                [
+                    278.0,
+                    3245.0
+                ],
+                [
+                    214.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                327,
+                3206,
+                1100,
+                3246
+            ],
+            "block_id": 7,
+            "block_order": null,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    3206.0
+                ],
+                [
+                    1100.0,
+                    3206.0
+                ],
+                [
+                    1100.0,
+                    3246.0
+                ],
+                [
+                    327.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8565450310707092,
+                "coordinate": [
+                    321,
+                    156,
+                    1967,
+                    235
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        321.0,
+                        156.0
+                    ],
+                    [
+                        1967.0,
+                        156.0
+                    ],
+                    [
+                        1967.0,
+                        235.0
+                    ],
+                    [
+                        321.0,
+                        235.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9499049782752991,
+                "coordinate": [
+                    325,
+                    259,
+                    2226,
+                    566
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        325.0,
+                        259.0
+                    ],
+                    [
+                        2226.0,
+                        259.0
+                    ],
+                    [
+                        2226.0,
+                        566.0
+                    ],
+                    [
+                        325.0,
+                        566.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8898487091064453,
+                "coordinate": [
+                    319,
+                    634,
+                    1717,
+                    716
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        319.0,
+                        634.0
+                    ],
+                    [
+                        1717.0,
+                        634.0
+                    ],
+                    [
+                        1717.0,
+                        716.0
+                    ],
+                    [
+                        319.0,
+                        716.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8308439254760742,
+                "coordinate": [
+                    319,
+                    725,
+                    1368,
+                    781
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        319.0,
+                        725.0
+                    ],
+                    [
+                        1368.0,
+                        725.0
+                    ],
+                    [
+                        1368.0,
+                        781.0
+                    ],
+                    [
+                        319.0,
+                        781.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8985394835472107,
+                "coordinate": [
+                    320,
+                    836,
+                    1424,
+                    910
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        320.0,
+                        836.0
+                    ],
+                    [
+                        1424.0,
+                        836.0
+                    ],
+                    [
+                        1424.0,
+                        910.0
+                    ],
+                    [
+                        320.0,
+                        910.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9004584550857544,
+                "coordinate": [
+                    319,
+                    924,
+                    2077,
+                    1032
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        319.0,
+                        924.0
+                    ],
+                    [
+                        2077.0,
+                        924.0
+                    ],
+                    [
+                        2077.0,
+                        1032.0
+                    ],
+                    [
+                        319.0,
+                        1032.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7247223854064941,
+                "coordinate": [
+                    214,
+                    3204,
+                    278,
+                    3245
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        214.0,
+                        3204.0
+                    ],
+                    [
+                        278.0,
+                        3204.0
+                    ],
+                    [
+                        278.0,
+                        3245.0
+                    ],
+                    [
+                        214.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8303279876708984,
+                "coordinate": [
+                    327,
+                    3206,
+                    1100,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        3206.0
+                    ],
+                    [
+                        1100.0,
+                        3206.0
+                    ],
+                    [
+                        1100.0,
+                        3246.0
+                    ],
+                    [
+                        327.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

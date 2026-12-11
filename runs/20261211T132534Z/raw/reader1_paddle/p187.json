@@ -1,0 +1,645 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p187.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "text",
+            "block_content": "Inherently the pensions liability has a long-term cashflow profile as the liability is underpinned by the EU's cash requirements for EU staff pensions. We currently estimate that payments will last until 2064, with the vast majority being paid later than 5 years from the reporting date. The payment obligations will rise gradually year on year over the short and medium term as more scheme members retire but then begin to fall gradually over the remaining decades as they are linked to payments made to final beneficiaries.",
+            "block_bbox": [
+                317,
+                157,
+                2232,
+                523
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    157.0
+                ],
+                [
+                    2232.0,
+                    157.0
+                ],
+                [
+                    2232.0,
+                    523.0
+                ],
+                [
+                    317.0,
+                    523.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The sensitivity of the total value of EU related provisions to key assumptions impacting all Articles for which there is an associated provision, are outlined on page 191.",
+            "block_bbox": [
+                320,
+                561,
+                2184,
+                672
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    561.0
+                ],
+                [
+                    2184.0,
+                    561.0
+                ],
+                [
+                    2184.0,
+                    672.0
+                ],
+                [
+                    320.0,
+                    672.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Specific to Article 142 obligation are the assumption relating to life expectancy, salary changes and retirement age as set out above. The impact on the valuation of provisions from these assumptions are:",
+            "block_bbox": [
+                318,
+                711,
+                2213,
+                868
+            ],
+            "block_id": 2,
+            "block_order": 3,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    711.0
+                ],
+                [
+                    2213.0,
+                    711.0
+                ],
+                [
+                    2213.0,
+                    868.0
+                ],
+                [
+                    318.0,
+                    868.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>Assumption</td><td>Change</td><td>Degree of Uncertainty</td><td>Sensitivity of output to change in input</td><td>Financial impact</td></tr><tr><td>Salary changes – the assumption about salary changes used when calculating the provision in respect of the Pension Scheme for European Officials</td><td>Expected “salary increases” higher by 0.1 percentage point</td><td>Moderate</td><td>Moderate</td><td>An increase of £109m</td></tr><tr><td>Retirement age – the assumption about the retirement age used when calculating the provision in respect of the Pension Scheme for European Officials</td><td>1 year lower</td><td>Low</td><td>Low</td><td>A decrease of £67m</td></tr><tr><td>Life expectancy – the assumption about life expectancy used when calculating the provision in respect of the Pension Scheme for European Officials</td><td>1 year higher</td><td>Low</td><td>High</td><td>An increase of £205m</td></tr></table>",
+            "block_bbox": [
+                327,
+                898,
+                2216,
+                1948
+            ],
+            "block_id": 3,
+            "block_order": null,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    898.0
+                ],
+                [
+                    2216.0,
+                    898.0
+                ],
+                [
+                    2216.0,
+                    1948.0
+                ],
+                [
+                    327.0,
+                    1948.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "An increase in assumed salary increases results in individuals receiving larger pensions at the point of retirement for final salary schemes. The main component of the salary increase assumption is inflation, with a long-term rate of 2% used.",
+            "block_bbox": [
+                318,
+                2000,
+                2189,
+                2165
+            ],
+            "block_id": 4,
+            "block_order": 4,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    2000.0
+                ],
+                [
+                    2189.0,
+                    2000.0
+                ],
+                [
+                    2189.0,
+                    2165.0
+                ],
+                [
+                    318.0,
+                    2165.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "A decrease in retirement age results in individuals receiving pensions for a longer period, which in isolation would result in an increase to the liability. However, retiring earlier reduces the amount of accrual at the special rates available to those who remain working after pensionable age. This increases the reductions applied to the pensions of those who retire before pensionable age.",
+            "block_bbox": [
+                317,
+                2200,
+                2206,
+                2466
+            ],
+            "block_id": 5,
+            "block_order": 5,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    2200.0
+                ],
+                [
+                    2206.0,
+                    2200.0
+                ],
+                [
+                    2206.0,
+                    2466.0
+                ],
+                [
+                    317.0,
+                    2466.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Overall, the effect of retiring earlier is to reduce the liability. The retirement age assumptions used are those used in the EU 2024 accounts (the earlier of the protected Normal Retirement Age (NRA) and the age at which they can retire with maximum pension).",
+            "block_bbox": [
+                317,
+                2501,
+                2015,
+                2715
+            ],
+            "block_id": 6,
+            "block_order": 6,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    2501.0
+                ],
+                [
+                    2015.0,
+                    2501.0
+                ],
+                [
+                    2015.0,
+                    2715.0
+                ],
+                [
+                    317.0,
+                    2715.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "An increase in life expectancy results in individuals receiving pensions for a longer period, resulting in an increase to the liability. The life expectancies are based on Eurostat assessments of the scheme, adjusted for mortality improvements. The life expectancies at the age of 65 in 2025 and 2040 are 23 and 24 years respectively for men, and 25 and 27 years respectively for women.",
+            "block_bbox": [
+                318,
+                2752,
+                2113,
+                3017
+            ],
+            "block_id": 7,
+            "block_order": 7,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    2752.0
+                ],
+                [
+                    2113.0,
+                    2752.0
+                ],
+                [
+                    2113.0,
+                    3017.0
+                ],
+                [
+                    318.0,
+                    3017.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "186",
+            "block_bbox": [
+                216,
+                3205,
+                277,
+                3245
+            ],
+            "block_id": 8,
+            "block_order": null,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    216.0,
+                    3205.0
+                ],
+                [
+                    277.0,
+                    3205.0
+                ],
+                [
+                    277.0,
+                    3245.0
+                ],
+                [
+                    216.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                327,
+                3204,
+                1101,
+                3246
+            ],
+            "block_id": 9,
+            "block_order": null,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    3204.0
+                ],
+                [
+                    1101.0,
+                    3204.0
+                ],
+                [
+                    1101.0,
+                    3246.0
+                ],
+                [
+                    327.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9559028744697571,
+                "coordinate": [
+                    317,
+                    157,
+                    2232,
+                    523
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        317.0,
+                        157.0
+                    ],
+                    [
+                        2232.0,
+                        157.0
+                    ],
+                    [
+                        2232.0,
+                        523.0
+                    ],
+                    [
+                        317.0,
+                        523.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9158239960670471,
+                "coordinate": [
+                    320,
+                    561,
+                    2184,
+                    672
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        320.0,
+                        561.0
+                    ],
+                    [
+                        2184.0,
+                        561.0
+                    ],
+                    [
+                        2184.0,
+                        672.0
+                    ],
+                    [
+                        320.0,
+                        672.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9305382966995239,
+                "coordinate": [
+                    318,
+                    711,
+                    2213,
+                    868
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        318.0,
+                        711.0
+                    ],
+                    [
+                        2213.0,
+                        711.0
+                    ],
+                    [
+                        2213.0,
+                        868.0
+                    ],
+                    [
+                        318.0,
+                        868.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9741699695587158,
+                "coordinate": [
+                    327,
+                    898,
+                    2216,
+                    1948
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        898.0
+                    ],
+                    [
+                        2216.0,
+                        898.0
+                    ],
+                    [
+                        2216.0,
+                        1948.0
+                    ],
+                    [
+                        327.0,
+                        1948.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9346832036972046,
+                "coordinate": [
+                    318,
+                    2000,
+                    2189,
+                    2165
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        318.0,
+                        2000.0
+                    ],
+                    [
+                        2189.0,
+                        2000.0
+                    ],
+                    [
+                        2189.0,
+                        2165.0
+                    ],
+                    [
+                        318.0,
+                        2165.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9540513157844543,
+                "coordinate": [
+                    317,
+                    2200,
+                    2206,
+                    2466
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        317.0,
+                        2200.0
+                    ],
+                    [
+                        2206.0,
+                        2200.0
+                    ],
+                    [
+                        2206.0,
+                        2466.0
+                    ],
+                    [
+                        317.0,
+                        2466.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.954358696937561,
+                "coordinate": [
+                    317,
+                    2501,
+                    2015,
+                    2715
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        317.0,
+                        2501.0
+                    ],
+                    [
+                        2015.0,
+                        2501.0
+                    ],
+                    [
+                        2015.0,
+                        2715.0
+                    ],
+                    [
+                        317.0,
+                        2715.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9532671570777893,
+                "coordinate": [
+                    318,
+                    2752,
+                    2113,
+                    3017
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        318.0,
+                        2752.0
+                    ],
+                    [
+                        2113.0,
+                        2752.0
+                    ],
+                    [
+                        2113.0,
+                        3017.0
+                    ],
+                    [
+                        318.0,
+                        3017.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7390192747116089,
+                "coordinate": [
+                    216,
+                    3205,
+                    277,
+                    3245
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        216.0,
+                        3205.0
+                    ],
+                    [
+                        277.0,
+                        3205.0
+                    ],
+                    [
+                        277.0,
+                        3245.0
+                    ],
+                    [
+                        216.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8409944772720337,
+                "coordinate": [
+                    327,
+                    3204,
+                    1101,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        3204.0
+                    ],
+                    [
+                        1101.0,
+                        3204.0
+                    ],
+                    [
+                        1101.0,
+                        3246.0
+                    ],
+                    [
+                        327.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

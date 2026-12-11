@@ -1,0 +1,950 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p184.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "Financial Statements",
+            "block_bbox": [
+                1792,
+                48,
+                2154,
+                90
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    1792.0,
+                    48.0
+                ],
+                [
+                    2154.0,
+                    48.0
+                ],
+                [
+                    2154.0,
+                    90.0
+                ],
+                [
+                    1792.0,
+                    90.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Article 136 – “Provisions applicable after 31 December 2020 in relation to own resources” known as ‘Own Resources’",
+            "block_bbox": [
+                317,
+                157,
+                2167,
+                275
+            ],
+            "block_id": 1,
+            "block_order": 1,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    157.0
+                ],
+                [
+                    2167.0,
+                    157.0
+                ],
+                [
+                    2167.0,
+                    275.0
+                ],
+                [
+                    317.0,
+                    275.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The UK remains party to corrections and adjustments to VAT and gross national income contributions which were historically included in the calculation of future years' EU budget contributions. These are now met through the Withdrawal Agreement. The fair value of the net asset arising from this element is £7m (2023-24 £1,301m).",
+            "block_bbox": [
+                317,
+                293,
+                2201,
+                506
+            ],
+            "block_id": 2,
+            "block_order": 2,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    293.0
+                ],
+                [
+                    2201.0,
+                    293.0
+                ],
+                [
+                    2201.0,
+                    506.0
+                ],
+                [
+                    317.0,
+                    506.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Under the Withdrawal Agreement Act 2020, sums required to be paid to the EU to meet obligations in respect of Traditional Own Resources (TOR) are charged on and paid out of the Consolidated Fund.",
+            "block_bbox": [
+                318,
+                540,
+                2224,
+                701
+            ],
+            "block_id": 3,
+            "block_order": 3,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    540.0
+                ],
+                [
+                    2224.0,
+                    540.0
+                ],
+                [
+                    2224.0,
+                    701.0
+                ],
+                [
+                    318.0,
+                    701.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Between June and September 2024, the financial settlement of the Withdrawal Agreement resulted in net cash flows from the EU to the UK rather than the usual payment to the EU. The Consolidated Fund does not have the legal basis to settle the TOR obligation for months where the liability is offset by funds flowing into the UK, therefore HM Treasury met the liability for these months. Accordingly, in the prior year HM Treasury held a £58m payable for payment of customs duties ('Traditional Own Resources') on imports from outside the EU before the end of the transition period.",
+            "block_bbox": [
+                317,
+                740,
+                2171,
+                1109
+            ],
+            "block_id": 4,
+            "block_order": 4,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    740.0
+                ],
+                [
+                    2171.0,
+                    740.0
+                ],
+                [
+                    2171.0,
+                    1109.0
+                ],
+                [
+                    317.0,
+                    1109.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "When there is a net payment due to the EU, the equivalent TOR obligations for the period will always be met by the Consolidated Fund.",
+            "block_bbox": [
+                317,
+                1146,
+                2101,
+                1254
+            ],
+            "block_id": 5,
+            "block_order": 5,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    1146.0
+                ],
+                [
+                    2101.0,
+                    1146.0
+                ],
+                [
+                    2101.0,
+                    1254.0
+                ],
+                [
+                    317.0,
+                    1254.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "HM Treasury holds a contingent liability of £58m (2023-24: £76m) in respect of this. This represents the maximum exposure of future payments in respect of the TOR and can only crystallise if there are further net cash flows from the EU to the UK while the TOR is outstanding.",
+            "block_bbox": [
+                318,
+                1291,
+                2167,
+                1506
+            ],
+            "block_id": 6,
+            "block_order": 6,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    1291.0
+                ],
+                [
+                    2167.0,
+                    1291.0
+                ],
+                [
+                    2167.0,
+                    1506.0
+                ],
+                [
+                    318.0,
+                    1506.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Article 140 – “Outstanding Commitments” known as the Reste à Liquider (RAL)",
+            "block_bbox": [
+                318,
+                1548,
+                1974,
+                1667
+            ],
+            "block_id": 7,
+            "block_order": 7,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    1548.0
+                ],
+                [
+                    1974.0,
+                    1548.0
+                ],
+                [
+                    1974.0,
+                    1667.0
+                ],
+                [
+                    318.0,
+                    1667.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The UK remains responsible for its share of the EU Budget commitments made during the UK's participation in the EU Budget over the 2014-20 Multiannual Financial Framework (MFF) (ending December 2020).",
+            "block_bbox": [
+                316,
+                1680,
+                2187,
+                1842
+            ],
+            "block_id": 8,
+            "block_order": 8,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    316.0,
+                    1680.0
+                ],
+                [
+                    2187.0,
+                    1680.0
+                ],
+                [
+                    2187.0,
+                    1842.0
+                ],
+                [
+                    316.0,
+                    1842.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The RAL represents EU budgetary commitments that have been made and are expected to result in payments by the EU in the future. Budgetary commitments that are subsequently decommitted, for example where the underlying programme does not go ahead, are removed from the RAL. The UK is only liable to pay a share of RAL at the end of 2020 to the extent it crystallises as payments by the EU.",
+            "block_bbox": [
+                315,
+                1879,
+                2172,
+                2145
+            ],
+            "block_id": 9,
+            "block_order": 9,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    315.0,
+                    1879.0
+                ],
+                [
+                    2172.0,
+                    1879.0
+                ],
+                [
+                    2172.0,
+                    2145.0
+                ],
+                [
+                    315.0,
+                    2145.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Significant judgements and estimates",
+            "block_bbox": [
+                354,
+                2201,
+                1350,
+                2263
+            ],
+            "block_id": 10,
+            "block_order": 10,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    354.0,
+                    2201.0
+                ],
+                [
+                    1350.0,
+                    2201.0
+                ],
+                [
+                    1350.0,
+                    2263.0
+                ],
+                [
+                    354.0,
+                    2263.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The obligation in respect of the RAL is estimated based on information in EU Budgets adopted on or before 31 March 2025 and associated budgetary implementation data provided to Member States and the UK. The post 2020 financing share is applied to commitments in EU Budgets up to 2020 and adjusted for forecast implementation.",
+            "block_bbox": [
+                349,
+                2273,
+                2003,
+                2538
+            ],
+            "block_id": 11,
+            "block_order": 11,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    349.0,
+                    2273.0
+                ],
+                [
+                    2003.0,
+                    2273.0
+                ],
+                [
+                    2003.0,
+                    2538.0
+                ],
+                [
+                    349.0,
+                    2538.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Under the Withdrawal Agreement (Article 140) the UK is only liable for EU obligations that materialise under the RAL, i.e. the UK pays for the level of commitments actually spent by the EU. HM Treasury improves and adjusts it's decommitment adjustment to reflect new data provided to the UK on outturn levels of decommitments. The estimated level of decommitments (i.e. commitments that do not lead to payments) is based upon historical decommitment rates for the relevant programmes at the end of a MFF period, with an experience adjustment applied as new outturn data on the current framework period is received. This results in an assumed average rate of 10.3%, which is consistent with outturn over 2021-24. Alternative approaches are available. For example, the European Union publish their own expectations for decommitments for programmes under the previous MFF,",
+            "block_bbox": [
+                350,
+                2554,
+                2189,
+                3130
+            ],
+            "block_id": 12,
+            "block_order": 12,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    350.0,
+                    2554.0
+                ],
+                [
+                    2189.0,
+                    2554.0
+                ],
+                [
+                    2189.0,
+                    3130.0
+                ],
+                [
+                    350.0,
+                    3130.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                1450,
+                3206,
+                2226,
+                3245
+            ],
+            "block_id": 13,
+            "block_order": null,
+            "group_id": 13,
+            "block_polygon_points": [
+                [
+                    1450.0,
+                    3206.0
+                ],
+                [
+                    2226.0,
+                    3206.0
+                ],
+                [
+                    2226.0,
+                    3245.0
+                ],
+                [
+                    1450.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "183",
+            "block_bbox": [
+                2275,
+                3204,
+                2332,
+                3245
+            ],
+            "block_id": 14,
+            "block_order": null,
+            "group_id": 14,
+            "block_polygon_points": [
+                [
+                    2275.0,
+                    3204.0
+                ],
+                [
+                    2332.0,
+                    3204.0
+                ],
+                [
+                    2332.0,
+                    3245.0
+                ],
+                [
+                    2275.0,
+                    3245.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.7926751971244812,
+                "coordinate": [
+                    1792,
+                    48,
+                    2154,
+                    90
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1792.0,
+                        48.0
+                    ],
+                    [
+                        2154.0,
+                        48.0
+                    ],
+                    [
+                        2154.0,
+                        90.0
+                    ],
+                    [
+                        1792.0,
+                        90.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9264895915985107,
+                "coordinate": [
+                    317,
+                    157,
+                    2167,
+                    275
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        317.0,
+                        157.0
+                    ],
+                    [
+                        2167.0,
+                        157.0
+                    ],
+                    [
+                        2167.0,
+                        275.0
+                    ],
+                    [
+                        317.0,
+                        275.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9482022523880005,
+                "coordinate": [
+                    317,
+                    293,
+                    2201,
+                    506
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        317.0,
+                        293.0
+                    ],
+                    [
+                        2201.0,
+                        293.0
+                    ],
+                    [
+                        2201.0,
+                        506.0
+                    ],
+                    [
+                        317.0,
+                        506.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9321568608283997,
+                "coordinate": [
+                    318,
+                    540,
+                    2224,
+                    701
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        318.0,
+                        540.0
+                    ],
+                    [
+                        2224.0,
+                        540.0
+                    ],
+                    [
+                        2224.0,
+                        701.0
+                    ],
+                    [
+                        318.0,
+                        701.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9568406939506531,
+                "coordinate": [
+                    317,
+                    740,
+                    2171,
+                    1109
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        317.0,
+                        740.0
+                    ],
+                    [
+                        2171.0,
+                        740.0
+                    ],
+                    [
+                        2171.0,
+                        1109.0
+                    ],
+                    [
+                        317.0,
+                        1109.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9215459823608398,
+                "coordinate": [
+                    317,
+                    1146,
+                    2101,
+                    1254
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        317.0,
+                        1146.0
+                    ],
+                    [
+                        2101.0,
+                        1146.0
+                    ],
+                    [
+                        2101.0,
+                        1254.0
+                    ],
+                    [
+                        317.0,
+                        1254.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9479212164878845,
+                "coordinate": [
+                    318,
+                    1291,
+                    2167,
+                    1506
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        318.0,
+                        1291.0
+                    ],
+                    [
+                        2167.0,
+                        1291.0
+                    ],
+                    [
+                        2167.0,
+                        1506.0
+                    ],
+                    [
+                        318.0,
+                        1506.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9192259907722473,
+                "coordinate": [
+                    318,
+                    1548,
+                    1974,
+                    1667
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        318.0,
+                        1548.0
+                    ],
+                    [
+                        1974.0,
+                        1548.0
+                    ],
+                    [
+                        1974.0,
+                        1667.0
+                    ],
+                    [
+                        318.0,
+                        1667.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9332950711250305,
+                "coordinate": [
+                    316,
+                    1680,
+                    2187,
+                    1842
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        316.0,
+                        1680.0
+                    ],
+                    [
+                        2187.0,
+                        1680.0
+                    ],
+                    [
+                        2187.0,
+                        1842.0
+                    ],
+                    [
+                        316.0,
+                        1842.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9516336917877197,
+                "coordinate": [
+                    315,
+                    1879,
+                    2172,
+                    2145
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        315.0,
+                        1879.0
+                    ],
+                    [
+                        2172.0,
+                        1879.0
+                    ],
+                    [
+                        2172.0,
+                        2145.0
+                    ],
+                    [
+                        315.0,
+                        2145.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8779971599578857,
+                "coordinate": [
+                    354,
+                    2201,
+                    1350,
+                    2263
+                ],
+                "order": 10,
+                "polygon_points": [
+                    [
+                        354.0,
+                        2201.0
+                    ],
+                    [
+                        1350.0,
+                        2201.0
+                    ],
+                    [
+                        1350.0,
+                        2263.0
+                    ],
+                    [
+                        354.0,
+                        2263.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9555911421775818,
+                "coordinate": [
+                    349,
+                    2273,
+                    2003,
+                    2538
+                ],
+                "order": 11,
+                "polygon_points": [
+                    [
+                        349.0,
+                        2273.0
+                    ],
+                    [
+                        2003.0,
+                        2273.0
+                    ],
+                    [
+                        2003.0,
+                        2538.0
+                    ],
+                    [
+                        349.0,
+                        2538.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9633517861366272,
+                "coordinate": [
+                    350,
+                    2554,
+                    2189,
+                    3130
+                ],
+                "order": 12,
+                "polygon_points": [
+                    [
+                        350.0,
+                        2554.0
+                    ],
+                    [
+                        2189.0,
+                        2554.0
+                    ],
+                    [
+                        2189.0,
+                        3130.0
+                    ],
+                    [
+                        350.0,
+                        3130.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8332271575927734,
+                "coordinate": [
+                    1450,
+                    3206,
+                    2226,
+                    3245
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1450.0,
+                        3206.0
+                    ],
+                    [
+                        2226.0,
+                        3206.0
+                    ],
+                    [
+                        2226.0,
+                        3245.0
+                    ],
+                    [
+                        1450.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6900749802589417,
+                "coordinate": [
+                    2275,
+                    3204,
+                    2332,
+                    3245
+                ],
+                "order": 13,
+                "polygon_points": [
+                    [
+                        2275.0,
+                        3204.0
+                    ],
+                    [
+                        2332.0,
+                        3204.0
+                    ],
+                    [
+                        2332.0,
+                        3245.0
+                    ],
+                    [
+                        2275.0,
+                        3245.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

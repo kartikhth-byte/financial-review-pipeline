@@ -1,0 +1,828 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p072.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "Accountability Report",
+            "block_bbox": [
+                1794,
+                49,
+                2166,
+                90
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    1794.0,
+                    49.0
+                ],
+                [
+                    2166.0,
+                    49.0
+                ],
+                [
+                    2166.0,
+                    90.0
+                ],
+                [
+                    1794.0,
+                    90.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>Non-Executive Board Members</td><td>Other roles</td></tr><tr><td>Gay Huey Evans CBE $ ^{22} $</td><td>• Conoco Phillips and S&amp;P Global.• Trustee of Benjamin Franklin House.• Senior Adviser to Chatham House.• Member of the US Council on Foreign Relations and the Indian UK Financial Partnership.• Adviser to Quantexa.</td></tr><tr><td>Jane Hanson CBE</td><td>Welsh Water plc• Chair (Jan 2025 – date).• Chair of Audit Committee and Non-Executive Director of (2021 to date).John Lewis Partnership• Independent Advisor (Nov 2023 – date).Royal BAM Group• Non-Executive Director (November 2024 to date).• Chair of the Audit Committee (May 2025 – date).• Chair Bardi Symphony Orchestra (2020 to date).• Chair of Audit Committee at the Civil Aviation Authority (2021 to January 2025).</td></tr></table>",
+            "block_bbox": [
+                327,
+                168,
+                2219,
+                1298
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    168.0
+                ],
+                [
+                    2219.0,
+                    168.0
+                ],
+                [
+                    2219.0,
+                    1298.0
+                ],
+                [
+                    327.0,
+                    1298.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The following conflicts and mitigations were put in place in relation to potential perceived conflicts of interest for the department's NEDs.",
+            "block_bbox": [
+                321,
+                1354,
+                2030,
+                1462
+            ],
+            "block_id": 2,
+            "block_order": 1,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    1354.0
+                ],
+                [
+                    2030.0,
+                    1354.0
+                ],
+                [
+                    2030.0,
+                    1462.0
+                ],
+                [
+                    321.0,
+                    1462.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "- Lord Jonathan Hill: mitigations have been put in place to avoid any conflicts/perceived conflicts with his role as a member of the Lords Financial Services Regulation Committee and Axiom Maths.",
+            "block_bbox": [
+                327,
+                1501,
+                2028,
+                1659
+            ],
+            "block_id": 3,
+            "block_order": 2,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    1501.0
+                ],
+                [
+                    2028.0,
+                    1501.0
+                ],
+                [
+                    2028.0,
+                    1659.0
+                ],
+                [
+                    327.0,
+                    1659.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Gay Huey Evans CBE: mitigations were put in place to avoid any perceived conflict with her director role of S&P Global.",
+            "block_bbox": [
+                326,
+                1678,
+                2150,
+                1784
+            ],
+            "block_id": 4,
+            "block_order": 3,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    326.0,
+                    1678.0
+                ],
+                [
+                    2150.0,
+                    1678.0
+                ],
+                [
+                    2150.0,
+                    1784.0
+                ],
+                [
+                    326.0,
+                    1784.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Zarin Patel: mitigations were put in place to avoid any perceived or real conflict with her role at Hays plc.",
+            "block_bbox": [
+                329,
+                1803,
+                2188,
+                1910
+            ],
+            "block_id": 5,
+            "block_order": 4,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    329.0,
+                    1803.0
+                ],
+                [
+                    2188.0,
+                    1803.0
+                ],
+                [
+                    2188.0,
+                    1910.0
+                ],
+                [
+                    329.0,
+                    1910.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "- Sir Edward Braham: mitigations have been put in place to avoid any real or perceived conflict with his role as Director and Chair at the Municipal & General Securities Company Ltd (M&G) as well for his role as a Non-Director Commissioner at Global Commission on Modern Slavery and Human Trafficking.",
+            "block_bbox": [
+                327,
+                1926,
+                2212,
+                2141
+            ],
+            "block_id": 6,
+            "block_order": 5,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    1926.0
+                ],
+                [
+                    2212.0,
+                    1926.0
+                ],
+                [
+                    2212.0,
+                    2141.0
+                ],
+                [
+                    327.0,
+                    2141.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Jane Hanson CBE: mitigations have been put in place to avoid any perceived or real conflict with her roles at: the Civil Aviation Authority; and her partner's role at the Department for Work and Pensions.",
+            "block_bbox": [
+                325,
+                2157,
+                2180,
+                2317
+            ],
+            "block_id": 7,
+            "block_order": 6,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    325.0,
+                    2157.0
+                ],
+                [
+                    2180.0,
+                    2157.0
+                ],
+                [
+                    2180.0,
+                    2317.0
+                ],
+                [
+                    325.0,
+                    2317.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Special Adviser interests",
+            "block_bbox": [
+                321,
+                2359,
+                963,
+                2419
+            ],
+            "block_id": 8,
+            "block_order": 7,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    2359.0
+                ],
+                [
+                    963.0,
+                    2359.0
+                ],
+                [
+                    963.0,
+                    2419.0
+                ],
+                [
+                    321.0,
+                    2419.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "In line with the current Declaration of Interests policy for special advisers, all special advisers have declared any relevant interests or confirmed they do not consider they have any relevant interests. The Permanent Secretary has considered these returns, and the following relevant interests are set out in public.",
+            "block_bbox": [
+                318,
+                2431,
+                2148,
+                2645
+            ],
+            "block_id": 9,
+            "block_order": 8,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    2431.0
+                ],
+                [
+                    2148.0,
+                    2431.0
+                ],
+                [
+                    2148.0,
+                    2645.0
+                ],
+                [
+                    318.0,
+                    2645.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "22 Term came to an end 31 December 2024",
+            "block_bbox": [
+                322,
+                3092,
+                1016,
+                3136
+            ],
+            "block_id": 10,
+            "block_order": null,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    322.0,
+                    3092.0
+                ],
+                [
+                    1016.0,
+                    3092.0
+                ],
+                [
+                    1016.0,
+                    3136.0
+                ],
+                [
+                    322.0,
+                    3136.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                1450,
+                3205,
+                2226,
+                3246
+            ],
+            "block_id": 11,
+            "block_order": null,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    1450.0,
+                    3205.0
+                ],
+                [
+                    2226.0,
+                    3205.0
+                ],
+                [
+                    2226.0,
+                    3246.0
+                ],
+                [
+                    1450.0,
+                    3246.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "71",
+            "block_bbox": [
+                2282,
+                3204,
+                2323,
+                3245
+            ],
+            "block_id": 12,
+            "block_order": null,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    2282.0,
+                    3204.0
+                ],
+                [
+                    2323.0,
+                    3204.0
+                ],
+                [
+                    2323.0,
+                    3245.0
+                ],
+                [
+                    2282.0,
+                    3245.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.8257042169570923,
+                "coordinate": [
+                    1794,
+                    49,
+                    2166,
+                    90
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1794.0,
+                        49.0
+                    ],
+                    [
+                        2166.0,
+                        49.0
+                    ],
+                    [
+                        2166.0,
+                        90.0
+                    ],
+                    [
+                        1794.0,
+                        90.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9710062146186829,
+                "coordinate": [
+                    327,
+                    168,
+                    2219,
+                    1298
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        168.0
+                    ],
+                    [
+                        2219.0,
+                        168.0
+                    ],
+                    [
+                        2219.0,
+                        1298.0
+                    ],
+                    [
+                        327.0,
+                        1298.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9281938076019287,
+                "coordinate": [
+                    321,
+                    1354,
+                    2030,
+                    1462
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        321.0,
+                        1354.0
+                    ],
+                    [
+                        2030.0,
+                        1354.0
+                    ],
+                    [
+                        2030.0,
+                        1462.0
+                    ],
+                    [
+                        321.0,
+                        1462.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9411128163337708,
+                "coordinate": [
+                    327,
+                    1501,
+                    2028,
+                    1659
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        327.0,
+                        1501.0
+                    ],
+                    [
+                        2028.0,
+                        1501.0
+                    ],
+                    [
+                        2028.0,
+                        1659.0
+                    ],
+                    [
+                        327.0,
+                        1659.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9225382208824158,
+                "coordinate": [
+                    326,
+                    1678,
+                    2150,
+                    1784
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        326.0,
+                        1678.0
+                    ],
+                    [
+                        2150.0,
+                        1678.0
+                    ],
+                    [
+                        2150.0,
+                        1784.0
+                    ],
+                    [
+                        326.0,
+                        1784.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9194870591163635,
+                "coordinate": [
+                    329,
+                    1803,
+                    2188,
+                    1910
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        329.0,
+                        1803.0
+                    ],
+                    [
+                        2188.0,
+                        1803.0
+                    ],
+                    [
+                        2188.0,
+                        1910.0
+                    ],
+                    [
+                        329.0,
+                        1910.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9567802548408508,
+                "coordinate": [
+                    327,
+                    1926,
+                    2212,
+                    2141
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        327.0,
+                        1926.0
+                    ],
+                    [
+                        2212.0,
+                        1926.0
+                    ],
+                    [
+                        2212.0,
+                        2141.0
+                    ],
+                    [
+                        327.0,
+                        2141.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9446370005607605,
+                "coordinate": [
+                    325,
+                    2157,
+                    2180,
+                    2317
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        325.0,
+                        2157.0
+                    ],
+                    [
+                        2180.0,
+                        2157.0
+                    ],
+                    [
+                        2180.0,
+                        2317.0
+                    ],
+                    [
+                        325.0,
+                        2317.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8824577331542969,
+                "coordinate": [
+                    321,
+                    2359,
+                    963,
+                    2419
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        321.0,
+                        2359.0
+                    ],
+                    [
+                        963.0,
+                        2359.0
+                    ],
+                    [
+                        963.0,
+                        2419.0
+                    ],
+                    [
+                        321.0,
+                        2419.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9479279518127441,
+                "coordinate": [
+                    318,
+                    2431,
+                    2148,
+                    2645
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        318.0,
+                        2431.0
+                    ],
+                    [
+                        2148.0,
+                        2431.0
+                    ],
+                    [
+                        2148.0,
+                        2645.0
+                    ],
+                    [
+                        318.0,
+                        2645.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.8059699535369873,
+                "coordinate": [
+                    322,
+                    3092,
+                    1016,
+                    3136
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        322.0,
+                        3092.0
+                    ],
+                    [
+                        1016.0,
+                        3092.0
+                    ],
+                    [
+                        1016.0,
+                        3136.0
+                    ],
+                    [
+                        322.0,
+                        3136.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8347396850585938,
+                "coordinate": [
+                    1450,
+                    3205,
+                    2226,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1450.0,
+                        3205.0
+                    ],
+                    [
+                        2226.0,
+                        3205.0
+                    ],
+                    [
+                        2226.0,
+                        3246.0
+                    ],
+                    [
+                        1450.0,
+                        3246.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6958923935890198,
+                "coordinate": [
+                    2282,
+                    3204,
+                    2323,
+                    3245
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        2282.0,
+                        3204.0
+                    ],
+                    [
+                        2323.0,
+                        3204.0
+                    ],
+                    [
+                        2323.0,
+                        3245.0
+                    ],
+                    [
+                        2282.0,
+                        3245.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

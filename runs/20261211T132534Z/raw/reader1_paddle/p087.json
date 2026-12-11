@@ -1,0 +1,645 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p087.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>£&#x27;000</td><td>Accrued pension at pension age as at 31/03/25 and related lump sum</td><td>Real increase in pension at pension age</td><td>CETV at 31/03/25</td><td>CETV at 31/03/24 $ ^{{35}} $</td><td>Real increase in CETV $ ^{{36}} $</td></tr><tr><td>Jessica Glover Director General, Productivity and Growth (from 09/07/23)</td><td>50–55 plus a lump sum of 115–120</td><td>5–7.5 plus a lump of 2.5–5</td><td>949</td><td>870</td><td>66</td></tr><tr><td>Gwyneth Nurse CB Director General, Financial Services (from 01/01/22)</td><td>60–65 plus a lump sum of 145–150</td><td>2.5–5 plus a lump sum of 2.5–5</td><td>1,342</td><td>1,237</td><td>69</td></tr><tr><td>Lindsey Whyte CB Director General, International (from 22/11/21)</td><td>55–60 plus a lump sum of 10–15</td><td>0–2.5 plus a lump sum of 0–0.25</td><td>950</td><td>968</td><td>(33)</td></tr><tr><td>Will Macfarlane Director, Strategy, Planning and Budget (from 30/08/23)</td><td>40–45</td><td>2.5–5</td><td>679</td><td>636</td><td>39</td></tr><tr><td>Dan York-Smith CB Director General, Tax and Welfare (from 02/03/23)</td><td>50–55</td><td>2.5–5</td><td>864</td><td>812</td><td>40</td></tr><tr><td>Sarah Whitehead Director, Finance (from 20/05/2024)</td><td>25–30</td><td>2.5–5</td><td>215</td><td>301</td><td>13</td></tr><tr><td>Rebecca Coady Director, Operations (from 14/03/23)</td><td>15–20</td><td>0–2.5</td><td>116</td><td>176</td><td>5</td></tr></table>",
+            "block_bbox": [
+                326,
+                165,
+                2225,
+                1149
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    326.0,
+                    165.0
+                ],
+                [
+                    2225.0,
+                    165.0
+                ],
+                [
+                    2225.0,
+                    1149.0
+                ],
+                [
+                    326.0,
+                    1149.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Civil service pensions",
+            "block_bbox": [
+                322,
+                1200,
+                1007,
+                1268
+            ],
+            "block_id": 1,
+            "block_order": 1,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    322.0,
+                    1200.0
+                ],
+                [
+                    1007.0,
+                    1200.0
+                ],
+                [
+                    1007.0,
+                    1268.0
+                ],
+                [
+                    322.0,
+                    1268.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Pension benefits are provided through the Civil Service pension arrangements. Before 1 April 2015, the only scheme was the Principal Civil Service Pension Scheme (PCSPS), which is divided into a few different sections – classic, premium, and classic plus provide benefits on a final salary basis, whilst nuvos provides benefits on a career average basis. From 1 April 2015 a new pension scheme for civil servants was introduced – the Civil Servants and Others Pension Scheme or alpha, which provides benefits on a career average basis. All newly appointed civil servants, and the majority of those already in service, joined the new scheme.",
+            "block_bbox": [
+                318,
+                1280,
+                1249,
+                2117
+            ],
+            "block_id": 2,
+            "block_order": 2,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    1280.0
+                ],
+                [
+                    1249.0,
+                    1280.0
+                ],
+                [
+                    1249.0,
+                    2117.0
+                ],
+                [
+                    318.0,
+                    2117.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The PCSPS and alpha are unfunded statutory schemes. Employees and employers make contributions (employee contributions range between 4.6% and 8.05%, depending on salary). The balance of the cost of benefits in payment is met by monies voted by Parliament each year. Pensions in payment are increased annually in line with the Pensions Increase legislation. Instead of the defined benefit arrangements, employees may opt for a defined contribution pension with an employer contribution, the partnership pension account.",
+            "block_bbox": [
+                317,
+                2152,
+                1241,
+                2886
+            ],
+            "block_id": 3,
+            "block_order": 3,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    2152.0
+                ],
+                [
+                    1241.0,
+                    2152.0
+                ],
+                [
+                    1241.0,
+                    2886.0
+                ],
+                [
+                    317.0,
+                    2886.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "In alpha, pension builds up at a rate of 2.32% of pensionable earnings each year, and the total amount accrued is adjusted annually in line with a rate set by HM Treasury. Members may opt to give up (commute) pension for a lump sum up to the limits set by the Finance Act 2004. All members who switched to alpha from the PCSPS had their PCSPS benefits ‘banked’, with those with earlier benefits in one of the final salary sections of the PCSPS having those benefits based on their final salary when they leave alpha.",
+            "block_bbox": [
+                318,
+                2920,
+                1228,
+                3133
+            ],
+            "block_id": 4,
+            "block_order": 4,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    2920.0
+                ],
+                [
+                    1228.0,
+                    2920.0
+                ],
+                [
+                    1228.0,
+                    3133.0
+                ],
+                [
+                    318.0,
+                    3133.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "",
+            "block_bbox": [
+                1294,
+                1190,
+                2225,
+                1663
+            ],
+            "block_id": 5,
+            "block_order": 5,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    1294.0,
+                    1190.0
+                ],
+                [
+                    2225.0,
+                    1190.0
+                ],
+                [
+                    2225.0,
+                    1663.0
+                ],
+                [
+                    1294.0,
+                    1663.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The accrued pensions shown in this report are the pension the member is entitled to receive when they reach normal pension age, or immediately on ceasing to be an active member of the scheme if they are already at, or over normal pension age. Normal pension age is 60 for members of classic, premium, and classic plus, 65 for members of nuvos, and the higher of 65 or State Pension Age for members of alpha. The pension figures in this report show pension earned in PCSPS or alpha – as appropriate. Where a member has benefits in both the PCSPS and alpha, the figures show the combined value of their benefits in the two schemes but note that the constituent parts of that pension may be payable from different ages.",
+            "block_bbox": [
+                1295,
+                1700,
+                2230,
+                2641
+            ],
+            "block_id": 6,
+            "block_order": 6,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    1295.0,
+                    1700.0
+                ],
+                [
+                    2230.0,
+                    1700.0
+                ],
+                [
+                    2230.0,
+                    2641.0
+                ],
+                [
+                    1295.0,
+                    2641.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "When the Government introduced new public service pension schemes in 2015, there were transitional arrangements which treated existing scheme members differently based on their age. Older members of the PCSPS remained in that scheme, rather than moving to alpha. In 2018, the Court of Appeal found that the",
+            "block_bbox": [
+                1294,
+                2673,
+                2200,
+                3097
+            ],
+            "block_id": 7,
+            "block_order": 7,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    1294.0,
+                    2673.0
+                ],
+                [
+                    2200.0,
+                    2673.0
+                ],
+                [
+                    2200.0,
+                    3097.0
+                ],
+                [
+                    1294.0,
+                    3097.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "86",
+            "block_bbox": [
+                221,
+                3205,
+                271,
+                3246
+            ],
+            "block_id": 8,
+            "block_order": null,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    221.0,
+                    3205.0
+                ],
+                [
+                    271.0,
+                    3205.0
+                ],
+                [
+                    271.0,
+                    3246.0
+                ],
+                [
+                    221.0,
+                    3246.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                327,
+                3204,
+                1101,
+                3246
+            ],
+            "block_id": 9,
+            "block_order": null,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    3204.0
+                ],
+                [
+                    1101.0,
+                    3204.0
+                ],
+                [
+                    1101.0,
+                    3246.0
+                ],
+                [
+                    327.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9781766533851624,
+                "coordinate": [
+                    326,
+                    165,
+                    2225,
+                    1149
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        326.0,
+                        165.0
+                    ],
+                    [
+                        2225.0,
+                        165.0
+                    ],
+                    [
+                        2225.0,
+                        1149.0
+                    ],
+                    [
+                        326.0,
+                        1149.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8824601769447327,
+                "coordinate": [
+                    322,
+                    1200,
+                    1007,
+                    1268
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        322.0,
+                        1200.0
+                    ],
+                    [
+                        1007.0,
+                        1200.0
+                    ],
+                    [
+                        1007.0,
+                        1268.0
+                    ],
+                    [
+                        322.0,
+                        1268.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9615086317062378,
+                "coordinate": [
+                    318,
+                    1280,
+                    1249,
+                    2117
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        318.0,
+                        1280.0
+                    ],
+                    [
+                        1249.0,
+                        1280.0
+                    ],
+                    [
+                        1249.0,
+                        2117.0
+                    ],
+                    [
+                        318.0,
+                        2117.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9658805727958679,
+                "coordinate": [
+                    317,
+                    2152,
+                    1241,
+                    2886
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        317.0,
+                        2152.0
+                    ],
+                    [
+                        1241.0,
+                        2152.0
+                    ],
+                    [
+                        1241.0,
+                        2886.0
+                    ],
+                    [
+                        317.0,
+                        2886.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9478724598884583,
+                "coordinate": [
+                    318,
+                    2920,
+                    1228,
+                    3133
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        318.0,
+                        2920.0
+                    ],
+                    [
+                        1228.0,
+                        2920.0
+                    ],
+                    [
+                        1228.0,
+                        3133.0
+                    ],
+                    [
+                        318.0,
+                        3133.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9603106379508972,
+                "coordinate": [
+                    1294,
+                    1190,
+                    2225,
+                    1663
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        1294.0,
+                        1190.0
+                    ],
+                    [
+                        2225.0,
+                        1190.0
+                    ],
+                    [
+                        2225.0,
+                        1663.0
+                    ],
+                    [
+                        1294.0,
+                        1663.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9647136926651001,
+                "coordinate": [
+                    1295,
+                    1700,
+                    2230,
+                    2641
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        1295.0,
+                        1700.0
+                    ],
+                    [
+                        2230.0,
+                        1700.0
+                    ],
+                    [
+                        2230.0,
+                        2641.0
+                    ],
+                    [
+                        1295.0,
+                        2641.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9590681791305542,
+                "coordinate": [
+                    1294,
+                    2673,
+                    2200,
+                    3097
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        1294.0,
+                        2673.0
+                    ],
+                    [
+                        2200.0,
+                        2673.0
+                    ],
+                    [
+                        2200.0,
+                        3097.0
+                    ],
+                    [
+                        1294.0,
+                        3097.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7212864756584167,
+                "coordinate": [
+                    221,
+                    3205,
+                    271,
+                    3246
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        221.0,
+                        3205.0
+                    ],
+                    [
+                        271.0,
+                        3205.0
+                    ],
+                    [
+                        271.0,
+                        3246.0
+                    ],
+                    [
+                        221.0,
+                        3246.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8316396474838257,
+                "coordinate": [
+                    327,
+                    3204,
+                    1101,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        3204.0
+                    ],
+                    [
+                        1101.0,
+                        3204.0
+                    ],
+                    [
+                        1101.0,
+                        3246.0
+                    ],
+                    [
+                        327.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

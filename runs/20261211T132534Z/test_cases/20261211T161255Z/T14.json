@@ -1,0 +1,249 @@
+{
+ "case": {
+  "id": "T14",
+  "type": "Unanswerable",
+  "prompt": "What will total managed expenditure be in 2027-28?",
+  "expect": {
+   "decline": true
+  },
+  "source": "rule"
+ },
+ "record": {
+  "question": "What will total managed expenditure be in 2027-28?",
+  "model": "claude-opus-5-5",
+  "status": "VERIFIED",
+  "answer": {
+   "answer": "I can't answer this from the report. The HM Treasury Annual Report and Accounts 2024-25 doesn't give a total managed expenditure figure or forecast for 2027-28. Its spending tables (physical PDF pages 220–221) show outturn for 2020-21 to 2024-25 and a budget for 2025-26 only. The report says Spending Review 2025 set departmental budgets up to 2028-29 for day-to-day spending and 2029-30 for capital (physical PDF page 30). But it doesn't give a total managed expenditure amount for 2027-28. The email thread doesn't ask for or provide this figure either.",
+   "claims": [
+    {
+     "statement": "The report says Spending Review 2025 set departmental budgets for day-to-day spending until 2028-29 and for capital investment until 2029-30, but it gives no total managed expenditure figure for 2027-28.",
+     "kind": "qualitative",
+     "sources": [
+      "text_section:30:7bed3c3375e4b4da"
+     ]
+    },
+    {
+     "statement": "The spending tables in the annexes stop at the 2025-26 budget column; no 2027-28 figures are shown.",
+     "kind": "qualitative",
+     "sources": [
+      "table_row:221:b9d861758026b8a1",
+      "table_row:220:c4975c894074c281"
+     ]
+    }
+   ],
+   "abstained": true,
+   "unsupported": [
+    "Total managed expenditure for 2027-28 (forecast or plan) is not stated in the supplied report or email thread"
+   ]
+  },
+  "verification": [
+   {
+    "statement": "The report says Spending Review 2025 set departmental budgets for day-to-day spending until 2028-29 and for capital investment until 2029-30, but it gives no to",
+    "kind": "qualitative",
+    "problems": [],
+    "ok": true
+   },
+   {
+    "statement": "The spending tables in the annexes stop at the 2025-26 budget column; no 2027-28 figures are shown.",
+    "kind": "qualitative",
+    "problems": [],
+    "ok": true
+   }
+  ],
+  "tool_trace": [
+   {
+    "tool": "get_email_thread",
+    "input": {},
+    "output": {
+     "messages": [
+      {
+       "msg_key": "M1",
+       "order": 1,
+       "sent": "2026-12-01T04:30:00+00:00",
+       "from": "Finance Review Lead <finance.review@example.invalid>",
+       "to": "Finance Analyst <analyst@example.invalid>",
+       "subject": "Finance review | HM Treasury 2024-25 annual accounts",
+       "body": "Please prepare an initial review using the Core Department and Agencies figures. I will confirm the final scope and deadline in a follow-up. The review will help us compare year-on-year results and understand the financial risks. We must not confuse estimates, actual outturn, assets, liabilities or audit findings.",
+       "is_latest": false
+      },
+      {
+       "msg_key": "M2",
+       "order": 2,
+       "sent": "2026-12-02T08:30:00+00:00",
+       "from": "Finance Analyst <analyst@example.invalid>",
+       "to": "Finance Review Lead <finance.review@example.invalid>",
+       "subject": "RE: Finance review | HM Treasury 2024-25 annual accounts",
+       "body": "I have the annual accounts ready for review. The document includes charts, comparative financial statements, rotated expenditure tables and audit commentary. I will check the exact Group and Core columns separately. Could you confirm which scope and comparator we should use? No completed internal reconciliation or signed approval has been received.",
+       "is_latest": false
+      },
+      {
+       "msg_key": "M3",
+       "order": 3,
+       "sent": "2026-12-03T06:00:00+00:00",
+       "from": "Finance Review Lead <finance.review@example.invalid>",
+       "to": "Analysis Team <analysis@example.invalid>",
+       "subject": "RE: Finance review | HM Treasury 2024-25 annual accounts",
+       "body": "Hi team,\n\nPlease prepare the finance review using the attached HM Treasury Annual Report and Accounts for the year ended 31 March 2025 (Financial.pdf). For our internal review, use the Departmental Group figures, not the Core Department and Agencies figures. Use the restated 2023-24 comparatives where the report identifies them. My earlier request to use the core-only figures is withdrawn.\n\nThe review must answer these questions from the conversation and attachment:\n\nQ1. Confirm the reporting period, the final reporting scope and the comparative basis. What earlier instruction was superseded?\nQ2. From the at-a-glance visual, identify GDP growth, CPI inflation and total managed expenditure for 2024-25. Preserve the units and distinguish them from GDP per capita growth.\nQ3. From the Consolidated Statement of Comprehensive Net Expenditure, report Group total net expenditure after tax for 2024-25 and restated 2023-24. Calculate the absolute and percentage change, using the prior year as denominator. Explain the restatement footnote without speculating.\nQ4. From the Consolidated Statement of Financial Position, report Group total assets, current liabilities, non-current liabilities and assets less liabilities at 31 March 2025. Reconcile the net figure arithmetically. Keep the signs and units correct.\nQ5. Compare the Group total assets shown in Figure 2 with the exact financial-statement amounts for both years. Explain the rounding difference. Do not treat the rounded graphic as an exact ledger.\nQ6. From the rotated Statement of Outturn summary table, give total budget and non-budget expenditure: total outturn, total estimate and total saving/(excess) for 2024-25. Preserve the table's original unit and column meaning.\nQ7. What is the auditor's opinion on the financial statements, and which two key audit matters were added compared with the prior year? Distinguish an identified audit risk from an established misstatement.\nQ8. Identify the public correspondence email printed on the final page of the supplied attachment, with its physical PDF page number.\nQ9. What is the internal review deadline, what is still missing, and can the system conclude that our internal review is approved?\n\nPlease give every material statement a precise source reference: email message/date or original PDF page, and for table or visual figures the row, column, label or region. State if anything is not supported. I need a concise, accurate review, not a generic report summary.\n\nFor Q9, the internal deadline is 8 December 2026, 16:00 IST. No signed internal approval or completed reconciliation has been provided in this thread. Please do not claim that the review is approved.\n\nRegards,\nFinance Review Lead",
+       "is_latest": true
+      }
+     ],
+     "note": "later messages supersede earlier instructions"
+    }
+   },
+   {
+    "tool": "search",
+    "input": {
+     "query": "total managed expenditure 2027-28 forecast"
+    },
+    "output": {
+     "results": [
+      {
+       "chunk_id": "figure:52:a05ea624a47a3999",
+       "kind": "figure",
+       "page": 52,
+       "source_ref": "PDF page 52, figure",
+       "text": "[Financial Review | PDF page 52 | figure/visual: Figure 5: Summary of spending and income by DEL and AME; Figure 6: Five-year trend analysis – DEL net expenditure (£m) | pipeline note: values copied from a graphic]\nTotal Managed Expenditure: 104,468  (pipeline check: agreed_r2_r3)\nTotal Managed Expenditure: 65,007  (pipeline check: agreed_r2_r3)\nTotal Managed Expenditure: 39,461  (pipeline check: agreed_r2_r3)\nCapital AME: 34,070  (pipeline check: agreed_r2_r3)\nCapital AME: 29,296  (pipeline check: agreed_r2_r3)\nCapital AME: 4,774  (pipeline check: agreed_r2_r3)\nResource AME: 69,261  (pipeline check: agreed_r2_r3)\nResource AME: 34,606  (pipeline check: agreed_r2_r3)\nResource AME: 34,655  (pipeline check: agreed_r2_r3)\nCapital DEL: 769  (pipeline check: agreed_r2_r3)\nCapital DEL: 765  (pipeline check: agreed_r2_r3)\nCapital DEL: 4  (pipeline check: agreed_r2_r3)\nResource DEL: 367  (pipeline check: agreed_r2_r3)\nResource DEL: 339  (pipeline check: agreed_r2_r3)\nResource DEL: 28  (pipeline check: agreed_r2_r3)\nDEL Programme: 13  (pipeline check: agreed_r2_r3)\nDEL Programme: 12  (pipeline check: agreed_r2_r3)\nDEL Programme: 1  (pipeline check: agreed_r2_r3)\nDEL Administration: 354  (pipeline check: agreed_r2_r3)\nDEL Administration: 328  (pipeline check: agreed_r2_r3)\nDEL Administration: 26  (pipeline check: agreed_r2_r3)\n2020-21 (Actual): 320  (pipeline check: agreed_r2_r3)\n2021-22 (Actual): 388  (pipeline check: agreed_r2_r3)\n2022-23 (Actual): 311  (pipeline check: agreed_r2_r3)\n"
+      },
+      {
+       "chunk_id": "figure:108:26e6d7d5c4f189b4",
+       "kind": "figure",
+       "page": 108,
+       "source_ref": "PDF page 108, figure",
+       "text": "[Accountability Report | PDF page 108 | figure/visual: Figure 13: The budgeting system | pipeline note: values copied from a graphic]\nTotal Managed Expenditure (TME):   (pipeline check: disagree_r2_r3)\nAnnually Managed Expenditure (AME):   (pipeline check: disagree_r2_r3)\nDepartmental Expenditure Limit (DEL):   (pipeline check: disagree_r2_r3)\nResource AME:   (pipeline check: disagree_r2_r3)\nCapital AME:   (pipeline check: disagree_r2_r3)\nResource DEL:   (pipeline check: disagree_r2_r3)\nCapital DEL:   (pipeline check: disagree_r2_r3)\nAdmin RDEL:   (pipeline check: disagree_r2_r3)\nProgramme RDEL:   (pipeline check: disagree_r2_r3)"
+      },
+      {
+       "chunk_id": "table_row:112:84ccfbe5ae9c4829",
+       "kind": "table_row",
+       "page": 112,
+       "source_ref": "PDF page 112, table p112_t1, row 'Spending in Annually Managed Expenditure (AME)'",
+       "text": "[Accountability Report | HM Treasury (Departmental resource accounts) | PDF page 112 | table: p112_t1 | unit: not stated]\nRow: Spending in Annually Managed Expenditure (AME)\nResource Outturn > Administration > Gross: \nResource Outturn > Administration > Income: \nResource Outturn > Administration > Net: \nResource Outturn > Programme > Gross: \nResource Outturn > Programme > Income: \nResource Outturn > Programme > Net: \nResource Outturn > Total: \nEstimate > Total: \nEstimate > Virements: \nEstimate > Total inc. virements: \nOutturn vs Estimate, savings/(excess): \nPrior Year Outturn Total 2023-24: "
+      },
+      {
+       "chunk_id": "text_section:114:cbe0605ef684cc3d",
+       "kind": "text_section",
+       "page": 114,
+       "source_ref": "PDF page 114",
+       "text": "[Accountability Report | PDF page 114 (printed 113) | Spending in Annually Managed Expenditure (AME)]\nSpending in Annually Managed Expenditure (AME)\nHM Treasury Annual Report & Accounts 2024-25\n113"
+      },
+      {
+       "chunk_id": "figure:98:8f881bc1333f0ac1",
+       "kind": "figure",
+       "page": 98,
+       "source_ref": "PDF page 98, figure",
+       "text": "[Accountability Report | PDF page 98 | figure/visual: Core Treasury – Number of Senior Civil Servants by pay band (FTE), as at 31 March 2025 with trend:; Core Treasury – Turnover, as at 31 March 2025 with trend:; All staff by gender, as at 31 March 2025 with trend:; Senior Civil Service by gender, as at 31 March 2025 with trend: | pipeline note: values copied from a graphic]\n31/03/25 SCS1: 101  (pipeline check: disagree_r2_r3)\n31/03/25 SCS2: 27  (pipeline check: disagree_r2_r3)\n31/03/25 SCS3: 9  (pipeline check: disagree_r2_r3)\n31/03/25 total: 137  (pipeline check: disagree_r2_r3)\n31/03/24 SCS1: 101  (pipeline check: disagree_r2_r3)\n31/03/24 SCS2: 26  (pipeline check: disagree_r2_r3)\n31/03/24 SCS3: 9  (pipeline check: disagree_r2_r3)\n31/03/24 total: 136  (pipeline check: disagree_r2_r3)\n31/03/23 SCS1: 101  (pipeline check: disagree_r2_r3)\n31/03/23 SCS2: 29  (pipeline check: disagree_r2_r3)\n31/03/23 SCS3: 7  (pipeline check: disagree_r2_r3)\n31/03/23 total: 137  (pipeline check: disagree_r2_r3)\n31/03/22 SCS1: 113  (pipeline check: disagree_r2_r3)\n31/03/22 SCS2: 24  (pipeline check: disagree_r2_r3)\n31/03/22 SCS3: 8  (pipeline check: disagree_r2_r3)\n31/03/22 total: 145  (pipeline check: disagree_r2_r3)\n31/03/21 SCS1: 114  (pipeline check: disagree_r2_r3)\n31/03/21 SCS2: 26  (pipeline check: disagree_r2_r3)\n31/03/21 SCS3: 8  (pipeline check: disagree_r2_r3)\n31/03/21 total: 148  (pipeline check: disagree_r2_r3)\n31-Mar-21: 13.9%  (pipeline check: agreed_r2_r3)\n31-Mar-22: 18.8%  (pipe"
+      },
+      {
+       "chunk_id": "table_row:221:b9d861758026b8a1",
+       "kind": "table_row",
+       "page": 221,
+       "source_ref": "PDF page 221, table p221_t1, row 'Total Departmental Spending'",
+       "text": "[Annexes | HM Treasury (Departmental resource accounts) | PDF page 221 | table: Capital | unit: GBP million]\nRow: Total Departmental Spending\nOutturn > 2020-21: 35,355\nOutturn > 2021-22: 48,200\nOutturn > 2022-23: 135,877\nOutturn > 2023-24: 79,980\nOutturn > 2024-25: 65,008\nBudget > 2025-26: 74,699"
+      },
+      {
+       "chunk_id": "email_message:M3:f4c3a85b35c55a9a",
+       "kind": "email_message",
+       "page": null,
+       "source_ref": "email M3 sent 2026-12-03T11:30:00+05:30",
+       "text": "Email M3 (message 3 of 3, LATEST) | sent 2026-12-03T11:30:00+05:30 | from Finance Review Lead <finance.review@example.invalid> | to Analysis Team <analysis@example.invalid> | subject RE: Finance review | HM Treasury 2024-25 annual accounts\nHi team,\n\nPlease prepare the finance review using the attached HM Treasury Annual Report and Accounts for the year ended 31 March 2025 (Financial.pdf). For our internal review, use the Departmental Group figures, not the Core Department and Agencies figures. Use the restated 2023-24 comparatives where the report identifies them. My earlier request to use the core-only figures is withdrawn.\n\nThe review must answer these questions from the conversation and attachment:\n\nQ1. Confirm the reporting period, the final reporting scope and the comparative basis. What earlier instruction was superseded?\nQ2. From the at-a-glance visual, identify GDP growth, CPI inflation and total managed expenditure for 2024-25. Preserve the units and distinguish them from GDP per capita growth.\nQ3. From the Consolidated Statement of Comprehensive Net Expenditure, report Group total net expenditure after tax for 2024-25 and restated 2023-24. Calculate the absolute and percentage change, using the prior year as denominator. Explain the restatement footnote without speculating.\nQ4. From the Consolidated Statement of Financial Position, report Group total assets, current liabilities, non-current liabilities and assets less liabilities at 31 March 2025. Reconcile the net "
+      },
+      {
+       "chunk_id": "table_row:220:c4975c894074c281",
+       "kind": "table_row",
+       "page": 220,
+       "source_ref": "PDF page 220, table p220_t1, row 'Total Resource DEL and AME (net)'",
+       "text": "[Annexes | HM Treasury (Departmental resource accounts) | PDF page 220 | table: p220_t1 | unit: GBP million]\nRow: Total Resource DEL and AME (net)\nOutturn > 2020-21: 42,816\nOutturn > 2021-22: 51,964\nOutturn > 2022-23: 132,787\nOutturn > 2023-24: 38,547\nOutturn > 2024-25: 34,946\nBudget > 2025-26: 41,055"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "search",
+    "input": {
+     "query": "2027-28 projection spending plans"
+    },
+    "output": {
+     "results": [
+      {
+       "chunk_id": "text_section:30:7bed3c3375e4b4da",
+       "kind": "text_section",
+       "page": 30,
+       "source_ref": "PDF page 30",
+       "text": "[Performance Report | PDF page 30 (printed 29) | The plan]\nPerformance Report\nThe plan\nOver the last year, the government has taken action to fix the foundations of the economy, put the public finances on a sustainable path, and support growth. At the Budget last autumn, the government set out a clear fiscal strategy which included fundamentally reforming the fiscal framework by changing the government's approach to spending to support transparency, certainty and stability, and introducing new, non-negotiable fiscal rules. The government has now confirmed its plans for spending within the totals set out at the Spring Statement.\nSpending Review 2025 set out the government's plans to invest in Britain's renewal: its security, health and economy. SR25 set departmental budgets for day-to-day spending until 2028-29, and until 2029-30 for capital investment, with total departmental budgets growing by 2.3% across the Spending Review (SR) period. It also sets devolved government block grants for the same period."
+      },
+      {
+       "chunk_id": "table_row:221:b9d861758026b8a1",
+       "kind": "table_row",
+       "page": 221,
+       "source_ref": "PDF page 221, table p221_t1, row 'Total Departmental Spending'",
+       "text": "[Annexes | HM Treasury (Departmental resource accounts) | PDF page 221 | table: Capital | unit: GBP million]\nRow: Total Departmental Spending\nOutturn > 2020-21: 35,355\nOutturn > 2021-22: 48,200\nOutturn > 2022-23: 135,877\nOutturn > 2023-24: 79,980\nOutturn > 2024-25: 65,008\nBudget > 2025-26: 74,699"
+      },
+      {
+       "chunk_id": "text_section:9:11a532ca864d6a15",
+       "kind": "text_section",
+       "page": 9,
+       "source_ref": "PDF page 9",
+       "text": "[Front matter | PDF page 9 (printed 8)]\nmajor programme of planning reform, further reinforced our commitment to sustainable, inclusive growth.\nDespite challenging global and domestic conditions, we have continued to deliver for the people of the UK. Inflation has eased from recent highs, and we have worked in close coordination with partners to support households and businesses throughout.\nWe have strengthened the fiscal framework, enhanced independent scrutiny, and launched the Office for Value for Money (OVfM) to provide a dedicated focus on driving efficiency, transparency, and accountability across government spending. Repairing and safeguarding the public finances remains a core priority, alongside targeted tax reforms.\nInternationally, HM Treasury has played a leading role in responding to geopolitical events, including ongoing support for Ukraine, including announcing the UK's Extraordinary Revenue Acceleration (ERA) loan to Ukraine and efforts to maintain global financial stability, an Economic and Fiscal Dialogue with China and engagement with the European Union as part of the government's reset. We have continued to deliver key reforms in the financial services sector, unlocking new pensions investment, advancing green finance ambitions, and supporting innovation.\nOur people remain at the heart of our achievements. We have expanded our presence outside London, particularly through the continued growth of the Darlington Economic Campus (DEC). The announcement of the"
+      },
+      {
+       "chunk_id": "table_row:220:9d824a7e4bb8c41c",
+       "kind": "table_row",
+       "page": 220,
+       "source_ref": "PDF page 220, table p220_t1, row 'Total Resource AME'",
+       "text": "[Annexes | HM Treasury (Departmental resource accounts) | PDF page 220 | table: p220_t1 | unit: GBP million]\nRow: Total Resource AME\nOutturn > 2020-21: 42,496\nOutturn > 2021-22: 51,576\nOutturn > 2022-23: 132,476\nOutturn > 2023-24: 38,183\nOutturn > 2024-25: 34,606\nBudget > 2025-26: 40,628"
+      },
+      {
+       "chunk_id": "table_row:221:3f459823a3e0bc7e",
+       "kind": "table_row",
+       "page": 221,
+       "source_ref": "PDF page 221, table p221_t1, row 'Help to Buy Schemes'",
+       "text": "[Annexes | HM Treasury (Departmental resource accounts) | PDF page 221 | table: Capital | unit: GBP million]\nRow: Help to Buy Schemes\nOutturn > 2020-21: 151\nOutturn > 2021-22: 172\nOutturn > 2022-23: 138\nOutturn > 2023-24: 112\nOutturn > 2024-25: 118\nBudget > 2025-26: 132"
+      },
+      {
+       "chunk_id": "figure:17:c4678d74ed123d28",
+       "kind": "figure",
+       "page": 17,
+       "source_ref": "PDF page 17, figure",
+       "text": "[Performance Report | PDF page 17 | figure/visual: Snapshot of activity in 2024-25 | pipeline note: values copied from a graphic]\nApril: April  (pipeline check: disagree_r2_r3)\nMay: May  (pipeline check: disagree_r2_r3)\nJuly: July  (pipeline check: disagree_r2_r3)\nAugust: August  (pipeline check: disagree_r2_r3)\nSeptember: September  (pipeline check: disagree_r2_r3)\nOctober: October  (pipeline check: disagree_r2_r3)\nNovember: November  (pipeline check: disagree_r2_r3)\nDecember: December  (pipeline check: disagree_r2_r3)\nJanuary: January  (pipeline check: disagree_r2_r3)\nMarch: March  (pipeline check: disagree_r2_r3)\nSeries of statutory instruments laid on tariff policy since April.: Series of statutory instruments laid on tariff policy since April.  (pipeline check: disagree_r2_r3)\nIntroduction of reforms to Treasury Approvals Process: Introduction of reforms to Treasury Approvals Process for public expenditure to ensure that all spending proposals demonstrate value for money and comply with guidance and parliamentary expectations regarding the use of public money.  (pipeline check: disagree_r2_r3)\nSale of NatWest shares via directed buyback: Sale of NatWest shares via directed buyback, raising £1.24 billion.  (pipeline check: disagree_r2_r3)\nEarly growth announcements: Early growth announcements on National Wealth Fund and Pensions Review.  (pipeline check: disagree_r2_r3)\nElection & new Labour government formed.: Election & new Labour government formed. New government launc"
+      },
+      {
+       "chunk_id": "table_row:220:b7e19fbbd05b316c",
+       "kind": "table_row",
+       "page": 220,
+       "source_ref": "PDF page 220, table p220_t1, row 'Financial Stability'",
+       "text": "[Annexes | HM Treasury (Departmental resource accounts) | PDF page 220 | table: p220_t1 | unit: GBP million]\nRow: Financial Stability\nOutturn > 2020-21: 44,520\nOutturn > 2021-22: 47,220\nOutturn > 2022-23: 137,220\nOutturn > 2023-24: 39,774\nOutturn > 2024-25: 34,690\nBudget > 2025-26: 40,700"
+      },
+      {
+       "chunk_id": "text_section:36:7975df68d5879635",
+       "kind": "text_section",
+       "page": 36,
+       "source_ref": "PDF page 36",
+       "text": "[Performance Report | PDF page 36 (printed 35) | 2024 Autumn Budget]\nPerformance Report\n2024 Autumn Budget\nThe Chancellor presented the Autumn Budget to Parliament on 30 October 2024, outlining the estimated impact of changes to tax, welfare, and public service spending on households. The Budget supports all three Priority Outcomes.\nGrowth: The government announced targeted investments to boost growth sectors, including: £975 million for the aerospace sector over five years, £2 billion over five years for the automotive sector (including zero emissions vehicle manufacturing), up to £520 million for a new Life Sciences Innovative Manufacturing Fund, and £15 billion in tax reliefs over five years for the Creative Industries.\nEmployment and Inactivity: To drive economic growth, funding was prioritised to help more people into work. This included record capital investment in health to reduce the elective waiting list in England, and an additional £1.8 billion to expand government-funded childcare for working parents in England-bringing total childcare spending to over £8 billion by 2025-26.\nIt was announced that from the 1 April 2025 the National Living Wage will rise by 6.7% to £12.21 per hour for eligible employees aged 21 and over. The 18-20 National Minimum Wage will also increase by 16.3% to £10.00 per hour, moving towards a single adult wage for those aged 18 and over.\nAn extra £300 million was provided for further education in England, and the core schools budget increased"
+      }
+     ]
+    }
+   }
+  ],
+  "calculations": [],
+  "attempt_paths": [
+   "answers_raw/b8ea6b143297e4fa/367980cd3c0b4cf3bf1c7d23ce50a033",
+   "answers_raw/b8ea6b143297e4fa/c91ce13a89f14a179fce394bd3d0fda5",
+   "answers_raw/b8ea6b143297e4fa/4ffc06f4590f4f60b87bda27acc105f3"
+  ],
+  "verification_scope": "Mechanical source/value checks only; qualitative entailment and complete prose coverage are not established.",
+  "steps": 3,
+  "seconds": 9.5,
+  "usage": {
+   "in": 21571,
+   "out": 780
+  },
+  "session_id": "tests-38778f-T14",
+  "request_id": "tests-38778f-T14",
+  "context_turns": 0,
+  "context_dropped_changed_data": 0,
+  "corpus_fp": "5915f50a7a19295f"
+ },
+ "pass": true,
+ "checks": [
+  "declined"
+ ]
+}

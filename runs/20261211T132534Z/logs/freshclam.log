@@ -1,0 +1,15 @@
+ClamAV update process started at Fri Dec 11 13:25:36 2026
+Fri Dec 11 13:25:36 2026 -> daily database available for download (remote version: 28208)
+Testing database: '/var/lib/clamav/tmp.1b2b0fea9e/daily.cvd' ...
+Database test passed.
+Fri Dec 11 13:25:40 2026 -> daily.cvd updated (version: 28208, sigs: 355835, f-level: 90, builder: svc.clamav-publisher)
+Fri Dec 11 13:25:40 2026 -> main database available for download (remote version: 63)
+Testing database: '/var/lib/clamav/tmp.1b2b0fea9e/main.cvd' ...
+Database test passed.
+Fri Dec 11 13:25:45 2026 -> main.cvd updated (version: 63, sigs: 3287027, f-level: 90, builder: tomjudge)
+Fri Dec 11 13:25:45 2026 -> bytecode database available for download (remote version: 339)
+Testing database: '/var/lib/clamav/tmp.1b2b0fea9e/bytecode.cvd' ...
+Database test passed.
+Fri Dec 11 13:25:45 2026 -> bytecode.cvd updated (version: 339, sigs: 80, f-level: 90, builder: nrandolp)
+ERROR: NotifyClamd: Can't find or parse configuration file /etc/clamav/clamd.conf
+freshclam_exit=0

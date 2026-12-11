@@ -1,0 +1,797 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p067.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>Committee members as at 31 March 2025</td><td>Areas of discussion</td></tr><tr><td>• Permanent Secretary – James Bowler CB\\n• Second Permanent Secretaries – Beth Russell CB and Sam Beckett CB (Chief Economic Adviser)\\n• Director General, Financial Services – Gwyneth Nurse CB\\n• Director General, Public Spending – Conrad Smewing\\n• Director General, International – Lindsey Whyte CB\\n• Director General, Tax and Welfare – Dan York-Smith CB\\n• Director General, Productivity and Growth – Jessica Glover\\n• Finance Director – Sarah Whitehead $ ^{17} $\\n• Director of Operations – Rebecca Coady\\n• Director Strategy, Planning and Budget – Will Macfarlane</td><td>• Quarterly performance and risk reports\\n• Outcome delivery plan\\n• Business planning\\n• Workforce planning\\n• Health and safety\\n• Security (including cyber) and counter fraud\\n• Resourcing, pay and performance\\n• Fiscal events\\n• Staff Networks\\n• Growth plan\\n• Climate change strategy\\n• International agenda\\n• Departmental people survey results</td></tr></table>",
+            "block_bbox": [
+                333,
+                182,
+                2221,
+                1218
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    333.0,
+                    182.0
+                ],
+                [
+                    2221.0,
+                    182.0
+                ],
+                [
+                    2221.0,
+                    1218.0
+                ],
+                [
+                    333.0,
+                    1218.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "- Director Treasury Legal Advisers – Simon Man $ ^{18} $",
+            "block_bbox": [
+                338,
+                1197,
+                1061,
+                1297
+            ],
+            "block_id": 1,
+            "block_order": 1,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    338.0,
+                    1197.0
+                ],
+                [
+                    1061.0,
+                    1197.0
+                ],
+                [
+                    1061.0,
+                    1297.0
+                ],
+                [
+                    338.0,
+                    1297.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Sub-committees to the Executive Management Board",
+            "block_bbox": [
+                321,
+                1342,
+                1725,
+                1401
+            ],
+            "block_id": 2,
+            "block_order": 2,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    1342.0
+                ],
+                [
+                    1725.0,
+                    1342.0
+                ],
+                [
+                    1725.0,
+                    1401.0
+                ],
+                [
+                    321.0,
+                    1401.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "EMB has two sub committees, delegating responsibility for specific departmental operational areas.",
+            "block_bbox": [
+                320,
+                1414,
+                2085,
+                1522
+            ],
+            "block_id": 3,
+            "block_order": 3,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    1414.0
+                ],
+                [
+                    2085.0,
+                    1414.0
+                ],
+                [
+                    2085.0,
+                    1522.0
+                ],
+                [
+                    320.0,
+                    1522.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Operating Committee (OpCo)",
+            "block_bbox": [
+                322,
+                1565,
+                1093,
+                1627
+            ],
+            "block_id": 4,
+            "block_order": 4,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    322.0,
+                    1565.0
+                ],
+                [
+                    1093.0,
+                    1565.0
+                ],
+                [
+                    1093.0,
+                    1627.0
+                ],
+                [
+                    322.0,
+                    1627.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "OpCo takes operational decisions on the department's financial, administrative and risk management matters arising in the broader Treasury Group. It also acts in an advisory capacity in relation to certain finance and management information. The committee ensures appropriate and robust business processes are operating effectively in support of the department's overall strategy and business needs.",
+            "block_bbox": [
+                318,
+                1637,
+                2210,
+                1906
+            ],
+            "block_id": 5,
+            "block_order": 5,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    1637.0
+                ],
+                [
+                    2210.0,
+                    1637.0
+                ],
+                [
+                    2210.0,
+                    1906.0
+                ],
+                [
+                    318.0,
+                    1906.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "OpCo meets monthly and is chaired by Sam Beckett CB (Head of the Government Economic Service and Second Permanent Secretary).",
+            "block_bbox": [
+                321,
+                1939,
+                2096,
+                2049
+            ],
+            "block_id": 6,
+            "block_order": 6,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    1939.0
+                ],
+                [
+                    2096.0,
+                    1939.0
+                ],
+                [
+                    2096.0,
+                    2049.0
+                ],
+                [
+                    321.0,
+                    2049.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>Committee members as at 31 March 2025</td><td>Areas of discussion</td></tr><tr><td>• Second Permanent Secretary\\n• Finance Director\\n• Director of Operations\\n• Director Strategy, Planning and Budget\\n• Commercial Director for Cabinet Office and HM Treasury\\n• 4–5 Directors from the policy side of HM Treasury on 1–2-year rotation\\n• 5–6 Deputy Directors on a 1–2-year rotation</td><td>• Financial position and financial management\\n• Multisite Darlington economic campus\\n• Commercial pipeline\\n• Business cases\\n• Data science\\n• Operational performance and risk\\n• Business planning\\n• Resourcing and headcount\\n• Business appointment rules\\n• Climate and environment related operations</td></tr></table>",
+            "block_bbox": [
+                334,
+                2091,
+                2224,
+                2740
+            ],
+            "block_id": 7,
+            "block_order": null,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    334.0,
+                    2091.0
+                ],
+                [
+                    2224.0,
+                    2091.0
+                ],
+                [
+                    2224.0,
+                    2740.0
+                ],
+                [
+                    334.0,
+                    2740.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "17 Sarah Whitehead was appointed as Finance Director and joined the department on 20 May 2024.",
+            "block_bbox": [
+                319,
+                3054,
+                1907,
+                3099
+            ],
+            "block_id": 8,
+            "block_order": null,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    3054.0
+                ],
+                [
+                    1907.0,
+                    3054.0
+                ],
+                [
+                    1907.0,
+                    3099.0
+                ],
+                [
+                    319.0,
+                    3099.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "18 Simon Man joined HM Treasury on 27 January 2025 as Peter King's Successor who retired on 31 January 2025.",
+            "block_bbox": [
+                320,
+                3095,
+                2083,
+                3137
+            ],
+            "block_id": 9,
+            "block_order": null,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    3095.0
+                ],
+                [
+                    2083.0,
+                    3095.0
+                ],
+                [
+                    2083.0,
+                    3137.0
+                ],
+                [
+                    320.0,
+                    3137.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "66",
+            "block_bbox": [
+                223,
+                3205,
+                271,
+                3246
+            ],
+            "block_id": 10,
+            "block_order": null,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    223.0,
+                    3205.0
+                ],
+                [
+                    271.0,
+                    3205.0
+                ],
+                [
+                    271.0,
+                    3246.0
+                ],
+                [
+                    223.0,
+                    3246.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                328,
+                3206,
+                1101,
+                3246
+            ],
+            "block_id": 11,
+            "block_order": null,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    328.0,
+                    3206.0
+                ],
+                [
+                    1101.0,
+                    3206.0
+                ],
+                [
+                    1101.0,
+                    3246.0
+                ],
+                [
+                    328.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.5698912143707275,
+                "coordinate": [
+                    333,
+                    182,
+                    2221,
+                    1218
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        333.0,
+                        182.0
+                    ],
+                    [
+                        2221.0,
+                        182.0
+                    ],
+                    [
+                        2221.0,
+                        1218.0
+                    ],
+                    [
+                        333.0,
+                        1218.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.31759360432624817,
+                "coordinate": [
+                    340,
+                    1092,
+                    1200,
+                    1192
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        340.0,
+                        1092.0
+                    ],
+                    [
+                        1200.0,
+                        1092.0
+                    ],
+                    [
+                        1200.0,
+                        1192.0
+                    ],
+                    [
+                        340.0,
+                        1192.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.3368881046772003,
+                "coordinate": [
+                    338,
+                    1197,
+                    1061,
+                    1297
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        338.0,
+                        1197.0
+                    ],
+                    [
+                        1061.0,
+                        1197.0
+                    ],
+                    [
+                        1061.0,
+                        1297.0
+                    ],
+                    [
+                        338.0,
+                        1297.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8668142557144165,
+                "coordinate": [
+                    321,
+                    1342,
+                    1725,
+                    1401
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        321.0,
+                        1342.0
+                    ],
+                    [
+                        1725.0,
+                        1342.0
+                    ],
+                    [
+                        1725.0,
+                        1401.0
+                    ],
+                    [
+                        321.0,
+                        1401.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9028251767158508,
+                "coordinate": [
+                    320,
+                    1414,
+                    2085,
+                    1522
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        320.0,
+                        1414.0
+                    ],
+                    [
+                        2085.0,
+                        1414.0
+                    ],
+                    [
+                        2085.0,
+                        1522.0
+                    ],
+                    [
+                        320.0,
+                        1522.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.853069007396698,
+                "coordinate": [
+                    322,
+                    1565,
+                    1093,
+                    1627
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        322.0,
+                        1565.0
+                    ],
+                    [
+                        1093.0,
+                        1565.0
+                    ],
+                    [
+                        1093.0,
+                        1627.0
+                    ],
+                    [
+                        322.0,
+                        1627.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9400084614753723,
+                "coordinate": [
+                    318,
+                    1637,
+                    2210,
+                    1906
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        318.0,
+                        1637.0
+                    ],
+                    [
+                        2210.0,
+                        1637.0
+                    ],
+                    [
+                        2210.0,
+                        1906.0
+                    ],
+                    [
+                        318.0,
+                        1906.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8997654914855957,
+                "coordinate": [
+                    321,
+                    1939,
+                    2096,
+                    2049
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        321.0,
+                        1939.0
+                    ],
+                    [
+                        2096.0,
+                        1939.0
+                    ],
+                    [
+                        2096.0,
+                        2049.0
+                    ],
+                    [
+                        321.0,
+                        2049.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.8598455786705017,
+                "coordinate": [
+                    334,
+                    2091,
+                    2224,
+                    2740
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        334.0,
+                        2091.0
+                    ],
+                    [
+                        2224.0,
+                        2091.0
+                    ],
+                    [
+                        2224.0,
+                        2740.0
+                    ],
+                    [
+                        334.0,
+                        2740.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.7501670718193054,
+                "coordinate": [
+                    319,
+                    3054,
+                    1907,
+                    3099
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        319.0,
+                        3054.0
+                    ],
+                    [
+                        1907.0,
+                        3054.0
+                    ],
+                    [
+                        1907.0,
+                        3099.0
+                    ],
+                    [
+                        319.0,
+                        3099.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.7598490118980408,
+                "coordinate": [
+                    320,
+                    3095,
+                    2083,
+                    3137
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        320.0,
+                        3095.0
+                    ],
+                    [
+                        2083.0,
+                        3095.0
+                    ],
+                    [
+                        2083.0,
+                        3137.0
+                    ],
+                    [
+                        320.0,
+                        3137.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7051305770874023,
+                "coordinate": [
+                    223,
+                    3205,
+                    271,
+                    3246
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        223.0,
+                        3205.0
+                    ],
+                    [
+                        271.0,
+                        3205.0
+                    ],
+                    [
+                        271.0,
+                        3246.0
+                    ],
+                    [
+                        223.0,
+                        3246.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.831199049949646,
+                "coordinate": [
+                    328,
+                    3206,
+                    1101,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        328.0,
+                        3206.0
+                    ],
+                    [
+                        1101.0,
+                        3206.0
+                    ],
+                    [
+                        1101.0,
+                        3246.0
+                    ],
+                    [
+                        328.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

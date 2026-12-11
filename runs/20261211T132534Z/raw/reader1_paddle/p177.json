@@ -1,0 +1,980 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p177.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Accounting Policy: Financial Instruments: financial liabilities\nInitial recognition, measurement and classification",
+            "block_bbox": [
+                350,
+                186,
+                1897,
+                321
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    350.0,
+                    186.0
+                ],
+                [
+                    1897.0,
+                    186.0
+                ],
+                [
+                    1897.0,
+                    321.0
+                ],
+                [
+                    350.0,
+                    321.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Financial liabilities are initially recognised, at fair value, on the date on which HM Treasury becomes party to the contractual provisions of the instrument.",
+            "block_bbox": [
+                355,
+                336,
+                1995,
+                446
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    355.0,
+                    336.0
+                ],
+                [
+                    1995.0,
+                    336.0
+                ],
+                [
+                    1995.0,
+                    446.0
+                ],
+                [
+                    355.0,
+                    446.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Financial liabilities are classified on initial recognition as either at FVTPL, or financial liabilities measured at amortised cost:",
+            "block_bbox": [
+                357,
+                459,
+                2163,
+                572
+            ],
+            "block_id": 2,
+            "block_order": 3,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    357.0,
+                    459.0
+                ],
+                [
+                    2163.0,
+                    459.0
+                ],
+                [
+                    2163.0,
+                    572.0
+                ],
+                [
+                    357.0,
+                    572.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>Financial liabilities at FVTPL</td><td>Financial liabilities at FVTPL are liabilities that are:- derivatives, which are always required to be measured on this basis - those held for trading because the investment strategy involves managing and evaluating performance on a fair value basis - those designated as at FVTPL because it would reduce a measurement inconsistency from measuring related assets and liabilities on different bases, including loan commitments related to the ERA loan.</td></tr><tr><td>Financial liabilities measured at amortised cost</td><td>Financial liabilities measured at amortised cost include non-derivative financial liabilities with fixed or determinable payments intended to be held to maturity, trade and other payables, borrowings and bank overdrafts</td></tr></table>",
+            "block_bbox": [
+                361,
+                591,
+                2183,
+                1190
+            ],
+            "block_id": 3,
+            "block_order": null,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    361.0,
+                    591.0
+                ],
+                [
+                    2183.0,
+                    591.0
+                ],
+                [
+                    2183.0,
+                    1190.0
+                ],
+                [
+                    361.0,
+                    1190.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Loan commitment recognition",
+            "block_bbox": [
+                356,
+                1227,
+                1053,
+                1282
+            ],
+            "block_id": 4,
+            "block_order": 4,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    356.0,
+                    1227.0
+                ],
+                [
+                    1053.0,
+                    1227.0
+                ],
+                [
+                    1053.0,
+                    1282.0
+                ],
+                [
+                    356.0,
+                    1282.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Where commitments are made to provide loans at below market rates, the fair value of the commitment is recognised on the Statement of Financial Position when the agreement is entered into. These fair values are disclosed in Note 12.2 – Below market rate commitments. These commitments can be subsequently measured at the higher of expected credit loss and the amounts initially recognised less, where appropriate, the cumulative amount of income recognised in accordance with the principles of IFRS 15, or designated as Fair Value Through Profit and Loss (FVTPL).",
+            "block_bbox": [
+                353,
+                1299,
+                2172,
+                1670
+            ],
+            "block_id": 5,
+            "block_order": 5,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    353.0,
+                    1299.0
+                ],
+                [
+                    2172.0,
+                    1299.0
+                ],
+                [
+                    2172.0,
+                    1670.0
+                ],
+                [
+                    353.0,
+                    1670.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Under IFRS 9 Financial Instruments an impairment provision for expected credit losses is required to be held against all other undrawn loan commitments. The impairment provision for each loan considers the expected drawdown on the loan commitment. The impairment provision is reflected in the statement of financial position as a liability and included in Note 9 – Trade and Other Payables.",
+            "block_bbox": [
+                351,
+                1685,
+                2130,
+                1950
+            ],
+            "block_id": 6,
+            "block_order": 6,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    351.0,
+                    1685.0
+                ],
+                [
+                    2130.0,
+                    1685.0
+                ],
+                [
+                    2130.0,
+                    1950.0
+                ],
+                [
+                    351.0,
+                    1950.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Loan commitments are also reported in Note 22 – Commitments. The value of the cash promised to be available for draw down when called (i.e. without adjustment for any on-balance sheet amounts) is disclosed within this note.",
+            "block_bbox": [
+                353,
+                1965,
+                2133,
+                2126
+            ],
+            "block_id": 7,
+            "block_order": 7,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    353.0,
+                    1965.0
+                ],
+                [
+                    2133.0,
+                    1965.0
+                ],
+                [
+                    2133.0,
+                    2126.0
+                ],
+                [
+                    353.0,
+                    2126.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Subsequent Measurement",
+            "block_bbox": [
+                356,
+                2142,
+                964,
+                2197
+            ],
+            "block_id": 8,
+            "block_order": 8,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    356.0,
+                    2142.0
+                ],
+                [
+                    964.0,
+                    2142.0
+                ],
+                [
+                    964.0,
+                    2197.0
+                ],
+                [
+                    356.0,
+                    2197.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Non-derivative financial liabilities are subsequently measured at amortised cost using the effective interest rate (EIR) method or at FVTPL.",
+            "block_bbox": [
+                354,
+                2215,
+                2073,
+                2324
+            ],
+            "block_id": 9,
+            "block_order": 9,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    354.0,
+                    2215.0
+                ],
+                [
+                    2073.0,
+                    2215.0
+                ],
+                [
+                    2073.0,
+                    2324.0
+                ],
+                [
+                    354.0,
+                    2324.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Derivatives are measured initially at fair value and subsequently re-measured to reflect changes in fair value. Fair values are obtained from quoted market bid prices in active markets and, where these are not available, from other valuation techniques including discounted cash flow models. See also Note 18 – Group financial instruments – fair value.",
+            "block_bbox": [
+                351,
+                2339,
+                2191,
+                2602
+            ],
+            "block_id": 10,
+            "block_order": 10,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    351.0,
+                    2339.0
+                ],
+                [
+                    2191.0,
+                    2339.0
+                ],
+                [
+                    2191.0,
+                    2602.0
+                ],
+                [
+                    351.0,
+                    2602.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Derecognition",
+            "block_bbox": [
+                357,
+                2620,
+                693,
+                2676
+            ],
+            "block_id": 11,
+            "block_order": 11,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    357.0,
+                    2620.0
+                ],
+                [
+                    693.0,
+                    2620.0
+                ],
+                [
+                    693.0,
+                    2676.0
+                ],
+                [
+                    357.0,
+                    2676.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Financial liabilities are derecognised if the HM Treasury Group's obligations specified in the contract expire, are discharged or cancelled.",
+            "block_bbox": [
+                353,
+                2692,
+                2169,
+                2803
+            ],
+            "block_id": 12,
+            "block_order": 12,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    353.0,
+                    2692.0
+                ],
+                [
+                    2169.0,
+                    2692.0
+                ],
+                [
+                    2169.0,
+                    2803.0
+                ],
+                [
+                    353.0,
+                    2803.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "176",
+            "block_bbox": [
+                217,
+                3205,
+                276,
+                3245
+            ],
+            "block_id": 13,
+            "block_order": null,
+            "group_id": 13,
+            "block_polygon_points": [
+                [
+                    217.0,
+                    3205.0
+                ],
+                [
+                    276.0,
+                    3205.0
+                ],
+                [
+                    276.0,
+                    3245.0
+                ],
+                [
+                    217.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                327,
+                3205,
+                1100,
+                3245
+            ],
+            "block_id": 14,
+            "block_order": null,
+            "group_id": 14,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    3205.0
+                ],
+                [
+                    1100.0,
+                    3205.0
+                ],
+                [
+                    1100.0,
+                    3245.0
+                ],
+                [
+                    327.0,
+                    3245.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.7678343057632446,
+                "coordinate": [
+                    350,
+                    186,
+                    1897,
+                    321
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        350.0,
+                        186.0
+                    ],
+                    [
+                        1897.0,
+                        186.0
+                    ],
+                    [
+                        1897.0,
+                        321.0
+                    ],
+                    [
+                        350.0,
+                        321.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7364307641983032,
+                "coordinate": [
+                    355,
+                    336,
+                    1995,
+                    446
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        355.0,
+                        336.0
+                    ],
+                    [
+                        1995.0,
+                        336.0
+                    ],
+                    [
+                        1995.0,
+                        446.0
+                    ],
+                    [
+                        355.0,
+                        446.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.6502994298934937,
+                "coordinate": [
+                    357,
+                    459,
+                    2163,
+                    572
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        357.0,
+                        459.0
+                    ],
+                    [
+                        2163.0,
+                        459.0
+                    ],
+                    [
+                        2163.0,
+                        572.0
+                    ],
+                    [
+                        357.0,
+                        572.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9482671022415161,
+                "coordinate": [
+                    361,
+                    591,
+                    2183,
+                    1190
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        361.0,
+                        591.0
+                    ],
+                    [
+                        2183.0,
+                        591.0
+                    ],
+                    [
+                        2183.0,
+                        1190.0
+                    ],
+                    [
+                        361.0,
+                        1190.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8496249318122864,
+                "coordinate": [
+                    356,
+                    1227,
+                    1053,
+                    1282
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        356.0,
+                        1227.0
+                    ],
+                    [
+                        1053.0,
+                        1227.0
+                    ],
+                    [
+                        1053.0,
+                        1282.0
+                    ],
+                    [
+                        356.0,
+                        1282.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.30109816789627075,
+                "coordinate": [
+                    348,
+                    1300,
+                    2178,
+                    1459
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        348.0,
+                        1300.0
+                    ],
+                    [
+                        2178.0,
+                        1300.0
+                    ],
+                    [
+                        2178.0,
+                        1459.0
+                    ],
+                    [
+                        348.0,
+                        1459.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7331460118293762,
+                "coordinate": [
+                    353,
+                    1299,
+                    2172,
+                    1670
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        353.0,
+                        1299.0
+                    ],
+                    [
+                        2172.0,
+                        1299.0
+                    ],
+                    [
+                        2172.0,
+                        1670.0
+                    ],
+                    [
+                        353.0,
+                        1670.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9474378228187561,
+                "coordinate": [
+                    351,
+                    1685,
+                    2130,
+                    1950
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        351.0,
+                        1685.0
+                    ],
+                    [
+                        2130.0,
+                        1685.0
+                    ],
+                    [
+                        2130.0,
+                        1950.0
+                    ],
+                    [
+                        351.0,
+                        1950.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9217751026153564,
+                "coordinate": [
+                    353,
+                    1965,
+                    2133,
+                    2126
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        353.0,
+                        1965.0
+                    ],
+                    [
+                        2133.0,
+                        1965.0
+                    ],
+                    [
+                        2133.0,
+                        2126.0
+                    ],
+                    [
+                        353.0,
+                        2126.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.840612530708313,
+                "coordinate": [
+                    356,
+                    2142,
+                    964,
+                    2197
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        356.0,
+                        2142.0
+                    ],
+                    [
+                        964.0,
+                        2142.0
+                    ],
+                    [
+                        964.0,
+                        2197.0
+                    ],
+                    [
+                        356.0,
+                        2197.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9068633317947388,
+                "coordinate": [
+                    354,
+                    2215,
+                    2073,
+                    2324
+                ],
+                "order": 10,
+                "polygon_points": [
+                    [
+                        354.0,
+                        2215.0
+                    ],
+                    [
+                        2073.0,
+                        2215.0
+                    ],
+                    [
+                        2073.0,
+                        2324.0
+                    ],
+                    [
+                        354.0,
+                        2324.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.94663405418396,
+                "coordinate": [
+                    351,
+                    2339,
+                    2191,
+                    2602
+                ],
+                "order": 11,
+                "polygon_points": [
+                    [
+                        351.0,
+                        2339.0
+                    ],
+                    [
+                        2191.0,
+                        2339.0
+                    ],
+                    [
+                        2191.0,
+                        2602.0
+                    ],
+                    [
+                        351.0,
+                        2602.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8412131667137146,
+                "coordinate": [
+                    357,
+                    2620,
+                    693,
+                    2676
+                ],
+                "order": 12,
+                "polygon_points": [
+                    [
+                        357.0,
+                        2620.0
+                    ],
+                    [
+                        693.0,
+                        2620.0
+                    ],
+                    [
+                        693.0,
+                        2676.0
+                    ],
+                    [
+                        357.0,
+                        2676.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8902760148048401,
+                "coordinate": [
+                    353,
+                    2692,
+                    2169,
+                    2803
+                ],
+                "order": 13,
+                "polygon_points": [
+                    [
+                        353.0,
+                        2692.0
+                    ],
+                    [
+                        2169.0,
+                        2692.0
+                    ],
+                    [
+                        2169.0,
+                        2803.0
+                    ],
+                    [
+                        353.0,
+                        2803.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7146478295326233,
+                "coordinate": [
+                    217,
+                    3205,
+                    276,
+                    3245
+                ],
+                "order": 14,
+                "polygon_points": [
+                    [
+                        217.0,
+                        3205.0
+                    ],
+                    [
+                        276.0,
+                        3205.0
+                    ],
+                    [
+                        276.0,
+                        3245.0
+                    ],
+                    [
+                        217.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8338658809661865,
+                "coordinate": [
+                    327,
+                    3205,
+                    1100,
+                    3245
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        3205.0
+                    ],
+                    [
+                        1100.0,
+                        3205.0
+                    ],
+                    [
+                        1100.0,
+                        3245.0
+                    ],
+                    [
+                        327.0,
+                        3245.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

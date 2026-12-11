@@ -1,0 +1,279 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p113.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 3301,
+    "height": 2550,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "aside_text",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                54,
+                324,
+                96,
+                1096
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    54.0,
+                    324.0
+                ],
+                [
+                    96.0,
+                    324.0
+                ],
+                [
+                    96.0,
+                    1096.0
+                ],
+                [
+                    54.0,
+                    1096.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "112",
+            "block_bbox": [
+                55,
+                218,
+                102,
+                271
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    55.0,
+                    218.0
+                ],
+                [
+                    102.0,
+                    218.0
+                ],
+                [
+                    102.0,
+                    271.0
+                ],
+                [
+                    55.0,
+                    271.0
+                ]
+            ]
+        },
+        {
+            "block_label": "figure_title",
+            "block_content": "SOPS1.2 Analysis of capital outturn by Estimate line (in £000's)",
+            "block_bbox": [
+                165,
+                319,
+                1534,
+                375
+            ],
+            "block_id": 2,
+            "block_order": null,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    165.0,
+                    319.0
+                ],
+                [
+                    1534.0,
+                    319.0
+                ],
+                [
+                    1534.0,
+                    375.0
+                ],
+                [
+                    165.0,
+                    375.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td rowspan=\"2\">Type of spend (Capital)</td><td colspan=\"3\">Outturn</td><td colspan=\"3\">Estimate</td><td rowspan=\"2\">Outturn vs Estimate, saving/(excess)</td><td rowspan=\"2\">Prior Year Outturn Total 2023-24</td></tr><tr><td>Gross</td><td>Income</td><td>Net total</td><td>Total</td><td>Virements</td><td>Total inc. virements</td></tr><tr><td>Spending in Departmental Expenditure Limits (DEL)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Voted expenditure</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>A Core Treasury</td><td>753,698</td><td>(67)</td><td>753,631</td><td>756,332</td><td>-</td><td>756,332</td><td>2,701</td><td>823</td></tr><tr><td>B Debt Management Office</td><td>332</td><td>-</td><td>332</td><td>610</td><td>-</td><td>610</td><td>278</td><td>323</td></tr><tr><td>C Government Internal Audit Agency</td><td>26</td><td>-</td><td>26</td><td>30</td><td>-</td><td>30</td><td>4</td><td>44</td></tr><tr><td>F IUK Investments Limited (net)</td><td>-</td><td>-</td><td>-</td><td>1</td><td>-</td><td>1</td><td>1</td><td>-</td></tr><tr><td>G IUK Investments Holdings Limited (net)</td><td>-</td><td>-</td><td>-</td><td>1</td><td>-</td><td>1</td><td>1</td><td>-</td></tr><tr><td>J National Infrastructure Commission</td><td>195</td><td>(3)</td><td>192</td><td>700</td><td>-</td><td>700</td><td>508</td><td>475</td></tr><tr><td>K UK Government Investments Limited (Net)</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>205</td></tr><tr><td>L National Wealth Fund (net)</td><td>11,121</td><td>-</td><td>11,121</td><td>11,800</td><td>-</td><td>11,800</td><td>679</td><td>(775)</td></tr><tr><td>Total voted DEL</td><td>765,372</td><td>(70)</td><td>765,302</td><td>769,474</td><td>-</td><td>769,474</td><td>4,172</td><td>1,095</td></tr><tr><td>Total spending in DEL</td><td>765,372</td><td>(70)</td><td>765,302</td><td>769,474</td><td>-</td><td>769,474</td><td>4,172</td><td>1,095</td></tr><tr><td>Spending in Annually Managed Expenditure (AME)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Voted expenditure</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Q Sale of shares</td><td>-</td><td>(8,155,898)</td><td>(8,155,898)</td><td>(4,306,702)</td><td>-</td><td>(4,306,702)</td><td>3,849,196</td><td>(3,484,371)</td></tr><tr><td>R Assistance to financial institutions, businesses and individuals</td><td>36,322,915</td><td>-</td><td>36,322,915</td><td>36,322,916</td><td>-</td><td>36,322,916</td><td>1</td><td>44,548,944</td></tr><tr><td>- Loans to Ireland</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>S Royal Household (net)</td><td>10,975</td><td>-</td><td>10,975</td><td>3,067</td><td>7,908</td><td>10,975</td><td>-</td><td>4,100</td></tr><tr><td>U Help to Buy Schemes</td><td>117,734</td><td>-</td><td>117,734</td><td>128,000</td><td>(7,908)</td><td>120,092</td><td>2,358</td><td>111,908</td></tr><tr><td>V EU Withdrawal Agreement Financial Settlement</td><td>-</td><td>(250,818)</td><td>(250,818)</td><td>(250,818)</td><td>-</td><td>(250,818)</td><td>-</td><td>(260,000)</td></tr><tr><td>W Reclaim Fund Ltd (net)</td><td>136,104</td><td>-</td><td>136,104</td><td>148,266</td><td>-</td><td>148,266</td><td>12,162</td><td>(117,882)</td></tr><tr><td>X National Wealth Fund (net)</td><td>1,147,503</td><td>-</td><td>1,147,503</td><td>1,939,000</td><td>-</td><td>1,939,000</td><td>791,497</td><td>603,837</td></tr><tr><td>Y Pool Reinsurance Company (net)</td><td>(32,354)</td><td>-</td><td>(32,354)</td><td>86,138</td><td>-</td><td>86,138</td><td>118,492</td><td>25,662</td></tr><tr><td>Total voted AME</td><td>37,702,877</td><td>(8,406,716)</td><td>29,296,161</td><td>34,069,867</td><td>-</td><td>34,069,867</td><td>4,773,706</td><td>41,432,198</td></tr><tr><td>Total spending in AME</td><td>37,702,877</td><td>(8,406,716)</td><td>29,296,161</td><td>34,069,867</td><td>-</td><td>34,069,867</td><td>4,773,706</td><td>41,432,198</td></tr><tr><td>Total Capital</td><td>38,468,249</td><td>(8,406,786)</td><td>30,061,463</td><td>34,839,341</td><td>-</td><td>34,839,341</td><td>4,777,878</td><td>41,433,293</td></tr></table>",
+            "block_bbox": [
+                152,
+                381,
+                3144,
+                1895
+            ],
+            "block_id": 3,
+            "block_order": null,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    152.0,
+                    381.0
+                ],
+                [
+                    3144.0,
+                    381.0
+                ],
+                [
+                    3144.0,
+                    1895.0
+                ],
+                [
+                    152.0,
+                    1895.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 2,
+                "label": "aside_text",
+                "score": 0.8230757117271423,
+                "coordinate": [
+                    54,
+                    324,
+                    96,
+                    1096
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        54.0,
+                        324.0
+                    ],
+                    [
+                        96.0,
+                        324.0
+                    ],
+                    [
+                        96.0,
+                        1096.0
+                    ],
+                    [
+                        54.0,
+                        1096.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6067313551902771,
+                "coordinate": [
+                    55,
+                    218,
+                    102,
+                    271
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        55.0,
+                        218.0
+                    ],
+                    [
+                        102.0,
+                        218.0
+                    ],
+                    [
+                        102.0,
+                        271.0
+                    ],
+                    [
+                        55.0,
+                        271.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "figure_title",
+                "score": 0.7673193216323853,
+                "coordinate": [
+                    165,
+                    319,
+                    1534,
+                    375
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        165.0,
+                        319.0
+                    ],
+                    [
+                        1534.0,
+                        319.0
+                    ],
+                    [
+                        1534.0,
+                        375.0
+                    ],
+                    [
+                        165.0,
+                        375.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9735843539237976,
+                "coordinate": [
+                    152,
+                    381,
+                    3144,
+                    1895
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        152.0,
+                        381.0
+                    ],
+                    [
+                        3144.0,
+                        381.0
+                    ],
+                    [
+                        3144.0,
+                        1895.0
+                    ],
+                    [
+                        152.0,
+                        1895.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

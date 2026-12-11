@@ -1,0 +1,20 @@
+{
+ "stage": "c2_verify",
+ "chunks_expected": 1761,
+ "stored": 1761,
+ "indexed": 1761,
+ "missing_from_db": [],
+ "chunks_in_db_not_from_this_run": 0,
+ "stored_not_indexed": [],
+ "source_readback": [
+  {
+   "sha256": "a65dec29efd2665601dd9417ecf84f124a651a520e6eb1427367a1724086a805",
+   "status": "ok"
+  },
+  {
+   "sha256": "fe89016601a8cee2c78a991c6269a2227c7e395a7dfa87435008db8c4ef35369",
+   "status": "ok"
+  }
+ ],
+ "status": "ok"
+}

@@ -1,0 +1,645 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p054.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "Financial Review",
+            "block_bbox": [
+                1792,
+                47,
+                2083,
+                89
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    1792.0,
+                    47.0
+                ],
+                [
+                    2083.0,
+                    47.0
+                ],
+                [
+                    2083.0,
+                    89.0
+                ],
+                [
+                    1792.0,
+                    89.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "against Parliamentary Supply (SOPS) (page 106). A reconciliation between the SoCNE and the SOPS can be found on page 114.",
+            "block_bbox": [
+                317,
+                157,
+                2153,
+                262
+            ],
+            "block_id": 1,
+            "block_order": 1,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    157.0
+                ],
+                [
+                    2153.0,
+                    157.0
+                ],
+                [
+                    2153.0,
+                    262.0
+                ],
+                [
+                    317.0,
+                    262.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "For the year ended 31 March 2025, HM Treasury Group reported a net expenditure after tax of £36.5bn. HM Treasury and its agencies reported expenditure of £36.8bn, which was offset by net income of £0.3bn from the arm's length bodies (ALBs) in the Group.",
+            "block_bbox": [
+                316,
+                305,
+                2189,
+                463
+            ],
+            "block_id": 2,
+            "block_order": 2,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    316.0,
+                    305.0
+                ],
+                [
+                    2189.0,
+                    305.0
+                ],
+                [
+                    2189.0,
+                    463.0
+                ],
+                [
+                    316.0,
+                    463.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Figures 9 & 10 show the total income and expenditure for the year to the 31 March 2025 and the prior year. Detail of the entities which are consolidated into HM Treasury Group can be found in the Accountability Report & Note 1.3 – Basis of consolidation.",
+            "block_bbox": [
+                317,
+                503,
+                2193,
+                662
+            ],
+            "block_id": 3,
+            "block_order": 3,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    503.0
+                ],
+                [
+                    2193.0,
+                    503.0
+                ],
+                [
+                    2193.0,
+                    662.0
+                ],
+                [
+                    317.0,
+                    662.0
+                ]
+            ]
+        },
+        {
+            "block_label": "figure_title",
+            "block_content": "Figure 9: HM Treasury Group Income for the year to the 31 March 2025 (£m)",
+            "block_bbox": [
+                349,
+                717,
+                1988,
+                774
+            ],
+            "block_id": 4,
+            "block_order": null,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    349.0,
+                    717.0
+                ],
+                [
+                    1988.0,
+                    717.0
+                ],
+                [
+                    1988.0,
+                    774.0
+                ],
+                [
+                    349.0,
+                    774.0
+                ]
+            ]
+        },
+        {
+            "block_label": "chart",
+            "block_content": "",
+            "block_bbox": [
+                344,
+                799,
+                2202,
+                1876
+            ],
+            "block_id": 5,
+            "block_order": null,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    344.0,
+                    799.0
+                ],
+                [
+                    2202.0,
+                    799.0
+                ],
+                [
+                    2202.0,
+                    1876.0
+                ],
+                [
+                    344.0,
+                    1876.0
+                ]
+            ]
+        },
+        {
+            "block_label": "figure_title",
+            "block_content": "Figure 10: HM Treasury Group Expenditure for the year to the 31 March 2025 (£m)",
+            "block_bbox": [
+                349,
+                1979,
+                2107,
+                2035
+            ],
+            "block_id": 6,
+            "block_order": null,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    349.0,
+                    1979.0
+                ],
+                [
+                    2107.0,
+                    1979.0
+                ],
+                [
+                    2107.0,
+                    2035.0
+                ],
+                [
+                    349.0,
+                    2035.0
+                ]
+            ]
+        },
+        {
+            "block_label": "chart",
+            "block_content": "",
+            "block_bbox": [
+                342,
+                2072,
+                2191,
+                3061
+            ],
+            "block_id": 7,
+            "block_order": null,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    342.0,
+                    2072.0
+                ],
+                [
+                    2191.0,
+                    2072.0
+                ],
+                [
+                    2191.0,
+                    3061.0
+                ],
+                [
+                    342.0,
+                    3061.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                1450,
+                3205,
+                2226,
+                3245
+            ],
+            "block_id": 8,
+            "block_order": null,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    1450.0,
+                    3205.0
+                ],
+                [
+                    2226.0,
+                    3205.0
+                ],
+                [
+                    2226.0,
+                    3245.0
+                ],
+                [
+                    1450.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "53",
+            "block_bbox": [
+                2279,
+                3206,
+                2327,
+                3246
+            ],
+            "block_id": 9,
+            "block_order": null,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    2279.0,
+                    3206.0
+                ],
+                [
+                    2327.0,
+                    3206.0
+                ],
+                [
+                    2327.0,
+                    3246.0
+                ],
+                [
+                    2279.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.8063650727272034,
+                "coordinate": [
+                    1792,
+                    47,
+                    2083,
+                    89
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1792.0,
+                        47.0
+                    ],
+                    [
+                        2083.0,
+                        47.0
+                    ],
+                    [
+                        2083.0,
+                        89.0
+                    ],
+                    [
+                        1792.0,
+                        89.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9085538983345032,
+                "coordinate": [
+                    317,
+                    157,
+                    2153,
+                    262
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        317.0,
+                        157.0
+                    ],
+                    [
+                        2153.0,
+                        157.0
+                    ],
+                    [
+                        2153.0,
+                        262.0
+                    ],
+                    [
+                        317.0,
+                        262.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9314044713973999,
+                "coordinate": [
+                    316,
+                    305,
+                    2189,
+                    463
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        316.0,
+                        305.0
+                    ],
+                    [
+                        2189.0,
+                        305.0
+                    ],
+                    [
+                        2189.0,
+                        463.0
+                    ],
+                    [
+                        316.0,
+                        463.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9320383667945862,
+                "coordinate": [
+                    317,
+                    503,
+                    2193,
+                    662
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        317.0,
+                        503.0
+                    ],
+                    [
+                        2193.0,
+                        503.0
+                    ],
+                    [
+                        2193.0,
+                        662.0
+                    ],
+                    [
+                        317.0,
+                        662.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "figure_title",
+                "score": 0.8714244365692139,
+                "coordinate": [
+                    349,
+                    717,
+                    1988,
+                    774
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        349.0,
+                        717.0
+                    ],
+                    [
+                        1988.0,
+                        717.0
+                    ],
+                    [
+                        1988.0,
+                        774.0
+                    ],
+                    [
+                        349.0,
+                        774.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 3,
+                "label": "chart",
+                "score": 0.9596614241600037,
+                "coordinate": [
+                    344,
+                    799,
+                    2202,
+                    1876
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        344.0,
+                        799.0
+                    ],
+                    [
+                        2202.0,
+                        799.0
+                    ],
+                    [
+                        2202.0,
+                        1876.0
+                    ],
+                    [
+                        344.0,
+                        1876.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "figure_title",
+                "score": 0.8676088452339172,
+                "coordinate": [
+                    349,
+                    1979,
+                    2107,
+                    2035
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        349.0,
+                        1979.0
+                    ],
+                    [
+                        2107.0,
+                        1979.0
+                    ],
+                    [
+                        2107.0,
+                        2035.0
+                    ],
+                    [
+                        349.0,
+                        2035.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 3,
+                "label": "chart",
+                "score": 0.9630133509635925,
+                "coordinate": [
+                    342,
+                    2072,
+                    2191,
+                    3061
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        342.0,
+                        2072.0
+                    ],
+                    [
+                        2191.0,
+                        2072.0
+                    ],
+                    [
+                        2191.0,
+                        3061.0
+                    ],
+                    [
+                        342.0,
+                        3061.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8053832650184631,
+                "coordinate": [
+                    1450,
+                    3205,
+                    2226,
+                    3245
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1450.0,
+                        3205.0
+                    ],
+                    [
+                        2226.0,
+                        3205.0
+                    ],
+                    [
+                        2226.0,
+                        3245.0
+                    ],
+                    [
+                        1450.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6812788248062134,
+                "coordinate": [
+                    2279,
+                    3206,
+                    2327,
+                    3246
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        2279.0,
+                        3206.0
+                    ],
+                    [
+                        2327.0,
+                        3206.0
+                    ],
+                    [
+                        2327.0,
+                        3246.0
+                    ],
+                    [
+                        2279.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

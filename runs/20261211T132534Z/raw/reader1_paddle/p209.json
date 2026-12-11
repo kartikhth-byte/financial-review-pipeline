@@ -1,0 +1,584 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p209.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "paragraph_title",
+            "block_content": "19. Provisions",
+            "block_bbox": [
+                323,
+                155,
+                871,
+                232
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    323.0,
+                    155.0
+                ],
+                [
+                    871.0,
+                    155.0
+                ],
+                [
+                    871.0,
+                    232.0
+                ],
+                [
+                    323.0,
+                    232.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Significant judgements and estimates",
+            "block_bbox": [
+                354,
+                272,
+                1370,
+                334
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    354.0,
+                    272.0
+                ],
+                [
+                    1370.0,
+                    272.0
+                ],
+                [
+                    1370.0,
+                    334.0
+                ],
+                [
+                    354.0,
+                    334.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Recognition and valuation of provisions relies on the application of professional judgement to assess the likelihood of a liability crystallising and the associated cashflows. This includes a review of historical information, and consideration of other factors expected to influence future events.",
+            "block_bbox": [
+                350,
+                347,
+                2056,
+                557
+            ],
+            "block_id": 2,
+            "block_order": 3,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    350.0,
+                    347.0
+                ],
+                [
+                    2056.0,
+                    347.0
+                ],
+                [
+                    2056.0,
+                    557.0
+                ],
+                [
+                    350.0,
+                    557.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Provision balances which contain regular, similar transactions are often derived from financial models. Estimates and assumptions applied within these models are routinely evaluated and reviewed.",
+            "block_bbox": [
+                352,
+                573,
+                2078,
+                732
+            ],
+            "block_id": 3,
+            "block_order": 4,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    352.0,
+                    573.0
+                ],
+                [
+                    2078.0,
+                    573.0
+                ],
+                [
+                    2078.0,
+                    732.0
+                ],
+                [
+                    352.0,
+                    732.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Recognition criteria judgements and key aspects of valuations are set out in the descriptions of individual liabilities below and within Note 15 – EU Financial Settlement.",
+            "block_bbox": [
+                354,
+                752,
+                1943,
+                911
+            ],
+            "block_id": 4,
+            "block_order": 5,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    354.0,
+                    752.0
+                ],
+                [
+                    1943.0,
+                    752.0
+                ],
+                [
+                    1943.0,
+                    911.0
+                ],
+                [
+                    354.0,
+                    911.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Group",
+            "block_bbox": [
+                326,
+                1001,
+                495,
+                1056
+            ],
+            "block_id": 5,
+            "block_order": 6,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    326.0,
+                    1001.0
+                ],
+                [
+                    495.0,
+                    1001.0
+                ],
+                [
+                    495.0,
+                    1056.0
+                ],
+                [
+                    326.0,
+                    1056.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>In £m</td><td>EU Financial Settlement</td><td>ELPS</td><td>Oil &amp; Gas</td><td>HTB ISA</td><td>Reclaim Fund Ltd</td><td>Other</td><td>Total</td></tr><tr><td>Balances at 1 April</td><td>10,554</td><td>171</td><td>227</td><td>460</td><td>317</td><td>5</td><td>11,734</td></tr><tr><td>Provided in year</td><td>596</td><td>-</td><td>-</td><td>-</td><td>181</td><td>8</td><td>785</td></tr><tr><td>Provisions not required</td><td>-</td><td>(1)</td><td>(90)</td><td>(11)</td><td>-</td><td>(2)</td><td>(104)</td></tr><tr><td>Exchange rate movement</td><td>(252)</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>(252)</td></tr><tr><td>Unwinding of discount and changes in the discount rate</td><td>384</td><td>7</td><td>3</td><td>18</td><td>-</td><td>-</td><td>412</td></tr><tr><td>Provisions utilised in year</td><td>(1,752)</td><td>(24)</td><td>(9)</td><td>(118)</td><td>(169)</td><td>(1)</td><td>(2,073)</td></tr><tr><td>Balances at 31 March</td><td>9,530</td><td>153</td><td>131</td><td>349</td><td>329</td><td>10</td><td>10,502</td></tr><tr><td>of which:</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Within 1 year</td><td>1,221</td><td>22</td><td>5</td><td>349</td><td>329</td><td>8</td><td>1,934</td></tr><tr><td>Between 1 and 5 years</td><td>2,597</td><td>65</td><td>126</td><td>-</td><td>-</td><td>1</td><td>2,789</td></tr><tr><td>Later than 5 years</td><td>5,712</td><td>66</td><td>-</td><td>-</td><td>-</td><td>1</td><td>5,779</td></tr><tr><td>of which:</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Core Department &amp; Agencies</td><td>9,530</td><td>153</td><td>131</td><td>349</td><td>-</td><td>-</td><td>10,163</td></tr><tr><td>ALBs and other bodies</td><td>-</td><td>-</td><td>-</td><td>-</td><td>329</td><td>10</td><td>339</td></tr></table>",
+            "block_bbox": [
+                325,
+                1063,
+                2226,
+                2273
+            ],
+            "block_id": 6,
+            "block_order": null,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    325.0,
+                    1063.0
+                ],
+                [
+                    2226.0,
+                    1063.0
+                ],
+                [
+                    2226.0,
+                    2273.0
+                ],
+                [
+                    325.0,
+                    2273.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "208",
+            "block_bbox": [
+                213,
+                3205,
+                279,
+                3245
+            ],
+            "block_id": 7,
+            "block_order": null,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    213.0,
+                    3205.0
+                ],
+                [
+                    279.0,
+                    3205.0
+                ],
+                [
+                    279.0,
+                    3245.0
+                ],
+                [
+                    213.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                327,
+                3206,
+                1100,
+                3246
+            ],
+            "block_id": 8,
+            "block_order": null,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    3206.0
+                ],
+                [
+                    1100.0,
+                    3206.0
+                ],
+                [
+                    1100.0,
+                    3246.0
+                ],
+                [
+                    327.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8842312097549438,
+                "coordinate": [
+                    323,
+                    155,
+                    871,
+                    232
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        323.0,
+                        155.0
+                    ],
+                    [
+                        871.0,
+                        155.0
+                    ],
+                    [
+                        871.0,
+                        232.0
+                    ],
+                    [
+                        323.0,
+                        232.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8682032823562622,
+                "coordinate": [
+                    354,
+                    272,
+                    1370,
+                    334
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        354.0,
+                        272.0
+                    ],
+                    [
+                        1370.0,
+                        272.0
+                    ],
+                    [
+                        1370.0,
+                        334.0
+                    ],
+                    [
+                        354.0,
+                        334.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9408348798751831,
+                "coordinate": [
+                    350,
+                    347,
+                    2056,
+                    557
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        350.0,
+                        347.0
+                    ],
+                    [
+                        2056.0,
+                        347.0
+                    ],
+                    [
+                        2056.0,
+                        557.0
+                    ],
+                    [
+                        350.0,
+                        557.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9312999844551086,
+                "coordinate": [
+                    352,
+                    573,
+                    2078,
+                    732
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        352.0,
+                        573.0
+                    ],
+                    [
+                        2078.0,
+                        573.0
+                    ],
+                    [
+                        2078.0,
+                        732.0
+                    ],
+                    [
+                        352.0,
+                        732.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9258219599723816,
+                "coordinate": [
+                    354,
+                    752,
+                    1943,
+                    911
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        354.0,
+                        752.0
+                    ],
+                    [
+                        1943.0,
+                        752.0
+                    ],
+                    [
+                        1943.0,
+                        911.0
+                    ],
+                    [
+                        354.0,
+                        911.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.6173388957977295,
+                "coordinate": [
+                    326,
+                    1001,
+                    495,
+                    1056
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        326.0,
+                        1001.0
+                    ],
+                    [
+                        495.0,
+                        1001.0
+                    ],
+                    [
+                        495.0,
+                        1056.0
+                    ],
+                    [
+                        326.0,
+                        1056.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9762083292007446,
+                "coordinate": [
+                    325,
+                    1063,
+                    2226,
+                    2273
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        325.0,
+                        1063.0
+                    ],
+                    [
+                        2226.0,
+                        1063.0
+                    ],
+                    [
+                        2226.0,
+                        2273.0
+                    ],
+                    [
+                        325.0,
+                        2273.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7031283378601074,
+                "coordinate": [
+                    213,
+                    3205,
+                    279,
+                    3245
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        213.0,
+                        3205.0
+                    ],
+                    [
+                        279.0,
+                        3205.0
+                    ],
+                    [
+                        279.0,
+                        3245.0
+                    ],
+                    [
+                        213.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8086069822311401,
+                "coordinate": [
+                    327,
+                    3206,
+                    1100,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        3206.0
+                    ],
+                    [
+                        1100.0,
+                        3206.0
+                    ],
+                    [
+                        1100.0,
+                        3246.0
+                    ],
+                    [
+                        327.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

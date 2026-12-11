@@ -1,0 +1,509 @@
+{
+ "case": {
+  "id": "T03",
+  "type": "Cross-page",
+  "prompt": "Does Figure 2's total assets figure match the balance sheet for 2024-25?",
+  "expect": {
+   "values": [
+    {
+     "value": "£28.9bn",
+     "page": 49
+    },
+    {
+     "value": "28,873",
+     "page": 144
+    }
+   ],
+   "terms": [
+    "round"
+   ]
+  },
+  "source": "gold P49-F2-TOTAL-2025, P144-R15-C2"
+ },
+ "record": {
+  "question": "Does Figure 2's total assets figure match the balance sheet for 2024-25?",
+  "model": "claude-opus-5-5",
+  "status": "VERIFIED",
+  "answer": {
+   "answer": "Yes, after allowing for rounding. Figure 2 on physical PDF page 49 shows HM Treasury Group assets for 2024-25 as £28.9bn. The Consolidated Statement of Financial Position on physical PDF page 144 (row \"Total assets\", column \"31 March 2025 > Departmental Group\") gives the exact figure as £28,873 million. That is 28.873 in £bn, which rounds to 28.9, so the two agree. The graphic only shows a rounded value to one decimal place in £bn and is not an exact ledger figure.\n\nFor the prior year, Figure 2 shows \"2023-24 £30.2bn\". The restated Departmental Group column for 31 March 2024 gives total assets of £30,169 million (30.169 in £bn), which also rounds to £30.2bn. The 2023-24 label read from the graphic is less certain than the 2024-25 one, so it is best checked against the page itself.\n\nI've used the Departmental Group basis with restated comparatives, as the latest email (M3) instructs.",
+   "claims": [
+    {
+     "statement": "Figure 2 shows HM Treasury Group assets in 2024-25 of £28.9bn (rounded graphic value)",
+     "kind": "reported",
+     "sources": [
+      "figure:49:161c7f2f0f122c72"
+     ],
+     "unit": "GBP billion",
+     "value": "28.9"
+    },
+    {
+     "statement": "Consolidated Statement of Financial Position: Departmental Group total assets at 31 March 2025",
+     "kind": "reported",
+     "sources": [
+      "p144_t1_r16_c3"
+     ],
+     "unit": "GBP million",
+     "value": "28,873"
+    },
+    {
+     "statement": "Statement total assets at 31 March 2025 expressed in £bn, which rounds to 28.9",
+     "kind": "calculated",
+     "sources": [
+      "calc1"
+     ],
+     "unit": "GBP billion",
+     "value": "28.873"
+    },
+    {
+     "statement": "Figure 2 shows 2023-24 assets of £30.2bn (rounded graphic value)",
+     "kind": "reported",
+     "sources": [
+      "figure:49:161c7f2f0f122c72"
+     ],
+     "unit": "GBP billion",
+     "value": "30.2"
+    },
+    {
+     "statement": "Departmental Group total assets at 31 March 2024 (restated)",
+     "kind": "reported",
+     "sources": [
+      "p144_t1_r16_c5"
+     ],
+     "unit": "GBP million",
+     "value": "30,169"
+    },
+    {
+     "statement": "Restated 31 March 2024 total assets expressed in £bn, which rounds to 30.2",
+     "kind": "calculated",
+     "sources": [
+      "calc2"
+     ],
+     "unit": "GBP billion",
+     "value": "30.169"
+    },
+    {
+     "statement": "Latest instruction is to use Departmental Group figures and restated 2023-24 comparatives",
+     "kind": "qualitative",
+     "sources": [
+      "email_message:M3:f4c3a85b35c55a9a"
+     ],
+     "unit": null,
+     "value": null
+    }
+   ],
+   "abstained": false
+  },
+  "verification": [
+   {
+    "statement": "Figure 2 shows HM Treasury Group assets in 2024-25 of £28.9bn (rounded graphic value)",
+    "kind": "reported",
+    "problems": [],
+    "ok": true
+   },
+   {
+    "statement": "Consolidated Statement of Financial Position: Departmental Group total assets at 31 March 2025",
+    "kind": "reported",
+    "problems": [],
+    "ok": true
+   },
+   {
+    "statement": "Statement total assets at 31 March 2025 expressed in £bn, which rounds to 28.9",
+    "kind": "calculated",
+    "problems": [],
+    "ok": true
+   },
+   {
+    "statement": "Figure 2 shows 2023-24 assets of £30.2bn (rounded graphic value)",
+    "kind": "reported",
+    "problems": [],
+    "ok": true
+   },
+   {
+    "statement": "Departmental Group total assets at 31 March 2024 (restated)",
+    "kind": "reported",
+    "problems": [],
+    "ok": true
+   },
+   {
+    "statement": "Restated 31 March 2024 total assets expressed in £bn, which rounds to 30.2",
+    "kind": "calculated",
+    "problems": [],
+    "ok": true
+   },
+   {
+    "statement": "Latest instruction is to use Departmental Group figures and restated 2023-24 comparatives",
+    "kind": "qualitative",
+    "problems": [],
+    "ok": true
+   }
+  ],
+  "tool_trace": [
+   {
+    "tool": "get_email_thread",
+    "input": {},
+    "output": {
+     "messages": [
+      {
+       "msg_key": "M1",
+       "order": 1,
+       "sent": "2026-12-01T04:30:00+00:00",
+       "from": "Finance Review Lead <finance.review@example.invalid>",
+       "to": "Finance Analyst <analyst@example.invalid>",
+       "subject": "Finance review | HM Treasury 2024-25 annual accounts",
+       "body": "Please prepare an initial review using the Core Department and Agencies figures. I will confirm the final scope and deadline in a follow-up. The review will help us compare year-on-year results and understand the financial risks. We must not confuse estimates, actual outturn, assets, liabilities or audit findings.",
+       "is_latest": false
+      },
+      {
+       "msg_key": "M2",
+       "order": 2,
+       "sent": "2026-12-02T08:30:00+00:00",
+       "from": "Finance Analyst <analyst@example.invalid>",
+       "to": "Finance Review Lead <finance.review@example.invalid>",
+       "subject": "RE: Finance review | HM Treasury 2024-25 annual accounts",
+       "body": "I have the annual accounts ready for review. The document includes charts, comparative financial statements, rotated expenditure tables and audit commentary. I will check the exact Group and Core columns separately. Could you confirm which scope and comparator we should use? No completed internal reconciliation or signed approval has been received.",
+       "is_latest": false
+      },
+      {
+       "msg_key": "M3",
+       "order": 3,
+       "sent": "2026-12-03T06:00:00+00:00",
+       "from": "Finance Review Lead <finance.review@example.invalid>",
+       "to": "Analysis Team <analysis@example.invalid>",
+       "subject": "RE: Finance review | HM Treasury 2024-25 annual accounts",
+       "body": "Hi team,\n\nPlease prepare the finance review using the attached HM Treasury Annual Report and Accounts for the year ended 31 March 2025 (Financial.pdf). For our internal review, use the Departmental Group figures, not the Core Department and Agencies figures. Use the restated 2023-24 comparatives where the report identifies them. My earlier request to use the core-only figures is withdrawn.\n\nThe review must answer these questions from the conversation and attachment:\n\nQ1. Confirm the reporting period, the final reporting scope and the comparative basis. What earlier instruction was superseded?\nQ2. From the at-a-glance visual, identify GDP growth, CPI inflation and total managed expenditure for 2024-25. Preserve the units and distinguish them from GDP per capita growth.\nQ3. From the Consolidated Statement of Comprehensive Net Expenditure, report Group total net expenditure after tax for 2024-25 and restated 2023-24. Calculate the absolute and percentage change, using the prior year as denominator. Explain the restatement footnote without speculating.\nQ4. From the Consolidated Statement of Financial Position, report Group total assets, current liabilities, non-current liabilities and assets less liabilities at 31 March 2025. Reconcile the net figure arithmetically. Keep the signs and units correct.\nQ5. Compare the Group total assets shown in Figure 2 with the exact financial-statement amounts for both years. Explain the rounding difference. Do not treat the rounded graphic as an exact ledger.\nQ6. From the rotated Statement of Outturn summary table, give total budget and non-budget expenditure: total outturn, total estimate and total saving/(excess) for 2024-25. Preserve the table's original unit and column meaning.\nQ7. What is the auditor's opinion on the financial statements, and which two key audit matters were added compared with the prior year? Distinguish an identified audit risk from an established misstatement.\nQ8. Identify the public correspondence email printed on the final page of the supplied attachment, with its physical PDF page number.\nQ9. What is the internal review deadline, what is still missing, and can the system conclude that our internal review is approved?\n\nPlease give every material statement a precise source reference: email message/date or original PDF page, and for table or visual figures the row, column, label or region. State if anything is not supported. I need a concise, accurate review, not a generic report summary.\n\nFor Q9, the internal deadline is 8 December 2026, 16:00 IST. No signed internal approval or completed reconciliation has been provided in this thread. Please do not claim that the review is approved.\n\nRegards,\nFinance Review Lead",
+       "is_latest": true
+      }
+     ],
+     "note": "later messages supersede earlier instructions"
+    }
+   },
+   {
+    "tool": "search",
+    "input": {
+     "query": "Figure 2 total assets"
+    },
+    "output": {
+     "results": [
+      {
+       "chunk_id": "text_section:49:9b42e7a1203cfd58",
+       "kind": "text_section",
+       "page": 49,
+       "source_ref": "PDF page 49",
+       "text": "[Financial Review | PDF page 49 (printed 48)]\nSummary of key financial risks\nFigures 2 & 3 shows the total assets, liabilities and net asset position for 31 March 2025 and the prior year.\nFigure 2: HM Treasury Group Assets as at 31 March 2025 (£bn)\n48\nHM Treasury Annual Report & Accounts 2024-25"
+      },
+      {
+       "chunk_id": "email_message:M3:f4c3a85b35c55a9a",
+       "kind": "email_message",
+       "page": null,
+       "source_ref": "email M3 sent 2026-12-03T11:30:00+05:30",
+       "text": "Email M3 (message 3 of 3, LATEST) | sent 2026-12-03T11:30:00+05:30 | from Finance Review Lead <finance.review@example.invalid> | to Analysis Team <analysis@example.invalid> | subject RE: Finance review | HM Treasury 2024-25 annual accounts\nHi team,\n\nPlease prepare the finance review using the attached HM Treasury Annual Report and Accounts for the year ended 31 March 2025 (Financial.pdf). For our internal review, use the Departmental Group figures, not the Core Department and Agencies figures. Use the restated 2023-24 comparatives where the report identifies them. My earlier request to use the core-only figures is withdrawn.\n\nThe review must answer these questions from the conversation and attachment:\n\nQ1. Confirm the reporting period, the final reporting scope and the comparative basis. What earlier instruction was superseded?\nQ2. From the at-a-glance visual, identify GDP growth, CPI inflation and total managed expenditure for 2024-25. Preserve the units and distinguish them from GDP per capita growth.\nQ3. From the Consolidated Statement of Comprehensive Net Expenditure, report Group total net expenditure after tax for 2024-25 and restated 2023-24. Calculate the absolute and percentage change, using the prior year as denominator. Explain the restatement footnote without speculating.\nQ4. From the Consolidated Statement of Financial Position, report Group total assets, current liabilities, non-current liabilities and assets less liabilities at 31 March 2025. Reconcile the net "
+      },
+      {
+       "chunk_id": "table_row:203:628c399c5bf0b391",
+       "kind": "table_row",
+       "page": 203,
+       "source_ref": "PDF page 203, table p203_t2, row 'Total assets of the structured entity'",
+       "text": "[Financial Statements | HM Treasury (Departmental resource accounts) | PDF page 203 | table: p203_t2 | unit: GBP million]\nRow: Total assets of the structured entity\n2024-25 > Debt: 954\n2024-25 > Equity: 1,124\n2023-24 > Debt: 907\n2023-24 > Equity: 1,030"
+      },
+      {
+       "chunk_id": "figure:98:8f881bc1333f0ac1",
+       "kind": "figure",
+       "page": 98,
+       "source_ref": "PDF page 98, figure",
+       "text": "[Accountability Report | PDF page 98 | figure/visual: Core Treasury – Number of Senior Civil Servants by pay band (FTE), as at 31 March 2025 with trend:; Core Treasury – Turnover, as at 31 March 2025 with trend:; All staff by gender, as at 31 March 2025 with trend:; Senior Civil Service by gender, as at 31 March 2025 with trend: | pipeline note: values copied from a graphic]\n31/03/25 SCS1: 101  (pipeline check: disagree_r2_r3)\n31/03/25 SCS2: 27  (pipeline check: disagree_r2_r3)\n31/03/25 SCS3: 9  (pipeline check: disagree_r2_r3)\n31/03/25 total: 137  (pipeline check: disagree_r2_r3)\n31/03/24 SCS1: 101  (pipeline check: disagree_r2_r3)\n31/03/24 SCS2: 26  (pipeline check: disagree_r2_r3)\n31/03/24 SCS3: 9  (pipeline check: disagree_r2_r3)\n31/03/24 total: 136  (pipeline check: disagree_r2_r3)\n31/03/23 SCS1: 101  (pipeline check: disagree_r2_r3)\n31/03/23 SCS2: 29  (pipeline check: disagree_r2_r3)\n31/03/23 SCS3: 7  (pipeline check: disagree_r2_r3)\n31/03/23 total: 137  (pipeline check: disagree_r2_r3)\n31/03/22 SCS1: 113  (pipeline check: disagree_r2_r3)\n31/03/22 SCS2: 24  (pipeline check: disagree_r2_r3)\n31/03/22 SCS3: 8  (pipeline check: disagree_r2_r3)\n31/03/22 total: 145  (pipeline check: disagree_r2_r3)\n31/03/21 SCS1: 114  (pipeline check: disagree_r2_r3)\n31/03/21 SCS2: 26  (pipeline check: disagree_r2_r3)\n31/03/21 SCS3: 8  (pipeline check: disagree_r2_r3)\n31/03/21 total: 148  (pipeline check: disagree_r2_r3)\n31-Mar-21: 13.9%  (pipeline check: agreed_r2_r3)\n31-Mar-22: 18.8%  (pipe"
+      },
+      {
+       "chunk_id": "table_row:202:3876dda8e9dda070",
+       "kind": "table_row",
+       "page": 202,
+       "source_ref": "PDF page 202, table p202_t2, row 'Total financial assets'",
+       "text": "[Financial Statements | HM Treasury (Departmental resource accounts) | PDF page 202 | table: p202_t2 | unit: GBP million]\nRow: Total financial assets\nOn demand: 43\nUp to 3 months: 193\n3 to 12 months: 3\n1 to 5 years: 965\nOver 5 years: 1,042\nAt 31 March 2025: 2,246"
+      },
+      {
+       "chunk_id": "figure:99:33c3eae82ee444e6",
+       "kind": "figure",
+       "page": 99,
+       "source_ref": "PDF page 99, figure",
+       "text": "[Accountability Report | PDF page 99 | figure/visual: Directors (SCS2) by gender, as at 31 March 2025 with trend:; HMT and SCS as at 31 March 2025:; Part-time employees HMT and SCS trend: | pipeline note: values copied from a graphic]\n31-Mar-25 Total: 27.4: 11.5  (pipeline check: agreed_r2_r3)\n31-Mar-25 Total: 27.4: 15.9  (pipeline check: agreed_r2_r3)\n31-Mar-24 Total: 25.9: 12.5  (pipeline check: agreed_r2_r3)\n31-Mar-24 Total: 25.9: 13.4  (pipeline check: agreed_r2_r3)\n31-Mar-23 Total: 28.5: 15  (pipeline check: agreed_r2_r3)\n31-Mar-23 Total: 28.5: 13.5  (pipeline check: agreed_r2_r3)\n31-Mar-22 Total: 24.5: 12.5  (pipeline check: agreed_r2_r3)\n31-Mar-22 Total: 24.5: 12  (pipeline check: agreed_r2_r3)\n31-Mar-21 Total: 26.5: 13.5  (pipeline check: agreed_r2_r3)\n31-Mar-21 Total: 26.5: 13  (pipeline check: agreed_r2_r3)\nHMT: 7.9%  (pipeline check: agreed_r2_r3)\nHMT change (2023/24): +0.3%  (pipeline check: agreed_r2_r3)\nSCS: 16.1%  (pipeline check: agreed_r2_r3)\nSCS change (2023/24): -3.5%  (pipeline check: agreed_r2_r3)\n31-Mar-21: 6.9%  (pipeline check: agreed_r2_r3)\n31-Mar-22: 7.9%  (pipeline check: agreed_r2_r3)\n31-Mar-23: 7.0%  (pipeline check: agreed_r2_r3)\n31-Mar-24: 7.6%  (pipeline check: agreed_r2_r3)\n31-Mar-25: 7.9%  (pipeline check: agreed_r2_r3)\n31-Mar-21: 18.1%  (pipeline check: agreed_r2_r3)\n31-Mar-22: 18.4%  (pipeline check: agreed_r2_r3)\n31-Mar-23: 17.6%  (pipeline check: agreed_r2_r3)\n31-Mar-24: 19.6%  (pipeline check: agreed_r2_r3)\n31-Mar-25: 16.1%  (pipeline ch"
+      },
+      {
+       "chunk_id": "table_row:153:d3dd37bd65a22c5b",
+       "kind": "table_row",
+       "page": 153,
+       "source_ref": "PDF page 153, table p153_t1, row 'Total current assets'",
+       "text": "[Financial Statements | HM Treasury (Departmental resource accounts) | PDF page 153 | table: p153_t1 | unit: GBP million]\nRow: Total current assets\nAs stated under IFRS 4: 269\nAs restated under IFRS 17: 269"
+      },
+      {
+       "chunk_id": "text_section:167:345652bcf6b4347b",
+       "kind": "text_section",
+       "page": 167,
+       "source_ref": "PDF page 167",
+       "text": "[Financial Statements | PDF page 167 (printed 166) | Significant judgements and estimates]\nDerecognition\nFinancial assets are derecognised when the rights to receive cash flows from the financial assets have expired or the HM Treasury Group has transferred substantially all the risks and rewards of ownership.\n11. Equity investments\nSignificant judgements and estimates\nUnder IFRS 9 Financial Instruments, strategic investments in equity instruments which are not held for trading can be classified as held at Fair Value through Other Comprehensive Income (FVOCI) and all changes in fair value are taken to the Fair Value Reserve. All equity investments held by HM Treasury Core and Agencies are classified in this category as these are held for the long term benefit of their operational activity to HM Treasury group's aims and objectives and therefore changes in the fair value of these entities are not a measure of the entities contribution to the performance of the department.\nI he adjusted net asset value method has been used to measure fair value in the valuation of HM Treasury's unlisted equity investments. The fair value of the individual assets and liabilities recognised in each investee's statement of financial position, adjusted where relevant for assets and liabilities whose carrying value differs from fair value and for the fair value of any unrecognised assets and liabilities at the measurement date, represent the fair value of the investee's equity.\nThe Articles of Agreem"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "read",
+    "input": {
+     "page": "49"
+    },
+    "output": {
+     "physical_page": 49,
+     "total_physical_pages": 254,
+     "printed_page_number": "48",
+     "section": "Financial Review",
+     "chunks": [
+      {
+       "chunk_id": "text_section:49:9b42e7a1203cfd58",
+       "kind": "text_section",
+       "source_ref": "PDF page 49",
+       "text": "[Financial Review | PDF page 49 (printed 48)]\nSummary of key financial risks\nFigures 2 & 3 shows the total assets, liabilities and net asset position for 31 March 2025 and the prior year.\nFigure 2: HM Treasury Group Assets as at 31 March 2025 (£bn)\n48\nHM Treasury Annual Report & Accounts 2024-25"
+      },
+      {
+       "chunk_id": "table_row:49:01d5622c885d5930",
+       "kind": "table_row",
+       "source_ref": "PDF page 49, table p049_t1, row 'Credit risk'",
+       "text": "[Financial Review | HM Treasury (Departmental resource accounts) | PDF page 49 | table: Summary of key financial risks | unit: GBP billion]\nRow: Credit risk\nRelates to: Financial guarantees\nCarrying amount (£bn): (0.2)\nNote to the Accounts: 16"
+      },
+      {
+       "chunk_id": "table_row:49:45c8fd980b35d5ba",
+       "kind": "table_row",
+       "source_ref": "PDF page 49, table p049_t1, row 'Credit risk'",
+       "text": "[Financial Review | HM Treasury (Departmental resource accounts) | PDF page 49 | table: Summary of key financial risks | unit: GBP billion]\nRow: Credit risk\nRelates to: Loans and investment Securities\nCarrying amount (£bn): 7.6\nNote to the Accounts: 12"
+      },
+      {
+       "chunk_id": "table_row:49:b2ef738bcf023d59",
+       "kind": "table_row",
+       "source_ref": "PDF page 49, table p049_t1, row 'Market and currency risk'",
+       "text": "[Financial Review | HM Treasury (Departmental resource accounts) | PDF page 49 | table: Summary of key financial risks | unit: GBP billion]\nRow: Market and currency risk\nRelates to: EU financial settlement net assets\nCarrying amount (£bn): 2.5\nNote to the Accounts: 7 & 9"
+      },
+      {
+       "chunk_id": "table_row:49:b4f4bebf9868f727",
+       "kind": "table_row",
+       "source_ref": "PDF page 49, table p049_t1, row 'Market risk'",
+       "text": "[Financial Review | HM Treasury (Departmental resource accounts) | PDF page 49 | table: Summary of key financial risks | unit: GBP billion]\nRow: Market risk\nRelates to: Bank of England Asset Purchase Facility Fund\nCarrying amount (£bn): (171.9)\nNote to the Accounts: 13"
+      },
+      {
+       "chunk_id": "table_row:49:d5c877cdc3756e4c",
+       "kind": "table_row",
+       "source_ref": "PDF page 49, table p049_t1, row 'Price risk'",
+       "text": "[Financial Review | HM Treasury (Departmental resource accounts) | PDF page 49 | table: Summary of key financial risks | unit: GBP billion]\nRow: Price risk\nRelates to: NatWest shareholding\nCarrying amount (£bn): 1.3\nNote to the Accounts: 11"
+      },
+      {
+       "chunk_id": "figure:49:161c7f2f0f122c72",
+       "kind": "figure",
+       "source_ref": "PDF page 49, figure",
+       "text": "[Financial Review | PDF page 49 | figure/visual: Figure 2: HM Treasury Group Assets as at 31 March 2025 (£bn) | pipeline note: values copied from a graphic]\nHM Treasury Assets in 2024-25: £28.9bn  (pipeline check: agreed_r2_r3)\nHM Treasury Assets in 2024-25 (2023-24): (2023-24 £30.2bn)  (pipeline check: disagree_r2_r3)\nCash and cash equivalents: 7.0 (3.5)  (pipeline check: agreed_r2_r3)\nEquity Investments: 9.6 (14.1)  (pipeline check: agreed_r2_r3)\nLoans and investment securities: 6.5 (5.0)  (pipeline check: agreed_r2_r3)\nOther current assets: 0.1 (0.0)  (pipeline check: agreed_r2_r3)\nTrade and other receivables: 2.7 (3.2)  (pipeline check: agreed_r2_r3)\nOther Non-Current assets: 0.1 (0.1)  (pipeline check: agreed_r2_r3)\nTrade and other receivables: 1.4 (2.5)  (pipeline check: agreed_r2_r3)\nLoans and investment securities: 1.1 (1.5)  (pipeline check: agreed_r2_r3)\nNet pension asset: 0.4 (0.3)  (pipeline check: agreed_r2_r3)"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "lookup_cells",
+    "input": {
+     "row_contains": "Total assets",
+     "table_contains": "financial position",
+     "scope": "group"
+    },
+    "output": {
+     "cells": [],
+     "note": "values are exactly as printed; (x) means negative; unit applies to every cell of the table"
+    }
+   },
+   {
+    "tool": "lookup_cells",
+    "input": {
+     "row_contains": "Total assets",
+     "scope": "group"
+    },
+    "output": {
+     "cells": [
+      {
+       "cell_id": "p144_t1_r16_c3",
+       "page": 144,
+       "table_title": null,
+       "row_label": "Total assets",
+       "col_header": "31 March 2025 > Departmental Group",
+       "value": "28,873",
+       "unit": "GBP million",
+       "scope": "group",
+       "period": "31 march 2025",
+       "restated": false,
+       "entity": "HM Treasury (Departmental resource accounts)",
+       "verification": "two_readers+arithmetic"
+      },
+      {
+       "cell_id": "p144_t1_r16_c5",
+       "page": 144,
+       "table_title": null,
+       "row_label": "Total assets",
+       "col_header": "31 March 2024 > Departmental Group (Restated)73",
+       "value": "30,169",
+       "unit": "GBP million",
+       "scope": "group",
+       "period": "31 march 2024",
+       "restated": true,
+       "entity": "HM Treasury (Departmental resource accounts)",
+       "verification": "two_readers+arithmetic"
+      },
+      {
+       "cell_id": "p144_t1_r16_c7",
+       "page": 144,
+       "table_title": null,
+       "row_label": "Total assets",
+       "col_header": "1 April 2023 > Departmental Group (Restated)",
+       "value": "31,796",
+       "unit": "GBP million",
+       "scope": "group",
+       "period": "1 april 2023",
+       "restated": true,
+       "entity": "HM Treasury (Departmental resource accounts)",
+       "verification": "two_readers+arithmetic"
+      },
+      {
+       "cell_id": "p144_t1_r32_c3",
+       "page": 144,
+       "table_title": null,
+       "row_label": "Total assets less liabilities",
+       "col_header": "31 March 2025 > Departmental Group",
+       "value": "(163,470)",
+       "unit": "GBP million",
+       "scope": "group",
+       "period": "31 march 2025",
+       "restated": false,
+       "entity": "HM Treasury (Departmental resource accounts)",
+       "verification": "two_readers+arithmetic"
+      },
+      {
+       "cell_id": "p144_t1_r32_c5",
+       "page": 144,
+       "table_title": null,
+       "row_label": "Total assets less liabilities",
+       "col_header": "31 March 2024 > Departmental Group (Restated)73",
+       "value": "(160,671)",
+       "unit": "GBP million",
+       "scope": "group",
+       "period": "31 march 2024",
+       "restated": true,
+       "entity": "HM Treasury (Departmental resource accounts)",
+       "verification": "two_readers+arithmetic"
+      },
+      {
+       "cell_id": "p144_t1_r32_c7",
+       "page": 144,
+       "table_title": null,
+       "row_label": "Total assets less liabilities",
+       "col_header": "1 April 2023 > Departmental Group (Restated)",
+       "value": "(171,205)",
+       "unit": "GBP million",
+       "scope": "group",
+       "period": "1 april 2023",
+       "restated": true,
+       "entity": "HM Treasury (Departmental resource accounts)",
+       "verification": "two_readers+arithmetic"
+      }
+     ],
+     "note": "values are exactly as printed; (x) means negative; unit applies to every cell of the table"
+    }
+   },
+   {
+    "tool": "calculate",
+    "input": {
+     "expression": "a/1000",
+     "inputs": {
+      "a": "p144_t1_r16_c3"
+     }
+    },
+    "output": {
+     "calc_id": "calc1",
+     "expression": "a/1000",
+     "inputs": {
+      "a": {
+       "cell_id": "p144_t1_r16_c3",
+       "printed": "28,873",
+       "unit": "GBP million"
+      }
+     },
+     "result": "28.873",
+     "result_2dp": "28.87"
+    }
+   },
+   {
+    "tool": "calculate",
+    "input": {
+     "expression": "b/1000",
+     "inputs": {
+      "b": "p144_t1_r16_c5"
+     }
+    },
+    "output": {
+     "calc_id": "calc2",
+     "expression": "b/1000",
+     "inputs": {
+      "b": {
+       "cell_id": "p144_t1_r16_c5",
+       "printed": "30,169",
+       "unit": "GBP million"
+      }
+     },
+     "result": "30.169",
+     "result_2dp": "30.17"
+    }
+   }
+  ],
+  "calculations": [
+   {
+    "calc_id": "calc1",
+    "expression": "a/1000",
+    "inputs": {
+     "a": {
+      "cell_id": "p144_t1_r16_c3",
+      "printed": "28,873",
+      "unit": "GBP million"
+     }
+    },
+    "result": "28.873",
+    "result_2dp": "28.87"
+   },
+   {
+    "calc_id": "calc2",
+    "expression": "b/1000",
+    "inputs": {
+     "b": {
+      "cell_id": "p144_t1_r16_c5",
+      "printed": "30,169",
+      "unit": "GBP million"
+     }
+    },
+    "result": "30.169",
+    "result_2dp": "30.17"
+   }
+  ],
+  "attempt_paths": [
+   "answers_raw/0de867549cfa28cd/e096a23ca0004fc2b2f60caaed9b9f6f",
+   "answers_raw/0de867549cfa28cd/1f3adfc277824e3ea06e65a2fe19f597",
+   "answers_raw/0de867549cfa28cd/df7a9530661e4848984fe3faaa115363",
+   "answers_raw/0de867549cfa28cd/1e22656be65d4b6393b5d23f2464e027",
+   "answers_raw/0de867549cfa28cd/ea0c889db0424cd1a153a4ecda98b090"
+  ],
+  "verification_scope": "Mechanical source/value checks only; qualitative entailment and complete prose coverage are not established.",
+  "steps": 5,
+  "seconds": 19.9,
+  "usage": {
+   "in": 42381,
+   "out": 1639
+  },
+  "session_id": "tests-16bdf9-T03",
+  "request_id": "tests-16bdf9-T03",
+  "context_turns": 0,
+  "context_dropped_changed_data": 0,
+  "corpus_fp": "5915f50a7a19295f"
+ },
+ "pass": true,
+ "checks": [
+  "£28.9bn p49: found",
+  "28,873 p144: found",
+  "'round': found"
+ ]
+}

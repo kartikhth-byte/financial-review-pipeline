@@ -1,0 +1,523 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p210.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "Financial Statements",
+            "block_bbox": [
+                1794,
+                48,
+                2152,
+                90
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    1794.0,
+                    48.0
+                ],
+                [
+                    2152.0,
+                    48.0
+                ],
+                [
+                    2152.0,
+                    90.0
+                ],
+                [
+                    1794.0,
+                    90.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                362,
+                191,
+                446,
+                274
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    362.0,
+                    191.0
+                ],
+                [
+                    446.0,
+                    191.0
+                ],
+                [
+                    446.0,
+                    274.0
+                ],
+                [
+                    362.0,
+                    274.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Further detail on EU Financial Settlement provision can be found in Note 15 – EU Financial Settlement, details of other material provisions can be found below.",
+            "block_bbox": [
+                463,
+                207,
+                2130,
+                369
+            ],
+            "block_id": 2,
+            "block_order": 1,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    463.0,
+                    207.0
+                ],
+                [
+                    2130.0,
+                    207.0
+                ],
+                [
+                    2130.0,
+                    369.0
+                ],
+                [
+                    463.0,
+                    369.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The movement in provisions reflected on the Statement of Comprehensive Net Expenditure (SoCNE) are made up of: Provided during the year, provisions not required, exchange rate movement, unwinding of discount and changes in the discount rate above, excluding aspects which are capitalised due to their relationship with right of use assets, property, plant and equipment or financial instruments.",
+            "block_bbox": [
+                362,
+                406,
+                2150,
+                726
+            ],
+            "block_id": 3,
+            "block_order": 2,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    362.0,
+                    406.0
+                ],
+                [
+                    2150.0,
+                    406.0
+                ],
+                [
+                    2150.0,
+                    726.0
+                ],
+                [
+                    362.0,
+                    726.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Provisions are discounted in accordance with the requirements of the Government Financial Reporting Manual and the rates set centrally by HM Treasury, they are set at the following for cash flows within 5 years (4.03%), between 6-10 years (4.07%), between 11-40 years (4.81%) and more than 40 years (4.55%).",
+            "block_bbox": [
+                465,
+                752,
+                2060,
+                1018
+            ],
+            "block_id": 4,
+            "block_order": 3,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    465.0,
+                    752.0
+                ],
+                [
+                    2060.0,
+                    752.0
+                ],
+                [
+                    2060.0,
+                    1018.0
+                ],
+                [
+                    465.0,
+                    1018.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>Equitable Life Payments Scheme (ELPS)</td><td>The Equitable Life Payments Scheme (ELPS) is for eligible policy holders who purchased an Equitable Life pension policy between 1 September 1992 and 31 December 2000. In 2010 the government committed to pay in the region of £1.5bn to policy holders in the scheme. As at the reporting date £1.4bn had been paid. The scheme was closed to new entrants from 31 December 2015 but continues to make payments to ‘with annuities’ policyholders.</td></tr><tr><td>Oil and gas</td><td>The Oil and Gas provision relates to claims on Decommissioning Relief Deeds (the deeds) signed between eligible oil and gas companies and HM Treasury. The deeds: • indemnify the industry for changes in tax codes which reduce the amount of decommissioning tax relief companies are eligible for; and • allows companies to claim the shortfall or the default of their partners in decommissioning North Sea oil fields. This is where a claimant is allowed to claim relief from HM Treasury otherwise available to the defaulting party, from HMRC, through the tax system. HM Treasury recognise a provision when there is claim related activity that will likely lead to a claim for an oil field, and the amount can be measured reliably for the future amounts indemnified for decommissioning that field. A net total of £90m has been released in year due to changes in expectations of claim related activity that will likely lead to a claim. The provision value of £131m (2023-24: £227m) represents the best estimate of the outstanding costs to settle. During the year, HM Treasury was required to make payments of £9m (2023-24: £87m) on claims which were paid directly to the claimants. For more information on the scheme and other potential claims, refer to Note 21 – Contingent liabilities.</td></tr></table>",
+            "block_bbox": [
+                333,
+                1088,
+                2221,
+                2468
+            ],
+            "block_id": 5,
+            "block_order": null,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    333.0,
+                    1088.0
+                ],
+                [
+                    2221.0,
+                    1088.0
+                ],
+                [
+                    2221.0,
+                    2468.0
+                ],
+                [
+                    333.0,
+                    2468.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                1451,
+                3206,
+                2226,
+                3245
+            ],
+            "block_id": 6,
+            "block_order": null,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    1451.0,
+                    3206.0
+                ],
+                [
+                    2226.0,
+                    3206.0
+                ],
+                [
+                    2226.0,
+                    3245.0
+                ],
+                [
+                    1451.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "209",
+            "block_bbox": [
+                2271,
+                3203,
+                2333,
+                3244
+            ],
+            "block_id": 7,
+            "block_order": null,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    2271.0,
+                    3203.0
+                ],
+                [
+                    2333.0,
+                    3203.0
+                ],
+                [
+                    2333.0,
+                    3244.0
+                ],
+                [
+                    2271.0,
+                    3244.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.7914045453071594,
+                "coordinate": [
+                    1794,
+                    48,
+                    2152,
+                    90
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1794.0,
+                        48.0
+                    ],
+                    [
+                        2152.0,
+                        48.0
+                    ],
+                    [
+                        2152.0,
+                        90.0
+                    ],
+                    [
+                        1794.0,
+                        90.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.528350293636322,
+                "coordinate": [
+                    362,
+                    191,
+                    446,
+                    274
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        362.0,
+                        191.0
+                    ],
+                    [
+                        446.0,
+                        191.0
+                    ],
+                    [
+                        446.0,
+                        274.0
+                    ],
+                    [
+                        362.0,
+                        274.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7196486592292786,
+                "coordinate": [
+                    463,
+                    207,
+                    2130,
+                    369
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        463.0,
+                        207.0
+                    ],
+                    [
+                        2130.0,
+                        207.0
+                    ],
+                    [
+                        2130.0,
+                        369.0
+                    ],
+                    [
+                        463.0,
+                        369.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8872108459472656,
+                "coordinate": [
+                    362,
+                    406,
+                    2150,
+                    726
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        362.0,
+                        406.0
+                    ],
+                    [
+                        2150.0,
+                        406.0
+                    ],
+                    [
+                        2150.0,
+                        726.0
+                    ],
+                    [
+                        362.0,
+                        726.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.907500684261322,
+                "coordinate": [
+                    465,
+                    752,
+                    2060,
+                    1018
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        465.0,
+                        752.0
+                    ],
+                    [
+                        2060.0,
+                        752.0
+                    ],
+                    [
+                        2060.0,
+                        1018.0
+                    ],
+                    [
+                        465.0,
+                        1018.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9742581248283386,
+                "coordinate": [
+                    333,
+                    1088,
+                    2221,
+                    2468
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        333.0,
+                        1088.0
+                    ],
+                    [
+                        2221.0,
+                        1088.0
+                    ],
+                    [
+                        2221.0,
+                        2468.0
+                    ],
+                    [
+                        333.0,
+                        2468.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8226749897003174,
+                "coordinate": [
+                    1451,
+                    3206,
+                    2226,
+                    3245
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1451.0,
+                        3206.0
+                    ],
+                    [
+                        2226.0,
+                        3206.0
+                    ],
+                    [
+                        2226.0,
+                        3245.0
+                    ],
+                    [
+                        1451.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6827563643455505,
+                "coordinate": [
+                    2271,
+                    3203,
+                    2333,
+                    3244
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        2271.0,
+                        3203.0
+                    ],
+                    [
+                        2333.0,
+                        3203.0
+                    ],
+                    [
+                        2333.0,
+                        3244.0
+                    ],
+                    [
+                        2271.0,
+                        3244.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

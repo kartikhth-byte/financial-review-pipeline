@@ -1,0 +1,828 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p165.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "text",
+            "block_content": "The amount recognised in the Statement of Financial Position (SoFP) relating to UKAR for the former B&B defined benefit scheme is a net asset of £246m (2023-24 £230m). In addition to a net liability for post-retirement medical benefits and unfunded defined benefit obligations of £4.7m (2023-24 £5.4m). The amount recognised relating to UKAR for the former Northern Rock defined benefit scheme is a net asset of £118m and a net liability for unfunded defined benefit obligations of £9.0m. (2023-24: net asset of £117m and a net liability for unfunded defined benefit obligations of £10.3m).",
+            "block_bbox": [
+                460,
+                189,
+                2185,
+                615
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    460.0,
+                    189.0
+                ],
+                [
+                    2185.0,
+                    189.0
+                ],
+                [
+                    2185.0,
+                    615.0
+                ],
+                [
+                    460.0,
+                    615.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The latest formal triennial valuation of the B&B scheme, prepared by the scheme actuaries as at 30 June 2021 and agreed in July 2022, showed a surplus of £129m on a Trustee's valuation basis. The latest formal triennial valuation of the NRAM scheme, prepared by the scheme actuaries at 5 April 2021 and agreed in March 2022, showed a surplus of £75m on a Trustee's valuation basis.",
+            "block_bbox": [
+                461,
+                638,
+                2173,
+                906
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    461.0,
+                    638.0
+                ],
+                [
+                    2173.0,
+                    638.0
+                ],
+                [
+                    2173.0,
+                    906.0
+                ],
+                [
+                    461.0,
+                    906.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "In March 2022 the Public Service Pensions and Judicial Offices Act received Royal Assent. This gives HM Treasury powers to establish new pension schemes to house the pension liabilities of UKAR, and to transfer the assets and liabilities of the schemes to the government. The preparations for an orderly transfer continue. For the purpose of this years HM Treasury accounts disclosures related to these schemes have been included in Annex C of this document.",
+            "block_bbox": [
+                461,
+                929,
+                2127,
+                1300
+            ],
+            "block_id": 2,
+            "block_order": 3,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    461.0,
+                    929.0
+                ],
+                [
+                    2127.0,
+                    929.0
+                ],
+                [
+                    2127.0,
+                    1300.0
+                ],
+                [
+                    461.0,
+                    1300.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Financial Assets and Liabilities",
+            "block_bbox": [
+                323,
+                1391,
+                1495,
+                1471
+            ],
+            "block_id": 3,
+            "block_order": 4,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    323.0,
+                    1391.0
+                ],
+                [
+                    1495.0,
+                    1391.0
+                ],
+                [
+                    1495.0,
+                    1471.0
+                ],
+                [
+                    323.0,
+                    1471.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The balances and transactions in Notes 7,9, and 11-15 apply the accounting policies for financial assets on page 164 and the accounting policies for financial liabilities on page 176.",
+            "block_bbox": [
+                319,
+                1482,
+                2157,
+                1647
+            ],
+            "block_id": 4,
+            "block_order": 5,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    1482.0
+                ],
+                [
+                    2157.0,
+                    1482.0
+                ],
+                [
+                    2157.0,
+                    1647.0
+                ],
+                [
+                    319.0,
+                    1647.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Accounting Policy: Financial instruments: financial assets\nInitial recognition, measurement and classification",
+            "block_bbox": [
+                348,
+                1705,
+                1833,
+                1840
+            ],
+            "block_id": 5,
+            "block_order": 6,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    348.0,
+                    1705.0
+                ],
+                [
+                    1833.0,
+                    1705.0
+                ],
+                [
+                    1833.0,
+                    1840.0
+                ],
+                [
+                    348.0,
+                    1840.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Regular purchases and sales of financial assets are recognised on the trade-date, which is the date on which HM Treasury commits to purchase or sell the asset. HM Treasury determines the classification of financial assets under IFRS 9 Financial Instruments with reference to the business model and its contractual cash flow characteristics.",
+            "block_bbox": [
+                349,
+                1856,
+                2161,
+                2119
+            ],
+            "block_id": 6,
+            "block_order": 7,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    349.0,
+                    1856.0
+                ],
+                [
+                    2161.0,
+                    1856.0
+                ],
+                [
+                    2161.0,
+                    2119.0
+                ],
+                [
+                    349.0,
+                    2119.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Amortised cost assets",
+            "block_bbox": [
+                355,
+                2135,
+                869,
+                2190
+            ],
+            "block_id": 7,
+            "block_order": 8,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    355.0,
+                    2135.0
+                ],
+                [
+                    869.0,
+                    2135.0
+                ],
+                [
+                    869.0,
+                    2190.0
+                ],
+                [
+                    355.0,
+                    2190.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "These represent loans and other debt instruments, on the basis that these instruments are only held to collect contractual payments of principal and interest on specified dates. These assets are recognised initially at fair value and subsequently measured at amortised cost using the effective interest rate (EIR) method. Changes in the carrying amount of associated impairment allowance set out below are recognised in the Statement of Comprehensive Net Expenditure (SoCNE).",
+            "block_bbox": [
+                348,
+                2209,
+                2197,
+                2527
+            ],
+            "block_id": 8,
+            "block_order": 9,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    348.0,
+                    2209.0
+                ],
+                [
+                    2197.0,
+                    2209.0
+                ],
+                [
+                    2197.0,
+                    2527.0
+                ],
+                [
+                    348.0,
+                    2527.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Assets classified as Fair Value Through Other Comprehensive Income (FVOCI)",
+            "block_bbox": [
+                350,
+                2540,
+                2098,
+                2601
+            ],
+            "block_id": 9,
+            "block_order": 10,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    350.0,
+                    2540.0
+                ],
+                [
+                    2098.0,
+                    2540.0
+                ],
+                [
+                    2098.0,
+                    2601.0
+                ],
+                [
+                    350.0,
+                    2601.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Equity Investments for which the election has been made to hold at FVOCI represent HM Treasury Group's strategic equity investments, which are not held for trading. The basis for designation as Fair Value Through Profit or Loss (FVTPL) or FVOCI is based on criteria set out in IFRS 9 Financial Instruments. Fair value movements for FVOCI assets are taken to the Fair Value Reserve, until realised, when they are reclassified to the General Fund.",
+            "block_bbox": [
+                351,
+                2616,
+                2194,
+                2932
+            ],
+            "block_id": 10,
+            "block_order": 11,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    351.0,
+                    2616.0
+                ],
+                [
+                    2194.0,
+                    2616.0
+                ],
+                [
+                    2194.0,
+                    2932.0
+                ],
+                [
+                    351.0,
+                    2932.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "164",
+            "block_bbox": [
+                215,
+                3204,
+                274,
+                3245
+            ],
+            "block_id": 11,
+            "block_order": null,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    215.0,
+                    3204.0
+                ],
+                [
+                    274.0,
+                    3204.0
+                ],
+                [
+                    274.0,
+                    3245.0
+                ],
+                [
+                    215.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                327,
+                3204,
+                1100,
+                3246
+            ],
+            "block_id": 12,
+            "block_order": null,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    3204.0
+                ],
+                [
+                    1100.0,
+                    3204.0
+                ],
+                [
+                    1100.0,
+                    3246.0
+                ],
+                [
+                    327.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9535739421844482,
+                "coordinate": [
+                    460,
+                    189,
+                    2185,
+                    615
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        460.0,
+                        189.0
+                    ],
+                    [
+                        2185.0,
+                        189.0
+                    ],
+                    [
+                        2185.0,
+                        615.0
+                    ],
+                    [
+                        460.0,
+                        615.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9430500864982605,
+                "coordinate": [
+                    461,
+                    638,
+                    2173,
+                    906
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        461.0,
+                        638.0
+                    ],
+                    [
+                        2173.0,
+                        638.0
+                    ],
+                    [
+                        2173.0,
+                        906.0
+                    ],
+                    [
+                        461.0,
+                        906.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9411262273788452,
+                "coordinate": [
+                    461,
+                    929,
+                    2127,
+                    1300
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        461.0,
+                        929.0
+                    ],
+                    [
+                        2127.0,
+                        929.0
+                    ],
+                    [
+                        2127.0,
+                        1300.0
+                    ],
+                    [
+                        461.0,
+                        1300.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8844030499458313,
+                "coordinate": [
+                    323,
+                    1391,
+                    1495,
+                    1471
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        323.0,
+                        1391.0
+                    ],
+                    [
+                        1495.0,
+                        1391.0
+                    ],
+                    [
+                        1495.0,
+                        1471.0
+                    ],
+                    [
+                        323.0,
+                        1471.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9239364862442017,
+                "coordinate": [
+                    319,
+                    1482,
+                    2157,
+                    1647
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        319.0,
+                        1482.0
+                    ],
+                    [
+                        2157.0,
+                        1482.0
+                    ],
+                    [
+                        2157.0,
+                        1647.0
+                    ],
+                    [
+                        319.0,
+                        1647.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.4810923933982849,
+                "coordinate": [
+                    348,
+                    1705,
+                    1833,
+                    1840
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        348.0,
+                        1705.0
+                    ],
+                    [
+                        1833.0,
+                        1705.0
+                    ],
+                    [
+                        1833.0,
+                        1840.0
+                    ],
+                    [
+                        348.0,
+                        1840.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9332262873649597,
+                "coordinate": [
+                    349,
+                    1856,
+                    2161,
+                    2119
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        349.0,
+                        1856.0
+                    ],
+                    [
+                        2161.0,
+                        1856.0
+                    ],
+                    [
+                        2161.0,
+                        2119.0
+                    ],
+                    [
+                        349.0,
+                        2119.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.6472347974777222,
+                "coordinate": [
+                    355,
+                    2135,
+                    869,
+                    2190
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        355.0,
+                        2135.0
+                    ],
+                    [
+                        869.0,
+                        2135.0
+                    ],
+                    [
+                        869.0,
+                        2190.0
+                    ],
+                    [
+                        355.0,
+                        2190.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9412416219711304,
+                "coordinate": [
+                    348,
+                    2209,
+                    2197,
+                    2527
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        348.0,
+                        2209.0
+                    ],
+                    [
+                        2197.0,
+                        2209.0
+                    ],
+                    [
+                        2197.0,
+                        2527.0
+                    ],
+                    [
+                        348.0,
+                        2527.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.5849884152412415,
+                "coordinate": [
+                    350,
+                    2540,
+                    2098,
+                    2601
+                ],
+                "order": 10,
+                "polygon_points": [
+                    [
+                        350.0,
+                        2540.0
+                    ],
+                    [
+                        2098.0,
+                        2540.0
+                    ],
+                    [
+                        2098.0,
+                        2601.0
+                    ],
+                    [
+                        350.0,
+                        2601.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.937167227268219,
+                "coordinate": [
+                    351,
+                    2616,
+                    2194,
+                    2932
+                ],
+                "order": 11,
+                "polygon_points": [
+                    [
+                        351.0,
+                        2616.0
+                    ],
+                    [
+                        2194.0,
+                        2616.0
+                    ],
+                    [
+                        2194.0,
+                        2932.0
+                    ],
+                    [
+                        351.0,
+                        2932.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.700358510017395,
+                "coordinate": [
+                    215,
+                    3204,
+                    274,
+                    3245
+                ],
+                "order": 12,
+                "polygon_points": [
+                    [
+                        215.0,
+                        3204.0
+                    ],
+                    [
+                        274.0,
+                        3204.0
+                    ],
+                    [
+                        274.0,
+                        3245.0
+                    ],
+                    [
+                        215.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8200357556343079,
+                "coordinate": [
+                    327,
+                    3204,
+                    1100,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        3204.0
+                    ],
+                    [
+                        1100.0,
+                        3204.0
+                    ],
+                    [
+                        1100.0,
+                        3246.0
+                    ],
+                    [
+                        327.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

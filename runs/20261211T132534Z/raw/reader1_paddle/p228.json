@@ -1,0 +1,889 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p228.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "Annexes",
+            "block_bbox": [
+                1792,
+                49,
+                1948,
+                89
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    1792.0,
+                    49.0
+                ],
+                [
+                    1948.0,
+                    49.0
+                ],
+                [
+                    1948.0,
+                    89.0
+                ],
+                [
+                    1792.0,
+                    89.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Data Tables",
+            "block_bbox": [
+                325,
+                158,
+                703,
+                220
+            ],
+            "block_id": 1,
+            "block_order": 1,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    325.0,
+                    158.0
+                ],
+                [
+                    703.0,
+                    158.0
+                ],
+                [
+                    703.0,
+                    220.0
+                ],
+                [
+                    325.0,
+                    220.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Current Greening Government Commitments $ ^{102} $ reporting uses 2017-18 data as HM Treasury's baseline. In addition to 2024-25 data, the Department reports sustainability data for 4 previous financial years. The department recognises there have been changes to the department's organisational boundary since its original sustainability baselines were set, and as a result there are some known limitations in the completeness and reliability of items of historical data. With fresh baselines expected to be set in 2025-26 to accompany new GGC targets, the department has chosen not to conduct a re-baselining exercise.",
+            "block_bbox": [
+                316,
+                239,
+                2225,
+                657
+            ],
+            "block_id": 2,
+            "block_order": 2,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    316.0,
+                    239.0
+                ],
+                [
+                    2225.0,
+                    239.0
+                ],
+                [
+                    2225.0,
+                    657.0
+                ],
+                [
+                    316.0,
+                    657.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "In light of the forthcoming Carbon Budget and Growth Delivery Plan and changes to the GGC framework, it is expected that commentary on year-on-year performance will increase in future periods.",
+            "block_bbox": [
+                317,
+                694,
+                2184,
+                856
+            ],
+            "block_id": 3,
+            "block_order": 3,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    694.0
+                ],
+                [
+                    2184.0,
+                    694.0
+                ],
+                [
+                    2184.0,
+                    856.0
+                ],
+                [
+                    317.0,
+                    856.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The data tables overleaf set out HM Treasury's performance at the end of the 2024-25 financial year, with previous years' data included for comparative purposes. In advance of 2025-26 reporting the department will focus on establishing a more robust and consistent basis for assessing its performance, supported by improved data and an expanded reporting boundary. 2024-25 Outcomes include:",
+            "block_bbox": [
+                316,
+                894,
+                2186,
+                1160
+            ],
+            "block_id": 4,
+            "block_order": 4,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    316.0,
+                    894.0
+                ],
+                [
+                    2186.0,
+                    894.0
+                ],
+                [
+                    2186.0,
+                    1160.0
+                ],
+                [
+                    316.0,
+                    1160.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "i) Mitigating climate change, working towards net zero by 2050: Domestic flight emissions have reduced by 33% exceeding the target of 30% reduction.",
+            "block_bbox": [
+                320,
+                1195,
+                2062,
+                1302
+            ],
+            "block_id": 5,
+            "block_order": 5,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    1195.0
+                ],
+                [
+                    2062.0,
+                    1195.0
+                ],
+                [
+                    2062.0,
+                    1302.0
+                ],
+                [
+                    320.0,
+                    1302.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "ii) Minimising waste and promoting resource efficiency: Paper use has reduced by 96%, exceeding the target of 84% reduction.",
+            "block_bbox": [
+                320,
+                1321,
+                2217,
+                1428
+            ],
+            "block_id": 6,
+            "block_order": 6,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    1321.0
+                ],
+                [
+                    2217.0,
+                    1321.0
+                ],
+                [
+                    2217.0,
+                    1428.0
+                ],
+                [
+                    320.0,
+                    1428.0
+                ]
+            ]
+        },
+        {
+            "block_label": "figure_title",
+            "block_content": "Greenhouse gas emissions",
+            "block_bbox": [
+                325,
+                1473,
+                1020,
+                1531
+            ],
+            "block_id": 7,
+            "block_order": null,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    325.0,
+                    1473.0
+                ],
+                [
+                    1020.0,
+                    1473.0
+                ],
+                [
+                    1020.0,
+                    1531.0
+                ],
+                [
+                    325.0,
+                    1531.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td></td><td></td><td>2017-18</td><td>2021-22</td><td>2022-23</td><td>2023-24</td><td>2024-25</td></tr><tr><td rowspan=\"6\">Tonnes  $ CO_2 $ $ e $</td><td>Scope 1 (direct) $ ^{1} $</td><td>7</td><td>4</td><td>14</td><td>14</td><td>15</td></tr><tr><td>Scope 2 (energy indirect) $ ^{2} $</td><td>1,092</td><td>736</td><td>904</td><td>927</td><td>923</td></tr><tr><td>Scope 3 (energy indirect &amp; official business travel – domestic) $ ^{3,4} $</td><td>142</td><td>75</td><td>137</td><td>151</td><td>177</td></tr><tr><td>Total GGC reported emissions</td><td>1,241</td><td>815</td><td>1,055</td><td>1,092</td><td>1,115</td></tr><tr><td>Scope 3 (Other – official business travel – international) $ ^{5} $</td><td>679</td><td>121</td><td>376</td><td>1,038</td><td>1,458</td></tr><tr><td>Total GHG emissions</td><td>1,920</td><td>936</td><td>1,431</td><td>2,130</td><td>2,573</td></tr></table>",
+            "block_bbox": [
+                340,
+                1541,
+                2225,
+                2072
+            ],
+            "block_id": 8,
+            "block_order": null,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    340.0,
+                    1541.0
+                ],
+                [
+                    2225.0,
+                    1541.0
+                ],
+                [
+                    2225.0,
+                    2072.0
+                ],
+                [
+                    340.0,
+                    2072.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Energy use",
+            "block_bbox": [
+                326,
+                2129,
+                624,
+                2186
+            ],
+            "block_id": 9,
+            "block_order": 7,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    326.0,
+                    2129.0
+                ],
+                [
+                    624.0,
+                    2129.0
+                ],
+                [
+                    624.0,
+                    2186.0
+                ],
+                [
+                    326.0,
+                    2186.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td colspan=\"2\"></td><td>2017-18</td><td>2021-22</td><td>2022-23</td><td>2023-24</td><td>2024-25</td></tr><tr><td rowspan=\"4\">mWh</td><td>Electricity: non-renewable</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Electricity: renewable (scope 2&amp;3)</td><td>2,547</td><td>2,406</td><td>2,731</td><td>2,714</td><td>2,601</td></tr><tr><td>Gas (Scope 1)</td><td>36</td><td>15</td><td>76</td><td>79</td><td>84</td></tr><tr><td>Whitehall District Heating System (WDHS) (scope 2)</td><td>742</td><td>849</td><td>1,417</td><td>1,374</td><td>1,447</td></tr><tr><td rowspan=\"5\">Tonnes  $ CO_{2}e $</td><td>Total related energy use</td><td>3,325</td><td>3,270</td><td>4,224</td><td>4,167</td><td>4,132</td></tr><tr><td>Electricity: non-renewable</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Electricity: renewable (scope 2&amp;3)</td><td>979</td><td>556</td><td>576</td><td>611</td><td>586</td></tr><tr><td>Gas (Scope 1)</td><td>7</td><td>4</td><td>14</td><td>14</td><td>15</td></tr><tr><td>Whitehall District Heating System (WDHS) (scope 2)</td><td>197</td><td>225</td><td>376</td><td>365</td><td>384</td></tr></table>",
+            "block_bbox": [
+                339,
+                2191,
+                2224,
+                2903
+            ],
+            "block_id": 10,
+            "block_order": null,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    339.0,
+                    2191.0
+                ],
+                [
+                    2224.0,
+                    2191.0
+                ],
+                [
+                    2224.0,
+                    2903.0
+                ],
+                [
+                    339.0,
+                    2903.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "102 https://www.gov.uk/government/publications/greening-government-commitments-2021-to-2025/greening-government-commitments-2021-to-2025. We are currently working on the GGC target framework which was set for the period between April 2021 to March 2025.",
+            "block_bbox": [
+                319,
+                3034,
+                2215,
+                3157
+            ],
+            "block_id": 11,
+            "block_order": null,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    3034.0
+                ],
+                [
+                    2215.0,
+                    3034.0
+                ],
+                [
+                    2215.0,
+                    3157.0
+                ],
+                [
+                    319.0,
+                    3157.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                1450,
+                3205,
+                2226,
+                3246
+            ],
+            "block_id": 12,
+            "block_order": null,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    1450.0,
+                    3205.0
+                ],
+                [
+                    2226.0,
+                    3205.0
+                ],
+                [
+                    2226.0,
+                    3246.0
+                ],
+                [
+                    1450.0,
+                    3246.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "227",
+            "block_bbox": [
+                2272,
+                3204,
+                2333,
+                3243
+            ],
+            "block_id": 13,
+            "block_order": null,
+            "group_id": 13,
+            "block_polygon_points": [
+                [
+                    2272.0,
+                    3204.0
+                ],
+                [
+                    2333.0,
+                    3204.0
+                ],
+                [
+                    2333.0,
+                    3243.0
+                ],
+                [
+                    2272.0,
+                    3243.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.7075185775756836,
+                "coordinate": [
+                    1792,
+                    49,
+                    1948,
+                    89
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1792.0,
+                        49.0
+                    ],
+                    [
+                        1948.0,
+                        49.0
+                    ],
+                    [
+                        1948.0,
+                        89.0
+                    ],
+                    [
+                        1792.0,
+                        89.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8799543976783752,
+                "coordinate": [
+                    325,
+                    158,
+                    703,
+                    220
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        325.0,
+                        158.0
+                    ],
+                    [
+                        703.0,
+                        158.0
+                    ],
+                    [
+                        703.0,
+                        220.0
+                    ],
+                    [
+                        325.0,
+                        220.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9578644633293152,
+                "coordinate": [
+                    316,
+                    239,
+                    2225,
+                    657
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        316.0,
+                        239.0
+                    ],
+                    [
+                        2225.0,
+                        239.0
+                    ],
+                    [
+                        2225.0,
+                        657.0
+                    ],
+                    [
+                        316.0,
+                        657.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9252144694328308,
+                "coordinate": [
+                    317,
+                    694,
+                    2184,
+                    856
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        317.0,
+                        694.0
+                    ],
+                    [
+                        2184.0,
+                        694.0
+                    ],
+                    [
+                        2184.0,
+                        856.0
+                    ],
+                    [
+                        317.0,
+                        856.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9469975233078003,
+                "coordinate": [
+                    316,
+                    894,
+                    2186,
+                    1160
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        316.0,
+                        894.0
+                    ],
+                    [
+                        2186.0,
+                        894.0
+                    ],
+                    [
+                        2186.0,
+                        1160.0
+                    ],
+                    [
+                        316.0,
+                        1160.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9161632657051086,
+                "coordinate": [
+                    320,
+                    1195,
+                    2062,
+                    1302
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        320.0,
+                        1195.0
+                    ],
+                    [
+                        2062.0,
+                        1195.0
+                    ],
+                    [
+                        2062.0,
+                        1302.0
+                    ],
+                    [
+                        320.0,
+                        1302.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9029998779296875,
+                "coordinate": [
+                    320,
+                    1321,
+                    2217,
+                    1428
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        320.0,
+                        1321.0
+                    ],
+                    [
+                        2217.0,
+                        1321.0
+                    ],
+                    [
+                        2217.0,
+                        1428.0
+                    ],
+                    [
+                        320.0,
+                        1428.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "figure_title",
+                "score": 0.4763161838054657,
+                "coordinate": [
+                    325,
+                    1473,
+                    1020,
+                    1531
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        325.0,
+                        1473.0
+                    ],
+                    [
+                        1020.0,
+                        1473.0
+                    ],
+                    [
+                        1020.0,
+                        1531.0
+                    ],
+                    [
+                        325.0,
+                        1531.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9519326090812683,
+                "coordinate": [
+                    340,
+                    1541,
+                    2225,
+                    2072
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        340.0,
+                        1541.0
+                    ],
+                    [
+                        2225.0,
+                        1541.0
+                    ],
+                    [
+                        2225.0,
+                        2072.0
+                    ],
+                    [
+                        340.0,
+                        2072.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.6647142171859741,
+                "coordinate": [
+                    326,
+                    2129,
+                    624,
+                    2186
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        326.0,
+                        2129.0
+                    ],
+                    [
+                        624.0,
+                        2129.0
+                    ],
+                    [
+                        624.0,
+                        2186.0
+                    ],
+                    [
+                        326.0,
+                        2186.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9634206891059875,
+                "coordinate": [
+                    339,
+                    2191,
+                    2224,
+                    2903
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        339.0,
+                        2191.0
+                    ],
+                    [
+                        2224.0,
+                        2191.0
+                    ],
+                    [
+                        2224.0,
+                        2903.0
+                    ],
+                    [
+                        339.0,
+                        2903.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.8265333771705627,
+                "coordinate": [
+                    319,
+                    3034,
+                    2215,
+                    3157
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        319.0,
+                        3034.0
+                    ],
+                    [
+                        2215.0,
+                        3034.0
+                    ],
+                    [
+                        2215.0,
+                        3157.0
+                    ],
+                    [
+                        319.0,
+                        3157.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8173967003822327,
+                "coordinate": [
+                    1450,
+                    3205,
+                    2226,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1450.0,
+                        3205.0
+                    ],
+                    [
+                        2226.0,
+                        3205.0
+                    ],
+                    [
+                        2226.0,
+                        3246.0
+                    ],
+                    [
+                        1450.0,
+                        3246.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6980257034301758,
+                "coordinate": [
+                    2272,
+                    3204,
+                    2333,
+                    3243
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        2272.0,
+                        3204.0
+                    ],
+                    [
+                        2333.0,
+                        3204.0
+                    ],
+                    [
+                        2333.0,
+                        3243.0
+                    ],
+                    [
+                        2272.0,
+                        3243.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

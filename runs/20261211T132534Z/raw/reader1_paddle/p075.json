@@ -1,0 +1,523 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p075.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Our risk management framework",
+            "block_bbox": [
+                321,
+                159,
+                1394,
+                223
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    159.0
+                ],
+                [
+                    1394.0,
+                    159.0
+                ],
+                [
+                    1394.0,
+                    223.0
+                ],
+                [
+                    321.0,
+                    223.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "HM Treasury's risk management framework supports the identification and management of risks to the department's strategic objectives. Directors, specialist Risk Groups and the Operating Committee are responsible for monitoring, challenging and reporting on performance against risks and objectives.",
+            "block_bbox": [
+                320,
+                239,
+                1232,
+                660
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    239.0
+                ],
+                [
+                    1232.0,
+                    239.0
+                ],
+                [
+                    1232.0,
+                    660.0
+                ],
+                [
+                    320.0,
+                    660.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Critical issues and risks that exceed the department's risk appetite are escalated to senior managers for appropriate action via quarterly risk reporting and, where necessary, urgent advice.",
+            "block_bbox": [
+                319,
+                695,
+                1231,
+                961
+            ],
+            "block_id": 2,
+            "block_order": 3,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    695.0
+                ],
+                [
+                    1231.0,
+                    695.0
+                ],
+                [
+                    1231.0,
+                    961.0
+                ],
+                [
+                    319.0,
+                    961.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "In 2024-25, the department undertook comprehensive work to review and strengthen its risk and crisis management frameworks. This resulted in streamlined reporting, clear lines of accountability and escalation, and refreshed Business Continuity arrangements. This will enable the department to respond more effectively to the crystallisation of acute risks in the future.\nFollowing the publication of the updated 2023 National Risk Register in January 2025, the department continues to own four risks under the Lead Government Department Model. Updates on these four risks are included in the Quarterly Risk note.",
+            "block_bbox": [
+                320,
+                999,
+                1246,
+                1520
+            ],
+            "block_id": 3,
+            "block_order": 4,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    999.0
+                ],
+                [
+                    1246.0,
+                    999.0
+                ],
+                [
+                    1246.0,
+                    1520.0
+                ],
+                [
+                    320.0,
+                    1520.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "",
+            "block_bbox": [
+                1297,
+                240,
+                2193,
+                606
+            ],
+            "block_id": 4,
+            "block_order": 5,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    1297.0,
+                    240.0
+                ],
+                [
+                    2193.0,
+                    240.0
+                ],
+                [
+                    2193.0,
+                    606.0
+                ],
+                [
+                    1297.0,
+                    606.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Throughout 2024-25, EMB has actively addressed specific risks and issues through its regular meetings and ad-hoc risk deep-dives. These discussions have covered policy issues including economic, fiscal and financial stability risks, and HM Treasury's work to support the government's policy objectives on growth, climate and responding to geopolitical tensions.",
+            "block_bbox": [
+                1298,
+                643,
+                2216,
+                1172
+            ],
+            "block_id": 5,
+            "block_order": 6,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    1298.0,
+                    643.0
+                ],
+                [
+                    2216.0,
+                    643.0
+                ],
+                [
+                    2216.0,
+                    1172.0
+                ],
+                [
+                    1298.0,
+                    1172.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "74",
+            "block_bbox": [
+                220,
+                3204,
+                270,
+                3244
+            ],
+            "block_id": 6,
+            "block_order": null,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    220.0,
+                    3204.0
+                ],
+                [
+                    270.0,
+                    3204.0
+                ],
+                [
+                    270.0,
+                    3244.0
+                ],
+                [
+                    220.0,
+                    3244.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                327,
+                3206,
+                1100,
+                3245
+            ],
+            "block_id": 7,
+            "block_order": null,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    3206.0
+                ],
+                [
+                    1100.0,
+                    3206.0
+                ],
+                [
+                    1100.0,
+                    3245.0
+                ],
+                [
+                    327.0,
+                    3245.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8594284057617188,
+                "coordinate": [
+                    321,
+                    159,
+                    1394,
+                    223
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        321.0,
+                        159.0
+                    ],
+                    [
+                        1394.0,
+                        159.0
+                    ],
+                    [
+                        1394.0,
+                        223.0
+                    ],
+                    [
+                        321.0,
+                        223.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.936189591884613,
+                "coordinate": [
+                    320,
+                    239,
+                    1232,
+                    660
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        320.0,
+                        239.0
+                    ],
+                    [
+                        1232.0,
+                        239.0
+                    ],
+                    [
+                        1232.0,
+                        660.0
+                    ],
+                    [
+                        320.0,
+                        660.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9353377819061279,
+                "coordinate": [
+                    319,
+                    695,
+                    1231,
+                    961
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        319.0,
+                        695.0
+                    ],
+                    [
+                        1231.0,
+                        695.0
+                    ],
+                    [
+                        1231.0,
+                        961.0
+                    ],
+                    [
+                        319.0,
+                        961.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9479053616523743,
+                "coordinate": [
+                    320,
+                    999,
+                    1246,
+                    1520
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        320.0,
+                        999.0
+                    ],
+                    [
+                        1246.0,
+                        999.0
+                    ],
+                    [
+                        1246.0,
+                        1520.0
+                    ],
+                    [
+                        320.0,
+                        1520.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9418236017227173,
+                "coordinate": [
+                    1297,
+                    240,
+                    2193,
+                    606
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        1297.0,
+                        240.0
+                    ],
+                    [
+                        2193.0,
+                        240.0
+                    ],
+                    [
+                        2193.0,
+                        606.0
+                    ],
+                    [
+                        1297.0,
+                        606.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9470524787902832,
+                "coordinate": [
+                    1298,
+                    643,
+                    2216,
+                    1172
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        1298.0,
+                        643.0
+                    ],
+                    [
+                        2216.0,
+                        643.0
+                    ],
+                    [
+                        2216.0,
+                        1172.0
+                    ],
+                    [
+                        1298.0,
+                        1172.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7091019749641418,
+                "coordinate": [
+                    220,
+                    3204,
+                    270,
+                    3244
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        220.0,
+                        3204.0
+                    ],
+                    [
+                        270.0,
+                        3204.0
+                    ],
+                    [
+                        270.0,
+                        3244.0
+                    ],
+                    [
+                        220.0,
+                        3244.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8048065900802612,
+                "coordinate": [
+                    327,
+                    3206,
+                    1100,
+                    3245
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        3206.0
+                    ],
+                    [
+                        1100.0,
+                        3206.0
+                    ],
+                    [
+                        1100.0,
+                        3245.0
+                    ],
+                    [
+                        327.0,
+                        3245.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

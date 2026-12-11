@@ -1,0 +1,950 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p115.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Q: Sale of Shares",
+            "block_bbox": [
+                320,
+                156,
+                765,
+                216
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    156.0
+                ],
+                [
+                    765.0,
+                    156.0
+                ],
+                [
+                    765.0,
+                    216.0
+                ],
+                [
+                    320.0,
+                    216.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Due to potential market sensitivity, no estimate for NatWest share sale income is included in the HM Treasury Estimate in advance of it being eartnt. The 2024-25 budget figure is therefore income to 31 October, as included at Supplementary, with the variance relating to sales in the remainder of the financial year.",
+            "block_bbox": [
+                317,
+                231,
+                1213,
+                651
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    231.0
+                ],
+                [
+                    1213.0,
+                    231.0
+                ],
+                [
+                    1213.0,
+                    651.0
+                ],
+                [
+                    317.0,
+                    651.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Y: Pool Reinsurance Company\nLimited “Pool Re”",
+            "block_bbox": [
+                1296,
+                155,
+                2082,
+                275
+            ],
+            "block_id": 2,
+            "block_order": 3,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    1296.0,
+                    155.0
+                ],
+                [
+                    2082.0,
+                    155.0
+                ],
+                [
+                    2082.0,
+                    275.0
+                ],
+                [
+                    1296.0,
+                    275.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "X: National Wealth Fund\nSee above.",
+            "block_bbox": [
+                317,
+                690,
+                961,
+                820
+            ],
+            "block_id": 3,
+            "block_order": 4,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    690.0
+                ],
+                [
+                    961.0,
+                    690.0
+                ],
+                [
+                    961.0,
+                    820.0
+                ],
+                [
+                    317.0,
+                    820.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Pool Re's Capital AME budget provided for a net purchase of debt and equity securities of £86m. This was based on forecasted cash requirements, with variances arising from factors such as the performance of Pool Re's investment fund. The final outturn was £33 million of income, reflecting a net sales position rather than a net purchase.",
+            "block_bbox": [
+                1293,
+                287,
+                2198,
+                765
+            ],
+            "block_id": 4,
+            "block_order": 5,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    1293.0,
+                    287.0
+                ],
+                [
+                    2198.0,
+                    287.0
+                ],
+                [
+                    2198.0,
+                    765.0
+                ],
+                [
+                    1293.0,
+                    765.0
+                ]
+            ]
+        },
+        {
+            "block_label": "figure_title",
+            "block_content": "SOPS2 Reconciliation of outturn to net operating expenditure (in £000's)",
+            "block_bbox": [
+                319,
+                866,
+                1869,
+                1014
+            ],
+            "block_id": 5,
+            "block_order": null,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    866.0
+                ],
+                [
+                    1869.0,
+                    866.0
+                ],
+                [
+                    1869.0,
+                    1014.0
+                ],
+                [
+                    319.0,
+                    1014.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>Item</td><td>Note</td><td>Outturn total 2024-25</td><td>Prior Year Outturn Total 2023-24</td></tr><tr><td>Total Resource outturn</td><td>SOPS 1.1</td><td>34,945,999</td><td>38,547,157</td></tr><tr><td>Add: Capital Provisions</td><td></td><td>117,734</td><td>111,908</td></tr><tr><td>Non-budget Commitments</td><td></td><td>1,277,467</td><td>-</td></tr><tr><td>Capital grants distributed</td><td></td><td>455,667</td><td></td></tr><tr><td>Capital Research</td><td></td><td>190</td><td>467</td></tr><tr><td>Call of Guarantees</td><td></td><td>1,059</td><td>12</td></tr><tr><td>Total</td><td></td><td>1,852,317</td><td>112,387</td></tr><tr><td>Less: Income payable to the Consolidated Fund</td><td></td><td>(264,626)</td><td>(214,641)</td></tr><tr><td>Total</td><td></td><td>(264,626)</td><td>(214,641)</td></tr><tr><td>Net Operating Expenditure in Consolidated Statement of Comprehensive Net Expenditure</td><td>SoCNE</td><td>36,533,490</td><td>38,444,903</td></tr></table>",
+            "block_bbox": [
+                323,
+                1024,
+                2226,
+                1872
+            ],
+            "block_id": 6,
+            "block_order": null,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    323.0,
+                    1024.0
+                ],
+                [
+                    2226.0,
+                    1024.0
+                ],
+                [
+                    2226.0,
+                    1872.0
+                ],
+                [
+                    323.0,
+                    1872.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "HM Treasury uses one system to plan and track spending (the budgeting framework) and another system for official financial reporting (IFRS). These two systems work in similar ways, but there are some important differences between them, because of this, we provide a reconciliation that helps show how the spending figures in our budget reports match up with the numbers in our financial statements. This makes it clear how the money we plan to spend compares to what is reported in our annual accounts. Some examples of this are included below:",
+            "block_bbox": [
+                316,
+                1920,
+                1227,
+                2709
+            ],
+            "block_id": 7,
+            "block_order": 6,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    316.0,
+                    1920.0
+                ],
+                [
+                    1227.0,
+                    1920.0
+                ],
+                [
+                    1227.0,
+                    2709.0
+                ],
+                [
+                    316.0,
+                    2709.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Capital grants are accounted for as expenditure in the financial statements but are budgeted for as CDEL. The capital grants arising from provisions are Help to Buy ISA bonus payments which are charged against Capital AME within the SOPS capital outturn.",
+            "block_bbox": [
+                315,
+                2746,
+                1234,
+                2962
+            ],
+            "block_id": 8,
+            "block_order": 7,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    315.0,
+                    2746.0
+                ],
+                [
+                    1234.0,
+                    2746.0
+                ],
+                [
+                    1234.0,
+                    2962.0
+                ],
+                [
+                    315.0,
+                    2962.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "",
+            "block_bbox": [
+                1294,
+                1925,
+                2173,
+                2088
+            ],
+            "block_id": 9,
+            "block_order": 8,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    1294.0,
+                    1925.0
+                ],
+                [
+                    2173.0,
+                    1925.0
+                ],
+                [
+                    2173.0,
+                    2088.0
+                ],
+                [
+                    1294.0,
+                    2088.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "When HM Treasury issues a financial guarantee (a promise to pay if certain events happen), the expected cost is included in the budget as Resource Annually Managed Expenditure (Resource AME) and shown as expenditure in the financial statement at that time. If the guarantee is actually needed and the government has to pay out (the guarantee is “called”), the earlier cost in Resource AME is cancelled, and the actual payment is recorded as Capital AME instead.",
+            "block_bbox": [
+                1292,
+                2122,
+                2229,
+                2755
+            ],
+            "block_id": 10,
+            "block_order": 9,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    1292.0,
+                    2122.0
+                ],
+                [
+                    2229.0,
+                    2122.0
+                ],
+                [
+                    2229.0,
+                    2755.0
+                ],
+                [
+                    1292.0,
+                    2755.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Income payable to the Consolidated\nFund $ ^{66} $ does not appear within the\nbudgetary framework but is accounted",
+            "block_bbox": [
+                1293,
+                2788,
+                2163,
+                2953
+            ],
+            "block_id": 11,
+            "block_order": 10,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    1293.0,
+                    2788.0
+                ],
+                [
+                    2163.0,
+                    2788.0
+                ],
+                [
+                    2163.0,
+                    2953.0
+                ],
+                [
+                    1293.0,
+                    2953.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "66 The Consolidated Fund is where most public money is held and from where it is distributed, under the authority of Parliament, to fund government activities.",
+            "block_bbox": [
+                317,
+                3053,
+                2153,
+                3137
+            ],
+            "block_id": 12,
+            "block_order": null,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    3053.0
+                ],
+                [
+                    2153.0,
+                    3053.0
+                ],
+                [
+                    2153.0,
+                    3137.0
+                ],
+                [
+                    317.0,
+                    3137.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "114",
+            "block_bbox": [
+                217,
+                3203,
+                272,
+                3245
+            ],
+            "block_id": 13,
+            "block_order": null,
+            "group_id": 13,
+            "block_polygon_points": [
+                [
+                    217.0,
+                    3203.0
+                ],
+                [
+                    272.0,
+                    3203.0
+                ],
+                [
+                    272.0,
+                    3245.0
+                ],
+                [
+                    217.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                326,
+                3204,
+                1102,
+                3247
+            ],
+            "block_id": 14,
+            "block_order": null,
+            "group_id": 14,
+            "block_polygon_points": [
+                [
+                    326.0,
+                    3204.0
+                ],
+                [
+                    1102.0,
+                    3204.0
+                ],
+                [
+                    1102.0,
+                    3247.0
+                ],
+                [
+                    326.0,
+                    3247.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8593238592147827,
+                "coordinate": [
+                    320,
+                    156,
+                    765,
+                    216
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        320.0,
+                        156.0
+                    ],
+                    [
+                        765.0,
+                        156.0
+                    ],
+                    [
+                        765.0,
+                        216.0
+                    ],
+                    [
+                        320.0,
+                        216.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9503931403160095,
+                "coordinate": [
+                    317,
+                    231,
+                    1213,
+                    651
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        317.0,
+                        231.0
+                    ],
+                    [
+                        1213.0,
+                        231.0
+                    ],
+                    [
+                        1213.0,
+                        651.0
+                    ],
+                    [
+                        317.0,
+                        651.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8725744485855103,
+                "coordinate": [
+                    1296,
+                    155,
+                    2082,
+                    275
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        1296.0,
+                        155.0
+                    ],
+                    [
+                        2082.0,
+                        155.0
+                    ],
+                    [
+                        2082.0,
+                        275.0
+                    ],
+                    [
+                        1296.0,
+                        275.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.40741705894470215,
+                "coordinate": [
+                    317,
+                    690,
+                    961,
+                    820
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        317.0,
+                        690.0
+                    ],
+                    [
+                        961.0,
+                        690.0
+                    ],
+                    [
+                        961.0,
+                        820.0
+                    ],
+                    [
+                        317.0,
+                        820.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9528856873512268,
+                "coordinate": [
+                    1293,
+                    287,
+                    2198,
+                    765
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        1293.0,
+                        287.0
+                    ],
+                    [
+                        2198.0,
+                        287.0
+                    ],
+                    [
+                        2198.0,
+                        765.0
+                    ],
+                    [
+                        1293.0,
+                        765.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "figure_title",
+                "score": 0.8909268379211426,
+                "coordinate": [
+                    319,
+                    866,
+                    1869,
+                    1014
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        319.0,
+                        866.0
+                    ],
+                    [
+                        1869.0,
+                        866.0
+                    ],
+                    [
+                        1869.0,
+                        1014.0
+                    ],
+                    [
+                        319.0,
+                        1014.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9756365418434143,
+                "coordinate": [
+                    323,
+                    1024,
+                    2226,
+                    1872
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        323.0,
+                        1024.0
+                    ],
+                    [
+                        2226.0,
+                        1024.0
+                    ],
+                    [
+                        2226.0,
+                        1872.0
+                    ],
+                    [
+                        323.0,
+                        1872.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9516736268997192,
+                "coordinate": [
+                    316,
+                    1920,
+                    1227,
+                    2709
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        316.0,
+                        1920.0
+                    ],
+                    [
+                        1227.0,
+                        1920.0
+                    ],
+                    [
+                        1227.0,
+                        2709.0
+                    ],
+                    [
+                        316.0,
+                        2709.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9470817446708679,
+                "coordinate": [
+                    315,
+                    2746,
+                    1234,
+                    2962
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        315.0,
+                        2746.0
+                    ],
+                    [
+                        1234.0,
+                        2746.0
+                    ],
+                    [
+                        1234.0,
+                        2962.0
+                    ],
+                    [
+                        315.0,
+                        2962.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9352790713310242,
+                "coordinate": [
+                    1294,
+                    1925,
+                    2173,
+                    2088
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        1294.0,
+                        1925.0
+                    ],
+                    [
+                        2173.0,
+                        1925.0
+                    ],
+                    [
+                        2173.0,
+                        2088.0
+                    ],
+                    [
+                        1294.0,
+                        2088.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9642247557640076,
+                "coordinate": [
+                    1292,
+                    2122,
+                    2229,
+                    2755
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        1292.0,
+                        2122.0
+                    ],
+                    [
+                        2229.0,
+                        2122.0
+                    ],
+                    [
+                        2229.0,
+                        2755.0
+                    ],
+                    [
+                        1292.0,
+                        2755.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9349073767662048,
+                "coordinate": [
+                    1293,
+                    2788,
+                    2163,
+                    2953
+                ],
+                "order": 10,
+                "polygon_points": [
+                    [
+                        1293.0,
+                        2788.0
+                    ],
+                    [
+                        2163.0,
+                        2788.0
+                    ],
+                    [
+                        2163.0,
+                        2953.0
+                    ],
+                    [
+                        1293.0,
+                        2953.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.9073817133903503,
+                "coordinate": [
+                    317,
+                    3053,
+                    2153,
+                    3137
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        317.0,
+                        3053.0
+                    ],
+                    [
+                        2153.0,
+                        3053.0
+                    ],
+                    [
+                        2153.0,
+                        3137.0
+                    ],
+                    [
+                        317.0,
+                        3137.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7467976808547974,
+                "coordinate": [
+                    217,
+                    3203,
+                    272,
+                    3245
+                ],
+                "order": 11,
+                "polygon_points": [
+                    [
+                        217.0,
+                        3203.0
+                    ],
+                    [
+                        272.0,
+                        3203.0
+                    ],
+                    [
+                        272.0,
+                        3245.0
+                    ],
+                    [
+                        217.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8187156319618225,
+                "coordinate": [
+                    326,
+                    3204,
+                    1102,
+                    3247
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        326.0,
+                        3204.0
+                    ],
+                    [
+                        1102.0,
+                        3204.0
+                    ],
+                    [
+                        1102.0,
+                        3247.0
+                    ],
+                    [
+                        326.0,
+                        3247.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

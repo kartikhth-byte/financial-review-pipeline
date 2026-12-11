@@ -1,0 +1,186 @@
+{
+ "case": {
+  "id": "T07",
+  "type": "Narrative",
+  "prompt": "Why were prior periods restated in the net expenditure statement?",
+  "expect": {
+   "terms": [
+    "input data",
+    "valuation",
+    "equity investments"
+   ],
+   "cites_page": 143
+  },
+  "source": "gold P143-FN72"
+ },
+ "record": {
+  "question": "Why were prior periods restated in the net expenditure statement?",
+  "model": "claude-opus-5-5",
+  "status": "VERIFIED",
+  "answer": {
+   "answer": "Prior periods in the Consolidated Statement of Comprehensive Net Expenditure (SoCNE) were restated because of a change in the input data used to value HM Treasury's equity investments. This is footnote 72 on physical PDF page 143, which points to Note 27 (Prior period restatements).\n\nNote 27 (physical PDF page 215) explains the change:\n- **How the investments are valued:** HM Treasury values its unlisted equity investments, including the Bank of England, using the adjusted net asset value method as a stand-in for fair value.\n- **Earlier method:** In prior years, one input to that valuation was the Bank's holdings of British Government securities measured at amortised cost.\n- **What changed:** In 2024-25, HM Treasury decided that UK-adopted international accounting standards require that input to be the market-based fair value instead. The Bank discloses this figure separately in its financial statements. Note 27 says the aim is to bring the underlying fair values into the valuation.\n- **What was restated:** As a result, the prior-year comparative at 31 March 2024 for the investment in the Bank of England was restated.\n\nNote 27 also says the adjustment has the same impact on the core department. The report doesn't give any other reason for this restatement. I haven't included the amounts of the adjustment because the question didn't need them.",
+   "claims": [
+    {
+     "statement": "Footnote 72 to the SoCNE states that prior periods have been restated due to a change in the input data for the valuation of equity investments, referring to Note 27.",
+     "kind": "qualitative",
+     "sources": [
+      "text_section:143:2681f9a6a680c38c"
+     ]
+    },
+    {
+     "statement": "Note 27 explains that the Bank of England valuation input for its British Government securities changed from amortised cost to market-based fair value, as HM Treasury determined UK-adopted international accounting standards require, so the 31 March 2024 comparative for the Bank of England investment was restated.",
+     "kind": "qualitative",
+     "sources": [
+      "text_section:215:a1d4e03a563626e4"
+     ]
+    }
+   ],
+   "abstained": false
+  },
+  "verification": [
+   {
+    "statement": "Footnote 72 to the SoCNE states that prior periods have been restated due to a change in the input data for the valuation of equity investments, referring to No",
+    "kind": "qualitative",
+    "problems": [],
+    "ok": true
+   },
+   {
+    "statement": "Note 27 explains that the Bank of England valuation input for its British Government securities changed from amortised cost to market-based fair value, as HM Tr",
+    "kind": "qualitative",
+    "problems": [],
+    "ok": true
+   }
+  ],
+  "tool_trace": [
+   {
+    "tool": "search",
+    "input": {
+     "query": "prior period restatement Statement of Comprehensive Net Expenditure restated"
+    },
+    "output": {
+     "results": [
+      {
+       "chunk_id": "text_section:143:2681f9a6a680c38c",
+       "kind": "text_section",
+       "page": 143,
+       "source_ref": "PDF page 143",
+       "text": "[Accountability Report | PDF page 143 (printed 142)]\nConsolidated Statement of Comprehensive Net Expenditure (SoCNE) for the period ended 31 March 2025\nThe notes on pages 147 to 215 and Annex C form part of these accounts.\n72 Prior periods have been restated due to a change in the input data for the valuation of our equity investments. See also Note 27 - Prior period restatements.\n142\nHM Treasury Annual Report & Accounts 2024-25"
+      },
+      {
+       "chunk_id": "email_message:M3:f4c3a85b35c55a9a",
+       "kind": "email_message",
+       "page": null,
+       "source_ref": "email M3 sent 2026-12-03T11:30:00+05:30",
+       "text": "Email M3 (message 3 of 3, LATEST) | sent 2026-12-03T11:30:00+05:30 | from Finance Review Lead <finance.review@example.invalid> | to Analysis Team <analysis@example.invalid> | subject RE: Finance review | HM Treasury 2024-25 annual accounts\nHi team,\n\nPlease prepare the finance review using the attached HM Treasury Annual Report and Accounts for the year ended 31 March 2025 (Financial.pdf). For our internal review, use the Departmental Group figures, not the Core Department and Agencies figures. Use the restated 2023-24 comparatives where the report identifies them. My earlier request to use the core-only figures is withdrawn.\n\nThe review must answer these questions from the conversation and attachment:\n\nQ1. Confirm the reporting period, the final reporting scope and the comparative basis. What earlier instruction was superseded?\nQ2. From the at-a-glance visual, identify GDP growth, CPI inflation and total managed expenditure for 2024-25. Preserve the units and distinguish them from GDP per capita growth.\nQ3. From the Consolidated Statement of Comprehensive Net Expenditure, report Group total net expenditure after tax for 2024-25 and restated 2023-24. Calculate the absolute and percentage change, using the prior year as denominator. Explain the restatement footnote without speculating.\nQ4. From the Consolidated Statement of Financial Position, report Group total assets, current liabilities, non-current liabilities and assets less liabilities at 31 March 2025. Reconcile the net "
+      },
+      {
+       "chunk_id": "text_section:215:a1d4e03a563626e4",
+       "kind": "text_section",
+       "page": 215,
+       "source_ref": "PDF page 215",
+       "text": "[Financial Statements | PDF page 215 (printed 214) | 27. Prior period restatements]\n27. Prior period restatements\nAs per our accounting policies the adjusted net asset value method has been used as a proxy for fair value in the valuation of HM Treasury's unlisted equity investments, which includes the Bank of England. This is because the underlying assets of each entity are held at fair value with reference to either the market value or, when this is not available, discounted cashflows. The prior year comparative as of 31 March 2024 for the valuation of HM Treasury's investment in the Bank of England has been restated. The valuation methodology in prior years used an amortised cost valuation for the Bank's holdings of British Government securities listed on UK exchange. This is used as an input into the adjusted net asset value, reflecting the Bank's expected cash flows from holding the assets until maturity.\nIn 2024-25, HM Treasury determined that UK-adopted international accounting standards required this input to the adjusted net asset value to use a market-based fair value amount (disclosed separately in the Bank's financial statements), instead of the amortised cost-based carrying value on the Bank's statement of financial position. This is required to bring the underlying fair values into the valuation in accordance with the measurement objective.\nThe effect of this adjustment is disclosed below:\n^{} Same impact on core department.\n214\nHM Treasury Annual Report & Accoun"
+      },
+      {
+       "chunk_id": "text_section:146:f8e36353b14b9d7f",
+       "kind": "text_section",
+       "page": 146,
+       "source_ref": "PDF page 146",
+       "text": "[Financial Statements | PDF page 146 (printed 145) | Core Treasury and Agencies]\nFinancial Statements\nConsolidated Statement of Changes in Taxpayers' Equity (SoCTE) for the period ended 31 March 2025\nCore Treasury and Agencies\nThe notes on pages 147 to 215 and Annex C form part of these accounts.\n78 Prior periods have been restated due to a change in the input data for the valuation of our equity investments. See also Note 27 - Prior period restatements.\nHM Treasury Annual Report & Accounts 2024-25\n145"
+      },
+      {
+       "chunk_id": "text_section:144:7f959633d83c14f2",
+       "kind": "text_section",
+       "page": 144,
+       "source_ref": "PDF page 144",
+       "text": "[Financial Statements | PDF page 144 (printed 143) | James Bowler CB]\nFinancial Statements\nConsolidated Statement of Financial Position (SoFP) as at 31 March 2025\nThe notes on pages 147 to 215 and Annex C form part of these accounts.\nJames Bowler CB\nPermanent Secretary\n17 July 2025\n73 The figures for group loans and investment securities in 2023-24 has been restated to transfer an additional £248m from non-current assets to current assets. Prior periods have been restated due to a change in the input data for the valuation of our equity investments. See also Note 27 - Prior period restatements.\nHM Treasury Annual Report & Accounts 2024-25\n143"
+      },
+      {
+       "chunk_id": "text_section:152:1b8212be9a49c04c",
+       "kind": "text_section",
+       "page": 152,
+       "source_ref": "PDF page 152",
+       "text": "[Financial Statements | PDF page 152 (printed 151) | Consolidated Statement of Financial Position (SoFP) as at 31 March 2025 Group]\nFinancial Statements\nConsolidated Statement of Financial Position (SoFP) as at 31 March 2025 Group\nTrade and other receivables related to the accrued premium income (£53m) are reclassified as insurance contract liabilities.\nReinsurance assets (£47m), which is the unearned premium reserve for commercial insurance agreements are reclassified as reinsurance contract liabilities.\nUnearned reinsurance premiums (£119m) are reclassified as insurance contract liabilities.\nTrade and other payables related to reinsurance creditors (£53m) are reclassified as reinsurance contract liabilities.\nIFRS 17 requires insurance contract assets and liabilities to be measured on a discounted basis, reflecting the time value of money. The application of this requirement has resulted in a time value adjustment of £49 million to the payable to the consolidated fund.\nThe general fund has increased by £11m to reflect the increase in CFERs payable to the Consolidated Fund in respect of money earned by HM Treasury through the Retrocession Agreement (See core below). This passes through reserves, and at group level does not offset against eliminating intra-group revenue from the Retrocession Agreement.\nComprehensive Net Expenditure (SoCNE) for the period ended 31 March 2025 Core\n£218m previously presented as other operating income (Fees and charges) are now classified as Insur"
+      },
+      {
+       "chunk_id": "text_section:4:893453b5a7f6a5aa",
+       "kind": "text_section",
+       "page": 4,
+       "source_ref": "PDF page 4",
+       "text": "[Front matter | PDF page 4 (printed 3) | Contents]\nContents\nForeword by the Treasury Lords Minister 4 HM Treasury at a glance 6 Statement by the Permanent Secretary 7 Performance Report 11 Overview 12 Financial Review 45 Accountability Report 55 Corporate governance report 56 Statement of Accounting Officer's responsibilities 81 Remuneration and staff report 83 Parliamentary Accountability and Audit Report 106 Other parliamentary accountability disclosures 117 The Certificate and Report of the Comptroller and Auditor General to the House of Commons 125 Financial Statements 141 Consolidated Statement of Comprehensive Net Expenditure (SoCNE) 142 Consolidated Statement of Financial Position (SoFP) 143 Consolidated Statement of Changes in Taxpayers' Equity (SoCTE) 144 Consolidated Statement of Changes in Taxpayers' Equity (SoCTE) 145 Consolidated Statement of Cashflows (SoCF) 146 Notes to the Resource Accounts 147 Annexes 217 Annex A: Additional spending data 218 Annex B: Sustainability 223 Annex C: UKAR Retirements benefit assets and obligations - 2024-25 230 Trust Statement 237 Foreword to the Trust Statement 238 The Certificate and Report of the Comptroller and Auditor General to the House of Commons 241 Statement of Revenue and Expenditure 246 Statement of Financial Position 246 Statement of Cash Flows 247 A: Reconciliation of net cash flow to movement in net funds 247 Notes to the Trust Statement 248 Annex A: Accounts direction given by HM Treasury in accordance with section"
+      },
+      {
+       "chunk_id": "table_row:152:9193f4d824dd90a6",
+       "kind": "table_row",
+       "page": 152,
+       "source_ref": "PDF page 152, table p152_t2, row 'Net comprehensive expenditure for the year'",
+       "text": "[Financial Statements | HM Treasury (Departmental resource accounts) | PDF page 152 | table: Core | unit: GBP million]\nRow: Net comprehensive expenditure for the year\nAs stated under IFRS 4: (261)\nAdjustments: (60)\nAs restated under IFRS 17: (321)"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "get_email_thread",
+    "input": {},
+    "output": {
+     "messages": [
+      {
+       "msg_key": "M1",
+       "order": 1,
+       "sent": "2026-12-01T04:30:00+00:00",
+       "from": "Finance Review Lead <finance.review@example.invalid>",
+       "to": "Finance Analyst <analyst@example.invalid>",
+       "subject": "Finance review | HM Treasury 2024-25 annual accounts",
+       "body": "Please prepare an initial review using the Core Department and Agencies figures. I will confirm the final scope and deadline in a follow-up. The review will help us compare year-on-year results and understand the financial risks. We must not confuse estimates, actual outturn, assets, liabilities or audit findings.",
+       "is_latest": false
+      },
+      {
+       "msg_key": "M2",
+       "order": 2,
+       "sent": "2026-12-02T08:30:00+00:00",
+       "from": "Finance Analyst <analyst@example.invalid>",
+       "to": "Finance Review Lead <finance.review@example.invalid>",
+       "subject": "RE: Finance review | HM Treasury 2024-25 annual accounts",
+       "body": "I have the annual accounts ready for review. The document includes charts, comparative financial statements, rotated expenditure tables and audit commentary. I will check the exact Group and Core columns separately. Could you confirm which scope and comparator we should use? No completed internal reconciliation or signed approval has been received.",
+       "is_latest": false
+      },
+      {
+       "msg_key": "M3",
+       "order": 3,
+       "sent": "2026-12-03T06:00:00+00:00",
+       "from": "Finance Review Lead <finance.review@example.invalid>",
+       "to": "Analysis Team <analysis@example.invalid>",
+       "subject": "RE: Finance review | HM Treasury 2024-25 annual accounts",
+       "body": "Hi team,\n\nPlease prepare the finance review using the attached HM Treasury Annual Report and Accounts for the year ended 31 March 2025 (Financial.pdf). For our internal review, use the Departmental Group figures, not the Core Department and Agencies figures. Use the restated 2023-24 comparatives where the report identifies them. My earlier request to use the core-only figures is withdrawn.\n\nThe review must answer these questions from the conversation and attachment:\n\nQ1. Confirm the reporting period, the final reporting scope and the comparative basis. What earlier instruction was superseded?\nQ2. From the at-a-glance visual, identify GDP growth, CPI inflation and total managed expenditure for 2024-25. Preserve the units and distinguish them from GDP per capita growth.\nQ3. From the Consolidated Statement of Comprehensive Net Expenditure, report Group total net expenditure after tax for 2024-25 and restated 2023-24. Calculate the absolute and percentage change, using the prior year as denominator. Explain the restatement footnote without speculating.\nQ4. From the Consolidated Statement of Financial Position, report Group total assets, current liabilities, non-current liabilities and assets less liabilities at 31 March 2025. Reconcile the net figure arithmetically. Keep the signs and units correct.\nQ5. Compare the Group total assets shown in Figure 2 with the exact financial-statement amounts for both years. Explain the rounding difference. Do not treat the rounded graphic as an exact ledger.\nQ6. From the rotated Statement of Outturn summary table, give total budget and non-budget expenditure: total outturn, total estimate and total saving/(excess) for 2024-25. Preserve the table's original unit and column meaning.\nQ7. What is the auditor's opinion on the financial statements, and which two key audit matters were added compared with the prior year? Distinguish an identified audit risk from an established misstatement.\nQ8. Identify the public correspondence email printed on the final page of the supplied attachment, with its physical PDF page number.\nQ9. What is the internal review deadline, what is still missing, and can the system conclude that our internal review is approved?\n\nPlease give every material statement a precise source reference: email message/date or original PDF page, and for table or visual figures the row, column, label or region. State if anything is not supported. I need a concise, accurate review, not a generic report summary.\n\nFor Q9, the internal deadline is 8 December 2026, 16:00 IST. No signed internal approval or completed reconciliation has been provided in this thread. Please do not claim that the review is approved.\n\nRegards,\nFinance Review Lead",
+       "is_latest": true
+      }
+     ],
+     "note": "later messages supersede earlier instructions"
+    }
+   }
+  ],
+  "calculations": [],
+  "attempt_paths": [
+   "answers_raw/579b34d0de6aab1a/21619e903355486fa2a9c221a975327e",
+   "answers_raw/579b34d0de6aab1a/f7bf7e81691e4699b497a6565da63a0e"
+  ],
+  "verification_scope": "Mechanical source/value checks only; qualitative entailment and complete prose coverage are not established.",
+  "steps": 2,
+  "seconds": 9.2,
+  "usage": {
+   "in": 9965,
+   "out": 898
+  },
+  "session_id": "tests-38778f-T07",
+  "request_id": "tests-38778f-T07",
+  "context_turns": 0,
+  "context_dropped_changed_data": 0,
+  "corpus_fp": "5915f50a7a19295f"
+ },
+ "pass": true,
+ "checks": [
+  "'input data': found",
+  "'valuation': found",
+  "'equity investments': found",
+  "cites p143: yes"
+ ]
+}

@@ -1,0 +1,706 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p194.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "Financial Statements",
+            "block_bbox": [
+                1793,
+                48,
+                2153,
+                90
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    1793.0,
+                    48.0
+                ],
+                [
+                    2153.0,
+                    48.0
+                ],
+                [
+                    2153.0,
+                    90.0
+                ],
+                [
+                    1793.0,
+                    90.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Where premiums are due over the life of the guarantee (either in addition to or instead of up-front premiums), these are recognised progressively as fee receivables and corresponding fee income in a pattern which materially reflects the benefit of the beneficiary's continuing to enjoy credit as a consequence of that credit being under guarantee. This reflects the amount of credit risk to which the issuer is subject over time, as implied by the drawdown profile or outstanding loan balance on the guaranteed instrument. Depending on the fee terms and payment profile, this pattern may be approximated by recognition of income over the period of the guarantee on a cash basis, where this is not materially different from the pattern in which fees are earned.",
+            "block_bbox": [
+                350,
+                193,
+                2180,
+                714
+            ],
+            "block_id": 1,
+            "block_order": 1,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    350.0,
+                    193.0
+                ],
+                [
+                    2180.0,
+                    193.0
+                ],
+                [
+                    2180.0,
+                    714.0
+                ],
+                [
+                    350.0,
+                    714.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "In relation to the respective portfolios of guarantees held by HM Treasury and the NWF:",
+            "block_bbox": [
+                351,
+                731,
+                2022,
+                838
+            ],
+            "block_id": 2,
+            "block_order": 2,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    351.0,
+                    731.0
+                ],
+                [
+                    2022.0,
+                    731.0
+                ],
+                [
+                    2022.0,
+                    838.0
+                ],
+                [
+                    351.0,
+                    838.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "- Guarantees issued under the UK Guarantees Scheme $ ^{92} $ have been fully drawn down: all bonds which are subject to existing guarantees have been issued, and new guarantees are no longer being issued. The initial guarantee liability at fair value is measured at the amount of up-front arrangement fees, which represent the up-front premiums on the guarantees issued. Infrastructure project companies make regular payments as a fixed percentage of the outstanding loan balance. Fee receivables are progressively recognised as these fees are earned, and income correspondingly recognised to reflect the degree of credit risk held by HM Treasury at any particular time. For each of the remaining guarantees, total future expected claims exceed the initial guarantee liability, so the guarantee liabilities are subsequently measured at the value of the loss allowance.",
+            "block_bbox": [
+                353,
+                858,
+                2174,
+                1432
+            ],
+            "block_id": 3,
+            "block_order": 3,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    353.0,
+                    858.0
+                ],
+                [
+                    2174.0,
+                    858.0
+                ],
+                [
+                    2174.0,
+                    1432.0
+                ],
+                [
+                    353.0,
+                    1432.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "- Guarantees continue to be issued under the Mortgage Guarantee Scheme (MGS)\n2021. Lenders are invoiced for the full fee due upon HM Treasury's issuing each batch of guarantees. These charges represent the up-front premium on the guarantees issued, so the initial guarantee liability at fair value is measured at the fee charged. The guarantee liability is then reduced by the cumulative amount of income recognised in accordance with the principles of IFRS 15 Revenue from Contracts with Customers. This fee income is recognised on a straight-line basis over the period of the guarantee (seven years). Total future expected claims are estimated to be immaterial and lower than the carrying value of MGS guarantee liabilities, so no loss allowance is recognised.",
+            "block_bbox": [
+                352,
+                1448,
+                2178,
+                1974
+            ],
+            "block_id": 4,
+            "block_order": 4,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    352.0,
+                    1448.0
+                ],
+                [
+                    2178.0,
+                    1448.0
+                ],
+                [
+                    2178.0,
+                    1974.0
+                ],
+                [
+                    352.0,
+                    1974.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Guarantees issued by the NWF $ ^{93} $ are subject to ongoing variable fees covering both undrawn commitments and drawn guarantees. Since no up-front premium is received, the initial guarantee liability measured at fair value is £nil – consequently, the guarantee liabilities are all subsequently measured at the value of the loss allowance representing total future expected claims. The fees received over the period of the guarantee vary in proportion to the amount of the guarantee facility drawn down by the beneficiary. Fee receivables and income are progressively recognised on a cash basis, since this is not materially different from the pattern in which fees are earned by the NWF's taking on the variable amount of credit risk over time.",
+            "block_bbox": [
+                352,
+                1988,
+                2178,
+                2511
+            ],
+            "block_id": 5,
+            "block_order": 5,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    352.0,
+                    1988.0
+                ],
+                [
+                    2178.0,
+                    1988.0
+                ],
+                [
+                    2178.0,
+                    2511.0
+                ],
+                [
+                    352.0,
+                    2511.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "No fee is charged on the Sovereign Infrastructure Guarantee (SIG) issued by HM Treasury to the NWF. Total future claims under the SIG are expected to be immaterial, so no loss allowance is recognised and the value of the guarantee liability is £nil.",
+            "block_bbox": [
+                353,
+                2526,
+                2081,
+                2740
+            ],
+            "block_id": 6,
+            "block_order": 6,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    353.0,
+                    2526.0
+                ],
+                [
+                    2081.0,
+                    2526.0
+                ],
+                [
+                    2081.0,
+                    2740.0
+                ],
+                [
+                    353.0,
+                    2740.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "92 Issued by HM Treasury and managed by the NWF",
+            "block_bbox": [
+                318,
+                3055,
+                1170,
+                3097
+            ],
+            "block_id": 7,
+            "block_order": null,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    3055.0
+                ],
+                [
+                    1170.0,
+                    3055.0
+                ],
+                [
+                    1170.0,
+                    3097.0
+                ],
+                [
+                    318.0,
+                    3097.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "93 Not including UK Guarantee Scheme contracts the NWF manages on behalf of HM Treasury.",
+            "block_bbox": [
+                319,
+                3095,
+                1841,
+                3137
+            ],
+            "block_id": 8,
+            "block_order": null,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    3095.0
+                ],
+                [
+                    1841.0,
+                    3095.0
+                ],
+                [
+                    1841.0,
+                    3137.0
+                ],
+                [
+                    319.0,
+                    3137.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                1451,
+                3206,
+                2226,
+                3245
+            ],
+            "block_id": 9,
+            "block_order": null,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    1451.0,
+                    3206.0
+                ],
+                [
+                    2226.0,
+                    3206.0
+                ],
+                [
+                    2226.0,
+                    3245.0
+                ],
+                [
+                    1451.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "193",
+            "block_bbox": [
+                2275,
+                3204,
+                2332,
+                3244
+            ],
+            "block_id": 10,
+            "block_order": null,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    2275.0,
+                    3204.0
+                ],
+                [
+                    2332.0,
+                    3204.0
+                ],
+                [
+                    2332.0,
+                    3244.0
+                ],
+                [
+                    2275.0,
+                    3244.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.8085142970085144,
+                "coordinate": [
+                    1793,
+                    48,
+                    2153,
+                    90
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1793.0,
+                        48.0
+                    ],
+                    [
+                        2153.0,
+                        48.0
+                    ],
+                    [
+                        2153.0,
+                        90.0
+                    ],
+                    [
+                        1793.0,
+                        90.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8888015747070312,
+                "coordinate": [
+                    350,
+                    193,
+                    2180,
+                    714
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        350.0,
+                        193.0
+                    ],
+                    [
+                        2180.0,
+                        193.0
+                    ],
+                    [
+                        2180.0,
+                        714.0
+                    ],
+                    [
+                        350.0,
+                        714.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.784773051738739,
+                "coordinate": [
+                    351,
+                    731,
+                    2022,
+                    838
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        351.0,
+                        731.0
+                    ],
+                    [
+                        2022.0,
+                        731.0
+                    ],
+                    [
+                        2022.0,
+                        838.0
+                    ],
+                    [
+                        351.0,
+                        838.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9066510200500488,
+                "coordinate": [
+                    353,
+                    858,
+                    2174,
+                    1432
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        353.0,
+                        858.0
+                    ],
+                    [
+                        2174.0,
+                        858.0
+                    ],
+                    [
+                        2174.0,
+                        1432.0
+                    ],
+                    [
+                        353.0,
+                        1432.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9196339249610901,
+                "coordinate": [
+                    352,
+                    1448,
+                    2178,
+                    1974
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        352.0,
+                        1448.0
+                    ],
+                    [
+                        2178.0,
+                        1448.0
+                    ],
+                    [
+                        2178.0,
+                        1974.0
+                    ],
+                    [
+                        352.0,
+                        1974.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9372133016586304,
+                "coordinate": [
+                    352,
+                    1988,
+                    2178,
+                    2511
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        352.0,
+                        1988.0
+                    ],
+                    [
+                        2178.0,
+                        1988.0
+                    ],
+                    [
+                        2178.0,
+                        2511.0
+                    ],
+                    [
+                        352.0,
+                        2511.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9230977296829224,
+                "coordinate": [
+                    353,
+                    2526,
+                    2081,
+                    2740
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        353.0,
+                        2526.0
+                    ],
+                    [
+                        2081.0,
+                        2526.0
+                    ],
+                    [
+                        2081.0,
+                        2740.0
+                    ],
+                    [
+                        353.0,
+                        2740.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.7849571704864502,
+                "coordinate": [
+                    318,
+                    3055,
+                    1170,
+                    3097
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        318.0,
+                        3055.0
+                    ],
+                    [
+                        1170.0,
+                        3055.0
+                    ],
+                    [
+                        1170.0,
+                        3097.0
+                    ],
+                    [
+                        318.0,
+                        3097.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.808527410030365,
+                "coordinate": [
+                    319,
+                    3095,
+                    1841,
+                    3137
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        319.0,
+                        3095.0
+                    ],
+                    [
+                        1841.0,
+                        3095.0
+                    ],
+                    [
+                        1841.0,
+                        3137.0
+                    ],
+                    [
+                        319.0,
+                        3137.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8215962648391724,
+                "coordinate": [
+                    1451,
+                    3206,
+                    2226,
+                    3245
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1451.0,
+                        3206.0
+                    ],
+                    [
+                        2226.0,
+                        3206.0
+                    ],
+                    [
+                        2226.0,
+                        3245.0
+                    ],
+                    [
+                        1451.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6798591613769531,
+                "coordinate": [
+                    2275,
+                    3204,
+                    2332,
+                    3244
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        2275.0,
+                        3204.0
+                    ],
+                    [
+                        2332.0,
+                        3204.0
+                    ],
+                    [
+                        2332.0,
+                        3244.0
+                    ],
+                    [
+                        2275.0,
+                        3244.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,401 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p002.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header_image",
+            "block_content": "",
+            "block_bbox": [
+                330,
+                156,
+                915,
+                441
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    330.0,
+                    156.0
+                ],
+                [
+                    915.0,
+                    156.0
+                ],
+                [
+                    915.0,
+                    441.0
+                ],
+                [
+                    330.0,
+                    441.0
+                ]
+            ]
+        },
+        {
+            "block_label": "doc_title",
+            "block_content": "Annual Report and\nAccounts of HM Treasury\nYear to the 31 March 2025",
+            "block_bbox": [
+                318,
+                652,
+                2230,
+                1133
+            ],
+            "block_id": 1,
+            "block_order": 1,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    652.0
+                ],
+                [
+                    2230.0,
+                    652.0
+                ],
+                [
+                    2230.0,
+                    1133.0
+                ],
+                [
+                    318.0,
+                    1133.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Presented to the House of Commons pursuant to section 6(4) of the Government Resources and Accounts Act 2000.",
+            "block_bbox": [
+                319,
+                1280,
+                1652,
+                1388
+            ],
+            "block_id": 2,
+            "block_order": 2,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    1280.0
+                ],
+                [
+                    1652.0,
+                    1280.0
+                ],
+                [
+                    1652.0,
+                    1388.0
+                ],
+                [
+                    319.0,
+                    1388.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Ordered by the House of Commons to be printed on 21 July 2025",
+            "block_bbox": [
+                321,
+                1425,
+                1720,
+                1484
+            ],
+            "block_id": 3,
+            "block_order": 3,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    1425.0
+                ],
+                [
+                    1720.0,
+                    1425.0
+                ],
+                [
+                    1720.0,
+                    1484.0
+                ],
+                [
+                    321.0,
+                    1484.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HC 1244",
+            "block_bbox": [
+                324,
+                3086,
+                513,
+                3133
+            ],
+            "block_id": 4,
+            "block_order": null,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    324.0,
+                    3086.0
+                ],
+                [
+                    513.0,
+                    3086.0
+                ],
+                [
+                    513.0,
+                    3133.0
+                ],
+                [
+                    324.0,
+                    3133.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "July 2025",
+            "block_bbox": [
+                2016,
+                3086,
+                2229,
+                3137
+            ],
+            "block_id": 5,
+            "block_order": null,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    2016.0,
+                    3086.0
+                ],
+                [
+                    2229.0,
+                    3086.0
+                ],
+                [
+                    2229.0,
+                    3137.0
+                ],
+                [
+                    2016.0,
+                    3137.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 13,
+                "label": "header_image",
+                "score": 0.6017206311225891,
+                "coordinate": [
+                    330,
+                    156,
+                    915,
+                    441
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        330.0,
+                        156.0
+                    ],
+                    [
+                        915.0,
+                        156.0
+                    ],
+                    [
+                        915.0,
+                        441.0
+                    ],
+                    [
+                        330.0,
+                        441.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 6,
+                "label": "doc_title",
+                "score": 0.8007389903068542,
+                "coordinate": [
+                    318,
+                    652,
+                    2230,
+                    1133
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        318.0,
+                        652.0
+                    ],
+                    [
+                        2230.0,
+                        652.0
+                    ],
+                    [
+                        2230.0,
+                        1133.0
+                    ],
+                    [
+                        318.0,
+                        1133.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9047496318817139,
+                "coordinate": [
+                    319,
+                    1280,
+                    1652,
+                    1388
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        319.0,
+                        1280.0
+                    ],
+                    [
+                        1652.0,
+                        1280.0
+                    ],
+                    [
+                        1652.0,
+                        1388.0
+                    ],
+                    [
+                        319.0,
+                        1388.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8361626863479614,
+                "coordinate": [
+                    321,
+                    1425,
+                    1720,
+                    1484
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        321.0,
+                        1425.0
+                    ],
+                    [
+                        1720.0,
+                        1425.0
+                    ],
+                    [
+                        1720.0,
+                        1484.0
+                    ],
+                    [
+                        321.0,
+                        1484.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.654215931892395,
+                "coordinate": [
+                    324,
+                    3086,
+                    513,
+                    3133
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        324.0,
+                        3086.0
+                    ],
+                    [
+                        513.0,
+                        3086.0
+                    ],
+                    [
+                        513.0,
+                        3133.0
+                    ],
+                    [
+                        324.0,
+                        3133.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.7761213183403015,
+                "coordinate": [
+                    2016,
+                    3086,
+                    2229,
+                    3137
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        2016.0,
+                        3086.0
+                    ],
+                    [
+                        2229.0,
+                        3086.0
+                    ],
+                    [
+                        2229.0,
+                        3137.0
+                    ],
+                    [
+                        2016.0,
+                        3137.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

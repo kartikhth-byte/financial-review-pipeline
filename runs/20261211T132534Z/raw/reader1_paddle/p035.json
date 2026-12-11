@@ -1,0 +1,584 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p035.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "text",
+            "block_content": "Development Bank financing supporting economic resilience, and highlighted the importance of private capital mobilisation to support development goals.",
+            "block_bbox": [
+                318,
+                157,
+                1234,
+                372
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    157.0
+                ],
+                [
+                    1234.0,
+                    157.0
+                ],
+                [
+                    1234.0,
+                    372.0
+                ],
+                [
+                    318.0,
+                    372.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "HM Treasury played a leading role in the G7's Extraordinary Revenue Acceleration initiative, which will provide approximately $50bn for the benefit of Ukraine, through a series of bilateral loans from the G7 to be repaid by extraordinary revenues stemming from the immobilised Russian sovereign assets held in the EU's jurisdiction. The UK's ERA loan will provide £2.26 billion to bolster Ukrainian military capability, with £1.5bn disbursed to date. These efforts, alongside committing to provide £3bn in annual military aid and £1.6bn in UKEF-backed support, have enhanced Ukraine's resilience and contributed to global stability.",
+            "block_bbox": [
+                317,
+                407,
+                1244,
+                1243
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    407.0
+                ],
+                [
+                    1244.0,
+                    407.0
+                ],
+                [
+                    1244.0,
+                    1243.0
+                ],
+                [
+                    317.0,
+                    1243.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "As of 31st March 2025, £753m of cash had been advanced to Ukraine under this agreement. The further £1,505m to Ukraine is due to be drawn in equal payments in April 2025 and April 2026, subject to qualifying conditions being met. See page 171 of the financial statements for more information.",
+            "block_bbox": [
+                319,
+                1278,
+                1189,
+                1702
+            ],
+            "block_id": 2,
+            "block_order": 3,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    1278.0
+                ],
+                [
+                    1189.0,
+                    1278.0
+                ],
+                [
+                    1189.0,
+                    1702.0
+                ],
+                [
+                    319.0,
+                    1702.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "HM Treasury's work with the FCDO and international partners to strengthen sanctions and amplify pressure on Russia's economy has further supported efforts to mitigate the economic risks of the conflict. The Office of Financial Sanctions Implementation (OFSI) has made transformative improvements in its tools, processes, and intelligence to enhance its implementation and enforcement capabilities. These investments are beginning to pay off, resulting in penalties linked to Russia's invasion of Ukraine.",
+            "block_bbox": [
+                318,
+                1737,
+                1249,
+                2414
+            ],
+            "block_id": 3,
+            "block_order": 4,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    1737.0
+                ],
+                [
+                    1249.0,
+                    1737.0
+                ],
+                [
+                    1249.0,
+                    2414.0
+                ],
+                [
+                    318.0,
+                    2414.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Financial Stability Framework",
+            "block_bbox": [
+                1300,
+                158,
+                2073,
+                215
+            ],
+            "block_id": 4,
+            "block_order": 5,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    1300.0,
+                    158.0
+                ],
+                [
+                    2073.0,
+                    158.0
+                ],
+                [
+                    2073.0,
+                    215.0
+                ],
+                [
+                    1300.0,
+                    215.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "During 2024–25, HM Treasury advanced regulatory reforms to address risks in market-based finance, working closely with the Bank of England and FCA to safeguard the UK's financial system. The implementation of  $ \\underline{\\text{Smarter Ring-Fencing Reforms}} $ has made the regime more proportionate while maintaining financial stability safeguards. The enactment of the  $ \\underline{\\text{Bank Resolution (Recapitalisation) Act 2025}} $ will further enhance the UK's ability to manage financial firm failures, protecting consumers and the wider economy.",
+            "block_bbox": [
+                1296,
+                233,
+                2173,
+                960
+            ],
+            "block_id": 5,
+            "block_order": 6,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    1296.0,
+                    233.0
+                ],
+                [
+                    2173.0,
+                    233.0
+                ],
+                [
+                    2173.0,
+                    960.0
+                ],
+                [
+                    1296.0,
+                    960.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Over the financial year, HM Treasury's shareholding in NatWest Group reduced from c.30% to c.4%, with sales raising total proceeds of £8.2 billion. This further reduced taxpayer exposure from the 2007–09 financial crisis and supported delivery of the objective of returning the bank to full private ownership which was achieved after this reporting period, with the final sales of shares occurring on 30 May 2025. HM Treasury has continued work to strengthen the resilience of the financial sector – as one of the UK's Critical National Infrastructure sectors – to risks such as hostile state activity, cyber-attacks, and technological failure. HM Treasury worked closely with the other financial authorities, the National Cyber Security Centre, industry, and international partners to prepare and respond to incidents causing operational disruption, including participating in and deriving lessons from exercises such as SIMEX24. A new Critical Third Parties regime will also support the wider sector against cyber and operational risks.",
+            "block_bbox": [
+                1295,
+                996,
+                2236,
+                2356
+            ],
+            "block_id": 6,
+            "block_order": 7,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    1295.0,
+                    996.0
+                ],
+                [
+                    2236.0,
+                    996.0
+                ],
+                [
+                    2236.0,
+                    2356.0
+                ],
+                [
+                    1295.0,
+                    2356.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "34",
+            "block_bbox": [
+                218,
+                3204,
+                270,
+                3244
+            ],
+            "block_id": 7,
+            "block_order": null,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    218.0,
+                    3204.0
+                ],
+                [
+                    270.0,
+                    3204.0
+                ],
+                [
+                    270.0,
+                    3244.0
+                ],
+                [
+                    218.0,
+                    3244.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                326,
+                3205,
+                1101,
+                3245
+            ],
+            "block_id": 8,
+            "block_order": null,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    326.0,
+                    3205.0
+                ],
+                [
+                    1101.0,
+                    3205.0
+                ],
+                [
+                    1101.0,
+                    3245.0
+                ],
+                [
+                    326.0,
+                    3245.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9264988899230957,
+                "coordinate": [
+                    318,
+                    157,
+                    1234,
+                    372
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        318.0,
+                        157.0
+                    ],
+                    [
+                        1234.0,
+                        157.0
+                    ],
+                    [
+                        1234.0,
+                        372.0
+                    ],
+                    [
+                        318.0,
+                        372.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9576738476753235,
+                "coordinate": [
+                    317,
+                    407,
+                    1244,
+                    1243
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        317.0,
+                        407.0
+                    ],
+                    [
+                        1244.0,
+                        407.0
+                    ],
+                    [
+                        1244.0,
+                        1243.0
+                    ],
+                    [
+                        317.0,
+                        1243.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9424417614936829,
+                "coordinate": [
+                    319,
+                    1278,
+                    1189,
+                    1702
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        319.0,
+                        1278.0
+                    ],
+                    [
+                        1189.0,
+                        1278.0
+                    ],
+                    [
+                        1189.0,
+                        1702.0
+                    ],
+                    [
+                        319.0,
+                        1702.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9554575681686401,
+                "coordinate": [
+                    318,
+                    1737,
+                    1249,
+                    2414
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        318.0,
+                        1737.0
+                    ],
+                    [
+                        1249.0,
+                        1737.0
+                    ],
+                    [
+                        1249.0,
+                        2414.0
+                    ],
+                    [
+                        318.0,
+                        2414.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8221772909164429,
+                "coordinate": [
+                    1300,
+                    158,
+                    2073,
+                    215
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        1300.0,
+                        158.0
+                    ],
+                    [
+                        2073.0,
+                        158.0
+                    ],
+                    [
+                        2073.0,
+                        215.0
+                    ],
+                    [
+                        1300.0,
+                        215.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9540285468101501,
+                "coordinate": [
+                    1296,
+                    233,
+                    2173,
+                    960
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        1296.0,
+                        233.0
+                    ],
+                    [
+                        2173.0,
+                        233.0
+                    ],
+                    [
+                        2173.0,
+                        960.0
+                    ],
+                    [
+                        1296.0,
+                        960.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9618384838104248,
+                "coordinate": [
+                    1295,
+                    996,
+                    2236,
+                    2356
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        1295.0,
+                        996.0
+                    ],
+                    [
+                        2236.0,
+                        996.0
+                    ],
+                    [
+                        2236.0,
+                        2356.0
+                    ],
+                    [
+                        1295.0,
+                        2356.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6739447712898254,
+                "coordinate": [
+                    218,
+                    3204,
+                    270,
+                    3244
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        218.0,
+                        3204.0
+                    ],
+                    [
+                        270.0,
+                        3204.0
+                    ],
+                    [
+                        270.0,
+                        3244.0
+                    ],
+                    [
+                        218.0,
+                        3244.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8087942004203796,
+                "coordinate": [
+                    326,
+                    3205,
+                    1101,
+                    3245
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        326.0,
+                        3205.0
+                    ],
+                    [
+                        1101.0,
+                        3205.0
+                    ],
+                    [
+                        1101.0,
+                        3245.0
+                    ],
+                    [
+                        326.0,
+                        3245.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

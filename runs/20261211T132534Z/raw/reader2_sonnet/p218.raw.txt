@@ -1,0 +1,1 @@
+{"page_orientation_seen":"upright","printed_page_number":"217","blocks":[{"id":"b1","type":"title","bbox":[129,118,322,150],"text":"Annexes"},{"id":"b2","type":"footer","bbox":[891,975,914,994],"text":"217"}],"tables":[],"figures":[],"uncertain":[]}

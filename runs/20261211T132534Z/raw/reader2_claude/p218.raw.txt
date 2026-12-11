@@ -1,0 +1,1 @@
+{"page_orientation_seen": "upright", "printed_page_number": "217", "blocks": [{"id": "b1", "type": "title", "bbox": [128, 118, 320, 152], "text": "Annexes"}, {"id": "b2", "type": "figure", "bbox": [40, 280, 960, 1000], "text": ""}, {"id": "b3", "type": "footer", "bbox": [888, 987, 912, 1000], "text": "217"}], "tables": [], "figures": [], "uncertain": []}

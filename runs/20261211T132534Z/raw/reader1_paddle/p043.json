@@ -1,0 +1,462 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p043.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "text",
+            "block_content": "We are working to bring new policy insights into the department through engagement between policy teams and relevant regional stakeholders. Over the last year this has included roundtables on labour market inequality, productivity, pensions, savings, and economic activity.",
+            "block_bbox": [
+                349,
+                156,
+                2097,
+                371
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    349.0,
+                    156.0
+                ],
+                [
+                    2097.0,
+                    156.0
+                ],
+                [
+                    2097.0,
+                    371.0
+                ],
+                [
+                    349.0,
+                    371.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "DEC has built a strong relationship with the local authority, holding regular senior meetings with business and private sector bodies including the Northeast\nConfederation of British Industry, Chamber of Commerce, and the Federation\nof Small Businesses.",
+            "block_bbox": [
+                351,
+                383,
+                2102,
+                601
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    351.0,
+                    383.0
+                ],
+                [
+                    2102.0,
+                    383.0
+                ],
+                [
+                    2102.0,
+                    601.0
+                ],
+                [
+                    351.0,
+                    601.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Other corporate reporting – Transparency and scrutiny of performance",
+            "block_bbox": [
+                320,
+                689,
+                2046,
+                833
+            ],
+            "block_id": 2,
+            "block_order": 3,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    689.0
+                ],
+                [
+                    2046.0,
+                    689.0
+                ],
+                [
+                    2046.0,
+                    833.0
+                ],
+                [
+                    320.0,
+                    833.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "HM Treasury welcomes scrutiny, whether from Internal Audit, the National Audit Office, Members of Parliament or members of the public.",
+            "block_bbox": [
+                319,
+                845,
+                2195,
+                954
+            ],
+            "block_id": 3,
+            "block_order": 4,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    845.0
+                ],
+                [
+                    2195.0,
+                    845.0
+                ],
+                [
+                    2195.0,
+                    954.0
+                ],
+                [
+                    319.0,
+                    954.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>Detail</td><td>Performance</td></tr><tr><td>Scrutiny by internal audit – the Government Internal Audit Agency. The 2024-25 annual internal audit plan for the department was developed through consultation with HM Treasury’s senior management team and discussed by Directors and Executive Management Board. The Audit and Risk Committee approved the audit plan for 2024-25 in March 2024.</td><td>By 31 March 2025, Internal Audit completed 18 audits and issued 18 assurance reports providing 54 recommendations, and 4 pieces of advisory work for the department $ ^{{*}} $. The outcomes of this work are used to inform the Head of Internal Audit Annual Report and Opinion, see page 77 for more information. Updates on the assurance reports and the implementation of recommendations have been provided to ARC on a six-monthly basis.\\n $ ^{{*}}7 $ audit reports providing 20 recommendations were published in 2024/25, these were from the 2023/24 audit plan.</td></tr><tr><td>The National Audit Office</td><td>During the year, the National Audit Office completed and published several cross-government reports and the following reports specifically relevant to HM Treasury:\\n• Progress on the Buckingham Palace Reserving programme (value for money)\\n• A planning and spending framework that enables long-term value for money (Insight – lessons learned)\\n• HM Treasury 2023-24 (Departmental overview)\\n• Whole of Government Accounts 2022-23 (Financial audit)\\n• How the NAO provides good assurance on good governance and propriety 2023-24 (topic overview)\\n• Private finance for infrastructure (Insight – lessons learned)</td></tr><tr><td>Scrutiny by Parliament</td><td>From 1 April 2024 to 31 March 2025 HM Treasury ministers responded to 98.7% of the 3,393 Parliamentary Questions received on or before their parliamentary deadlines. Ministers responded to debates, oral questions and urgent questions through the year. During the year ministers and officials also gave evidence to a range of inquiries conducted by the Treasury, Public Accounts, Environmental Audit, and Lords Economic Affairs Committees.</td></tr></table>",
+            "block_bbox": [
+                335,
+                991,
+                2223,
+                2913
+            ],
+            "block_id": 4,
+            "block_order": null,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    335.0,
+                    991.0
+                ],
+                [
+                    2223.0,
+                    991.0
+                ],
+                [
+                    2223.0,
+                    2913.0
+                ],
+                [
+                    335.0,
+                    2913.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "42",
+            "block_bbox": [
+                223,
+                3204,
+                270,
+                3245
+            ],
+            "block_id": 5,
+            "block_order": null,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    223.0,
+                    3204.0
+                ],
+                [
+                    270.0,
+                    3204.0
+                ],
+                [
+                    270.0,
+                    3245.0
+                ],
+                [
+                    223.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                327,
+                3205,
+                1101,
+                3246
+            ],
+            "block_id": 6,
+            "block_order": null,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    3205.0
+                ],
+                [
+                    1101.0,
+                    3205.0
+                ],
+                [
+                    1101.0,
+                    3246.0
+                ],
+                [
+                    327.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9372460246086121,
+                "coordinate": [
+                    349,
+                    156,
+                    2097,
+                    371
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        349.0,
+                        156.0
+                    ],
+                    [
+                        2097.0,
+                        156.0
+                    ],
+                    [
+                        2097.0,
+                        371.0
+                    ],
+                    [
+                        349.0,
+                        371.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9339889883995056,
+                "coordinate": [
+                    351,
+                    383,
+                    2102,
+                    601
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        351.0,
+                        383.0
+                    ],
+                    [
+                        2102.0,
+                        383.0
+                    ],
+                    [
+                        2102.0,
+                        601.0
+                    ],
+                    [
+                        351.0,
+                        601.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8991901874542236,
+                "coordinate": [
+                    320,
+                    689,
+                    2046,
+                    833
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        320.0,
+                        689.0
+                    ],
+                    [
+                        2046.0,
+                        689.0
+                    ],
+                    [
+                        2046.0,
+                        833.0
+                    ],
+                    [
+                        320.0,
+                        833.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8990588188171387,
+                "coordinate": [
+                    319,
+                    845,
+                    2195,
+                    954
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        319.0,
+                        845.0
+                    ],
+                    [
+                        2195.0,
+                        845.0
+                    ],
+                    [
+                        2195.0,
+                        954.0
+                    ],
+                    [
+                        319.0,
+                        954.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9800726175308228,
+                "coordinate": [
+                    335,
+                    991,
+                    2223,
+                    2913
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        335.0,
+                        991.0
+                    ],
+                    [
+                        2223.0,
+                        991.0
+                    ],
+                    [
+                        2223.0,
+                        2913.0
+                    ],
+                    [
+                        335.0,
+                        2913.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7190584540367126,
+                "coordinate": [
+                    223,
+                    3204,
+                    270,
+                    3245
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        223.0,
+                        3204.0
+                    ],
+                    [
+                        270.0,
+                        3204.0
+                    ],
+                    [
+                        270.0,
+                        3245.0
+                    ],
+                    [
+                        223.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8341754078865051,
+                "coordinate": [
+                    327,
+                    3205,
+                    1101,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        3205.0
+                    ],
+                    [
+                        1101.0,
+                        3205.0
+                    ],
+                    [
+                        1101.0,
+                        3246.0
+                    ],
+                    [
+                        327.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

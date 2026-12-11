@@ -1,0 +1,889 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p157.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                362,
+                189,
+                447,
+                275
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    362.0,
+                    189.0
+                ],
+                [
+                    447.0,
+                    189.0
+                ],
+                [
+                    447.0,
+                    275.0
+                ],
+                [
+                    362.0,
+                    275.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Fees and charges include fee income from Pool Re for £218m (2023-24: £164m) in relation to the retrocession agreement with HM Treasury which are surrendered to the Consolidated Fund.",
+            "block_bbox": [
+                464,
+                207,
+                2178,
+                372
+            ],
+            "block_id": 1,
+            "block_order": 1,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    464.0,
+                    207.0
+                ],
+                [
+                    2178.0,
+                    207.0
+                ],
+                [
+                    2178.0,
+                    372.0
+                ],
+                [
+                    464.0,
+                    372.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Insurance premiums are related to Pool Re's principal activity which is reinsurance in respect of losses arising from damage to, or destruction of, commercial property resulting from Acts of Terrorism within England, Wales and Scotland.",
+            "block_bbox": [
+                463,
+                397,
+                2112,
+                609
+            ],
+            "block_id": 2,
+            "block_order": 2,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    463.0,
+                    397.0
+                ],
+                [
+                    2112.0,
+                    397.0
+                ],
+                [
+                    2112.0,
+                    609.0
+                ],
+                [
+                    463.0,
+                    609.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Dormant accounts income relates to funds received by Reclaim Fund Ltd (RFL) from dormant assets within participating banks, building societies and financial services firms.",
+            "block_bbox": [
+                463,
+                636,
+                2183,
+                798
+            ],
+            "block_id": 3,
+            "block_order": 3,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    463.0,
+                    636.0
+                ],
+                [
+                    2183.0,
+                    636.0
+                ],
+                [
+                    2183.0,
+                    798.0
+                ],
+                [
+                    463.0,
+                    798.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "4. Finance income and expenses",
+            "block_bbox": [
+                323,
+                895,
+                1623,
+                976
+            ],
+            "block_id": 4,
+            "block_order": 4,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    323.0,
+                    895.0
+                ],
+                [
+                    1623.0,
+                    895.0
+                ],
+                [
+                    1623.0,
+                    976.0
+                ],
+                [
+                    323.0,
+                    976.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Finance income",
+            "block_bbox": [
+                328,
+                996,
+                840,
+                1063
+            ],
+            "block_id": 5,
+            "block_order": 5,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    328.0,
+                    996.0
+                ],
+                [
+                    840.0,
+                    996.0
+                ],
+                [
+                    840.0,
+                    1063.0
+                ],
+                [
+                    328.0,
+                    1063.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td></td><td colspan=\"2\">2024-25</td><td colspan=\"2\">2023-24</td></tr><tr><td>In £m</td><td>Core Department &amp; Agencies</td><td>Departmental Group</td><td>Core Department &amp; Agencies</td><td>Departmental Group</td></tr><tr><td>Interest income from loans and fixed income securities</td><td>(132)</td><td>(382)</td><td>(119)</td><td>(291)</td></tr><tr><td>Dividend income</td><td>(154)</td><td>(179)</td><td>(502)</td><td>(525)</td></tr><tr><td>Total</td><td>(286)</td><td>(561)</td><td>(621)</td><td>(816)</td></tr></table>",
+            "block_bbox": [
+                328,
+                1074,
+                2217,
+                1522
+            ],
+            "block_id": 6,
+            "block_order": null,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    328.0,
+                    1074.0
+                ],
+                [
+                    2217.0,
+                    1074.0
+                ],
+                [
+                    2217.0,
+                    1522.0
+                ],
+                [
+                    328.0,
+                    1522.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                361,
+                1609,
+                448,
+                1703
+            ],
+            "block_id": 7,
+            "block_order": null,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    361.0,
+                    1625.0
+                ],
+                [
+                    447.0,
+                    1625.0
+                ],
+                [
+                    447.0,
+                    1702.0
+                ],
+                [
+                    361.0,
+                    1702.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Interest income mainly comprises of £213m (2023-24: £163m) interest from Pool Re's investment holdings.",
+            "block_bbox": [
+                457,
+                1629,
+                2190,
+                1741
+            ],
+            "block_id": 8,
+            "block_order": 6,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    457.0,
+                    1629.0
+                ],
+                [
+                    2190.0,
+                    1629.0
+                ],
+                [
+                    2190.0,
+                    1741.0
+                ],
+                [
+                    457.0,
+                    1741.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Dividend income received from NatWest was £154m in 2024-25 (2023-24: £502m). The £348m decrease relates primarily to the reduction of HM Treasury shareholding from 29.3% in March 2024 to 3.6% in March 2025. Of the NatWest dividends received, £63m in 2024-25 and £50m in 2023-24 relate to the shareholdings held at 31 March 2025.",
+            "block_bbox": [
+                462,
+                1777,
+                2162,
+                2046
+            ],
+            "block_id": 9,
+            "block_order": 7,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    462.0,
+                    1777.0
+                ],
+                [
+                    2162.0,
+                    1777.0
+                ],
+                [
+                    2162.0,
+                    2046.0
+                ],
+                [
+                    462.0,
+                    2046.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Finance expenses",
+            "block_bbox": [
+                329,
+                2137,
+                899,
+                2203
+            ],
+            "block_id": 10,
+            "block_order": 8,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    329.0,
+                    2137.0
+                ],
+                [
+                    899.0,
+                    2137.0
+                ],
+                [
+                    899.0,
+                    2203.0
+                ],
+                [
+                    329.0,
+                    2203.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td rowspan=\"2\">In £m</td><td colspan=\"2\">2024-25</td><td colspan=\"2\">2023-24</td></tr><tr><td>Core Department &amp; Agencies</td><td>Departmental Group</td><td>Core Department &amp; Agencies</td><td>Departmental Group</td></tr><tr><td>Impairments/(impairment reversals) of financial assets</td><td>1</td><td>91</td><td>(22)</td><td>(8)</td></tr><tr><td>Interest expense</td><td>6</td><td>8</td><td>7</td><td>10</td></tr><tr><td>Interest element of leases</td><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td>Total</td><td>8</td><td>100</td><td>(14)</td><td>3</td></tr></table>",
+            "block_bbox": [
+                327,
+                2225,
+                2224,
+                2732
+            ],
+            "block_id": 11,
+            "block_order": null,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    2225.0
+                ],
+                [
+                    2224.0,
+                    2225.0
+                ],
+                [
+                    2224.0,
+                    2732.0
+                ],
+                [
+                    327.0,
+                    2732.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "156",
+            "block_bbox": [
+                217,
+                3204,
+                276,
+                3245
+            ],
+            "block_id": 12,
+            "block_order": null,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    217.0,
+                    3204.0
+                ],
+                [
+                    276.0,
+                    3204.0
+                ],
+                [
+                    276.0,
+                    3245.0
+                ],
+                [
+                    217.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                327,
+                3205,
+                1100,
+                3246
+            ],
+            "block_id": 13,
+            "block_order": null,
+            "group_id": 13,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    3205.0
+                ],
+                [
+                    1100.0,
+                    3205.0
+                ],
+                [
+                    1100.0,
+                    3246.0
+                ],
+                [
+                    327.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.7246547341346741,
+                "coordinate": [
+                    362,
+                    189,
+                    447,
+                    275
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        362.0,
+                        189.0
+                    ],
+                    [
+                        447.0,
+                        189.0
+                    ],
+                    [
+                        447.0,
+                        275.0
+                    ],
+                    [
+                        362.0,
+                        275.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9234517216682434,
+                "coordinate": [
+                    464,
+                    207,
+                    2178,
+                    372
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        464.0,
+                        207.0
+                    ],
+                    [
+                        2178.0,
+                        207.0
+                    ],
+                    [
+                        2178.0,
+                        372.0
+                    ],
+                    [
+                        464.0,
+                        372.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9382199048995972,
+                "coordinate": [
+                    463,
+                    397,
+                    2112,
+                    609
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        463.0,
+                        397.0
+                    ],
+                    [
+                        2112.0,
+                        397.0
+                    ],
+                    [
+                        2112.0,
+                        609.0
+                    ],
+                    [
+                        463.0,
+                        609.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9178354740142822,
+                "coordinate": [
+                    463,
+                    636,
+                    2183,
+                    798
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        463.0,
+                        636.0
+                    ],
+                    [
+                        2183.0,
+                        636.0
+                    ],
+                    [
+                        2183.0,
+                        798.0
+                    ],
+                    [
+                        463.0,
+                        798.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8763818740844727,
+                "coordinate": [
+                    323,
+                    895,
+                    1623,
+                    976
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        323.0,
+                        895.0
+                    ],
+                    [
+                        1623.0,
+                        895.0
+                    ],
+                    [
+                        1623.0,
+                        976.0
+                    ],
+                    [
+                        323.0,
+                        976.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.6174584627151489,
+                "coordinate": [
+                    328,
+                    996,
+                    840,
+                    1063
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        328.0,
+                        996.0
+                    ],
+                    [
+                        840.0,
+                        996.0
+                    ],
+                    [
+                        840.0,
+                        1063.0
+                    ],
+                    [
+                        328.0,
+                        1063.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9650721549987793,
+                "coordinate": [
+                    328,
+                    1074,
+                    2217,
+                    1522
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        328.0,
+                        1074.0
+                    ],
+                    [
+                        2217.0,
+                        1074.0
+                    ],
+                    [
+                        2217.0,
+                        1522.0
+                    ],
+                    [
+                        328.0,
+                        1522.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.6923292875289917,
+                "coordinate": [
+                    361,
+                    1609,
+                    448,
+                    1703
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        361.0,
+                        1625.0
+                    ],
+                    [
+                        447.0,
+                        1625.0
+                    ],
+                    [
+                        447.0,
+                        1702.0
+                    ],
+                    [
+                        361.0,
+                        1702.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8554165363311768,
+                "coordinate": [
+                    457,
+                    1629,
+                    2190,
+                    1741
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        457.0,
+                        1629.0
+                    ],
+                    [
+                        2190.0,
+                        1629.0
+                    ],
+                    [
+                        2190.0,
+                        1741.0
+                    ],
+                    [
+                        457.0,
+                        1741.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9413599371910095,
+                "coordinate": [
+                    462,
+                    1777,
+                    2162,
+                    2046
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        462.0,
+                        1777.0
+                    ],
+                    [
+                        2162.0,
+                        1777.0
+                    ],
+                    [
+                        2162.0,
+                        2046.0
+                    ],
+                    [
+                        462.0,
+                        2046.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.5039655566215515,
+                "coordinate": [
+                    329,
+                    2137,
+                    899,
+                    2203
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        329.0,
+                        2137.0
+                    ],
+                    [
+                        899.0,
+                        2137.0
+                    ],
+                    [
+                        899.0,
+                        2203.0
+                    ],
+                    [
+                        329.0,
+                        2203.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.967359721660614,
+                "coordinate": [
+                    327,
+                    2225,
+                    2224,
+                    2732
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        2225.0
+                    ],
+                    [
+                        2224.0,
+                        2225.0
+                    ],
+                    [
+                        2224.0,
+                        2732.0
+                    ],
+                    [
+                        327.0,
+                        2732.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7341722846031189,
+                "coordinate": [
+                    217,
+                    3204,
+                    276,
+                    3245
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        217.0,
+                        3204.0
+                    ],
+                    [
+                        276.0,
+                        3204.0
+                    ],
+                    [
+                        276.0,
+                        3245.0
+                    ],
+                    [
+                        217.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8368269801139832,
+                "coordinate": [
+                    327,
+                    3205,
+                    1100,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        3205.0
+                    ],
+                    [
+                        1100.0,
+                        3205.0
+                    ],
+                    [
+                        1100.0,
+                        3246.0
+                    ],
+                    [
+                        327.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

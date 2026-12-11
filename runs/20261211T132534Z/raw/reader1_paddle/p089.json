@@ -1,0 +1,950 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p089.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Real increase in CETV",
+            "block_bbox": [
+                324,
+                156,
+                1019,
+                222
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    324.0,
+                    156.0
+                ],
+                [
+                    1019.0,
+                    156.0
+                ],
+                [
+                    1019.0,
+                    222.0
+                ],
+                [
+                    324.0,
+                    222.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "This is the element of the increase in accrued pension funded by the Exchequer. It excludes increases due to inflation and contributions paid by the minister or staff member. It is worked out using common market valuation factors for the start and end of the period.",
+            "block_bbox": [
+                319,
+                239,
+                1227,
+                609
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    239.0
+                ],
+                [
+                    1227.0,
+                    239.0
+                ],
+                [
+                    1227.0,
+                    609.0
+                ],
+                [
+                    319.0,
+                    609.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Fair pay (audited)",
+            "block_bbox": [
+                323,
+                654,
+                877,
+                724
+            ],
+            "block_id": 2,
+            "block_order": 3,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    323.0,
+                    654.0
+                ],
+                [
+                    877.0,
+                    654.0
+                ],
+                [
+                    877.0,
+                    724.0
+                ],
+                [
+                    323.0,
+                    724.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "In according with reporting requirements, HM Treasury is required to disclose the ratio between the remuneration of the highest paid director and the lower quartile, median and upper quartile remuneration of its workforce. This disclosure covers HM Treasury core department and its agencies.",
+            "block_bbox": [
+                319,
+                735,
+                1239,
+                1160
+            ],
+            "block_id": 3,
+            "block_order": 4,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    735.0
+                ],
+                [
+                    1239.0,
+                    735.0
+                ],
+                [
+                    1239.0,
+                    1160.0
+                ],
+                [
+                    319.0,
+                    1160.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "For the financial year 2024-25, the highest paid director at HM Treasury received a salary within the band of £195,000 to £200,000 in addition to a bonus of £15,000 (2023-24: salary of £185,000-£190,000 with no bonus). This equates to 3.8 times (2023-24: 3.4 times) the median remuneration of the workforce, which was £55,800 (2023-24: £54,438).",
+            "block_bbox": [
+                320,
+                1190,
+                1241,
+                1457
+            ],
+            "block_id": 4,
+            "block_order": 5,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    1190.0
+                ],
+                [
+                    1241.0,
+                    1190.0
+                ],
+                [
+                    1241.0,
+                    1457.0
+                ],
+                [
+                    320.0,
+                    1457.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "",
+            "block_bbox": [
+                1296,
+                156,
+                2225,
+                370
+            ],
+            "block_id": 5,
+            "block_order": 6,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    1296.0,
+                    156.0
+                ],
+                [
+                    2225.0,
+                    156.0
+                ],
+                [
+                    2225.0,
+                    370.0
+                ],
+                [
+                    1296.0,
+                    370.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The increase in the pay ratio for 2024-25 is primarily attributable to the highest paid director receiving a bonus in the current year. The median pay ratio for 2024-25 reflects the remuneration policies of the department and bonuses awarded for the 2024-25 performance year.",
+            "block_bbox": [
+                1296,
+                405,
+                2213,
+                778
+            ],
+            "block_id": 6,
+            "block_order": 7,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    1296.0,
+                    405.0
+                ],
+                [
+                    2213.0,
+                    405.0
+                ],
+                [
+                    2213.0,
+                    778.0
+                ],
+                [
+                    1296.0,
+                    778.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "During 2024-25, no employee received total remuneration exceeding that of the highest paid director. Remuneration ranged from £24,400 to £214,400 (2023-24: £23,200 to £202,400).",
+            "block_bbox": [
+                1297,
+                811,
+                2192,
+                1078
+            ],
+            "block_id": 7,
+            "block_order": 8,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    1297.0,
+                    811.0
+                ],
+                [
+                    2192.0,
+                    811.0
+                ],
+                [
+                    2192.0,
+                    1078.0
+                ],
+                [
+                    1297.0,
+                    1078.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Total remuneration comprises contractual salary, non-consolidated performance-related pay and benefits-in-kind. It excludes severance payments, employer pension contributions and the cash-equivalent transfer value of pensions.",
+            "block_bbox": [
+                1297,
+                1114,
+                2214,
+                1436
+            ],
+            "block_id": 8,
+            "block_order": 9,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    1297.0,
+                    1114.0
+                ],
+                [
+                    2214.0,
+                    1114.0
+                ],
+                [
+                    2214.0,
+                    1436.0
+                ],
+                [
+                    1297.0,
+                    1436.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td></td><td>2024-25</td><td>2023-24</td><td>Movement</td></tr><tr><td></td><td>£000</td><td>£000</td><td>%</td></tr><tr><td>Highest paid director</td><td></td><td></td><td></td></tr><tr><td>Salary and allowances</td><td>195-200</td><td>185-190</td><td>5%</td></tr><tr><td>Performance pay and bonuses</td><td>15</td><td>-</td><td>100%</td></tr></table>",
+            "block_bbox": [
+                330,
+                1498,
+                2226,
+                1787
+            ],
+            "block_id": 9,
+            "block_order": null,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    330.0,
+                    1498.0
+                ],
+                [
+                    2226.0,
+                    1498.0
+                ],
+                [
+                    2226.0,
+                    1787.0
+                ],
+                [
+                    330.0,
+                    1787.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td></td><td>2024-25£</td><td>2023-24£</td><td>Movement%</td></tr><tr><td>Average (mean) remuneration of other employees</td><td></td><td></td><td></td></tr><tr><td>Salary and allowances</td><td>55,598</td><td>54,012</td><td>2.9%</td></tr><tr><td>Performance pay and bonuses</td><td>724</td><td>1,117</td><td>-35.2%</td></tr></table>",
+            "block_bbox": [
+                332,
+                1843,
+                2227,
+                2135
+            ],
+            "block_id": 10,
+            "block_order": null,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    332.0,
+                    1843.0
+                ],
+                [
+                    2227.0,
+                    1843.0
+                ],
+                [
+                    2227.0,
+                    2135.0
+                ],
+                [
+                    332.0,
+                    2135.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td colspan=\"6\">2024-25</td><td>2023-24</td></tr><tr><td>Total pay and benefits</td><td>Lower Quartile (25%)</td><td>Median (50%)</td><td>Upper Quartile (75%)</td><td>Lower Quartile (25%)</td><td>Median (50%)</td><td>Upper Quartile (75%)</td></tr><tr><td rowspan=\"2\">Remuneration Ratio</td><td>£39,040</td><td>£55,800</td><td>£63,413</td><td>£37,500</td><td>£54,438</td><td>£63,373</td></tr><tr><td>5.4</td><td>3.8</td><td>3.4</td><td>5.0</td><td>3.4</td><td>3.0</td></tr></table>",
+            "block_bbox": [
+                330,
+                2185,
+                2225,
+                2523
+            ],
+            "block_id": 11,
+            "block_order": null,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    330.0,
+                    2185.0
+                ],
+                [
+                    2225.0,
+                    2185.0
+                ],
+                [
+                    2225.0,
+                    2523.0
+                ],
+                [
+                    330.0,
+                    2523.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>Salary only</td><td>Lower Quartile (25%)</td><td>Median (50%)</td><td>Upper Quartile (75%)</td><td>Lower Quartile (25%)</td><td>Median (50%)</td><td>Upper Quartile (75%)</td></tr><tr><td rowspan=\"2\">Remuneration Ratio</td><td>£38,719</td><td>£55,760</td><td>£62,614</td><td>£36,788</td><td>£53,661</td><td>£62,322</td></tr><tr><td>5.1</td><td>3.5</td><td>3.2</td><td>5.1</td><td>3.5</td><td>3.0</td></tr></table>",
+            "block_bbox": [
+                331,
+                2579,
+                2226,
+                2851
+            ],
+            "block_id": 12,
+            "block_order": null,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    331.0,
+                    2579.0
+                ],
+                [
+                    2226.0,
+                    2579.0
+                ],
+                [
+                    2226.0,
+                    2851.0
+                ],
+                [
+                    331.0,
+                    2851.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "88",
+            "block_bbox": [
+                220,
+                3204,
+                271,
+                3246
+            ],
+            "block_id": 13,
+            "block_order": null,
+            "group_id": 13,
+            "block_polygon_points": [
+                [
+                    220.0,
+                    3204.0
+                ],
+                [
+                    271.0,
+                    3204.0
+                ],
+                [
+                    271.0,
+                    3246.0
+                ],
+                [
+                    220.0,
+                    3246.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                327,
+                3205,
+                1100,
+                3246
+            ],
+            "block_id": 14,
+            "block_order": null,
+            "group_id": 14,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    3205.0
+                ],
+                [
+                    1100.0,
+                    3205.0
+                ],
+                [
+                    1100.0,
+                    3246.0
+                ],
+                [
+                    327.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8869122862815857,
+                "coordinate": [
+                    324,
+                    156,
+                    1019,
+                    222
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        324.0,
+                        156.0
+                    ],
+                    [
+                        1019.0,
+                        156.0
+                    ],
+                    [
+                        1019.0,
+                        222.0
+                    ],
+                    [
+                        324.0,
+                        222.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9485836625099182,
+                "coordinate": [
+                    319,
+                    239,
+                    1227,
+                    609
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        319.0,
+                        239.0
+                    ],
+                    [
+                        1227.0,
+                        239.0
+                    ],
+                    [
+                        1227.0,
+                        609.0
+                    ],
+                    [
+                        319.0,
+                        609.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8644324541091919,
+                "coordinate": [
+                    323,
+                    654,
+                    877,
+                    724
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        323.0,
+                        654.0
+                    ],
+                    [
+                        877.0,
+                        654.0
+                    ],
+                    [
+                        877.0,
+                        724.0
+                    ],
+                    [
+                        323.0,
+                        724.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9481930732727051,
+                "coordinate": [
+                    319,
+                    735,
+                    1239,
+                    1160
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        319.0,
+                        735.0
+                    ],
+                    [
+                        1239.0,
+                        735.0
+                    ],
+                    [
+                        1239.0,
+                        1160.0
+                    ],
+                    [
+                        319.0,
+                        1160.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9499381184577942,
+                "coordinate": [
+                    320,
+                    1190,
+                    1241,
+                    1457
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        320.0,
+                        1190.0
+                    ],
+                    [
+                        1241.0,
+                        1190.0
+                    ],
+                    [
+                        1241.0,
+                        1457.0
+                    ],
+                    [
+                        320.0,
+                        1457.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9427032470703125,
+                "coordinate": [
+                    1296,
+                    156,
+                    2225,
+                    370
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        1296.0,
+                        156.0
+                    ],
+                    [
+                        2225.0,
+                        156.0
+                    ],
+                    [
+                        2225.0,
+                        370.0
+                    ],
+                    [
+                        1296.0,
+                        370.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9533100724220276,
+                "coordinate": [
+                    1296,
+                    405,
+                    2213,
+                    778
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        1296.0,
+                        405.0
+                    ],
+                    [
+                        2213.0,
+                        405.0
+                    ],
+                    [
+                        2213.0,
+                        778.0
+                    ],
+                    [
+                        1296.0,
+                        778.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9422319531440735,
+                "coordinate": [
+                    1297,
+                    811,
+                    2192,
+                    1078
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        1297.0,
+                        811.0
+                    ],
+                    [
+                        2192.0,
+                        811.0
+                    ],
+                    [
+                        2192.0,
+                        1078.0
+                    ],
+                    [
+                        1297.0,
+                        1078.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9497708678245544,
+                "coordinate": [
+                    1297,
+                    1114,
+                    2214,
+                    1436
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        1297.0,
+                        1114.0
+                    ],
+                    [
+                        2214.0,
+                        1114.0
+                    ],
+                    [
+                        2214.0,
+                        1436.0
+                    ],
+                    [
+                        1297.0,
+                        1436.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9421330690383911,
+                "coordinate": [
+                    330,
+                    1498,
+                    2226,
+                    1787
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        330.0,
+                        1498.0
+                    ],
+                    [
+                        2226.0,
+                        1498.0
+                    ],
+                    [
+                        2226.0,
+                        1787.0
+                    ],
+                    [
+                        330.0,
+                        1787.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9299196600914001,
+                "coordinate": [
+                    332,
+                    1843,
+                    2227,
+                    2135
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        332.0,
+                        1843.0
+                    ],
+                    [
+                        2227.0,
+                        1843.0
+                    ],
+                    [
+                        2227.0,
+                        2135.0
+                    ],
+                    [
+                        332.0,
+                        2135.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.8520150780677795,
+                "coordinate": [
+                    330,
+                    2185,
+                    2225,
+                    2523
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        330.0,
+                        2185.0
+                    ],
+                    [
+                        2225.0,
+                        2185.0
+                    ],
+                    [
+                        2225.0,
+                        2523.0
+                    ],
+                    [
+                        330.0,
+                        2523.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.8963214755058289,
+                "coordinate": [
+                    331,
+                    2579,
+                    2226,
+                    2851
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        331.0,
+                        2579.0
+                    ],
+                    [
+                        2226.0,
+                        2579.0
+                    ],
+                    [
+                        2226.0,
+                        2851.0
+                    ],
+                    [
+                        331.0,
+                        2851.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.732968807220459,
+                "coordinate": [
+                    220,
+                    3204,
+                    271,
+                    3246
+                ],
+                "order": 10,
+                "polygon_points": [
+                    [
+                        220.0,
+                        3204.0
+                    ],
+                    [
+                        271.0,
+                        3204.0
+                    ],
+                    [
+                        271.0,
+                        3246.0
+                    ],
+                    [
+                        220.0,
+                        3246.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8355976939201355,
+                "coordinate": [
+                    327,
+                    3205,
+                    1100,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        3205.0
+                    ],
+                    [
+                        1100.0,
+                        3205.0
+                    ],
+                    [
+                        1100.0,
+                        3246.0
+                    ],
+                    [
+                        327.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

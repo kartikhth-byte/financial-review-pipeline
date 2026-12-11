@@ -1,0 +1,950 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p155.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "text",
+            "block_content": "reporting date. Foreign exchange gains and losses resulting from the restatement and settlement of such transactions are recognised in the Statement of Comprehensive Net Expenditure (SoCNE).",
+            "block_bbox": [
+                318,
+                157,
+                2211,
+                318
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    157.0
+                ],
+                [
+                    2211.0,
+                    157.0
+                ],
+                [
+                    2211.0,
+                    318.0
+                ],
+                [
+                    318.0,
+                    318.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Revenue",
+            "block_bbox": [
+                326,
+                374,
+                670,
+                446
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    326.0,
+                    374.0
+                ],
+                [
+                    670.0,
+                    374.0
+                ],
+                [
+                    670.0,
+                    446.0
+                ],
+                [
+                    326.0,
+                    446.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Accounting Policy: Revenue recognition",
+            "block_bbox": [
+                353,
+                485,
+                1390,
+                547
+            ],
+            "block_id": 2,
+            "block_order": 3,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    353.0,
+                    485.0
+                ],
+                [
+                    1390.0,
+                    485.0
+                ],
+                [
+                    1390.0,
+                    547.0
+                ],
+                [
+                    353.0,
+                    547.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Revenue is measured based on the consideration specified in a contract with a customer and excludes amounts collected on behalf of third parties.",
+            "block_bbox": [
+                349,
+                560,
+                2024,
+                668
+            ],
+            "block_id": 3,
+            "block_order": 4,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    349.0,
+                    560.0
+                ],
+                [
+                    2024.0,
+                    560.0
+                ],
+                [
+                    2024.0,
+                    668.0
+                ],
+                [
+                    349.0,
+                    668.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Revenue from contracts with customers recognised under IFRS 15 is shown in Note 2 – Income from sale of goods and services. The HM Treasury Group recognises revenue when it transfers control over a product or service to a customer.",
+            "block_bbox": [
+                350,
+                682,
+                2192,
+                846
+            ],
+            "block_id": 4,
+            "block_order": 5,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    350.0,
+                    682.0
+                ],
+                [
+                    2192.0,
+                    682.0
+                ],
+                [
+                    2192.0,
+                    846.0
+                ],
+                [
+                    350.0,
+                    846.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Note 4 – Finance income and expenses shows income to which HM Treasury is entitled from the financial assets held under IFRS 9 Financial Instruments, covered by accounting policies set out on page 164.",
+            "block_bbox": [
+                351,
+                861,
+                2146,
+                1023
+            ],
+            "block_id": 5,
+            "block_order": 6,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    351.0,
+                    861.0
+                ],
+                [
+                    2146.0,
+                    861.0
+                ],
+                [
+                    2146.0,
+                    1023.0
+                ],
+                [
+                    351.0,
+                    1023.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Note 3 – Other operating income shows income recognised in line with other standards or for which IAS 8 Accounting Policies, Changes in Accounting Estimates and Errors has been used to determine the most appropriate accounting policy to serve as the basis for recognition, as discussed below.",
+            "block_bbox": [
+                352,
+                1038,
+                2161,
+                1252
+            ],
+            "block_id": 6,
+            "block_order": 7,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    352.0,
+                    1038.0
+                ],
+                [
+                    2161.0,
+                    1038.0
+                ],
+                [
+                    2161.0,
+                    1252.0
+                ],
+                [
+                    352.0,
+                    1252.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "IFRS 15 Revenue from contracts with customers is not applicable to Dormant account monies received by Reclaim Fund Ltd. In the absence of a standard or an interpretation that specifically applies to a transaction, other event or condition, management has used its judgement in developing and applying an accounting policy that results in information that is relevant and reliable in accordance with IAS 8 Accounting Policies, Changes in Accounting Estimates and Errors. The HM Treasury Group recognises receipts from participants of dormant account monies, when it is virtually certain that future economic benefits will flow to the Group and these benefits can be measured reliably.",
+            "block_bbox": [
+                349,
+                1267,
+                2194,
+                1740
+            ],
+            "block_id": 7,
+            "block_order": 8,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    349.0,
+                    1267.0
+                ],
+                [
+                    2194.0,
+                    1267.0
+                ],
+                [
+                    2194.0,
+                    1740.0
+                ],
+                [
+                    349.0,
+                    1740.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Insurance premiums are related to Pool Re's principal activity, which is reinsurance in respect of losses arising from damage to, or destruction of, commercial property resulting from Acts of Terrorism within England, Wales and Scotland. The HM Treasury Group has reviewed the nature of the reinsurance business it transacts through Pool Re. It is satisfied that all reinsurance business transfers significant insurance risk to the Group and meet the definition of insurance contracts, as defined by IFRS 4 Insurance Contracts. All premiums recognised in line with IFRS 4 within the SoCNE relate to standard insurance contracts.",
+            "block_bbox": [
+                349,
+                1754,
+                2183,
+                2177
+            ],
+            "block_id": 8,
+            "block_order": 9,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    349.0,
+                    1754.0
+                ],
+                [
+                    2183.0,
+                    1754.0
+                ],
+                [
+                    2183.0,
+                    2177.0
+                ],
+                [
+                    349.0,
+                    2177.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "(i) Premiums written",
+            "block_bbox": [
+                360,
+                2189,
+                815,
+                2248
+            ],
+            "block_id": 9,
+            "block_order": 10,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    360.0,
+                    2189.0
+                ],
+                [
+                    815.0,
+                    2189.0
+                ],
+                [
+                    815.0,
+                    2248.0
+                ],
+                [
+                    360.0,
+                    2248.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Premiums written relate to insurance contracts that begin during the year, together with any difference between booked premiums for prior years and those previously accrued. This includes estimates of premiums due but not yet notified to the Group. Where written premiums are subject to subsequent adjustment, reductions are made as soon as they are foreseen; however, potential increases are not recognised until the amount can be determined with reasonable certainty. Additional or return premiums are treated as adjustments to gross written premiums.",
+            "block_bbox": [
+                350,
+                2264,
+                2166,
+                2633
+            ],
+            "block_id": 10,
+            "block_order": 11,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    350.0,
+                    2264.0
+                ],
+                [
+                    2166.0,
+                    2264.0
+                ],
+                [
+                    2166.0,
+                    2633.0
+                ],
+                [
+                    350.0,
+                    2633.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "(ii) Unearned premiums",
+            "block_bbox": [
+                359,
+                2648,
+                884,
+                2706
+            ],
+            "block_id": 11,
+            "block_order": 12,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    359.0,
+                    2648.0
+                ],
+                [
+                    884.0,
+                    2648.0
+                ],
+                [
+                    884.0,
+                    2706.0
+                ],
+                [
+                    359.0,
+                    2706.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Unearned premiums represent the proportion of premiums written in the year that relate to unexpired terms of policies in force at the reporting date, calculated on a time apportionment basis. The unearned premiums calculation has been carried out using the most appropriate basis available. This is considered to be the eighths basis, which is used by Pool Re and widely in the insurance sector. This basis assumes that the premium received for a particular quarter represents policies which begin, on average, at the mid-point of the quarter. Thus  $ \\frac{1}{8} $ of the premium for the first quarter,  $ \\frac{3}{8} $ of the premium for the second quarter,  $ \\frac{5}{8} $ of the premium for the third quarter.",
+            "block_bbox": [
+                349,
+                2723,
+                2189,
+                3143
+            ],
+            "block_id": 12,
+            "block_order": 13,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    349.0,
+                    2723.0
+                ],
+                [
+                    2189.0,
+                    2723.0
+                ],
+                [
+                    2189.0,
+                    3143.0
+                ],
+                [
+                    349.0,
+                    3143.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "154",
+            "block_bbox": [
+                217,
+                3205,
+                274,
+                3244
+            ],
+            "block_id": 13,
+            "block_order": null,
+            "group_id": 13,
+            "block_polygon_points": [
+                [
+                    217.0,
+                    3205.0
+                ],
+                [
+                    274.0,
+                    3205.0
+                ],
+                [
+                    274.0,
+                    3244.0
+                ],
+                [
+                    217.0,
+                    3244.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                327,
+                3205,
+                1101,
+                3245
+            ],
+            "block_id": 14,
+            "block_order": null,
+            "group_id": 14,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    3205.0
+                ],
+                [
+                    1101.0,
+                    3205.0
+                ],
+                [
+                    1101.0,
+                    3245.0
+                ],
+                [
+                    327.0,
+                    3245.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.925631046295166,
+                "coordinate": [
+                    318,
+                    157,
+                    2211,
+                    318
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        318.0,
+                        157.0
+                    ],
+                    [
+                        2211.0,
+                        157.0
+                    ],
+                    [
+                        2211.0,
+                        318.0
+                    ],
+                    [
+                        318.0,
+                        318.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8560096621513367,
+                "coordinate": [
+                    326,
+                    374,
+                    670,
+                    446
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        326.0,
+                        374.0
+                    ],
+                    [
+                        670.0,
+                        374.0
+                    ],
+                    [
+                        670.0,
+                        446.0
+                    ],
+                    [
+                        326.0,
+                        446.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.7832016348838806,
+                "coordinate": [
+                    353,
+                    485,
+                    1390,
+                    547
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        353.0,
+                        485.0
+                    ],
+                    [
+                        1390.0,
+                        485.0
+                    ],
+                    [
+                        1390.0,
+                        547.0
+                    ],
+                    [
+                        353.0,
+                        547.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8864956498146057,
+                "coordinate": [
+                    349,
+                    560,
+                    2024,
+                    668
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        349.0,
+                        560.0
+                    ],
+                    [
+                        2024.0,
+                        560.0
+                    ],
+                    [
+                        2024.0,
+                        668.0
+                    ],
+                    [
+                        349.0,
+                        668.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9093762040138245,
+                "coordinate": [
+                    350,
+                    682,
+                    2192,
+                    846
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        350.0,
+                        682.0
+                    ],
+                    [
+                        2192.0,
+                        682.0
+                    ],
+                    [
+                        2192.0,
+                        846.0
+                    ],
+                    [
+                        350.0,
+                        846.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8955503106117249,
+                "coordinate": [
+                    351,
+                    861,
+                    2146,
+                    1023
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        351.0,
+                        861.0
+                    ],
+                    [
+                        2146.0,
+                        861.0
+                    ],
+                    [
+                        2146.0,
+                        1023.0
+                    ],
+                    [
+                        351.0,
+                        1023.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8978667259216309,
+                "coordinate": [
+                    352,
+                    1038,
+                    2161,
+                    1252
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        352.0,
+                        1038.0
+                    ],
+                    [
+                        2161.0,
+                        1038.0
+                    ],
+                    [
+                        2161.0,
+                        1252.0
+                    ],
+                    [
+                        352.0,
+                        1252.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9306234121322632,
+                "coordinate": [
+                    349,
+                    1267,
+                    2194,
+                    1740
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        349.0,
+                        1267.0
+                    ],
+                    [
+                        2194.0,
+                        1267.0
+                    ],
+                    [
+                        2194.0,
+                        1740.0
+                    ],
+                    [
+                        349.0,
+                        1740.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9231641292572021,
+                "coordinate": [
+                    349,
+                    1754,
+                    2183,
+                    2177
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        349.0,
+                        1754.0
+                    ],
+                    [
+                        2183.0,
+                        1754.0
+                    ],
+                    [
+                        2183.0,
+                        2177.0
+                    ],
+                    [
+                        349.0,
+                        2177.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.7950872182846069,
+                "coordinate": [
+                    360,
+                    2189,
+                    815,
+                    2248
+                ],
+                "order": 10,
+                "polygon_points": [
+                    [
+                        360.0,
+                        2189.0
+                    ],
+                    [
+                        815.0,
+                        2189.0
+                    ],
+                    [
+                        815.0,
+                        2248.0
+                    ],
+                    [
+                        360.0,
+                        2248.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9436556696891785,
+                "coordinate": [
+                    350,
+                    2264,
+                    2166,
+                    2633
+                ],
+                "order": 11,
+                "polygon_points": [
+                    [
+                        350.0,
+                        2264.0
+                    ],
+                    [
+                        2166.0,
+                        2264.0
+                    ],
+                    [
+                        2166.0,
+                        2633.0
+                    ],
+                    [
+                        350.0,
+                        2633.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8301443457603455,
+                "coordinate": [
+                    359,
+                    2648,
+                    884,
+                    2706
+                ],
+                "order": 12,
+                "polygon_points": [
+                    [
+                        359.0,
+                        2648.0
+                    ],
+                    [
+                        884.0,
+                        2648.0
+                    ],
+                    [
+                        884.0,
+                        2706.0
+                    ],
+                    [
+                        359.0,
+                        2706.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9468508362770081,
+                "coordinate": [
+                    349,
+                    2723,
+                    2189,
+                    3143
+                ],
+                "order": 13,
+                "polygon_points": [
+                    [
+                        349.0,
+                        2723.0
+                    ],
+                    [
+                        2189.0,
+                        2723.0
+                    ],
+                    [
+                        2189.0,
+                        3143.0
+                    ],
+                    [
+                        349.0,
+                        3143.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7078126668930054,
+                "coordinate": [
+                    217,
+                    3205,
+                    274,
+                    3244
+                ],
+                "order": 14,
+                "polygon_points": [
+                    [
+                        217.0,
+                        3205.0
+                    ],
+                    [
+                        274.0,
+                        3205.0
+                    ],
+                    [
+                        274.0,
+                        3244.0
+                    ],
+                    [
+                        217.0,
+                        3244.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.811162531375885,
+                "coordinate": [
+                    327,
+                    3205,
+                    1101,
+                    3245
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        3205.0
+                    ],
+                    [
+                        1101.0,
+                        3205.0
+                    ],
+                    [
+                        1101.0,
+                        3245.0
+                    ],
+                    [
+                        327.0,
+                        3245.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

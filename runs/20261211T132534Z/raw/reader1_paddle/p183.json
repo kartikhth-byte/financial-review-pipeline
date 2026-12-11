@@ -1,0 +1,218 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p183.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 3301,
+    "height": 2550,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "aside_text",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                54,
+                323,
+                97,
+                1102
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    54.0,
+                    323.0
+                ],
+                [
+                    97.0,
+                    323.0
+                ],
+                [
+                    97.0,
+                    1102.0
+                ],
+                [
+                    54.0,
+                    1102.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "182",
+            "block_bbox": [
+                57,
+                216,
+                99,
+                277
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    57.0,
+                    216.0
+                ],
+                [
+                    99.0,
+                    216.0
+                ],
+                [
+                    99.0,
+                    277.0
+                ],
+                [
+                    57.0,
+                    277.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td colspan=\"3\">EU Financial Settlement – Summary</td><td rowspan=\"2\">Gross discounted payments (£m) 2024-25</td><td rowspan=\"2\">Gross discounted payments (£m) 2023-24</td><td colspan=\"17\">Expected time period for receipt/payment</td><td></td><td></td><td></td></tr><tr><td>Article</td><td>Brief Description</td><td>SoFP Area</td><td>2025</td><td>2026</td><td>2027</td><td>2028</td><td>2029</td><td>2030</td><td>2031</td><td>2032</td><td>2033</td><td>2034</td><td>2035</td><td>2036</td><td>2037</td><td>2038</td><td>2039</td><td>2040</td><td>2041</td><td>2042</td><td>2050</td><td>2064</td></tr><tr><td rowspan=\"2\">136</td><td rowspan=\"2\">Own resources</td><td>Receivables</td><td>106</td><td>1,301</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Payables</td><td>(99)</td><td>(58)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td rowspan=\"3\">140</td><td rowspan=\"3\">Reste à Liquider</td><td>Receivables</td><td>123</td><td>127</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Payables</td><td>(379)</td><td>(1,072)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Provision</td><td>(2,400)</td><td>(3,730)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>141</td><td>Fine Revenue</td><td>Receivables</td><td>407</td><td>44</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td rowspan=\"2\">142</td><td rowspan=\"2\">Pension Liabilities</td><td>Payables</td><td>(143)</td><td>(168)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Provision</td><td>(7,043)</td><td>(6,731)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td rowspan=\"2\">143</td><td rowspan=\"2\">Loans</td><td>Receivables</td><td>657</td><td>772</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Payables</td><td>(2)</td><td>(3)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>144</td><td>Financial Instruments</td><td>Receivables</td><td>304</td><td>343</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>145 &amp; 146</td><td>Assets</td><td>Receivables</td><td>36</td><td>73</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>147</td><td>Legal Cases</td><td>Provision</td><td>(87)</td><td>(93)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>150</td><td>European Investment Bank</td><td>Receivables</td><td>1,478</td><td>1,710</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td rowspan=\"4\" colspan=\"2\">SoFP Totals</td><td>Receivables (Note 7)</td><td>3,111</td><td>4,370</td><td rowspan=\"4\">Key:</td><td></td><td></td><td></td><td colspan=\"7\">FVTPL asset</td><td colspan=\"2\"></td><td colspan=\"6\">FVTPL liability</td><td></td></tr><tr><td>Payables (Note 9)</td><td>(623)</td><td>(1,301)</td><td></td><td></td><td></td><td colspan=\"7\">Amortised cost asset</td><td colspan=\"2\"></td><td colspan=\"6\">Amortised cost liability</td><td></td></tr><tr><td>Provisions (Note 19)</td><td>(9,530)</td><td>(10,544)</td><td></td><td></td><td></td><td colspan=\"7\"></td><td colspan=\"2\"></td><td colspan=\"6\">Provision</td><td></td></tr><tr><td>Total</td><td>(7,042)</td><td>(7,485)</td><td></td><td></td><td></td><td colspan=\"7\"></td><td colspan=\"2\"></td><td colspan=\"6\"></td><td></td></tr><tr><td colspan=\"5\">Quantified Contingent assets and liabilities</td><td rowspan=\"4\"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td rowspan=\"3\" colspan=\"2\"></td><td>Assets (141)</td><td>832</td><td>1,300</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Liabilities (136 &amp; 147)</td><td>(71)</td><td>(91)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Remote liabilities (150)</td><td>(31,075)</td><td>(31,552)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>",
+            "block_bbox": [
+                151,
+                329,
+                3144,
+                1937
+            ],
+            "block_id": 2,
+            "block_order": null,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    151.0,
+                    329.0
+                ],
+                [
+                    3144.0,
+                    329.0
+                ],
+                [
+                    3144.0,
+                    1937.0
+                ],
+                [
+                    151.0,
+                    1937.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 2,
+                "label": "aside_text",
+                "score": 0.7998473048210144,
+                "coordinate": [
+                    54,
+                    323,
+                    97,
+                    1102
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        54.0,
+                        323.0
+                    ],
+                    [
+                        97.0,
+                        323.0
+                    ],
+                    [
+                        97.0,
+                        1102.0
+                    ],
+                    [
+                        54.0,
+                        1102.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.5784428119659424,
+                "coordinate": [
+                    57,
+                    216,
+                    99,
+                    277
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        57.0,
+                        216.0
+                    ],
+                    [
+                        99.0,
+                        216.0
+                    ],
+                    [
+                        99.0,
+                        277.0
+                    ],
+                    [
+                        57.0,
+                        277.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9658153057098389,
+                "coordinate": [
+                    151,
+                    329,
+                    3144,
+                    1937
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        151.0,
+                        329.0
+                    ],
+                    [
+                        3144.0,
+                        329.0
+                    ],
+                    [
+                        3144.0,
+                        1937.0
+                    ],
+                    [
+                        151.0,
+                        1937.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

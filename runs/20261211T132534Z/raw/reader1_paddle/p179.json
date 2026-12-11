@@ -1,0 +1,889 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p179.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "text",
+            "block_content": "The derivative value is impacted by:",
+            "block_bbox": [
+                354,
+                189,
+                1134,
+                248
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    354.0,
+                    189.0
+                ],
+                [
+                    1134.0,
+                    189.0
+                ],
+                [
+                    1134.0,
+                    248.0
+                ],
+                [
+                    354.0,
+                    248.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Fair Value movements in underlying assets and liabilities – during the year there was a downwards fair value adjustment of £34.8bn (2023-24: downwards £40.3bn) arising from changes in the fair value of underlying assets and liabilities.",
+            "block_bbox": [
+                350,
+                264,
+                2132,
+                427
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    350.0,
+                    264.0
+                ],
+                [
+                    2132.0,
+                    264.0
+                ],
+                [
+                    2132.0,
+                    427.0
+                ],
+                [
+                    350.0,
+                    427.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The underlying assets, other than the derivative itself, mainly comprise the portfolio of gilts held by the BEAPFF and are valued at market rates. The fair value adjustment is mainly driven by the decrease in the market value of the gilt holdings held within the BEAPFF.",
+            "block_bbox": [
+                351,
+                440,
+                2188,
+                653
+            ],
+            "block_id": 2,
+            "block_order": 3,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    351.0,
+                    440.0
+                ],
+                [
+                    2188.0,
+                    440.0
+                ],
+                [
+                    2188.0,
+                    653.0
+                ],
+                [
+                    351.0,
+                    653.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The fair value of assets is derived from quoted prices from commercial providers, the market value of the gilt portfolio held by BEAPFF at 31 March 2025 was £450bn. A 5 percent increase in the quoted price would lead to a 5 percent (£22bn) increase in the fair value of the portfolio. The exposure to market risk associated with this derivative is discussed below.",
+            "block_bbox": [
+                351,
+                669,
+                2154,
+                933
+            ],
+            "block_id": 3,
+            "block_order": 4,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    351.0,
+                    669.0
+                ],
+                [
+                    2154.0,
+                    669.0
+                ],
+                [
+                    2154.0,
+                    933.0
+                ],
+                [
+                    351.0,
+                    933.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The company's liabilities mainly consist of the loan from the Bank of England. The outstanding loan totalled £655bn at 31 March 2025 (2023-24 £744bn).",
+            "block_bbox": [
+                354,
+                949,
+                2022,
+                1060
+            ],
+            "block_id": 4,
+            "block_order": 5,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    354.0,
+                    949.0
+                ],
+                [
+                    2022.0,
+                    949.0
+                ],
+                [
+                    2022.0,
+                    1060.0
+                ],
+                [
+                    354.0,
+                    1060.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Interest rate differentials between the yields on the asset holdings and the loan from the Bank of England at Bank Rate also contributed to the fair value adjustment.",
+            "block_bbox": [
+                353,
+                1076,
+                2181,
+                1184
+            ],
+            "block_id": 5,
+            "block_order": 6,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    353.0,
+                    1076.0
+                ],
+                [
+                    2181.0,
+                    1076.0
+                ],
+                [
+                    2181.0,
+                    1184.0
+                ],
+                [
+                    353.0,
+                    1184.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Cash transfers – The indemnity agreement between HM Treasury and the Bank of England requires any excess funds held by the APF, to be transferred to HM Treasury, and for HM Treasury to transfer funds to the APF when it expects a cash shortfall. As the BEAPFF portfolio continues to unwind, the quarterly cash transfers, which had historically been from the BEAPFF to HM Treasury, now flow from HM Treasury to the BEAPFF. This is when it needs cash to repay its loan from the Bank of England that financed the underlying assets that have been disposed of. This was expected as quantitative easing was unwound, and gilts were sold back into the market.",
+            "block_bbox": [
+                352,
+                1199,
+                2191,
+                1623
+            ],
+            "block_id": 6,
+            "block_order": 7,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    352.0,
+                    1199.0
+                ],
+                [
+                    2191.0,
+                    1199.0
+                ],
+                [
+                    2191.0,
+                    1623.0
+                ],
+                [
+                    352.0,
+                    1623.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>In £ bn</td><td>Cash transfers</td></tr><tr><td>Lifetime cash transfers from BEAPFF to HMT 1 April 2023</td><td>118.8</td></tr><tr><td>Cash transfers from HMT to BEAPFF 2023-24</td><td>(44.5)</td></tr><tr><td>Lifetime cash transfers from BEAPFF to HMT 31 March 2024</td><td>74.3</td></tr><tr><td>Cash transfers from HMT to BEAPFF 2024-25</td><td>(36.3)</td></tr><tr><td>Lifetime cash transfers from BEAPFF to HMT 31 March 2025</td><td>38.0</td></tr></table>",
+            "block_bbox": [
+                359,
+                1647,
+                2177,
+                2004
+            ],
+            "block_id": 7,
+            "block_order": null,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    359.0,
+                    1647.0
+                ],
+                [
+                    2177.0,
+                    1647.0
+                ],
+                [
+                    2177.0,
+                    2004.0
+                ],
+                [
+                    359.0,
+                    2004.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Cash transfers to HM Treasury received in previous years were paid from interest payments on purchased gilts, net of interest and other costs.",
+            "block_bbox": [
+                354,
+                2041,
+                2085,
+                2154
+            ],
+            "block_id": 8,
+            "block_order": 8,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    354.0,
+                    2041.0
+                ],
+                [
+                    2085.0,
+                    2041.0
+                ],
+                [
+                    2085.0,
+                    2154.0
+                ],
+                [
+                    354.0,
+                    2154.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The quarterly cash transfers to the BEAPFF, and any residual settlement of the derivative, are accounted for via HM Treasury's Supply Estimate and are recorded as Capital Annually Managed Expenditure (C-AME).",
+            "block_bbox": [
+                349,
+                2168,
+                2100,
+                2330
+            ],
+            "block_id": 9,
+            "block_order": 9,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    349.0,
+                    2168.0
+                ],
+                [
+                    2100.0,
+                    2168.0
+                ],
+                [
+                    2100.0,
+                    2330.0
+                ],
+                [
+                    349.0,
+                    2330.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Ultimate cost",
+            "block_bbox": [
+                357,
+                2343,
+                674,
+                2400
+            ],
+            "block_id": 10,
+            "block_order": 10,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    357.0,
+                    2343.0
+                ],
+                [
+                    674.0,
+                    2343.0
+                ],
+                [
+                    674.0,
+                    2400.0
+                ],
+                [
+                    357.0,
+                    2400.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The total ultimate cost of the scheme falling to HM Treasury based on market prices at 31 March 2025 is £134bn (2023-24: £99bn). This represents the difference in the value of the liability of the BEAPFF derivative for HM Treasury and net cash transfers to HM Treasury over its life. The actual cost of the scheme to HM Treasury will only be known once the BEAPFF has sold all of its assets, the related market gains and losses have crystallised and the Bank loan has been repaid. The amount due to or from HM Treasury under the indemnity however does not indicate whether the public sector as a whole made a profit or loss from the operations of the BEAPFF.",
+            "block_bbox": [
+                351,
+                2416,
+                2205,
+                2848
+            ],
+            "block_id": 11,
+            "block_order": 11,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    351.0,
+                    2416.0
+                ],
+                [
+                    2205.0,
+                    2416.0
+                ],
+                [
+                    2205.0,
+                    2848.0
+                ],
+                [
+                    351.0,
+                    2848.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "178",
+            "block_bbox": [
+                217,
+                3205,
+                275,
+                3245
+            ],
+            "block_id": 12,
+            "block_order": null,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    217.0,
+                    3205.0
+                ],
+                [
+                    275.0,
+                    3205.0
+                ],
+                [
+                    275.0,
+                    3245.0
+                ],
+                [
+                    217.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                328,
+                3205,
+                1100,
+                3246
+            ],
+            "block_id": 13,
+            "block_order": null,
+            "group_id": 13,
+            "block_polygon_points": [
+                [
+                    328.0,
+                    3205.0
+                ],
+                [
+                    1100.0,
+                    3205.0
+                ],
+                [
+                    1100.0,
+                    3246.0
+                ],
+                [
+                    328.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7255057692527771,
+                "coordinate": [
+                    354,
+                    189,
+                    1134,
+                    248
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        354.0,
+                        189.0
+                    ],
+                    [
+                        1134.0,
+                        189.0
+                    ],
+                    [
+                        1134.0,
+                        248.0
+                    ],
+                    [
+                        354.0,
+                        248.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8902385234832764,
+                "coordinate": [
+                    350,
+                    264,
+                    2132,
+                    427
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        350.0,
+                        264.0
+                    ],
+                    [
+                        2132.0,
+                        264.0
+                    ],
+                    [
+                        2132.0,
+                        427.0
+                    ],
+                    [
+                        350.0,
+                        427.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9259400963783264,
+                "coordinate": [
+                    351,
+                    440,
+                    2188,
+                    653
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        351.0,
+                        440.0
+                    ],
+                    [
+                        2188.0,
+                        440.0
+                    ],
+                    [
+                        2188.0,
+                        653.0
+                    ],
+                    [
+                        351.0,
+                        653.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.92661452293396,
+                "coordinate": [
+                    351,
+                    669,
+                    2154,
+                    933
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        351.0,
+                        669.0
+                    ],
+                    [
+                        2154.0,
+                        669.0
+                    ],
+                    [
+                        2154.0,
+                        933.0
+                    ],
+                    [
+                        351.0,
+                        933.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8805034160614014,
+                "coordinate": [
+                    354,
+                    949,
+                    2022,
+                    1060
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        354.0,
+                        949.0
+                    ],
+                    [
+                        2022.0,
+                        949.0
+                    ],
+                    [
+                        2022.0,
+                        1060.0
+                    ],
+                    [
+                        354.0,
+                        1060.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8887771964073181,
+                "coordinate": [
+                    353,
+                    1076,
+                    2181,
+                    1184
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        353.0,
+                        1076.0
+                    ],
+                    [
+                        2181.0,
+                        1076.0
+                    ],
+                    [
+                        2181.0,
+                        1184.0
+                    ],
+                    [
+                        353.0,
+                        1184.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9423357844352722,
+                "coordinate": [
+                    352,
+                    1199,
+                    2191,
+                    1623
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        352.0,
+                        1199.0
+                    ],
+                    [
+                        2191.0,
+                        1199.0
+                    ],
+                    [
+                        2191.0,
+                        1623.0
+                    ],
+                    [
+                        352.0,
+                        1623.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.8860763311386108,
+                "coordinate": [
+                    359,
+                    1647,
+                    2177,
+                    2004
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        359.0,
+                        1647.0
+                    ],
+                    [
+                        2177.0,
+                        1647.0
+                    ],
+                    [
+                        2177.0,
+                        2004.0
+                    ],
+                    [
+                        359.0,
+                        2004.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.6800921559333801,
+                "coordinate": [
+                    354,
+                    2041,
+                    2085,
+                    2154
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        354.0,
+                        2041.0
+                    ],
+                    [
+                        2085.0,
+                        2041.0
+                    ],
+                    [
+                        2085.0,
+                        2154.0
+                    ],
+                    [
+                        354.0,
+                        2154.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.6452370285987854,
+                "coordinate": [
+                    349,
+                    2168,
+                    2100,
+                    2330
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        349.0,
+                        2168.0
+                    ],
+                    [
+                        2100.0,
+                        2168.0
+                    ],
+                    [
+                        2100.0,
+                        2330.0
+                    ],
+                    [
+                        349.0,
+                        2330.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.40870028734207153,
+                "coordinate": [
+                    357,
+                    2343,
+                    674,
+                    2400
+                ],
+                "order": 10,
+                "polygon_points": [
+                    [
+                        357.0,
+                        2343.0
+                    ],
+                    [
+                        674.0,
+                        2343.0
+                    ],
+                    [
+                        674.0,
+                        2400.0
+                    ],
+                    [
+                        357.0,
+                        2400.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7383585572242737,
+                "coordinate": [
+                    351,
+                    2416,
+                    2205,
+                    2848
+                ],
+                "order": 11,
+                "polygon_points": [
+                    [
+                        351.0,
+                        2416.0
+                    ],
+                    [
+                        2205.0,
+                        2416.0
+                    ],
+                    [
+                        2205.0,
+                        2848.0
+                    ],
+                    [
+                        351.0,
+                        2848.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6994271874427795,
+                "coordinate": [
+                    217,
+                    3205,
+                    275,
+                    3245
+                ],
+                "order": 12,
+                "polygon_points": [
+                    [
+                        217.0,
+                        3205.0
+                    ],
+                    [
+                        275.0,
+                        3205.0
+                    ],
+                    [
+                        275.0,
+                        3245.0
+                    ],
+                    [
+                        217.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8170663714408875,
+                "coordinate": [
+                    328,
+                    3205,
+                    1100,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        328.0,
+                        3205.0
+                    ],
+                    [
+                        1100.0,
+                        3205.0
+                    ],
+                    [
+                        1100.0,
+                        3246.0
+                    ],
+                    [
+                        328.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

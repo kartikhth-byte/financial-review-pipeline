@@ -1,0 +1,766 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p065.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Our governance structure",
+            "block_bbox": [
+                326,
+                161,
+                1149,
+                225
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    326.0,
+                    161.0
+                ],
+                [
+                    1149.0,
+                    161.0
+                ],
+                [
+                    1149.0,
+                    225.0
+                ],
+                [
+                    326.0,
+                    225.0
+                ]
+            ]
+        },
+        {
+            "block_label": "figure_title",
+            "block_content": "Figure 11: The Treasury Board and its committees",
+            "block_bbox": [
+                348,
+                256,
+                1425,
+                312
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    348.0,
+                    256.0
+                ],
+                [
+                    1425.0,
+                    256.0
+                ],
+                [
+                    1425.0,
+                    312.0
+                ],
+                [
+                    348.0,
+                    312.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                341,
+                388,
+                2204,
+                1447
+            ],
+            "block_id": 2,
+            "block_order": null,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    341.0,
+                    388.0
+                ],
+                [
+                    2204.0,
+                    388.0
+                ],
+                [
+                    2204.0,
+                    1447.0
+                ],
+                [
+                    341.0,
+                    1447.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Treasury Board",
+            "block_bbox": [
+                324,
+                1530,
+                809,
+                1593
+            ],
+            "block_id": 3,
+            "block_order": 2,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    324.0,
+                    1530.0
+                ],
+                [
+                    809.0,
+                    1530.0
+                ],
+                [
+                    809.0,
+                    1593.0
+                ],
+                [
+                    324.0,
+                    1593.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The Treasury Board is the most senior of the department's oversight committees. It provides advice, support and challenge to the effective running of the department. It oversees the department's performance and risk management, and progress against delivery of its objectives and priorities. It draws together ministerial and civil service leaders with experts from outside government.",
+            "block_bbox": [
+                318,
+                1610,
+                2205,
+                1874
+            ],
+            "block_id": 4,
+            "block_order": 3,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    1610.0
+                ],
+                [
+                    2205.0,
+                    1610.0
+                ],
+                [
+                    2205.0,
+                    1874.0
+                ],
+                [
+                    318.0,
+                    1874.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The board is chaired by the Chancellor and met once during 2024-25.",
+            "block_bbox": [
+                320,
+                1909,
+                1816,
+                1967
+            ],
+            "block_id": 5,
+            "block_order": 4,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    1909.0
+                ],
+                [
+                    1816.0,
+                    1909.0
+                ],
+                [
+                    1816.0,
+                    1967.0
+                ],
+                [
+                    320.0,
+                    1967.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>Committee members as at 31 March 2025</td><td>Areas of discussion</td></tr><tr><td>• Treasury ministers\\n• Non-Executive Directors\\n• Permanent Secretary\\n• Second Permanent Secretaries\\n• Chief Economic Adviser</td><td>• Departmental priorities\\n• Departmental challenges\\n• Performance and risk\\n• Strategic objectives</td></tr></table>",
+            "block_bbox": [
+                335,
+                2005,
+                2231,
+                2386
+            ],
+            "block_id": 6,
+            "block_order": null,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    335.0,
+                    2021.0
+                ],
+                [
+                    2218.0,
+                    2021.0
+                ],
+                [
+                    2218.0,
+                    2385.0
+                ],
+                [
+                    335.0,
+                    2385.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "• Finance Director\n• Head of Government Finance Function",
+            "block_bbox": [
+                340,
+                2372,
+                726,
+                2421
+            ],
+            "block_id": 7,
+            "block_order": 5,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    340.0,
+                    2372.0
+                ],
+                [
+                    726.0,
+                    2372.0
+                ],
+                [
+                    726.0,
+                    2421.0
+                ],
+                [
+                    340.0,
+                    2421.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "",
+            "block_bbox": [
+                336,
+                2430,
+                1158,
+                2480
+            ],
+            "block_id": 8,
+            "block_order": 6,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    336.0,
+                    2430.0
+                ],
+                [
+                    1158.0,
+                    2430.0
+                ],
+                [
+                    1158.0,
+                    2480.0
+                ],
+                [
+                    336.0,
+                    2480.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "64",
+            "block_bbox": [
+                221,
+                3204,
+                270,
+                3245
+            ],
+            "block_id": 9,
+            "block_order": null,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    221.0,
+                    3204.0
+                ],
+                [
+                    270.0,
+                    3204.0
+                ],
+                [
+                    270.0,
+                    3245.0
+                ],
+                [
+                    221.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                328,
+                3206,
+                1099,
+                3246
+            ],
+            "block_id": 10,
+            "block_order": null,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    328.0,
+                    3206.0
+                ],
+                [
+                    1099.0,
+                    3206.0
+                ],
+                [
+                    1099.0,
+                    3246.0
+                ],
+                [
+                    328.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.7836177945137024,
+                "coordinate": [
+                    326,
+                    161,
+                    1149,
+                    225
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        326.0,
+                        161.0
+                    ],
+                    [
+                        1149.0,
+                        161.0
+                    ],
+                    [
+                        1149.0,
+                        225.0
+                    ],
+                    [
+                        326.0,
+                        225.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "figure_title",
+                "score": 0.374222069978714,
+                "coordinate": [
+                    348,
+                    256,
+                    1425,
+                    312
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        348.0,
+                        256.0
+                    ],
+                    [
+                        1425.0,
+                        256.0
+                    ],
+                    [
+                        1425.0,
+                        312.0
+                    ],
+                    [
+                        348.0,
+                        312.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9486221671104431,
+                "coordinate": [
+                    341,
+                    388,
+                    2204,
+                    1447
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        341.0,
+                        388.0
+                    ],
+                    [
+                        2204.0,
+                        388.0
+                    ],
+                    [
+                        2204.0,
+                        1447.0
+                    ],
+                    [
+                        341.0,
+                        1447.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8746516108512878,
+                "coordinate": [
+                    324,
+                    1530,
+                    809,
+                    1593
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        324.0,
+                        1530.0
+                    ],
+                    [
+                        809.0,
+                        1530.0
+                    ],
+                    [
+                        809.0,
+                        1593.0
+                    ],
+                    [
+                        324.0,
+                        1593.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9352366328239441,
+                "coordinate": [
+                    318,
+                    1610,
+                    2205,
+                    1874
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        318.0,
+                        1610.0
+                    ],
+                    [
+                        2205.0,
+                        1610.0
+                    ],
+                    [
+                        2205.0,
+                        1874.0
+                    ],
+                    [
+                        318.0,
+                        1874.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8588499426841736,
+                "coordinate": [
+                    320,
+                    1909,
+                    1816,
+                    1967
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        320.0,
+                        1909.0
+                    ],
+                    [
+                        1816.0,
+                        1909.0
+                    ],
+                    [
+                        1816.0,
+                        1967.0
+                    ],
+                    [
+                        320.0,
+                        1967.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.5517821311950684,
+                "coordinate": [
+                    335,
+                    2005,
+                    2231,
+                    2386
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        335.0,
+                        2021.0
+                    ],
+                    [
+                        2218.0,
+                        2021.0
+                    ],
+                    [
+                        2218.0,
+                        2385.0
+                    ],
+                    [
+                        335.0,
+                        2385.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.3275843560695648,
+                "coordinate": [
+                    339,
+                    2253,
+                    1003,
+                    2303
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        339.0,
+                        2253.0
+                    ],
+                    [
+                        1003.0,
+                        2253.0
+                    ],
+                    [
+                        1003.0,
+                        2303.0
+                    ],
+                    [
+                        339.0,
+                        2303.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.6177555322647095,
+                "coordinate": [
+                    340,
+                    2312,
+                    863,
+                    2362
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        340.0,
+                        2312.0
+                    ],
+                    [
+                        863.0,
+                        2312.0
+                    ],
+                    [
+                        863.0,
+                        2362.0
+                    ],
+                    [
+                        340.0,
+                        2362.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.6804854869842529,
+                "coordinate": [
+                    340,
+                    2372,
+                    726,
+                    2421
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        340.0,
+                        2372.0
+                    ],
+                    [
+                        726.0,
+                        2372.0
+                    ],
+                    [
+                        726.0,
+                        2421.0
+                    ],
+                    [
+                        340.0,
+                        2421.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7010853290557861,
+                "coordinate": [
+                    336,
+                    2430,
+                    1158,
+                    2480
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        336.0,
+                        2430.0
+                    ],
+                    [
+                        1158.0,
+                        2430.0
+                    ],
+                    [
+                        1158.0,
+                        2480.0
+                    ],
+                    [
+                        336.0,
+                        2480.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.710720956325531,
+                "coordinate": [
+                    221,
+                    3204,
+                    270,
+                    3245
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        221.0,
+                        3204.0
+                    ],
+                    [
+                        270.0,
+                        3204.0
+                    ],
+                    [
+                        270.0,
+                        3245.0
+                    ],
+                    [
+                        221.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8385155200958252,
+                "coordinate": [
+                    328,
+                    3206,
+                    1099,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        328.0,
+                        3206.0
+                    ],
+                    [
+                        1099.0,
+                        3206.0
+                    ],
+                    [
+                        1099.0,
+                        3246.0
+                    ],
+                    [
+                        328.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

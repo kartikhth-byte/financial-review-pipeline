@@ -1,0 +1,1011 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p122.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "Accountability Report",
+            "block_bbox": [
+                1795,
+                48,
+                2167,
+                89
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    1795.0,
+                    48.0
+                ],
+                [
+                    2167.0,
+                    48.0
+                ],
+                [
+                    2167.0,
+                    89.0
+                ],
+                [
+                    1795.0,
+                    89.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "capital. Three major credit ratings agencies reaffirmed the bank with AAA ratings in 2024-25, and no such instance whereby payment has been called has occurred in any major multilateral development bank in the past. If the liability were to be called, provision for any payment would be sought through the normal Supply Estimates procedure.",
+            "block_bbox": [
+                319,
+                155,
+                1236,
+                632
+            ],
+            "block_id": 1,
+            "block_order": 1,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    155.0
+                ],
+                [
+                    1236.0,
+                    155.0
+                ],
+                [
+                    1236.0,
+                    632.0
+                ],
+                [
+                    319.0,
+                    632.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "European Bank for Reconstruction and Development",
+            "block_bbox": [
+                321,
+                678,
+                921,
+                895
+            ],
+            "block_id": 2,
+            "block_order": 2,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    678.0
+                ],
+                [
+                    921.0,
+                    678.0
+                ],
+                [
+                    921.0,
+                    895.0
+                ],
+                [
+                    321.0,
+                    895.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The European Bank for Reconstruction and Development (EBRD) was set up in March 1991 with the UK as a shareholder, along with several other countries, to help build a new, post-Cold War era in Central and Eastern Europe. The UK subscribed to an additional 34,360 paid-in shares on 2 December 2024 with immediate effect, with payment of €344m scheduled to be made in five equal instalments from 2025-26 to 2029-30. The subscription resulted in the UK's shareholding in the EBRD rebalancing to 30.2% (2023-24: 20.9%) paid-in capital and 69.8% (2023-24: 79.1%) callable capital.",
+            "block_bbox": [
+                319,
+                906,
+                1233,
+                1695
+            ],
+            "block_id": 3,
+            "block_order": 3,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    906.0
+                ],
+                [
+                    1233.0,
+                    906.0
+                ],
+                [
+                    1233.0,
+                    1695.0
+                ],
+                [
+                    319.0,
+                    1695.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "A remote contingent liability arises in relation to the €2.0bn (approximately £1.7bn) of callable capital. This is not paid over, but the ERBD would be able to call on it if the bank were not able to meet its obligations.",
+            "block_bbox": [
+                318,
+                1728,
+                1209,
+                2044
+            ],
+            "block_id": 4,
+            "block_order": 4,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    1728.0
+                ],
+                [
+                    1209.0,
+                    1728.0
+                ],
+                [
+                    1209.0,
+                    2044.0
+                ],
+                [
+                    318.0,
+                    2044.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Although the ERBD has the right to call for payment of this callable capital if there is a crisis affecting the bank's assets or loans, the equity base of the bank is currently more than sufficient to meets its financial objectives by absorbing risk from its own resources, thus protecting member countries from a possible call on callable capital. Three major credit ratings agencies reaffirmed the bank with AAA ratings in 2024-25 and no such instance whereby payment has been called has occurred in any major multilateral development bank in the past. If the liability were to be called, provision for any payment would be sought through the normal Supply Estimates procedure.",
+            "block_bbox": [
+                318,
+                2082,
+                1244,
+                2969
+            ],
+            "block_id": 5,
+            "block_order": 5,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    2082.0
+                ],
+                [
+                    1244.0,
+                    2082.0
+                ],
+                [
+                    1244.0,
+                    2969.0
+                ],
+                [
+                    318.0,
+                    2969.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Royal Mint\nPensions Indemnity",
+            "block_bbox": [
+                1300,
+                157,
+                1945,
+                300
+            ],
+            "block_id": 6,
+            "block_order": 6,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    1300.0,
+                    157.0
+                ],
+                [
+                    1945.0,
+                    157.0
+                ],
+                [
+                    1945.0,
+                    300.0
+                ],
+                [
+                    1300.0,
+                    300.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "HM Treasury has provided an indemnity to the Cabinet Office in respect of employer contributions payable to the Civil Service Pensions Scheme when the Royal Mint's pensions transferred under 'new fair deal'. This liability would only materialise in the unlikely event that the Royal Mint failed to make payments to the pension scheme. It is unquantifiable since the scheme is expected to run for the foreseeable future, and the timing and scale of any possible failure by the Royal Mint cannot be predicted.",
+            "block_bbox": [
+                1295,
+                315,
+                2221,
+                993
+            ],
+            "block_id": 7,
+            "block_order": 7,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    1295.0,
+                    315.0
+                ],
+                [
+                    2221.0,
+                    315.0
+                ],
+                [
+                    2221.0,
+                    993.0
+                ],
+                [
+                    1295.0,
+                    993.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Director indemnities",
+            "block_bbox": [
+                1302,
+                1040,
+                1964,
+                1104
+            ],
+            "block_id": 8,
+            "block_order": 8,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    1302.0,
+                    1040.0
+                ],
+                [
+                    1964.0,
+                    1040.0
+                ],
+                [
+                    1964.0,
+                    1104.0
+                ],
+                [
+                    1302.0,
+                    1104.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "HM Treasury employees and others can be called upon to act as a director of one of the incorporated companies within the HM Treasury Group or other wholly owned companies. HM Treasury has granted directors an indemnity against any losses or liabilities incurred in the course of their duties whilst the incorporated companies remain in public ownership. The crystallisation of any liability is dependent on the actions of the directors.",
+            "block_bbox": [
+                1296,
+                1124,
+                2192,
+                1749
+            ],
+            "block_id": 9,
+            "block_order": 9,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    1296.0,
+                    1124.0
+                ],
+                [
+                    2192.0,
+                    1124.0
+                ],
+                [
+                    2192.0,
+                    1749.0
+                ],
+                [
+                    1296.0,
+                    1749.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "In addition, employees of the National Wealth Fund (NWF) can be called upon to act as a director of companies in which the NWF has equity investments. The NWF has issued indemnities to those directors against certain personal liabilities and expenses arising out of or in connection with their position as a director of the investee.",
+            "block_bbox": [
+                1296,
+                1786,
+                2229,
+                2258
+            ],
+            "block_id": 10,
+            "block_order": 10,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    1296.0,
+                    1786.0
+                ],
+                [
+                    2229.0,
+                    1786.0
+                ],
+                [
+                    2229.0,
+                    2258.0
+                ],
+                [
+                    1296.0,
+                    2258.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "HM Treasury has not disclosed the financial effect of director indemnities because it is not practicable to do so, as there is no evidence to evaluate.",
+            "block_bbox": [
+                1296,
+                2295,
+                2171,
+                2509
+            ],
+            "block_id": 11,
+            "block_order": 11,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    1296.0,
+                    2295.0
+                ],
+                [
+                    2171.0,
+                    2295.0
+                ],
+                [
+                    2171.0,
+                    2509.0
+                ],
+                [
+                    1296.0,
+                    2509.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Service provider indemnities",
+            "block_bbox": [
+                1299,
+                2556,
+                2215,
+                2622
+            ],
+            "block_id": 12,
+            "block_order": 12,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    1299.0,
+                    2556.0
+                ],
+                [
+                    2215.0,
+                    2556.0
+                ],
+                [
+                    2215.0,
+                    2622.0
+                ],
+                [
+                    1299.0,
+                    2622.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "HM Treasury provided an investment management company with a capped £3m indemnity for support on the design of the Bounce Back Loan Scheme, which was created to support small businesses during the COVID-19 pandemic. The limited indemnity covers the risk that the",
+            "block_bbox": [
+                1294,
+                2636,
+                2210,
+                3005
+            ],
+            "block_id": 13,
+            "block_order": 13,
+            "group_id": 13,
+            "block_polygon_points": [
+                [
+                    1294.0,
+                    2636.0
+                ],
+                [
+                    2210.0,
+                    2636.0
+                ],
+                [
+                    2210.0,
+                    3005.0
+                ],
+                [
+                    1294.0,
+                    3005.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                1450,
+                3204,
+                2226,
+                3246
+            ],
+            "block_id": 14,
+            "block_order": null,
+            "group_id": 14,
+            "block_polygon_points": [
+                [
+                    1450.0,
+                    3204.0
+                ],
+                [
+                    2226.0,
+                    3204.0
+                ],
+                [
+                    2226.0,
+                    3246.0
+                ],
+                [
+                    1450.0,
+                    3246.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "121",
+            "block_bbox": [
+                2277,
+                3205,
+                2327,
+                3246
+            ],
+            "block_id": 15,
+            "block_order": null,
+            "group_id": 15,
+            "block_polygon_points": [
+                [
+                    2277.0,
+                    3205.0
+                ],
+                [
+                    2327.0,
+                    3205.0
+                ],
+                [
+                    2327.0,
+                    3246.0
+                ],
+                [
+                    2277.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.753934383392334,
+                "coordinate": [
+                    1795,
+                    48,
+                    2167,
+                    89
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1795.0,
+                        48.0
+                    ],
+                    [
+                        2167.0,
+                        48.0
+                    ],
+                    [
+                        2167.0,
+                        89.0
+                    ],
+                    [
+                        1795.0,
+                        89.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9527620673179626,
+                "coordinate": [
+                    319,
+                    155,
+                    1236,
+                    632
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        319.0,
+                        155.0
+                    ],
+                    [
+                        1236.0,
+                        155.0
+                    ],
+                    [
+                        1236.0,
+                        632.0
+                    ],
+                    [
+                        319.0,
+                        632.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8998380303382874,
+                "coordinate": [
+                    321,
+                    678,
+                    921,
+                    895
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        321.0,
+                        678.0
+                    ],
+                    [
+                        921.0,
+                        678.0
+                    ],
+                    [
+                        921.0,
+                        895.0
+                    ],
+                    [
+                        321.0,
+                        895.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9589565992355347,
+                "coordinate": [
+                    319,
+                    906,
+                    1233,
+                    1695
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        319.0,
+                        906.0
+                    ],
+                    [
+                        1233.0,
+                        906.0
+                    ],
+                    [
+                        1233.0,
+                        1695.0
+                    ],
+                    [
+                        319.0,
+                        1695.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9451735615730286,
+                "coordinate": [
+                    318,
+                    1728,
+                    1209,
+                    2044
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        318.0,
+                        1728.0
+                    ],
+                    [
+                        1209.0,
+                        1728.0
+                    ],
+                    [
+                        1209.0,
+                        2044.0
+                    ],
+                    [
+                        318.0,
+                        2044.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9638676047325134,
+                "coordinate": [
+                    318,
+                    2082,
+                    1244,
+                    2969
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        318.0,
+                        2082.0
+                    ],
+                    [
+                        1244.0,
+                        2082.0
+                    ],
+                    [
+                        1244.0,
+                        2969.0
+                    ],
+                    [
+                        318.0,
+                        2969.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8734410405158997,
+                "coordinate": [
+                    1300,
+                    157,
+                    1945,
+                    300
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        1300.0,
+                        157.0
+                    ],
+                    [
+                        1945.0,
+                        157.0
+                    ],
+                    [
+                        1945.0,
+                        300.0
+                    ],
+                    [
+                        1300.0,
+                        300.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.959159791469574,
+                "coordinate": [
+                    1295,
+                    315,
+                    2221,
+                    993
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        1295.0,
+                        315.0
+                    ],
+                    [
+                        2221.0,
+                        315.0
+                    ],
+                    [
+                        2221.0,
+                        993.0
+                    ],
+                    [
+                        1295.0,
+                        993.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8655482530593872,
+                "coordinate": [
+                    1302,
+                    1040,
+                    1964,
+                    1104
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        1302.0,
+                        1040.0
+                    ],
+                    [
+                        1964.0,
+                        1040.0
+                    ],
+                    [
+                        1964.0,
+                        1104.0
+                    ],
+                    [
+                        1302.0,
+                        1104.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.956228494644165,
+                "coordinate": [
+                    1296,
+                    1124,
+                    2192,
+                    1749
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        1296.0,
+                        1124.0
+                    ],
+                    [
+                        2192.0,
+                        1124.0
+                    ],
+                    [
+                        2192.0,
+                        1749.0
+                    ],
+                    [
+                        1296.0,
+                        1749.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9556621313095093,
+                "coordinate": [
+                    1296,
+                    1786,
+                    2229,
+                    2258
+                ],
+                "order": 10,
+                "polygon_points": [
+                    [
+                        1296.0,
+                        1786.0
+                    ],
+                    [
+                        2229.0,
+                        1786.0
+                    ],
+                    [
+                        2229.0,
+                        2258.0
+                    ],
+                    [
+                        1296.0,
+                        2258.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9358288645744324,
+                "coordinate": [
+                    1296,
+                    2295,
+                    2171,
+                    2509
+                ],
+                "order": 11,
+                "polygon_points": [
+                    [
+                        1296.0,
+                        2295.0
+                    ],
+                    [
+                        2171.0,
+                        2295.0
+                    ],
+                    [
+                        2171.0,
+                        2509.0
+                    ],
+                    [
+                        1296.0,
+                        2509.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8746457695960999,
+                "coordinate": [
+                    1299,
+                    2556,
+                    2215,
+                    2622
+                ],
+                "order": 12,
+                "polygon_points": [
+                    [
+                        1299.0,
+                        2556.0
+                    ],
+                    [
+                        2215.0,
+                        2556.0
+                    ],
+                    [
+                        2215.0,
+                        2622.0
+                    ],
+                    [
+                        1299.0,
+                        2622.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9515859484672546,
+                "coordinate": [
+                    1294,
+                    2636,
+                    2210,
+                    3005
+                ],
+                "order": 13,
+                "polygon_points": [
+                    [
+                        1294.0,
+                        2636.0
+                    ],
+                    [
+                        2210.0,
+                        2636.0
+                    ],
+                    [
+                        2210.0,
+                        3005.0
+                    ],
+                    [
+                        1294.0,
+                        3005.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8148481845855713,
+                "coordinate": [
+                    1450,
+                    3204,
+                    2226,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1450.0,
+                        3204.0
+                    ],
+                    [
+                        2226.0,
+                        3204.0
+                    ],
+                    [
+                        2226.0,
+                        3246.0
+                    ],
+                    [
+                        1450.0,
+                        3246.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6797972321510315,
+                "coordinate": [
+                    2277,
+                    3205,
+                    2327,
+                    3246
+                ],
+                "order": 14,
+                "polygon_points": [
+                    [
+                        2277.0,
+                        3205.0
+                    ],
+                    [
+                        2327.0,
+                        3205.0
+                    ],
+                    [
+                        2327.0,
+                        3246.0
+                    ],
+                    [
+                        2277.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

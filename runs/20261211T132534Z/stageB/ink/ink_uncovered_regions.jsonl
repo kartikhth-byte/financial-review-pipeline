@@ -1,0 +1,376 @@
+{"page": 4, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 192, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 5, "bbox_fullres": [100, 0, 2448, 408], "ink_px": 2149, "ocr_words": ["Foreword", "by", "the", "Treasury", "Lords", "Minister"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 5, "bbox_fullres": [196, 3172, 300, 3300], "ink_px": 194, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 6, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 190, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 7, "bbox_fullres": [100, 0, 2448, 408], "ink_px": 2149, "ocr_words": ["HM", "Treasury..."], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 7, "bbox_fullres": [324, 480, 2228, 3048], "ink_px": 1110, "ocr_words": ["at", "glance", "ONO", "ONO", "ON", "OO", "mN", "OO", "1.3%", "2.4%", "2.6%", "16.3%", "GDP", "CPI", "Increase", "Increase", "growth", "Inflation", "IN", "2024-25"], "words_not_extracted": ["ONO", "ONO", "ainrurn", "eee", "ONO", "ONO", "OON", "pein", "eee", "ONO", "ONO", "OONmN"], "verdict": "POSSIBLE_UNREAD_TEXT"}
+{"page": 7, "bbox_fullres": [820, 516, 1748, 712], "ink_px": 211, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 7, "bbox_fullres": [1036, 556, 1532, 668], "ink_px": 278, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 7, "bbox_fullres": [492, 3068, 1008, 3096], "ink_px": 258, "ocr_words": ["hy"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 7, "bbox_fullres": [1008, 3068, 2056, 3100], "ink_px": 527, "ocr_words": ["ee"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 7, "bbox_fullres": [324, 3068, 2188, 3132], "ink_px": 473, "ocr_words": ["Ly"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 7, "bbox_fullres": [196, 3172, 300, 3300], "ink_px": 194, "ocr_words": ["qa"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 8, "bbox_fullres": [100, 0, 2452, 408], "ink_px": 2233, "ocr_words": ["Statement", "by", "the", "Permanent", "Secretary"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 8, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 190, "ocr_words": ["Ba"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 9, "bbox_fullres": [196, 3172, 300, 3300], "ink_px": 193, "ocr_words": ["qa"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 10, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 190, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 12, "bbox_fullres": [100, 304, 1800, 668], "ink_px": 1356, "ocr_words": ["Performance", "Report"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 13, "bbox_fullres": [324, 996, 1248, 1492], "ink_px": 1316, "ocr_words": ["HM", "Treasury", "is", "the", "UK", "government's", "economic", "and", "finance", "ministry.", "We", "maintain", "control", "over", "public", "spending,", "set", "the", "direction", "of"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 13, "bbox_fullres": [324, 1656, 1248, 2204], "ink_px": 1144, "ocr_words": ["We", "are", "committed", "to", "ensuring", "HM", "Treasury", "Is,", "and", "remains,", "world-leading", "economics", "and", "finance", "ministry,", "Known", "for", "delivering", "excellent", "advice"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 13, "bbox_fullres": [324, 2368, 1248, 2864], "ink_px": 1531, "ocr_words": ["To", "drive", "sustainable", "economic", "growth", "and", "maintain", "robust", "public", "finances", "by", "providing", "expert", "financial", "management", "and", "policy", "direction,", "ensuring", "transparency"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 13, "bbox_fullres": [196, 3172, 300, 3300], "ink_px": 186, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 14, "bbox_fullres": [2152, 0, 2228, 108], "ink_px": 83, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 14, "bbox_fullres": [352, 2112, 1020, 2800], "ink_px": 1167, "ocr_words": ["Corporate", "Centre", "Provides", "corporate", "systems,", "services,", "solutions", "NV", "and", "facilities", "to", "enable", "HM", "Treasury", "Group", "to", "deliver", "Cc", "effectively", "and"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 14, "bbox_fullres": [972, 2112, 1584, 2800], "ink_px": 1449, "ocr_words": ["Ministerial", "and", "Communications", "Directly", "supports", "Ministers", "and", "its", "Executive", "Management", "Board,", "coordinating", "parliamentary", "business", "and", "professional", "communications", "function", "and", "its"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 14, "bbox_fullres": [1536, 2112, 2200, 2800], "ink_px": 1705, "ocr_words": ["Treasury", "Legal", "Advisers", "TLA", "Provides", "advisory", "and", "other", "legal", "services", "across", "HM", "Treasury", "and", "certain", "other", "agencies", "and", "departments."], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 14, "bbox_fullres": [324, 3060, 648, 3080], "ink_px": 77, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 14, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 187, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 15, "bbox_fullres": [956, 228, 2228, 248], "ink_px": 314, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 15, "bbox_fullres": [328, 804, 728, 824], "ink_px": 96, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 15, "bbox_fullres": [328, 1168, 2228, 1188], "ink_px": 471, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 15, "bbox_fullres": [328, 1572, 2228, 1596], "ink_px": 845, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 15, "bbox_fullres": [328, 1980, 2228, 2000], "ink_px": 471, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 15, "bbox_fullres": [328, 2512, 728, 2536], "ink_px": 192, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 15, "bbox_fullres": [324, 2920, 2228, 2940], "ink_px": 472, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 15, "bbox_fullres": [212, 3172, 300, 3300], "ink_px": 119, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 16, "bbox_fullres": [2152, 0, 2228, 108], "ink_px": 83, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 16, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 186, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 17, "bbox_fullres": [320, 160, 2228, 3088], "ink_px": 14248, "ocr_words": ["it", "Snapshot", "of", "activity", "in", "2024-25", "Series", "of", "statutor", "April", "Introduction", "of", "reforms", "to", "instruments", "laid", "Treasury", "Approvals", "Process", "for"], "words_not_extracted": ["lax", "porcy", "08,", "ane", "08", "wax", "hens", "085", "ane", "pumnene", "08", "ane", "soancelior", "tevelies", "SkeChing", "Maren", "conrirmea"], "verdict": "POSSIBLE_UNREAD_TEXT"}
+{"page": 17, "bbox_fullres": [812, 684, 888, 764], "ink_px": 106, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 17, "bbox_fullres": [904, 2948, 992, 3024], "ink_px": 78, "ocr_words": ["00", "oe"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 17, "bbox_fullres": [212, 3172, 300, 3300], "ink_px": 101, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 18, "bbox_fullres": [2152, 0, 2228, 108], "ink_px": 83, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 18, "bbox_fullres": [1528, 2912, 2224, 2940], "ink_px": 172, "ocr_words": ["BSC"], "words_not_extracted": ["BSC"], "verdict": "POSSIBLE_UNREAD_TEXT"}
+{"page": 18, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 186, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 19, "bbox_fullres": [196, 3172, 300, 3300], "ink_px": 169, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 20, "bbox_fullres": [2152, 0, 2228, 108], "ink_px": 83, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 20, "bbox_fullres": [320, 2108, 852, 2316], "ink_px": 476, "ocr_words": ["KPI", "Current", "Budget", "Deficit", "\u00a3lbn"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 20, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 186, "ocr_words": ["Ba"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 21, "bbox_fullres": [212, 3172, 300, 3300], "ink_px": 100, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 22, "bbox_fullres": [2152, 0, 2228, 108], "ink_px": 83, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 22, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 186, "ocr_words": ["Ba"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 23, "bbox_fullres": [212, 3172, 300, 3300], "ink_px": 101, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 24, "bbox_fullres": [2152, 0, 2228, 108], "ink_px": 83, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 24, "bbox_fullres": [2252, 3172, 2344, 3300], "ink_px": 91, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 25, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 118, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 26, "bbox_fullres": [2152, 0, 2228, 108], "ink_px": 83, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 26, "bbox_fullres": [2252, 3172, 2344, 3300], "ink_px": 91, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 27, "bbox_fullres": [212, 3172, 300, 3300], "ink_px": 101, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 28, "bbox_fullres": [2152, 0, 2228, 108], "ink_px": 83, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 28, "bbox_fullres": [2252, 3172, 2344, 3300], "ink_px": 91, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 29, "bbox_fullres": [212, 3172, 300, 3300], "ink_px": 101, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 30, "bbox_fullres": [2152, 0, 2228, 108], "ink_px": 83, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 30, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 152, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 31, "bbox_fullres": [212, 3172, 300, 3300], "ink_px": 101, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 32, "bbox_fullres": [2152, 0, 2228, 108], "ink_px": 83, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 32, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 186, "ocr_words": ["Bp"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 33, "bbox_fullres": [196, 3172, 300, 3300], "ink_px": 169, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 34, "bbox_fullres": [2152, 0, 2228, 108], "ink_px": 83, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 34, "bbox_fullres": [2252, 3172, 2344, 3300], "ink_px": 91, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 35, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 118, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 36, "bbox_fullres": [2152, 0, 2228, 108], "ink_px": 83, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 36, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 152, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 37, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 118, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 38, "bbox_fullres": [2152, 0, 2228, 108], "ink_px": 83, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 38, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 152, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 39, "bbox_fullres": [212, 3172, 300, 3300], "ink_px": 101, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 40, "bbox_fullres": [2152, 0, 2228, 108], "ink_px": 83, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 40, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 152, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 41, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 118, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 42, "bbox_fullres": [2152, 0, 2228, 108], "ink_px": 83, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 42, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 170, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 43, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 118, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 44, "bbox_fullres": [2148, 0, 2228, 108], "ink_px": 86, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 44, "bbox_fullres": [2252, 3172, 2344, 3300], "ink_px": 108, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 45, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 101, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 46, "bbox_fullres": [100, 304, 1800, 428], "ink_px": 994, "ocr_words": ["nama"], "words_not_extracted": ["nama"], "verdict": "POSSIBLE_UNREAD_TEXT"}
+{"page": 47, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 101, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 48, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 169, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 49, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 101, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 50, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 152, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 51, "bbox_fullres": [212, 3172, 300, 3300], "ink_px": 101, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 52, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 186, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 53, "bbox_fullres": [196, 3172, 300, 3300], "ink_px": 169, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 54, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 152, "ocr_words": ["Ba"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 56, "bbox_fullres": [100, 304, 1884, 1204], "ink_px": 4128, "ocr_words": ["Accountability", "Report", "mm.", "Se", "ile", "TLL"], "words_not_extracted": ["ile", "TLL"], "verdict": "POSSIBLE_UNREAD_TEXT"}
+{"page": 56, "bbox_fullres": [1732, 928, 2032, 1172], "ink_px": 359, "ocr_words": ["Awe"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 56, "bbox_fullres": [1972, 928, 2364, 1172], "ink_px": 727, "ocr_words": ["eED", "fo", "my", "pa"], "words_not_extracted": ["eED"], "verdict": "POSSIBLE_UNREAD_TEXT"}
+{"page": 56, "bbox_fullres": [2252, 928, 2448, 2532], "ink_px": 2166, "ocr_words": ["6hUmrwe", "fae", "STO", "ie", "uf", "we", "elie", "ris", "Ld", "be", "oe", "Zee", "ay", "NN", "Pa", "or", "LM", "etdedaa", "reese", "WONT"], "words_not_extracted": ["fae", "elie", "Zee", "etdedaa", "reese", "WONT", "REEF", "rere"], "verdict": "POSSIBLE_UNREAD_TEXT"}
+{"page": 56, "bbox_fullres": [972, 944, 1116, 1096], "ink_px": 135, "ocr_words": ["hh"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 56, "bbox_fullres": [2252, 1156, 2328, 1332], "ink_px": 104, "ocr_words": ["3B"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 56, "bbox_fullres": [2312, 1752, 2408, 1868], "ink_px": 78, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 56, "bbox_fullres": [1780, 2608, 2448, 3300], "ink_px": 1048, "ocr_words": ["and", "Audit", "Report", "nditure", "in", "relation", "liament.", "opinion", "on", "the", "nts."], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 56, "bbox_fullres": [908, 3024, 1072, 3160], "ink_px": 233, "ocr_words": ["ys"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 56, "bbox_fullres": [964, 3024, 1328, 3188], "ink_px": 141, "ocr_words": ["Fa"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 56, "bbox_fullres": [1376, 3024, 1560, 3092], "ink_px": 123, "ocr_words": ["ww"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 56, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 169, "ocr_words": ["RB"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 57, "bbox_fullres": [100, 0, 2448, 408], "ink_px": 2149, "ocr_words": ["Corporate", "governance", "report"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 57, "bbox_fullres": [212, 3172, 300, 3300], "ink_px": 101, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 58, "bbox_fullres": [2176, 0, 2228, 96], "ink_px": 64, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 58, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 169, "ocr_words": ["Ba"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 59, "bbox_fullres": [1560, 1216, 2224, 1236], "ink_px": 162, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 59, "bbox_fullres": [1356, 2656, 2224, 2676], "ink_px": 213, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 59, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 118, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 60, "bbox_fullres": [2172, 0, 2228, 100], "ink_px": 67, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 60, "bbox_fullres": [1032, 544, 2224, 564], "ink_px": 294, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 60, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 169, "ocr_words": ["Ba"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 61, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 118, "ocr_words": ["re"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 62, "bbox_fullres": [2172, 0, 2228, 100], "ink_px": 67, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 62, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 187, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 63, "bbox_fullres": [196, 3172, 300, 3300], "ink_px": 169, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 64, "bbox_fullres": [2172, 0, 2228, 100], "ink_px": 67, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 64, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 169, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 65, "bbox_fullres": [1156, 228, 2228, 384], "ink_px": 298, "ocr_words": ["committees"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 65, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 118, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 66, "bbox_fullres": [2176, 0, 2228, 96], "ink_px": 64, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 66, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 169, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 67, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 118, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 68, "bbox_fullres": [2176, 0, 2228, 96], "ink_px": 64, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 68, "bbox_fullres": [324, 3060, 648, 3080], "ink_px": 77, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 68, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 152, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 69, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 118, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 70, "bbox_fullres": [2172, 0, 2228, 100], "ink_px": 67, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 70, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 169, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 71, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 118, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 72, "bbox_fullres": [2172, 0, 2228, 100], "ink_px": 67, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 72, "bbox_fullres": [324, 3060, 648, 3080], "ink_px": 77, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 72, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 186, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 73, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 118, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 74, "bbox_fullres": [2172, 0, 2228, 100], "ink_px": 67, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 74, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 152, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 75, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 118, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 76, "bbox_fullres": [2172, 0, 2228, 100], "ink_px": 67, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 76, "bbox_fullres": [2252, 3172, 2344, 3300], "ink_px": 91, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 77, "bbox_fullres": [324, 3060, 648, 3080], "ink_px": 77, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 77, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 118, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 78, "bbox_fullres": [2176, 0, 2228, 96], "ink_px": 64, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 78, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 152, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 79, "bbox_fullres": [212, 3172, 300, 3300], "ink_px": 101, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 80, "bbox_fullres": [2176, 0, 2228, 96], "ink_px": 64, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 80, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 152, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 81, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 118, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 82, "bbox_fullres": [100, 0, 2452, 408], "ink_px": 2233, "ocr_words": ["Statement", "of", "Accounting", "Officer", "responsibilities"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 82, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 169, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 83, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 118, "ocr_words": ["re"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 84, "bbox_fullres": [100, 0, 2452, 408], "ink_px": 2233, "ocr_words": ["Accountability", "Report", "Remuneration", "and", "staff", "report"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 84, "bbox_fullres": [324, 3060, 648, 3080], "ink_px": 77, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 84, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 152, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 85, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 118, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 86, "bbox_fullres": [2172, 0, 2228, 100], "ink_px": 67, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 86, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 152, "ocr_words": ["Ba"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 87, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 118, "ocr_words": ["ee"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 88, "bbox_fullres": [2176, 0, 2228, 96], "ink_px": 64, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 88, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 152, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 89, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 118, "ocr_words": ["ee"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 90, "bbox_fullres": [2176, 0, 2228, 96], "ink_px": 64, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 90, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 152, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 91, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 118, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 92, "bbox_fullres": [2172, 0, 2228, 100], "ink_px": 67, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 92, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 187, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 93, "bbox_fullres": [212, 3172, 300, 3300], "ink_px": 101, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 94, "bbox_fullres": [2172, 0, 2228, 100], "ink_px": 67, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 94, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 152, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 95, "bbox_fullres": [212, 3172, 300, 3300], "ink_px": 101, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 96, "bbox_fullres": [2172, 0, 2228, 100], "ink_px": 67, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 96, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 152, "ocr_words": ["Ba"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 97, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 118, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 98, "bbox_fullres": [3200, 2172, 3300, 2228], "ink_px": 67, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 98, "bbox_fullres": [0, 2252, 128, 2340], "ink_px": 74, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 99, "bbox_fullres": [0, 212, 128, 300], "ink_px": 85, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 100, "bbox_fullres": [576, 1376, 996, 1408], "ink_px": 160, "ocr_words": ["HMT", "and", "SCS", "as", "at", "31", "March", "2025"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 100, "bbox_fullres": [3200, 2172, 3300, 2228], "ink_px": 67, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 100, "bbox_fullres": [0, 2252, 128, 2340], "ink_px": 74, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 102, "bbox_fullres": [3200, 2172, 3300, 2228], "ink_px": 67, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 103, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 101, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 104, "bbox_fullres": [2172, 0, 2228, 100], "ink_px": 67, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 106, "bbox_fullres": [2172, 0, 2228, 100], "ink_px": 67, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 106, "bbox_fullres": [2252, 3172, 2344, 3300], "ink_px": 91, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 107, "bbox_fullres": [100, 0, 2448, 408], "ink_px": 2149, "ocr_words": ["Parliamentary", "Accountability", "and", "Audit", "Report"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 108, "bbox_fullres": [2172, 0, 2228, 100], "ink_px": 67, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 110, "bbox_fullres": [3200, 2172, 3300, 2228], "ink_px": 67, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 112, "bbox_fullres": [3200, 2172, 3300, 2228], "ink_px": 67, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 112, "bbox_fullres": [0, 2252, 128, 2340], "ink_px": 91, "ocr_words": ["ll", "oll", "oll"], "words_not_extracted": ["oll", "oll"], "verdict": "POSSIBLE_UNREAD_TEXT"}
+{"page": 112, "bbox_fullres": [0, 2328, 112, 2356], "ink_px": 61, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 113, "bbox_fullres": [0, 216, 128, 300], "ink_px": 85, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 114, "bbox_fullres": [2176, 0, 2228, 96], "ink_px": 64, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 114, "bbox_fullres": [2252, 3172, 2344, 3300], "ink_px": 91, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 115, "bbox_fullres": [212, 3172, 300, 3300], "ink_px": 83, "ocr_words": ["14"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 116, "bbox_fullres": [2172, 0, 2228, 100], "ink_px": 67, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 116, "bbox_fullres": [324, 3060, 648, 3080], "ink_px": 77, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 116, "bbox_fullres": [2252, 3172, 2340, 3300], "ink_px": 73, "ocr_words": ["115"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 117, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 101, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 118, "bbox_fullres": [100, 0, 2452, 408], "ink_px": 2233, "ocr_words": ["Accountability", "Report", "Other", "parliamentary", "accountability", "disclosures"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 118, "bbox_fullres": [2252, 3172, 2344, 3300], "ink_px": 91, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 119, "bbox_fullres": [212, 3172, 300, 3300], "ink_px": 83, "ocr_words": ["118"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 120, "bbox_fullres": [2176, 0, 2228, 96], "ink_px": 64, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 120, "bbox_fullres": [324, 3060, 648, 3080], "ink_px": 77, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 120, "bbox_fullres": [2252, 3172, 2344, 3300], "ink_px": 91, "ocr_words": ["jr"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 121, "bbox_fullres": [212, 3172, 300, 3300], "ink_px": 83, "ocr_words": ["120"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 122, "bbox_fullres": [2172, 0, 2228, 100], "ink_px": 67, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 122, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 152, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 123, "bbox_fullres": [212, 3172, 300, 3300], "ink_px": 83, "ocr_words": ["122"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 124, "bbox_fullres": [2172, 0, 2228, 100], "ink_px": 67, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 125, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 101, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 126, "bbox_fullres": [100, 0, 2452, 408], "ink_px": 2233, "ocr_words": ["The", "Certificate", "and", "Report", "of", "the", "Comptroller", "and", "Auditor", "General", "to", "the", "House", "of", "Commons"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 126, "bbox_fullres": [2252, 3172, 2344, 3300], "ink_px": 91, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 128, "bbox_fullres": [2172, 0, 2228, 100], "ink_px": 67, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 128, "bbox_fullres": [1252, 1016, 2224, 1036], "ink_px": 239, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 128, "bbox_fullres": [2252, 3172, 2344, 3300], "ink_px": 92, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 129, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 101, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 130, "bbox_fullres": [2172, 0, 2228, 100], "ink_px": 67, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 130, "bbox_fullres": [1900, 1032, 2224, 1052], "ink_px": 77, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 130, "bbox_fullres": [2252, 3172, 2344, 3300], "ink_px": 91, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 131, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 101, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 132, "bbox_fullres": [2172, 0, 2228, 100], "ink_px": 67, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 132, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 152, "ocr_words": ["Ba"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 133, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 103, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 134, "bbox_fullres": [2172, 0, 2228, 100], "ink_px": 67, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 134, "bbox_fullres": [2252, 3172, 2344, 3300], "ink_px": 92, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 135, "bbox_fullres": [212, 3172, 300, 3300], "ink_px": 83, "ocr_words": ["134"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 136, "bbox_fullres": [2172, 0, 2228, 100], "ink_px": 67, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 138, "bbox_fullres": [2172, 0, 2228, 100], "ink_px": 67, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 139, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 101, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 140, "bbox_fullres": [2172, 0, 2228, 100], "ink_px": 67, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 140, "bbox_fullres": [2252, 3172, 2344, 3300], "ink_px": 91, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 142, "bbox_fullres": [100, 304, 1800, 940], "ink_px": 2409, "ocr_words": ["Financial", "Statements"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 143, "bbox_fullres": [100, 0, 2448, 408], "ink_px": 2149, "ocr_words": ["Consolidated", "Statement", "of", "Comprehensive", "Net", "Expenditure", "SOCNE", "for", "the", "period", "ended", "31", "March", "2025"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 144, "bbox_fullres": [100, 0, 2452, 408], "ink_px": 2233, "ocr_words": ["Financial", "Statements", "Consolidated", "Statement", "of", "Financial", "Position", "SoFP", "as", "at", "31", "March", "2025"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 145, "bbox_fullres": [100, 0, 2448, 408], "ink_px": 2149, "ocr_words": ["Consolidated", "Statement", "of", "Changes", "in", "Taxpayers", "Equity", "SOCTE", "for", "the", "period", "ended", "31", "March", "2025"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 146, "bbox_fullres": [100, 0, 2452, 408], "ink_px": 2233, "ocr_words": ["Financial", "Statements", "Consolidated", "Statement", "of", "Changes", "in", "Taxpayers", "Equity", "SoOCTE", "for", "the", "period", "ended", "31", "March", "2025"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 147, "bbox_fullres": [100, 0, 2448, 408], "ink_px": 2149, "ocr_words": ["Consolidated", "Statement", "of", "Cashflows", "SOCF"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 148, "bbox_fullres": [100, 0, 2452, 408], "ink_px": 2233, "ocr_words": ["Financial", "Statements", "Notes", "to", "the", "Resource", "Accounts"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 148, "bbox_fullres": [320, 1108, 2232, 1604], "ink_px": 1276, "ocr_words": ["Accounting", "Policy", "We", "have", "included", "signposting", "which", "would", "be", "helpful", "in", "understanding", "the", "nature", "of", "the", "financial", "information", "in", "the"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 150, "bbox_fullres": [2160, 0, 2228, 108], "ink_px": 79, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 151, "bbox_fullres": [324, 3060, 648, 3080], "ink_px": 77, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 151, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 101, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 152, "bbox_fullres": [2160, 0, 2228, 108], "ink_px": 79, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 152, "bbox_fullres": [2252, 3172, 2356, 3300], "ink_px": 152, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 153, "bbox_fullres": [212, 3172, 300, 3300], "ink_px": 83, "ocr_words": ["152"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 154, "bbox_fullres": [2160, 0, 2228, 108], "ink_px": 79, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 155, "bbox_fullres": [320, 452, 2232, 3164], "ink_px": 2493, "ocr_words": ["Accounting", "Policy", "Revenue", "recognition", "Revenue", "is", "measured", "based", "on", "the", "consideration", "specified", "in", "contract", "with", "customer", "and", "excludes", "amounts", "collected"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 155, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 101, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 156, "bbox_fullres": [2160, 0, 2228, 108], "ink_px": 79, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 156, "bbox_fullres": [320, 160, 2232, 1272], "ink_px": 1249, "ocr_words": ["and", "of", "the", "premium", "for", "the", "fourth", "quarter", "is", "unearned", "at", "the", "end", "of", "the", "period.", "The", "Group", "calculates", "unearned"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 156, "bbox_fullres": [324, 3060, 648, 3080], "ink_px": 77, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 157, "bbox_fullres": [320, 152, 2232, 848], "ink_px": 1869, "ocr_words": ["Fees", "and", "charges", "include", "fee", "income", "from", "Pool", "Re", "for", "\u00a3218m", "2023-24", "\u00a3164m", "in", "relation", "to", "the", "retrocession", "agreement", "with"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 157, "bbox_fullres": [320, 1576, 2232, 2092], "ink_px": 1268, "ocr_words": ["Interest", "Income", "mainly", "comprises", "of", "\u00a3213M", "2023-24", "\u00a3163m", "interest", "from", "Pool", "Re's", "investment", "holdings.", "Dividend", "income", "received", "from", "NatWest", "was"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 158, "bbox_fullres": [2160, 0, 2228, 108], "ink_px": 79, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 158, "bbox_fullres": [320, 1392, 2232, 2668], "ink_px": 2313, "ocr_words": ["ERA", "grant", "represents", "the", "difference", "between", "the", "\u00a3753m", "cash", "advanced", "to", "Ukraine", "under", "the", "Extraordinary", "Revenue", "Acceleration", "ERA", "initiative", "and"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 159, "bbox_fullres": [320, 244, 2232, 512], "ink_px": 1558, "ocr_words": ["Accounting", "Policies", "Financial", "assets", "and", "liabilities", "Policies", "relevant", "to", "trade", "and", "other", "receivables", "and", "trade", "and", "other", "payables", "are", "set"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 159, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 101, "ocr_words": ["rs"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 160, "bbox_fullres": [2160, 0, 2228, 108], "ink_px": 79, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 160, "bbox_fullres": [320, 152, 2232, 1500], "ink_px": 2384, "ocr_words": ["Sukuk", "deposit", "HM", "Treasury", "Sovereign", "Sukuk", "PLC", "made", "an", "issuance", "of", "\u00a3500m", "of", "Sukuk", "certificates", "Islamic", "financial", "certificates,", "similar", "to"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 160, "bbox_fullres": [320, 1532, 2232, 2248], "ink_px": 1445, "ocr_words": ["reconciliation", "of", "the", "current", "and", "non-current", "receivable", "balances", "from", "the", "retrocession", "agreement", "is", "as", "follows", "Receivables", "from", "Pool", "Re", "In"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 160, "bbox_fullres": [2252, 3172, 2344, 3300], "ink_px": 91, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 161, "bbox_fullres": [320, 248, 2232, 744], "ink_px": 1728, "ocr_words": ["Accounting", "Policy", "Cash", "and", "cash", "equivalents", "Cash", "and", "cash", "equivalents", "include", "cash", "in", "hand", "and", "deposits", "held", "with", "financial", "institutions."], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 161, "bbox_fullres": [320, 1664, 2232, 1932], "ink_px": 1556, "ocr_words": ["Cash", "and", "cash", "equivalents", "includes", "\u00a362m", "2023-24", "Restated", "\u00a34m", "of", "encumbered", "cash", "collateral", "positions", "in", "respect", "of", "foreign", "exchange", "derivative"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 161, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 101, "ocr_words": ["re"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 162, "bbox_fullres": [2160, 0, 2228, 108], "ink_px": 79, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 162, "bbox_fullres": [320, 1928, 2232, 2728], "ink_px": 1502, "ocr_words": ["Amounts", "issued", "from", "the", "Consolidated", "Fund", "for", "supply", "but", "not", "spent", "at", "year", "end", "represents", "the", "balance", "of", "the", "cash"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 162, "bbox_fullres": [2252, 3172, 2344, 3300], "ink_px": 91, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 163, "bbox_fullres": [320, 248, 2232, 1960], "ink_px": 2169, "ocr_words": ["Accounting", "Policy", "Pensions", "The", "HM", "Treasury", "Group", "operates", "several", "retirement", "benefit", "plans", "for", "its", "employees,", "including", "defined", "benefit", "plans,", "defined"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 163, "bbox_fullres": [324, 3060, 648, 3080], "ink_px": 77, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 163, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 101, "ocr_words": ["he"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 164, "bbox_fullres": [2160, 0, 2228, 108], "ink_px": 79, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 164, "bbox_fullres": [320, 2144, 2232, 2676], "ink_px": 858, "ocr_words": ["The", "Royal", "Household", "operate", "funded", "defined", "benefit", "schemes.", "The", "amount", "recognised", "in", "the", "Statement", "of", "Financial", "Position", "is", "net", "asset"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 164, "bbox_fullres": [324, 3060, 648, 3080], "ink_px": 77, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 165, "bbox_fullres": [320, 160, 2232, 1348], "ink_px": 1776, "ocr_words": ["The", "amount", "recognised", "in", "the", "Statement", "of", "Financial", "Position", "SoFP", "relating", "to", "UKAR", "for", "the", "former", "defined", "benefit", "scheme", "is"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 165, "bbox_fullres": [320, 1672, 2232, 2956], "ink_px": 1420, "ocr_words": ["Accounting", "Policy", "Financial", "instruments", "financial", "assets", "Initial", "recognition,", "measurement", "and", "classification", "Regular", "purchases", "and", "sales", "of", "financial", "assets", "are", "recognised"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 165, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 101, "ocr_words": ["re"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 166, "bbox_fullres": [2160, 0, 2228, 108], "ink_px": 79, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 166, "bbox_fullres": [320, 160, 340, 2848], "ink_px": 668, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 166, "bbox_fullres": [2208, 160, 2232, 2848], "ink_px": 1336, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 166, "bbox_fullres": [324, 3060, 648, 3080], "ink_px": 77, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 167, "bbox_fullres": [320, 160, 2164, 704], "ink_px": 590, "ocr_words": ["For", "loans", "and", "investment", "securities,", "the", "HM", "Treasury", "Group", "considers", "the", "probability", "of", "future", "delinquency", "in", "contractual", "payments", "of", "principal"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 167, "bbox_fullres": [2168, 160, 2232, 656], "ink_px": 229, "ocr_words": ["Dr"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 168, "bbox_fullres": [2160, 0, 2228, 108], "ink_px": 79, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 169, "bbox_fullres": [168, 320, 340, 380], "ink_px": 111, "ocr_words": ["Group"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 170, "bbox_fullres": [2160, 0, 2228, 108], "ink_px": 79, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 170, "bbox_fullres": [320, 152, 2232, 2640], "ink_px": 3240, "ocr_words": ["HM", "Treasury", "purchased", "shares", "in", "NatWest", "as", "part", "of", "the", "financial", "stability", "interventions", "made", "during", "the", "global", "financial", "crisis", "in"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 171, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 101, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 172, "bbox_fullres": [2160, 0, 2228, 108], "ink_px": 79, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 172, "bbox_fullres": [2252, 3172, 2344, 3300], "ink_px": 91, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 173, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 103, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 174, "bbox_fullres": [3192, 2156, 3300, 2228], "ink_px": 82, "ocr_words": ["Na"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 175, "bbox_fullres": [320, 152, 2232, 1252], "ink_px": 2174, "ocr_words": ["Of", "the", "loan", "assets", "held", "at", "amortised", "cost", "by", "the", "core", "department,", "\u00a3983m", "2023-24", "\u00a3141m", "relate", "to", "intercompany", "loans", "made"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 175, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 101, "ocr_words": ["aq"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 176, "bbox_fullres": [2160, 0, 2228, 108], "ink_px": 79, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 176, "bbox_fullres": [2252, 3172, 2344, 3300], "ink_px": 91, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 177, "bbox_fullres": [320, 156, 2232, 2852], "ink_px": 2915, "ocr_words": ["Accounting", "Policy", "Financial", "Instruments", "financial", "liabilities", "Initial", "recognition,", "measurement", "and", "classification", "Financial", "liabilities", "are", "initialhy", "recognised,", "at", "fair", "value,", "on"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 178, "bbox_fullres": [2160, 0, 2228, 108], "ink_px": 79, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 178, "bbox_fullres": [320, 1548, 2232, 3028], "ink_px": 2039, "ocr_words": ["\u00a3171.9bn", "2023-24", "\u00a3173.4bn", "is", "attributable", "to", "the", "Bank", "of", "England", "Asset", "Purchase", "Facility", "Fund", "Ltd", "BEAPFF", "derivative", "liability.", "Pool", "Re"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 179, "bbox_fullres": [320, 160, 2152, 2888], "ink_px": 1583, "ocr_words": ["The", "derivative", "value", "Is", "impacted", "by", "Fair", "Value", "movements", "in", "underlying", "assets", "and", "liabilities", "during", "the", "year", "there", "was", "downwards"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 179, "bbox_fullres": [2208, 160, 2232, 2796], "ink_px": 1214, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 179, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 101, "ocr_words": ["ag"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 180, "bbox_fullres": [2160, 0, 2228, 108], "ink_px": 79, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 181, "bbox_fullres": [320, 2240, 2232, 2708], "ink_px": 1707, "ocr_words": ["For", "an", "explanation", "of", "the", "change", "in", "the", "fair", "value", "on", "derivatives", "refer", "to", "Note", "13", "Derivatives.", "The", "fair", "value"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 181, "bbox_fullres": [324, 3060, 648, 3080], "ink_px": 77, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 182, "bbox_fullres": [2160, 0, 2228, 108], "ink_px": 79, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 182, "bbox_fullres": [320, 248, 2232, 564], "ink_px": 1130, "ocr_words": ["Accounting", "Policies", "The", "accounting", "policies", "relating", "to", "Financial", "Instruments", "set", "out", "on", "pages", "164", "and", "176", "and", "Provisions", "set", "out"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 182, "bbox_fullres": [2252, 3172, 2344, 3300], "ink_px": 91, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 184, "bbox_fullres": [2160, 0, 2228, 108], "ink_px": 79, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 185, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 101, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 186, "bbox_fullres": [2160, 0, 2228, 108], "ink_px": 79, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 188, "bbox_fullres": [2164, 0, 2228, 108], "ink_px": 75, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 190, "bbox_fullres": [2160, 0, 2228, 108], "ink_px": 79, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 192, "bbox_fullres": [2160, 0, 2228, 108], "ink_px": 79, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 192, "bbox_fullres": [2252, 3172, 2344, 3300], "ink_px": 91, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 193, "bbox_fullres": [1276, 880, 2232, 2628], "ink_px": 1098, "ocr_words": ["tees", "NWF", "issue", "financial", "guarantee", "ure", "projects", "and", "individual", "homeowners.", "require", "the", "issuer", "HM", "Treasury", "or", "eimburse", "lenders", "in", "the"], "words_not_extracted": ["Enil.", "istomers,"], "verdict": "POSSIBLE_UNREAD_TEXT"}
+{"page": 193, "bbox_fullres": [320, 884, 344, 2628], "ink_px": 433, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 193, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 101, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 194, "bbox_fullres": [2160, 0, 2228, 108], "ink_px": 79, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 194, "bbox_fullres": [320, 160, 2232, 2788], "ink_px": 2387, "ocr_words": ["Where", "premiums", "are", "due", "over", "the", "life", "of", "the", "guarantee", "either", "in", "addition", "to", "or", "instead", "of", "up-front", "premiums", "these"], "words_not_extracted": ["NWE", "Enil"], "verdict": "POSSIBLE_UNREAD_TEXT"}
+{"page": 195, "bbox_fullres": [320, 1336, 2232, 1552], "ink_px": 1517, "ocr_words": ["Details", "of", "HM", "Treasury", "obligations", "relating", "to", "these", "financial", "guarantees", "are", "discussed", "below."], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 195, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 101, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 196, "bbox_fullres": [2160, 0, 2228, 108], "ink_px": 79, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 196, "bbox_fullres": [324, 3060, 648, 3080], "ink_px": 77, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 198, "bbox_fullres": [2160, 0, 2228, 108], "ink_px": 79, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 200, "bbox_fullres": [2160, 0, 2228, 108], "ink_px": 79, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 202, "bbox_fullres": [2160, 0, 2228, 108], "ink_px": 79, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 204, "bbox_fullres": [2160, 0, 2228, 108], "ink_px": 79, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 206, "bbox_fullres": [2160, 0, 2228, 108], "ink_px": 79, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 208, "bbox_fullres": [2160, 0, 2228, 108], "ink_px": 79, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 208, "bbox_fullres": [320, 524, 2232, 1292], "ink_px": 1463, "ocr_words": ["Accounting", "Policy", "Provisions", "HM", "Treasury", "recognise", "provision", "when", "there", "Is", "apresent", "obligation", "arising", "from", "past", "event", "itis", "probable", "that", "transfer"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 208, "bbox_fullres": [320, 1312, 2232, 1884], "ink_px": 2254, "ocr_words": ["Accounting", "Policy", "Contingent", "Liabilities", "HM", "Treasury", "disclose", "contingent", "liability", "in", "the", "notes", "to", "the", "accounts", "when", "there", "Is", "possible", "obligation"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 208, "bbox_fullres": [320, 1904, 2232, 2328], "ink_px": 1673, "ocr_words": ["Accounting", "Policy", "Contingent", "Assets", "HM", "Treasury", "discloses", "contingent", "asset", "in", "the", "notes", "to", "the", "accounts", "when", "there", "is", "possible", "asset"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 210, "bbox_fullres": [2160, 0, 2228, 108], "ink_px": 79, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 210, "bbox_fullres": [320, 152, 2232, 1064], "ink_px": 2062, "ocr_words": ["Further", "detail", "on", "EU", "Financial", "Settlement", "provision", "can", "be", "found", "in", "Note", "15", "EU", "Financial", "Settlement,", "details", "of", "other", "material"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 211, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 101, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 212, "bbox_fullres": [2160, 0, 2228, 108], "ink_px": 79, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 212, "bbox_fullres": [2252, 3172, 2344, 3300], "ink_px": 91, "ocr_words": ["RB"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 213, "bbox_fullres": [320, 352, 2232, 900], "ink_px": 1298, "ocr_words": ["Accounting", "Policy", "Off-balance", "sheet", "loan", "commitments", "Off-balance", "sheet", "loan", "commitments", "reported", "below", "comprise", "commitments", "to", "advance", "cash", "sums", "as", "loans."], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 213, "bbox_fullres": [208, 3172, 300, 3300], "ink_px": 101, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 214, "bbox_fullres": [2160, 0, 2228, 108], "ink_px": 79, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 215, "bbox_fullres": [212, 3172, 300, 3300], "ink_px": 83, "ocr_words": ["214"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 216, "bbox_fullres": [2164, 0, 2228, 108], "ink_px": 75, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 219, "bbox_fullres": [100, 0, 2448, 408], "ink_px": 2149, "ocr_words": ["Annex", "Additional", "spending", "data"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 219, "bbox_fullres": [324, 3060, 648, 3080], "ink_px": 77, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 224, "bbox_fullres": [100, 0, 2452, 408], "ink_px": 2233, "ocr_words": ["Annex", "Sustainability"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 224, "bbox_fullres": [1776, 0, 2236, 116], "ink_px": 242, "ocr_words": ["Annexes"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 226, "bbox_fullres": [320, 1640, 2232, 2988], "ink_px": 1468, "ocr_words": ["HM", "Treasury", "policy", "and", "the", "Clean", "Energy", "Mission", "The", "department", "supports", "the", "government's", "wider", "clean", "energy", "mission,", "including", "the", "achievement"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 227, "bbox_fullres": [320, 160, 2232, 400], "ink_px": 616, "ocr_words": ["Development", "of", "the", "Carbon", "Budget", "and", "Growth", "Delivery", "Plan,", "providing", "further", "detail", "on", "how", "carbon", "budgets", "will", "be", "met", "and"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 231, "bbox_fullres": [100, 0, 2448, 408], "ink_px": 2149, "ocr_words": ["Annex", "UKAR", "Retirements", "benefit", "assets", "and", "obligations", "2024-25"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 232, "bbox_fullres": [2252, 3172, 2344, 3300], "ink_px": 91, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 234, "bbox_fullres": [1788, 48, 1948, 88], "ink_px": 99, "ocr_words": ["Annexes"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 238, "bbox_fullres": [100, 304, 2452, 1832], "ink_px": 3526, "ocr_words": ["Ais", "as", "fy", "11", "12Gq", "Departments", "Audit", "of", "1921,", "Cu.", "52.", "Se", "whore", "en", "oe", "463", "Ae", "if", "34", "ARE"], "words_not_extracted": ["463", "34", "seed", "fing", "OCYEF"], "verdict": "POSSIBLE_UNREAD_TEXT"}
+{"page": 238, "bbox_fullres": [1648, 1116, 1972, 1196], "ink_px": 117, "ocr_words": ["Ee."], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 238, "bbox_fullres": [2072, 1212, 2340, 3216], "ink_px": 1116, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 238, "bbox_fullres": [504, 1244, 804, 1544], "ink_px": 111, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 238, "bbox_fullres": [316, 1744, 476, 2212], "ink_px": 145, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 238, "bbox_fullres": [320, 1964, 460, 2556], "ink_px": 250, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 238, "bbox_fullres": [336, 2192, 392, 2320], "ink_px": 66, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 238, "bbox_fullres": [104, 2292, 968, 3300], "ink_px": 1008, "ocr_words": ["se", "the", "Purpo", "ae", "made", "by", "Parliament", "xpenditure", "Conforms", "The", "Comptro,", "satisfying", "himself", "that", "oh", "and", "certified", "Correg", "may,", "In"], "words_not_extracted": ["Correg", "exs", "80"], "verdict": "POSSIBLE_UNREAD_TEXT"}
+{"page": 239, "bbox_fullres": [100, 0, 2448, 408], "ink_px": 2149, "ocr_words": ["Foreword", "to", "the", "Trust", "Statement"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 240, "bbox_fullres": [2076, 0, 2228, 108], "ink_px": 68, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 240, "bbox_fullres": [356, 188, 504, 244], "ink_px": 104, "ocr_words": ["Figure"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 240, "bbox_fullres": [324, 3056, 2152, 3088], "ink_px": 453, "ocr_words": ["bY"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 242, "bbox_fullres": [100, 0, 2452, 408], "ink_px": 2233, "ocr_words": ["The", "Certificate", "and", "Report", "of", "the", "Comptroller", "and", "Auditor", "General", "to", "the", "House", "of", "Commons"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 244, "bbox_fullres": [2076, 0, 2228, 108], "ink_px": 68, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 246, "bbox_fullres": [2076, 0, 2228, 108], "ink_px": 68, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 247, "bbox_fullres": [100, 0, 2448, 408], "ink_px": 2148, "ocr_words": ["Statement", "of", "Revenue", "and", "Expenditure", "For", "the", "period", "ended", "31", "March", "2025"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 247, "bbox_fullres": [100, 1016, 2448, 1464], "ink_px": 3350, "ocr_words": ["Statement", "of", "Financial", "Position", "As", "at", "31", "March", "2025"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 248, "bbox_fullres": [100, 0, 2452, 408], "ink_px": 2233, "ocr_words": ["Statement", "of", "Cash", "Flows", "For", "the", "period", "ended", "31", "March", "2025"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 248, "bbox_fullres": [100, 1016, 2448, 1464], "ink_px": 3311, "ocr_words": ["Reconciliation", "of", "net", "cash", "flow", "to", "movement", "in", "net", "funds"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 249, "bbox_fullres": [100, 0, 2448, 408], "ink_px": 2148, "ocr_words": ["Notes", "to", "the", "Trust", "Statement"], "words_not_extracted": [], "verdict": "text_already_extracted"}
+{"page": 250, "bbox_fullres": [2076, 0, 2228, 108], "ink_px": 68, "ocr_words": [], "words_not_extracted": [], "verdict": "graphic_no_text"}
+{"page": 252, "bbox_fullres": [100, 0, 2452, 408], "ink_px": 1795, "ocr_words": ["Annex", "Accounts", "direction", "given", "by", "HM", "Treasury", "in", "accordance", "with", "section", "of", "the", "Exchequer", "and", "Audit", "Departments", "Act", "1921"], "words_not_extracted": [], "verdict": "text_already_extracted"}

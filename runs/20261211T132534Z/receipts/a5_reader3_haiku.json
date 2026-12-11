@@ -1,0 +1,21 @@
+{
+ "stage": "a5_reader3_haiku",
+ "status": "failed",
+ "written_at": "2026-12-11T13:30:57+0000",
+ "host": "49db84f9b41a",
+ "model": "claude-haiku-5-5",
+ "pages_expected": 254,
+ "outcomes": {
+  "skipped_done": 253,
+  "budget_stop": 1
+ },
+ "problem_pages": {
+  "p210": "budget_stop"
+ },
+ "spent_this_run_usd": 0.0,
+ "budget_usd": 0.0,
+ "budget_committed_usd": 0,
+ "prompt_sha256": "85b2d3cabdc9383ef9453101942235374a8f7f8def131a419a14a54b8dfa0fc1",
+ "reason": "some pages errored/failed to parse; re-run this stage (done pages are skipped)",
+ "summary": "253/254 pages read; $0.00 this run"
+}

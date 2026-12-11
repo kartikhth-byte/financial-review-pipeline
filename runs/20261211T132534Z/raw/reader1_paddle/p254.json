@@ -1,0 +1,551 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p254.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "paragraph_title",
+            "block_content": "HM Treasury contacts",
+            "block_bbox": [
+                322,
+                2351,
+                822,
+                2406
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    322.0,
+                    2351.0
+                ],
+                [
+                    822.0,
+                    2351.0
+                ],
+                [
+                    822.0,
+                    2406.0
+                ],
+                [
+                    322.0,
+                    2406.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "This document can be downloaded from  $ \\underline{\\text{www.gov.uk}} $",
+            "block_bbox": [
+                320,
+                2445,
+                1490,
+                2502
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    2445.0
+                ],
+                [
+                    1490.0,
+                    2445.0
+                ],
+                [
+                    1490.0,
+                    2502.0
+                ],
+                [
+                    320.0,
+                    2502.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "If you require this information in an alternative format or have general enquiries about HM Treasury and its work, contact:",
+            "block_bbox": [
+                320,
+                2540,
+                1649,
+                2651
+            ],
+            "block_id": 2,
+            "block_order": 3,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    2540.0
+                ],
+                [
+                    1649.0,
+                    2540.0
+                ],
+                [
+                    1649.0,
+                    2651.0
+                ],
+                [
+                    320.0,
+                    2651.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Correspondence Team\nHM Treasury\n1 Horse Guards Road\nLondon\nSW1A 2HQ",
+            "block_bbox": [
+                318,
+                2698,
+                821,
+                2954
+            ],
+            "block_id": 3,
+            "block_order": 4,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    2698.0
+                ],
+                [
+                    821.0,
+                    2698.0
+                ],
+                [
+                    821.0,
+                    2954.0
+                ],
+                [
+                    318.0,
+                    2954.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Tel: 020 7270 5000",
+            "block_bbox": [
+                322,
+                2986,
+                741,
+                3045
+            ],
+            "block_id": 4,
+            "block_order": 5,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    322.0,
+                    2986.0
+                ],
+                [
+                    741.0,
+                    2986.0
+                ],
+                [
+                    741.0,
+                    3045.0
+                ],
+                [
+                    322.0,
+                    3045.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Email: public.enquiries@hmtreasury.gov.uk",
+            "block_bbox": [
+                323,
+                3083,
+                1256,
+                3139
+            ],
+            "block_id": 5,
+            "block_order": 6,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    323.0,
+                    3083.0
+                ],
+                [
+                    1256.0,
+                    3083.0
+                ],
+                [
+                    1256.0,
+                    3139.0
+                ],
+                [
+                    323.0,
+                    3139.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8130701184272766,
+                "coordinate": [
+                    322,
+                    2351,
+                    822,
+                    2406
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        322.0,
+                        2351.0
+                    ],
+                    [
+                        822.0,
+                        2351.0
+                    ],
+                    [
+                        822.0,
+                        2406.0
+                    ],
+                    [
+                        322.0,
+                        2406.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8225159049034119,
+                "coordinate": [
+                    320,
+                    2445,
+                    1490,
+                    2502
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        320.0,
+                        2445.0
+                    ],
+                    [
+                        1490.0,
+                        2445.0
+                    ],
+                    [
+                        1490.0,
+                        2502.0
+                    ],
+                    [
+                        320.0,
+                        2502.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8929057717323303,
+                "coordinate": [
+                    320,
+                    2540,
+                    1649,
+                    2651
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        320.0,
+                        2540.0
+                    ],
+                    [
+                        1649.0,
+                        2540.0
+                    ],
+                    [
+                        1649.0,
+                        2651.0
+                    ],
+                    [
+                        320.0,
+                        2651.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.5270361304283142,
+                "coordinate": [
+                    321,
+                    2687,
+                    825,
+                    2742
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        321.0,
+                        2687.0
+                    ],
+                    [
+                        825.0,
+                        2687.0
+                    ],
+                    [
+                        825.0,
+                        2742.0
+                    ],
+                    [
+                        321.0,
+                        2742.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.39690688252449036,
+                "coordinate": [
+                    323,
+                    2742,
+                    607,
+                    2794
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        323.0,
+                        2742.0
+                    ],
+                    [
+                        607.0,
+                        2742.0
+                    ],
+                    [
+                        607.0,
+                        2794.0
+                    ],
+                    [
+                        323.0,
+                        2794.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.36849290132522583,
+                "coordinate": [
+                    318,
+                    2698,
+                    821,
+                    2954
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        318.0,
+                        2698.0
+                    ],
+                    [
+                        821.0,
+                        2698.0
+                    ],
+                    [
+                        821.0,
+                        2954.0
+                    ],
+                    [
+                        318.0,
+                        2954.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.3903439939022064,
+                "coordinate": [
+                    324,
+                    2793,
+                    782,
+                    2843
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        324.0,
+                        2793.0
+                    ],
+                    [
+                        782.0,
+                        2793.0
+                    ],
+                    [
+                        782.0,
+                        2843.0
+                    ],
+                    [
+                        324.0,
+                        2843.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.31135907769203186,
+                "coordinate": [
+                    324,
+                    2844,
+                    503,
+                    2894
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        324.0,
+                        2844.0
+                    ],
+                    [
+                        503.0,
+                        2844.0
+                    ],
+                    [
+                        503.0,
+                        2894.0
+                    ],
+                    [
+                        324.0,
+                        2894.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.37017014622688293,
+                "coordinate": [
+                    324,
+                    2896,
+                    572,
+                    2950
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        324.0,
+                        2896.0
+                    ],
+                    [
+                        572.0,
+                        2896.0
+                    ],
+                    [
+                        572.0,
+                        2950.0
+                    ],
+                    [
+                        324.0,
+                        2950.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.5914143323898315,
+                "coordinate": [
+                    322,
+                    2986,
+                    741,
+                    3045
+                ],
+                "order": 10,
+                "polygon_points": [
+                    [
+                        322.0,
+                        2986.0
+                    ],
+                    [
+                        741.0,
+                        2986.0
+                    ],
+                    [
+                        741.0,
+                        3045.0
+                    ],
+                    [
+                        322.0,
+                        3045.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.6151300668716431,
+                "coordinate": [
+                    323,
+                    3083,
+                    1256,
+                    3139
+                ],
+                "order": 11,
+                "polygon_points": [
+                    [
+                        323.0,
+                        3083.0
+                    ],
+                    [
+                        1256.0,
+                        3083.0
+                    ],
+                    [
+                        1256.0,
+                        3139.0
+                    ],
+                    [
+                        323.0,
+                        3139.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,553 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p146.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "Financial Statements",
+            "block_bbox": [
+                1796,
+                43,
+                2156,
+                89
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    1796.0,
+                    43.0
+                ],
+                [
+                    2156.0,
+                    43.0
+                ],
+                [
+                    2156.0,
+                    89.0
+                ],
+                [
+                    1796.0,
+                    89.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Consolidated Statement of Changes in Taxpayers' Equity (SoCTE) for the period ended 31 March 2025",
+            "block_bbox": [
+                324,
+                154,
+                2109,
+                310
+            ],
+            "block_id": 1,
+            "block_order": 1,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    324.0,
+                    154.0
+                ],
+                [
+                    2109.0,
+                    154.0
+                ],
+                [
+                    2109.0,
+                    310.0
+                ],
+                [
+                    324.0,
+                    310.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Core Treasury and Agencies",
+            "block_bbox": [
+                324,
+                479,
+                1048,
+                539
+            ],
+            "block_id": 2,
+            "block_order": 2,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    324.0,
+                    479.0
+                ],
+                [
+                    1048.0,
+                    479.0
+                ],
+                [
+                    1048.0,
+                    539.0
+                ],
+                [
+                    324.0,
+                    539.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>In £m</td><td>Note</td><td>General Fund</td><td>Fair Value Reserve (Restated)</td><td>Revaluation Reserve</td><td>Total Reserves (Restated) $ ^{{78}} $</td></tr><tr><td>Balance at 1 April 2023</td><td></td><td>(168,226)</td><td>(9,201)</td><td>2</td><td>(177,425)</td></tr><tr><td>Net income/(expenditure) after tax</td><td></td><td>(38,859)</td><td>-</td><td>-</td><td>(38,859)</td></tr><tr><td>Change in CFERs payable to the Consolidated Fund</td><td></td><td>31</td><td>-</td><td>-</td><td>31</td></tr><tr><td>CFERs paid to the Consolidated Fund</td><td>SOPS 4.1</td><td>(245)</td><td>-</td><td>-</td><td>(245)</td></tr><tr><td>Supply payable adjustment</td><td>9</td><td>(2,545)</td><td>-</td><td>-</td><td>(2,545)</td></tr><tr><td>Net parliamentary funding – drawn down</td><td></td><td>50,350</td><td>-</td><td>-</td><td>50,350</td></tr><tr><td>Net parliamentary funding – deemed</td><td></td><td>1,396</td><td>-</td><td>-</td><td>1,396</td></tr><tr><td>Consolidated Fund standing services</td><td></td><td>5</td><td>-</td><td>-</td><td>5</td></tr><tr><td>Other movements</td><td></td><td>3</td><td>-</td><td>-</td><td>3</td></tr><tr><td>Revaluation gains/(losses)</td><td>11</td><td>-</td><td>89</td><td>-</td><td>89</td></tr><tr><td>Transfers</td><td></td><td>(4,199)</td><td>4,199</td><td>-</td><td>-</td></tr><tr><td>Balance at 31 March 2024</td><td></td><td>(162,289)</td><td>(4,913)</td><td>2</td><td>(167,200)</td></tr><tr><td>Net income/(expenditure) after tax</td><td></td><td>(36,777)</td><td>-</td><td>-</td><td>(36,777)</td></tr><tr><td>Change in CFERs payable to the Consolidated Fund</td><td>9</td><td>(93)</td><td>-</td><td>-</td><td>(93)</td></tr><tr><td>CFERs paid to the Consolidated Fund</td><td>SOPS 4.1</td><td>(172)</td><td>-</td><td>-</td><td>(172)</td></tr><tr><td>Supply payable adjustment</td><td>9</td><td>(6,129)</td><td>-</td><td>-</td><td>(6,129)</td></tr><tr><td>Net parliamentary funding – drawn down</td><td></td><td>34,434</td><td>-</td><td>-</td><td>34,434</td></tr><tr><td>Net parliamentary funding – deemed</td><td></td><td>2,545</td><td>-</td><td>-</td><td>2,545</td></tr><tr><td>Consolidated Fund standing services</td><td></td><td>5</td><td>-</td><td>-</td><td>5</td></tr><tr><td>Other movements</td><td></td><td>4</td><td>-</td><td>-</td><td>4</td></tr><tr><td>Revaluation gains/(losses)</td><td>11</td><td>-</td><td>3,175</td><td>-</td><td>3,175</td></tr><tr><td>Transfers</td><td></td><td>(4,041)</td><td>4,041</td><td>-</td><td>-</td></tr><tr><td>Balance at 31 March 2025</td><td></td><td>(172,513)</td><td>2,303</td><td>2</td><td>(170,208)</td></tr></table>",
+            "block_bbox": [
+                327,
+                543,
+                2221,
+                2658
+            ],
+            "block_id": 3,
+            "block_order": null,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    543.0
+                ],
+                [
+                    2221.0,
+                    543.0
+                ],
+                [
+                    2221.0,
+                    2658.0
+                ],
+                [
+                    327.0,
+                    2658.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The notes on pages 147 to 215 and Annex C form part of these accounts.",
+            "block_bbox": [
+                320,
+                2705,
+                1868,
+                2767
+            ],
+            "block_id": 4,
+            "block_order": 3,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    2705.0
+                ],
+                [
+                    1868.0,
+                    2705.0
+                ],
+                [
+                    1868.0,
+                    2767.0
+                ],
+                [
+                    320.0,
+                    2767.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "78 Prior periods have been restated due to a change in the input data for the valuation of our equity investments. See also Note 27 – Prior period restatements.",
+            "block_bbox": [
+                318,
+                3055,
+                2190,
+                3138
+            ],
+            "block_id": 5,
+            "block_order": null,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    3055.0
+                ],
+                [
+                    2190.0,
+                    3055.0
+                ],
+                [
+                    2190.0,
+                    3138.0
+                ],
+                [
+                    318.0,
+                    3138.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                1450,
+                3204,
+                2226,
+                3247
+            ],
+            "block_id": 6,
+            "block_order": null,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    1450.0,
+                    3204.0
+                ],
+                [
+                    2226.0,
+                    3204.0
+                ],
+                [
+                    2226.0,
+                    3247.0
+                ],
+                [
+                    1450.0,
+                    3247.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "145",
+            "block_bbox": [
+                2274,
+                3203,
+                2332,
+                3245
+            ],
+            "block_id": 7,
+            "block_order": null,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    2274.0,
+                    3203.0
+                ],
+                [
+                    2332.0,
+                    3203.0
+                ],
+                [
+                    2332.0,
+                    3245.0
+                ],
+                [
+                    2274.0,
+                    3245.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.836875319480896,
+                "coordinate": [
+                    1796,
+                    43,
+                    2156,
+                    89
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1796.0,
+                        43.0
+                    ],
+                    [
+                        2156.0,
+                        43.0
+                    ],
+                    [
+                        2156.0,
+                        89.0
+                    ],
+                    [
+                        1796.0,
+                        89.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7948645949363708,
+                "coordinate": [
+                    324,
+                    154,
+                    2109,
+                    310
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        324.0,
+                        154.0
+                    ],
+                    [
+                        2109.0,
+                        154.0
+                    ],
+                    [
+                        2109.0,
+                        310.0
+                    ],
+                    [
+                        324.0,
+                        310.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.5625342726707458,
+                "coordinate": [
+                    324,
+                    479,
+                    1048,
+                    539
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        324.0,
+                        479.0
+                    ],
+                    [
+                        1048.0,
+                        479.0
+                    ],
+                    [
+                        1048.0,
+                        539.0
+                    ],
+                    [
+                        324.0,
+                        539.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9064029455184937,
+                "coordinate": [
+                    327,
+                    543,
+                    2221,
+                    2658
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        543.0
+                    ],
+                    [
+                        2221.0,
+                        543.0
+                    ],
+                    [
+                        2221.0,
+                        2658.0
+                    ],
+                    [
+                        327.0,
+                        2658.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.3015286326408386,
+                "coordinate": [
+                    327,
+                    1662,
+                    2224,
+                    2659
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        1662.0
+                    ],
+                    [
+                        2224.0,
+                        1662.0
+                    ],
+                    [
+                        2224.0,
+                        2659.0
+                    ],
+                    [
+                        327.0,
+                        2659.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7581714987754822,
+                "coordinate": [
+                    320,
+                    2705,
+                    1868,
+                    2767
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        320.0,
+                        2705.0
+                    ],
+                    [
+                        1868.0,
+                        2705.0
+                    ],
+                    [
+                        1868.0,
+                        2767.0
+                    ],
+                    [
+                        320.0,
+                        2767.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.9125076532363892,
+                "coordinate": [
+                    318,
+                    3055,
+                    2190,
+                    3138
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        318.0,
+                        3055.0
+                    ],
+                    [
+                        2190.0,
+                        3055.0
+                    ],
+                    [
+                        2190.0,
+                        3138.0
+                    ],
+                    [
+                        318.0,
+                        3138.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8304885625839233,
+                "coordinate": [
+                    1450,
+                    3204,
+                    2226,
+                    3247
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1450.0,
+                        3204.0
+                    ],
+                    [
+                        2226.0,
+                        3204.0
+                    ],
+                    [
+                        2226.0,
+                        3247.0
+                    ],
+                    [
+                        1450.0,
+                        3247.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.694645345211029,
+                "coordinate": [
+                    2274,
+                    3203,
+                    2332,
+                    3245
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        2274.0,
+                        3203.0
+                    ],
+                    [
+                        2332.0,
+                        3203.0
+                    ],
+                    [
+                        2332.0,
+                        3245.0
+                    ],
+                    [
+                        2274.0,
+                        3245.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

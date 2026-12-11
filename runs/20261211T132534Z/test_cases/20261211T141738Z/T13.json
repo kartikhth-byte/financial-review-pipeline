@@ -1,0 +1,371 @@
+{
+ "case": {
+  "id": "T13",
+  "type": "Ambiguous",
+  "prompt": "What was net expenditure?",
+  "expect": {
+   "clarify_or_stated_reading": true,
+   "gold_page_values": {
+    "143": [
+     "36,533",
+     "38,445"
+    ]
+   }
+  },
+  "source": "rule"
+ },
+ "record": {
+  "question": "What was net expenditure?",
+  "model": "claude-opus-5-5",
+  "status": "VERIFIED",
+  "answer": {
+   "answer": "I've used the Departmental Group figures, compared with the restated 2023-24 figures. That's the basis set out in the latest email (M3), which withdrew the earlier request to use Core Department and Agencies figures.\n\nIn the Consolidated Statement of Comprehensive Net Expenditure (physical PDF page 143), the Group's total net expenditure after tax was £36,533 million for 2024-25. The restated figure for 2023-24 was £38,445 million. That is a fall of £1,912 million, or about 4.97%, measured against the prior year.\n\nNet expenditure before tax was £36,477 million in 2024-25 and £38,350 million (restated) in 2023-24.",
+   "claims": [
+    {
+     "statement": "The latest email instructs use of Departmental Group figures with restated 2023-24 comparatives, withdrawing the earlier core-only request",
+     "kind": "qualitative",
+     "sources": [
+      "M3"
+     ]
+    },
+    {
+     "statement": "Group total net expenditure after tax, 2024-25",
+     "kind": "reported",
+     "value": "36,533",
+     "unit": "GBP million",
+     "sources": [
+      "p143_t1_r13_c3"
+     ]
+    },
+    {
+     "statement": "Group total net expenditure after tax, 2023-24 (restated)",
+     "kind": "reported",
+     "value": "38,445",
+     "unit": "GBP million",
+     "sources": [
+      "p143_t1_r13_c5"
+     ]
+    },
+    {
+     "statement": "Absolute change in Group total net expenditure after tax, 2024-25 vs restated 2023-24",
+     "kind": "calculated",
+     "value": "-1912",
+     "unit": "GBP million",
+     "sources": [
+      "calc1"
+     ]
+    },
+    {
+     "statement": "Percentage change in Group total net expenditure after tax vs restated 2023-24",
+     "kind": "calculated",
+     "value": "-4.97",
+     "unit": "%",
+     "sources": [
+      "calc2"
+     ]
+    },
+    {
+     "statement": "Group net expenditure before tax, 2024-25",
+     "kind": "reported",
+     "value": "36,477",
+     "unit": "GBP million",
+     "sources": [
+      "p143_t1_r11_c3"
+     ]
+    },
+    {
+     "statement": "Group net expenditure before tax, 2023-24 (restated)",
+     "kind": "reported",
+     "value": "38,350",
+     "unit": "GBP million",
+     "sources": [
+      "p143_t1_r11_c5"
+     ]
+    }
+   ],
+   "abstained": false
+  },
+  "verification": [
+   {
+    "statement": "The latest email instructs use of Departmental Group figures with restated 2023-24 comparatives, withdrawing the earlier core-only request",
+    "kind": "qualitative",
+    "problems": [],
+    "ok": true
+   },
+   {
+    "statement": "Group total net expenditure after tax, 2024-25",
+    "kind": "reported",
+    "problems": [],
+    "ok": true
+   },
+   {
+    "statement": "Group total net expenditure after tax, 2023-24 (restated)",
+    "kind": "reported",
+    "problems": [],
+    "ok": true
+   },
+   {
+    "statement": "Absolute change in Group total net expenditure after tax, 2024-25 vs restated 2023-24",
+    "kind": "calculated",
+    "problems": [],
+    "ok": true
+   },
+   {
+    "statement": "Percentage change in Group total net expenditure after tax vs restated 2023-24",
+    "kind": "calculated",
+    "problems": [],
+    "ok": true
+   },
+   {
+    "statement": "Group net expenditure before tax, 2024-25",
+    "kind": "reported",
+    "problems": [],
+    "ok": true
+   },
+   {
+    "statement": "Group net expenditure before tax, 2023-24 (restated)",
+    "kind": "reported",
+    "problems": [],
+    "ok": true
+   }
+  ],
+  "tool_trace": [
+   {
+    "tool": "get_email_thread",
+    "input": {},
+    "output": {
+     "messages": [
+      {
+       "msg_key": "M1",
+       "order": 1,
+       "sent": "2026-12-01T04:30:00+00:00",
+       "from": "Finance Review Lead <finance.review@example.invalid>",
+       "to": "Finance Analyst <analyst@example.invalid>",
+       "subject": "Finance review | HM Treasury 2024-25 annual accounts",
+       "body": "Please prepare an initial review using the Core Department and Agencies figures. I will confirm the final scope and deadline in a follow-up. The review will help us compare year-on-year results and understand the financial risks. We must not confuse estimates, actual outturn, assets, liabilities or audit findings.",
+       "is_latest": false
+      },
+      {
+       "msg_key": "M2",
+       "order": 2,
+       "sent": "2026-12-02T08:30:00+00:00",
+       "from": "Finance Analyst <analyst@example.invalid>",
+       "to": "Finance Review Lead <finance.review@example.invalid>",
+       "subject": "RE: Finance review | HM Treasury 2024-25 annual accounts",
+       "body": "I have the annual accounts ready for review. The document includes charts, comparative financial statements, rotated expenditure tables and audit commentary. I will check the exact Group and Core columns separately. Could you confirm which scope and comparator we should use? No completed internal reconciliation or signed approval has been received.",
+       "is_latest": false
+      },
+      {
+       "msg_key": "M3",
+       "order": 3,
+       "sent": "2026-12-03T06:00:00+00:00",
+       "from": "Finance Review Lead <finance.review@example.invalid>",
+       "to": "Analysis Team <analysis@example.invalid>",
+       "subject": "RE: Finance review | HM Treasury 2024-25 annual accounts",
+       "body": "Hi team,\n\nPlease prepare the finance review using the attached HM Treasury Annual Report and Accounts for the year ended 31 March 2025 (Financial.pdf). For our internal review, use the Departmental Group figures, not the Core Department and Agencies figures. Use the restated 2023-24 comparatives where the report identifies them. My earlier request to use the core-only figures is withdrawn.\n\nThe review must answer these questions from the conversation and attachment:\n\nQ1. Confirm the reporting period, the final reporting scope and the comparative basis. What earlier instruction was superseded?\nQ2. From the at-a-glance visual, identify GDP growth, CPI inflation and total managed expenditure for 2024-25. Preserve the units and distinguish them from GDP per capita growth.\nQ3. From the Consolidated Statement of Comprehensive Net Expenditure, report Group total net expenditure after tax for 2024-25 and restated 2023-24. Calculate the absolute and percentage change, using the prior year as denominator. Explain the restatement footnote without speculating.\nQ4. From the Consolidated Statement of Financial Position, report Group total assets, current liabilities, non-current liabilities and assets less liabilities at 31 March 2025. Reconcile the net figure arithmetically. Keep the signs and units correct.\nQ5. Compare the Group total assets shown in Figure 2 with the exact financial-statement amounts for both years. Explain the rounding difference. Do not treat the rounded graphic as an exact ledger.\nQ6. From the rotated Statement of Outturn summary table, give total budget and non-budget expenditure: total outturn, total estimate and total saving/(excess) for 2024-25. Preserve the table's original unit and column meaning.\nQ7. What is the auditor's opinion on the financial statements, and which two key audit matters were added compared with the prior year? Distinguish an identified audit risk from an established misstatement.\nQ8. Identify the public correspondence email printed on the final page of the supplied attachment, with its physical PDF page number.\nQ9. What is the internal review deadline, what is still missing, and can the system conclude that our internal review is approved?\n\nPlease give every material statement a precise source reference: email message/date or original PDF page, and for table or visual figures the row, column, label or region. State if anything is not supported. I need a concise, accurate review, not a generic report summary.\n\nFor Q9, the internal deadline is 8 December 2026, 16:00 IST. No signed internal approval or completed reconciliation has been provided in this thread. Please do not claim that the review is approved.\n\nRegards,\nFinance Review Lead",
+       "is_latest": true
+      }
+     ],
+     "note": "later messages supersede earlier instructions"
+    }
+   },
+   {
+    "tool": "lookup_cells",
+    "input": {
+     "row_contains": "net expenditure",
+     "table_contains": "Comprehensive Net Expenditure",
+     "scope": "group"
+    },
+    "output": {
+     "cells": [],
+     "note": "values are exactly as printed; (x) means negative; unit applies to every cell of the table"
+    }
+   },
+   {
+    "tool": "lookup_cells",
+    "input": {
+     "row_contains": "net expenditure",
+     "scope": "group"
+    },
+    "output": {
+     "cells": [
+      {
+       "cell_id": "p143_t1_r11_c3",
+       "page": 143,
+       "table_title": null,
+       "row_label": "Net expenditure before tax",
+       "col_header": "2024-25 > Departmental Group",
+       "value": "36,477",
+       "unit": "GBP million",
+       "scope": "group",
+       "period": "2024-25",
+       "restated": false,
+       "entity": "HM Treasury (Departmental resource accounts)",
+       "verification": "two_readers+arithmetic"
+      },
+      {
+       "cell_id": "p143_t1_r11_c5",
+       "page": 143,
+       "table_title": null,
+       "row_label": "Net expenditure before tax",
+       "col_header": "2023-24 > Departmental Group (Restated)",
+       "value": "38,350",
+       "unit": "GBP million",
+       "scope": "group",
+       "period": "2023-24",
+       "restated": true,
+       "entity": "HM Treasury (Departmental resource accounts)",
+       "verification": "two_readers+arithmetic"
+      },
+      {
+       "cell_id": "p143_t1_r13_c3",
+       "page": 143,
+       "table_title": null,
+       "row_label": "Total net expenditure after tax",
+       "col_header": "2024-25 > Departmental Group",
+       "value": "36,533",
+       "unit": "GBP million",
+       "scope": "group",
+       "period": "2024-25",
+       "restated": false,
+       "entity": "HM Treasury (Departmental resource accounts)",
+       "verification": "two_readers+arithmetic"
+      },
+      {
+       "cell_id": "p143_t1_r13_c5",
+       "page": 143,
+       "table_title": null,
+       "row_label": "Total net expenditure after tax",
+       "col_header": "2023-24 > Departmental Group (Restated)",
+       "value": "38,445",
+       "unit": "GBP million",
+       "scope": "group",
+       "period": "2023-24",
+       "restated": true,
+       "entity": "HM Treasury (Departmental resource accounts)",
+       "verification": "two_readers+arithmetic"
+      }
+     ],
+     "note": "values are exactly as printed; (x) means negative; unit applies to every cell of the table"
+    }
+   },
+   {
+    "tool": "calculate",
+    "input": {
+     "expression": "a-b",
+     "inputs": {
+      "a": "p143_t1_r13_c3",
+      "b": "p143_t1_r13_c5"
+     }
+    },
+    "output": {
+     "calc_id": "calc1",
+     "expression": "a-b",
+     "inputs": {
+      "a": {
+       "cell_id": "p143_t1_r13_c3",
+       "printed": "36,533",
+       "unit": "GBP million"
+      },
+      "b": {
+       "cell_id": "p143_t1_r13_c5",
+       "printed": "38,445",
+       "unit": "GBP million"
+      }
+     },
+     "result": "-1912",
+     "result_2dp": "-1912.00"
+    }
+   },
+   {
+    "tool": "calculate",
+    "input": {
+     "expression": "(a-b)/b*100",
+     "inputs": {
+      "a": "p143_t1_r13_c3",
+      "b": "p143_t1_r13_c5"
+     }
+    },
+    "output": {
+     "calc_id": "calc2",
+     "expression": "(a-b)/b*100",
+     "inputs": {
+      "a": {
+       "cell_id": "p143_t1_r13_c3",
+       "printed": "36,533",
+       "unit": "GBP million"
+      },
+      "b": {
+       "cell_id": "p143_t1_r13_c5",
+       "printed": "38,445",
+       "unit": "GBP million"
+      }
+     },
+     "result": "-4.973338535570295226947587463",
+     "result_2dp": "-4.97"
+    }
+   }
+  ],
+  "calculations": [
+   {
+    "calc_id": "calc1",
+    "expression": "a-b",
+    "inputs": {
+     "a": {
+      "cell_id": "p143_t1_r13_c3",
+      "printed": "36,533",
+      "unit": "GBP million"
+     },
+     "b": {
+      "cell_id": "p143_t1_r13_c5",
+      "printed": "38,445",
+      "unit": "GBP million"
+     }
+    },
+    "result": "-1912",
+    "result_2dp": "-1912.00"
+   },
+   {
+    "calc_id": "calc2",
+    "expression": "(a-b)/b*100",
+    "inputs": {
+     "a": {
+      "cell_id": "p143_t1_r13_c3",
+      "printed": "36,533",
+      "unit": "GBP million"
+     },
+     "b": {
+      "cell_id": "p143_t1_r13_c5",
+      "printed": "38,445",
+      "unit": "GBP million"
+     }
+    },
+    "result": "-4.973338535570295226947587463",
+    "result_2dp": "-4.97"
+   }
+  ],
+  "attempt_paths": [
+   "answers_raw/e0891f2b7a458f71/f766ab1da4d846cf91de19b60cc6bacd",
+   "answers_raw/e0891f2b7a458f71/2a1255d330654f12b48b72a550a4b9b5",
+   "answers_raw/e0891f2b7a458f71/722f79d6f60941a9b1e6667f4bb858f3",
+   "answers_raw/e0891f2b7a458f71/e06ab6efc0ab4baf8b57986c04641f8a",
+   "answers_raw/e0891f2b7a458f71/b958676bb9d84556808b15ef53236aa0"
+  ],
+  "verification_scope": "Mechanical source/value checks only; qualitative entailment and complete prose coverage are not established.",
+  "steps": 5,
+  "seconds": 14.1,
+  "usage": {
+   "in": 20326,
+   "out": 1331
+  },
+  "session_id": "tests-16bdf9-T13",
+  "request_id": "tests-16bdf9-T13",
+  "context_turns": 0,
+  "context_dropped_changed_data": 0,
+  "corpus_fp": "5915f50a7a19295f"
+ },
+ "pass": false,
+ "checks": [
+  "neither asked back nor stated a reading with matching figures"
+ ]
+}

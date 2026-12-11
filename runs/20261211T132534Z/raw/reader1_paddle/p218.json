@@ -1,0 +1,157 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p218.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                74,
+                308,
+                2467,
+                3274
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    74.0,
+                    308.0
+                ],
+                [
+                    2467.0,
+                    308.0
+                ],
+                [
+                    2467.0,
+                    3274.0
+                ],
+                [
+                    74.0,
+                    3274.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "217",
+            "block_bbox": [
+                2273,
+                3201,
+                2333,
+                3246
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    2273.0,
+                    3201.0
+                ],
+                [
+                    2333.0,
+                    3201.0
+                ],
+                [
+                    2333.0,
+                    3246.0
+                ],
+                [
+                    2273.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.8628993034362793,
+                "coordinate": [
+                    74,
+                    308,
+                    2467,
+                    3274
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        74.0,
+                        308.0
+                    ],
+                    [
+                        2467.0,
+                        308.0
+                    ],
+                    [
+                        2467.0,
+                        3274.0
+                    ],
+                    [
+                        74.0,
+                        3274.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.40380915999412537,
+                "coordinate": [
+                    2273,
+                    3201,
+                    2333,
+                    3246
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        2273.0,
+                        3201.0
+                    ],
+                    [
+                        2333.0,
+                        3201.0
+                    ],
+                    [
+                        2333.0,
+                        3246.0
+                    ],
+                    [
+                        2273.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,706 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p162.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "Financial Statements",
+            "block_bbox": [
+                1793,
+                47,
+                2152,
+                90
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    1793.0,
+                    47.0
+                ],
+                [
+                    2152.0,
+                    47.0
+                ],
+                [
+                    2152.0,
+                    90.0
+                ],
+                [
+                    1793.0,
+                    90.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "9. Trade and other payables",
+            "block_bbox": [
+                320,
+                156,
+                1436,
+                236
+            ],
+            "block_id": 1,
+            "block_order": 1,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    156.0
+                ],
+                [
+                    1436.0,
+                    156.0
+                ],
+                [
+                    1436.0,
+                    236.0
+                ],
+                [
+                    320.0,
+                    236.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td rowspan=\"2\">In £m</td><td colspan=\"2\">2024-25</td><td colspan=\"2\">2023-24</td></tr><tr><td>Core Department &amp; Agencies</td><td>Departmental Group</td><td>Core Department &amp; Agencies</td><td>Departmental Group</td></tr><tr><td>Amounts falling due within one year:</td><td></td><td></td><td></td><td></td></tr><tr><td>Trade payables</td><td>1</td><td>7</td><td>6</td><td>12</td></tr><tr><td>Accrued expenditure</td><td>20</td><td>67</td><td>25</td><td>62</td></tr><tr><td>Unearned reinsurance premiums</td><td>60</td><td>119</td><td>62</td><td>125</td></tr><tr><td>The CFERs payable to Consolidated Fund</td><td>209</td><td>209</td><td>131</td><td>131</td></tr><tr><td>Corporation tax payable</td><td>–</td><td>11</td><td>–</td><td>3</td></tr><tr><td>EU Financial Settlement</td><td>403</td><td>403</td><td>1,154</td><td>1,154</td></tr><tr><td>Amounts issued from the Consolidated Fund for supply but not spent at year end</td><td>6,129</td><td>6,129</td><td>2,545</td><td>2,545</td></tr><tr><td>Other</td><td>11</td><td>202</td><td>11</td><td>276</td></tr><tr><td>Total</td><td>6,833</td><td>7,147</td><td>3,934</td><td>4,308</td></tr><tr><td>Amounts falling due after one year:</td><td></td><td></td><td></td><td></td></tr><tr><td>The CFERs payable to Consolidated Fund</td><td>288</td><td>288</td><td>273</td><td>273</td></tr><tr><td>Sukuk certificates</td><td>–</td><td>500</td><td>–</td><td>500</td></tr><tr><td>Deferred tax</td><td>–</td><td>155</td><td>–</td><td>138</td></tr><tr><td>EU Financial Settlement</td><td>220</td><td>220</td><td>147</td><td>147</td></tr><tr><td>Other</td><td>10</td><td>19</td><td>10</td><td>22</td></tr><tr><td>Total</td><td>518</td><td>1,182</td><td>430</td><td>1,080</td></tr><tr><td>Total Payables</td><td>7,351</td><td>8,329</td><td>4,364</td><td>5,388</td></tr></table>",
+            "block_bbox": [
+                325,
+                240,
+                2226,
+                1878
+            ],
+            "block_id": 2,
+            "block_order": null,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    325.0,
+                    240.0
+                ],
+                [
+                    2226.0,
+                    240.0
+                ],
+                [
+                    2226.0,
+                    1878.0
+                ],
+                [
+                    325.0,
+                    1878.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                367,
+                1970,
+                440,
+                2050
+            ],
+            "block_id": 3,
+            "block_order": null,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    367.0,
+                    1970.0
+                ],
+                [
+                    440.0,
+                    1970.0
+                ],
+                [
+                    440.0,
+                    2050.0
+                ],
+                [
+                    367.0,
+                    2050.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Amounts issued from the Consolidated Fund for supply but not spent at year end represents the balance of the cash held in the department's bank account at year end that will become available for use on voted activities in the following year when it becomes 'Deemed Supply'.",
+            "block_bbox": [
+                360,
+                1979,
+                2192,
+                2202
+            ],
+            "block_id": 4,
+            "block_order": 2,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    360.0,
+                    1979.0
+                ],
+                [
+                    2192.0,
+                    1979.0
+                ],
+                [
+                    2192.0,
+                    2202.0
+                ],
+                [
+                    360.0,
+                    2202.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The CFER payables to the Consolidated Fund mainly relate to insurance premium income from Pool Re, for further detail on this and Sukuk certificates – see Note 7 – Trade and other receivables",
+            "block_bbox": [
+                461,
+                2224,
+                2186,
+                2387
+            ],
+            "block_id": 5,
+            "block_order": 3,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    461.0,
+                    2224.0
+                ],
+                [
+                    2186.0,
+                    2224.0
+                ],
+                [
+                    2186.0,
+                    2387.0
+                ],
+                [
+                    461.0,
+                    2387.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                362,
+                2407,
+                448,
+                2492
+            ],
+            "block_id": 6,
+            "block_order": null,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    362.0,
+                    2407.0
+                ],
+                [
+                    448.0,
+                    2407.0
+                ],
+                [
+                    448.0,
+                    2492.0
+                ],
+                [
+                    362.0,
+                    2492.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "For details of the EU Financial Settlement related payables see Note 15 – EU Financial Settlement",
+            "block_bbox": [
+                459,
+                2420,
+                2130,
+                2534
+            ],
+            "block_id": 7,
+            "block_order": 4,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    459.0,
+                    2420.0
+                ],
+                [
+                    2130.0,
+                    2420.0
+                ],
+                [
+                    2130.0,
+                    2534.0
+                ],
+                [
+                    459.0,
+                    2534.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Other payables contains £133m Pool Re investment creditors and £53m Pool Re reinsurance creditors.",
+            "block_bbox": [
+                464,
+                2568,
+                2132,
+                2681
+            ],
+            "block_id": 8,
+            "block_order": 5,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    464.0,
+                    2568.0
+                ],
+                [
+                    2132.0,
+                    2568.0
+                ],
+                [
+                    2132.0,
+                    2681.0
+                ],
+                [
+                    464.0,
+                    2681.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                1450,
+                3204,
+                2226,
+                3246
+            ],
+            "block_id": 9,
+            "block_order": null,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    1450.0,
+                    3204.0
+                ],
+                [
+                    2226.0,
+                    3204.0
+                ],
+                [
+                    2226.0,
+                    3246.0
+                ],
+                [
+                    1450.0,
+                    3246.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "161",
+            "block_bbox": [
+                2277,
+                3204,
+                2328,
+                3246
+            ],
+            "block_id": 10,
+            "block_order": null,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    2277.0,
+                    3204.0
+                ],
+                [
+                    2328.0,
+                    3204.0
+                ],
+                [
+                    2328.0,
+                    3246.0
+                ],
+                [
+                    2277.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.8353406190872192,
+                "coordinate": [
+                    1793,
+                    47,
+                    2152,
+                    90
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1793.0,
+                        47.0
+                    ],
+                    [
+                        2152.0,
+                        47.0
+                    ],
+                    [
+                        2152.0,
+                        90.0
+                    ],
+                    [
+                        1793.0,
+                        90.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.5967174172401428,
+                "coordinate": [
+                    320,
+                    156,
+                    1436,
+                    236
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        320.0,
+                        156.0
+                    ],
+                    [
+                        1436.0,
+                        156.0
+                    ],
+                    [
+                        1436.0,
+                        236.0
+                    ],
+                    [
+                        320.0,
+                        236.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9776433110237122,
+                "coordinate": [
+                    325,
+                    240,
+                    2226,
+                    1878
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        325.0,
+                        240.0
+                    ],
+                    [
+                        2226.0,
+                        240.0
+                    ],
+                    [
+                        2226.0,
+                        1878.0
+                    ],
+                    [
+                        325.0,
+                        1878.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.37557336688041687,
+                "coordinate": [
+                    367,
+                    1970,
+                    440,
+                    2050
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        367.0,
+                        1970.0
+                    ],
+                    [
+                        440.0,
+                        1970.0
+                    ],
+                    [
+                        440.0,
+                        2050.0
+                    ],
+                    [
+                        367.0,
+                        2050.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9357313513755798,
+                "coordinate": [
+                    360,
+                    1979,
+                    2192,
+                    2202
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        360.0,
+                        1979.0
+                    ],
+                    [
+                        2192.0,
+                        1979.0
+                    ],
+                    [
+                        2192.0,
+                        2202.0
+                    ],
+                    [
+                        360.0,
+                        2202.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9382866024971008,
+                "coordinate": [
+                    461,
+                    2224,
+                    2186,
+                    2387
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        461.0,
+                        2224.0
+                    ],
+                    [
+                        2186.0,
+                        2224.0
+                    ],
+                    [
+                        2186.0,
+                        2387.0
+                    ],
+                    [
+                        461.0,
+                        2387.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.7591965198516846,
+                "coordinate": [
+                    362,
+                    2407,
+                    448,
+                    2492
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        362.0,
+                        2407.0
+                    ],
+                    [
+                        448.0,
+                        2407.0
+                    ],
+                    [
+                        448.0,
+                        2492.0
+                    ],
+                    [
+                        362.0,
+                        2492.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9019723534584045,
+                "coordinate": [
+                    459,
+                    2420,
+                    2130,
+                    2534
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        459.0,
+                        2420.0
+                    ],
+                    [
+                        2130.0,
+                        2420.0
+                    ],
+                    [
+                        2130.0,
+                        2534.0
+                    ],
+                    [
+                        459.0,
+                        2534.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9068845510482788,
+                "coordinate": [
+                    464,
+                    2568,
+                    2132,
+                    2681
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        464.0,
+                        2568.0
+                    ],
+                    [
+                        2132.0,
+                        2568.0
+                    ],
+                    [
+                        2132.0,
+                        2681.0
+                    ],
+                    [
+                        464.0,
+                        2681.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8395863771438599,
+                "coordinate": [
+                    1450,
+                    3204,
+                    2226,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1450.0,
+                        3204.0
+                    ],
+                    [
+                        2226.0,
+                        3204.0
+                    ],
+                    [
+                        2226.0,
+                        3246.0
+                    ],
+                    [
+                        1450.0,
+                        3246.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7019309401512146,
+                "coordinate": [
+                    2277,
+                    3204,
+                    2328,
+                    3246
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        2277.0,
+                        3204.0
+                    ],
+                    [
+                        2328.0,
+                        3204.0
+                    ],
+                    [
+                        2328.0,
+                        3246.0
+                    ],
+                    [
+                        2277.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

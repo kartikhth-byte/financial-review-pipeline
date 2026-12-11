@@ -1,0 +1,706 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p085.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "text",
+            "block_content": "Unless otherwise stated below, the officials covered by this report hold appointments which are open-ended. Early termination, other than for misconduct, would result in the individual receiving compensation as set out in the Civil Service Compensation Scheme. No such compensation payments were made to senior managers during the year.\nFurther information about the work of the Civil Service Commission can be found at www.civilservicecommission.org.uk.",
+            "block_bbox": [
+                317,
+                153,
+                1247,
+                630
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    153.0
+                ],
+                [
+                    1247.0,
+                    153.0
+                ],
+                [
+                    1247.0,
+                    630.0
+                ],
+                [
+                    317.0,
+                    630.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "",
+            "block_bbox": [
+                1295,
+                154,
+                2214,
+                318
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    1295.0,
+                    154.0
+                ],
+                [
+                    2214.0,
+                    154.0
+                ],
+                [
+                    2214.0,
+                    318.0
+                ],
+                [
+                    1295.0,
+                    318.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Pay committees",
+            "block_bbox": [
+                1301,
+                366,
+                1831,
+                434
+            ],
+            "block_id": 2,
+            "block_order": 3,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    1301.0,
+                    366.0
+                ],
+                [
+                    1831.0,
+                    366.0
+                ],
+                [
+                    1831.0,
+                    434.0
+                ],
+                [
+                    1301.0,
+                    434.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Dependent on the grade of senior manager, the pay committees responsible for reviewing pay comprise either the Permanent Secretaries, or the Permanent Secretaries and Director Generals.",
+            "block_bbox": [
+                1296,
+                446,
+                2221,
+                710
+            ],
+            "block_id": 3,
+            "block_order": 4,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    1296.0,
+                    446.0
+                ],
+                [
+                    2221.0,
+                    446.0
+                ],
+                [
+                    2221.0,
+                    710.0
+                ],
+                [
+                    1296.0,
+                    710.0
+                ]
+            ]
+        },
+        {
+            "block_label": "figure_title",
+            "block_content": "Senior management – single total figure of remuneration (audited)",
+            "block_bbox": [
+                320,
+                747,
+                1787,
+                802
+            ],
+            "block_id": 4,
+            "block_order": null,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    747.0
+                ],
+                [
+                    1787.0,
+                    747.0
+                ],
+                [
+                    1787.0,
+                    802.0
+                ],
+                [
+                    320.0,
+                    802.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td></td><td colspan=\"4\">2024-25</td><td colspan=\"4\">2023-24</td></tr><tr><td>£&#x27;000 $ ^{{25}} $</td><td>Salary (FYE)</td><td>Bonuses</td><td>Pension benefits $ ^{{26}} $</td><td>Total</td><td>Salary (FYE)</td><td>Bonuses</td><td>Pension benefits $ ^{{27}} $</td><td>Total</td></tr><tr><td colspan=\"9\">Current Management</td></tr><tr><td>James Bowler CB Permanent Secretary (from 17/10/22)</td><td>195-200</td><td>15-20</td><td>133</td><td>345-350</td><td>185-190</td><td>-</td><td>128</td><td>315-320</td></tr><tr><td>Beth Russell CB Second Permanent Secretary (from 17/10/22)</td><td>165-170</td><td>-</td><td>42</td><td>205-210</td><td>160-165</td><td>5-10</td><td>84</td><td>255-260</td></tr><tr><td>Sam Beckett CB Second Permanent Secretary (from 31/05/2023)</td><td>170-175</td><td>-</td><td>-</td><td>170-175</td><td>130-135 (160-165)</td><td>-</td><td>-</td><td>130-135</td></tr><tr><td>Conrad Smewing Director General, Public Spending (from 11/04/23)</td><td>145-150</td><td>-</td><td>89</td><td>230-235</td><td>130-135 (135-140)</td><td>5-10</td><td>132</td><td>270-275</td></tr><tr><td>Jessica Glover Director General, Productivity and Growth (from 09/07/23)</td><td>145-150</td><td>10-15</td><td>117</td><td>275-280</td><td>100-105 (135-140)</td><td>-</td><td>65</td><td>165-170</td></tr><tr><td>Gwyneth Nurse CB Director General, Financial Services (from 01/01/22)</td><td>145-150</td><td>-</td><td>93</td><td>235-240</td><td>140-145</td><td>5-10</td><td>82</td><td>225-230</td></tr><tr><td>Lindsey Whyte CB Director General, International (from 22/11/21)</td><td>145-150</td><td>-</td><td>1</td><td>150-155</td><td>135-140</td><td>5-10</td><td>78</td><td>220-225</td></tr><tr><td>Will Macfarlane Director, Strategy, Planning and Budget (from 30/08/23)</td><td>135-140</td><td>10-15</td><td>81</td><td>225-230</td><td>65-70 (110-115)</td><td>-</td><td>(1)</td><td>60-65</td></tr><tr><td>Dan York-Smith CB Director General, Tax and Welfare (from 02/03/23)</td><td>140-145</td><td>5-10</td><td>83</td><td>230-235</td><td>135-140</td><td>5-10</td><td>169</td><td>310-315</td></tr><tr><td>Sarah Whitehead Director, Finance (from 20/05/24)</td><td>100-105 (110-115)</td><td>-</td><td>53</td><td>155-160</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Rebecca Coady Director, Operations (from 14/03/23) $ ^{{28}} $</td><td>115-120</td><td>-</td><td>36</td><td>150-155</td><td>80-85 (95-100)</td><td>5-10</td><td>41</td><td>130-135</td></tr><tr><td>Simon Man, Treasury Legal Adviser (from 27/01/25) $ ^{{29}} $</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr></table>",
+            "block_bbox": [
+                325,
+                813,
+                2228,
+                2407
+            ],
+            "block_id": 5,
+            "block_order": null,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    325.0,
+                    813.0
+                ],
+                [
+                    2228.0,
+                    813.0
+                ],
+                [
+                    2228.0,
+                    2407.0
+                ],
+                [
+                    325.0,
+                    2407.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "25 Salary and full year equivalent (FYE), bonuses and totals are presented in £5,000 bands. FYE is shown in brackets. Pension benefits and total remuneration to the nearest £1,000. There were no benefits in kind for 2024-25 or 2023-24.\n26 The value of pension benefits accrued during the year is calculated as (the real increase in pension multiplied by 20) plus (the real increase in any lump sum) less (the contributions made by the individual). The real increases exclude increases due to inflation or any increase or decreases due to a transfer of pension rights. For some older pension schemes the increase in pension due to extra service may not be sufficient to offset the effect of inflation so that, in real terms, the pension value can reduce.",
+            "block_bbox": [
+                317,
+                2490,
+                2213,
+                2758
+            ],
+            "block_id": 6,
+            "block_order": null,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    2490.0
+                ],
+                [
+                    2213.0,
+                    2490.0
+                ],
+                [
+                    2213.0,
+                    2758.0
+                ],
+                [
+                    317.0,
+                    2758.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "27 Accrued pension benefits included in this table for any individual affected by the Public Service Pensions Remedy have been calculated based on their inclusion in the legacy scheme for the period between 1 April 2015 and 31 March 2022, following the McCloud judgment. The Public Service Pensions Remedy applies to individuals that were members, or eligible to be members, of a public service pension scheme on 31 March 2012 and were members of a public service pension scheme between 1 April 2015 and 31 March 2022. The basis for the calculation reflects the legal position that impacted members have been rolled back into the relevant legacy scheme for the remedy period and that this will apply unless the member actively exercises their entitlement on retirement to decide instead to receive benefits calculated under the terms of the Alpha scheme for the period from 1 April 2015 to 31 March 2022.\n28 Rebecca Coady was on Maternity leave from 30 April 2023 – 30 December 2023.",
+            "block_bbox": [
+                318,
+                2757,
+                2212,
+                3095
+            ],
+            "block_id": 7,
+            "block_order": null,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    2757.0
+                ],
+                [
+                    2212.0,
+                    2757.0
+                ],
+                [
+                    2212.0,
+                    3095.0
+                ],
+                [
+                    318.0,
+                    3095.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "29 Simon Man sits on the Executive Management Board but is paid by the Government Legal Department.",
+            "block_bbox": [
+                318,
+                3095,
+                2025,
+                3137
+            ],
+            "block_id": 8,
+            "block_order": null,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    3095.0
+                ],
+                [
+                    2025.0,
+                    3095.0
+                ],
+                [
+                    2025.0,
+                    3137.0
+                ],
+                [
+                    318.0,
+                    3137.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "84",
+            "block_bbox": [
+                219,
+                3204,
+                271,
+                3245
+            ],
+            "block_id": 9,
+            "block_order": null,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    219.0,
+                    3204.0
+                ],
+                [
+                    271.0,
+                    3204.0
+                ],
+                [
+                    271.0,
+                    3245.0
+                ],
+                [
+                    219.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                327,
+                3205,
+                1102,
+                3246
+            ],
+            "block_id": 10,
+            "block_order": null,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    3205.0
+                ],
+                [
+                    1102.0,
+                    3205.0
+                ],
+                [
+                    1102.0,
+                    3246.0
+                ],
+                [
+                    327.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9518772959709167,
+                "coordinate": [
+                    317,
+                    153,
+                    1247,
+                    630
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        317.0,
+                        153.0
+                    ],
+                    [
+                        1247.0,
+                        153.0
+                    ],
+                    [
+                        1247.0,
+                        630.0
+                    ],
+                    [
+                        317.0,
+                        630.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9136123657226562,
+                "coordinate": [
+                    1295,
+                    154,
+                    2214,
+                    318
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        1295.0,
+                        154.0
+                    ],
+                    [
+                        2214.0,
+                        154.0
+                    ],
+                    [
+                        2214.0,
+                        318.0
+                    ],
+                    [
+                        1295.0,
+                        318.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8482802510261536,
+                "coordinate": [
+                    1301,
+                    366,
+                    1831,
+                    434
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        1301.0,
+                        366.0
+                    ],
+                    [
+                        1831.0,
+                        366.0
+                    ],
+                    [
+                        1831.0,
+                        434.0
+                    ],
+                    [
+                        1301.0,
+                        434.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9359524846076965,
+                "coordinate": [
+                    1296,
+                    446,
+                    2221,
+                    710
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        1296.0,
+                        446.0
+                    ],
+                    [
+                        2221.0,
+                        446.0
+                    ],
+                    [
+                        2221.0,
+                        710.0
+                    ],
+                    [
+                        1296.0,
+                        710.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "figure_title",
+                "score": 0.8680973649024963,
+                "coordinate": [
+                    320,
+                    747,
+                    1787,
+                    802
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        320.0,
+                        747.0
+                    ],
+                    [
+                        1787.0,
+                        747.0
+                    ],
+                    [
+                        1787.0,
+                        802.0
+                    ],
+                    [
+                        320.0,
+                        802.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9748204946517944,
+                "coordinate": [
+                    325,
+                    813,
+                    2228,
+                    2407
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        325.0,
+                        813.0
+                    ],
+                    [
+                        2228.0,
+                        813.0
+                    ],
+                    [
+                        2228.0,
+                        2407.0
+                    ],
+                    [
+                        325.0,
+                        2407.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.7133546471595764,
+                "coordinate": [
+                    317,
+                    2490,
+                    2213,
+                    2758
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        317.0,
+                        2490.0
+                    ],
+                    [
+                        2213.0,
+                        2490.0
+                    ],
+                    [
+                        2213.0,
+                        2758.0
+                    ],
+                    [
+                        317.0,
+                        2758.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.7155023217201233,
+                "coordinate": [
+                    318,
+                    2757,
+                    2212,
+                    3095
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        318.0,
+                        2757.0
+                    ],
+                    [
+                        2212.0,
+                        2757.0
+                    ],
+                    [
+                        2212.0,
+                        3095.0
+                    ],
+                    [
+                        318.0,
+                        3095.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.4206261932849884,
+                "coordinate": [
+                    318,
+                    3095,
+                    2025,
+                    3137
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        318.0,
+                        3095.0
+                    ],
+                    [
+                        2025.0,
+                        3095.0
+                    ],
+                    [
+                        2025.0,
+                        3137.0
+                    ],
+                    [
+                        318.0,
+                        3137.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7215827703475952,
+                "coordinate": [
+                    219,
+                    3204,
+                    271,
+                    3245
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        219.0,
+                        3204.0
+                    ],
+                    [
+                        271.0,
+                        3204.0
+                    ],
+                    [
+                        271.0,
+                        3245.0
+                    ],
+                    [
+                        219.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8249916434288025,
+                "coordinate": [
+                    327,
+                    3205,
+                    1102,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        3205.0
+                    ],
+                    [
+                        1102.0,
+                        3205.0
+                    ],
+                    [
+                        1102.0,
+                        3246.0
+                    ],
+                    [
+                        327.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

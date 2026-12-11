@@ -1,0 +1,2963 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p017.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                331,
+                170,
+                573,
+                500
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    331.0,
+                    170.0
+                ],
+                [
+                    573.0,
+                    170.0
+                ],
+                [
+                    573.0,
+                    500.0
+                ],
+                [
+                    331.0,
+                    500.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Snapshot of activity in 2024-25",
+            "block_bbox": [
+                696,
+                316,
+                1856,
+                406
+            ],
+            "block_id": 1,
+            "block_order": 1,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    696.0,
+                    316.0
+                ],
+                [
+                    1856.0,
+                    316.0
+                ],
+                [
+                    1856.0,
+                    406.0
+                ],
+                [
+                    696.0,
+                    406.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Series of statutory instruments laid on tariff policy since April.",
+            "block_bbox": [
+                375,
+                626,
+                742,
+                749
+            ],
+            "block_id": 2,
+            "block_order": 2,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    375.0,
+                    626.0
+                ],
+                [
+                    742.0,
+                    626.0
+                ],
+                [
+                    742.0,
+                    749.0
+                ],
+                [
+                    375.0,
+                    749.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Sale of NatWest shares\nvia directed buyback,\nraising £1.24 billion.",
+            "block_bbox": [
+                375,
+                831,
+                749,
+                958
+            ],
+            "block_id": 3,
+            "block_order": 3,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    375.0,
+                    831.0
+                ],
+                [
+                    749.0,
+                    831.0
+                ],
+                [
+                    749.0,
+                    958.0
+                ],
+                [
+                    375.0,
+                    958.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                803,
+                869,
+                994,
+                961
+            ],
+            "block_id": 4,
+            "block_order": null,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    803.0,
+                    869.0
+                ],
+                [
+                    994.0,
+                    869.0
+                ],
+                [
+                    994.0,
+                    961.0
+                ],
+                [
+                    803.0,
+                    961.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Early growth announcement on National Wealth Fund and Pensions Review.",
+            "block_bbox": [
+                373,
+                1031,
+                805,
+                1156
+            ],
+            "block_id": 5,
+            "block_order": 4,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    373.0,
+                    1031.0
+                ],
+                [
+                    805.0,
+                    1031.0
+                ],
+                [
+                    805.0,
+                    1156.0
+                ],
+                [
+                    373.0,
+                    1156.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                802,
+                1073,
+                993,
+                1162
+            ],
+            "block_id": 6,
+            "block_order": null,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    802.0,
+                    1073.0
+                ],
+                [
+                    993.0,
+                    1073.0
+                ],
+                [
+                    993.0,
+                    1162.0
+                ],
+                [
+                    802.0,
+                    1162.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                904,
+                1231,
+                995,
+                1318
+            ],
+            "block_id": 7,
+            "block_order": null,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    904.0,
+                    1231.0
+                ],
+                [
+                    995.0,
+                    1231.0
+                ],
+                [
+                    995.0,
+                    1318.0
+                ],
+                [
+                    904.0,
+                    1318.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Spending Review Phase 1 launched.",
+            "block_bbox": [
+                375,
+                1219,
+                790,
+                1301
+            ],
+            "block_id": 8,
+            "block_order": 5,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    375.0,
+                    1219.0
+                ],
+                [
+                    790.0,
+                    1219.0
+                ],
+                [
+                    790.0,
+                    1301.0
+                ],
+                [
+                    375.0,
+                    1301.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                906,
+                1378,
+                995,
+                1467
+            ],
+            "block_id": 9,
+            "block_order": null,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    906.0,
+                    1378.0
+                ],
+                [
+                    995.0,
+                    1378.0
+                ],
+                [
+                    995.0,
+                    1467.0
+                ],
+                [
+                    906.0,
+                    1467.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Inflation fell to 1.7%, lowest since April 2021.",
+            "block_bbox": [
+                375,
+                1380,
+                804,
+                1464
+            ],
+            "block_id": 10,
+            "block_order": 6,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    375.0,
+                    1380.0
+                ],
+                [
+                    804.0,
+                    1380.0
+                ],
+                [
+                    804.0,
+                    1464.0
+                ],
+                [
+                    375.0,
+                    1464.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                2098,
+                841,
+                2181,
+                921
+            ],
+            "block_id": 11,
+            "block_order": null,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    2098.0,
+                    841.0
+                ],
+                [
+                    2181.0,
+                    841.0
+                ],
+                [
+                    2181.0,
+                    921.0
+                ],
+                [
+                    2098.0,
+                    921.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "National Wealth Fund\nofficially launched.\nThe Chancellor confirmed that\nshe will be making changes to\ncurrent fiscal rules in order to\nboost investment",
+            "block_bbox": [
+                375,
+                1526,
+                736,
+                1612
+            ],
+            "block_id": 12,
+            "block_order": 7,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    375.0,
+                    1526.0
+                ],
+                [
+                    736.0,
+                    1526.0
+                ],
+                [
+                    736.0,
+                    1612.0
+                ],
+                [
+                    375.0,
+                    1612.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "",
+            "block_bbox": [
+                373,
+                1681,
+                872,
+                1845
+            ],
+            "block_id": 13,
+            "block_order": 8,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    373.0,
+                    1681.0
+                ],
+                [
+                    872.0,
+                    1681.0
+                ],
+                [
+                    872.0,
+                    1845.0
+                ],
+                [
+                    373.0,
+                    1845.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                802,
+                1532,
+                998,
+                1621
+            ],
+            "block_id": 14,
+            "block_order": null,
+            "group_id": 14,
+            "block_polygon_points": [
+                [
+                    802.0,
+                    1532.0
+                ],
+                [
+                    998.0,
+                    1532.0
+                ],
+                [
+                    998.0,
+                    1621.0
+                ],
+                [
+                    802.0,
+                    1621.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                906,
+                1792,
+                991,
+                1874
+            ],
+            "block_id": 15,
+            "block_order": null,
+            "group_id": 15,
+            "block_polygon_points": [
+                [
+                    906.0,
+                    1792.0
+                ],
+                [
+                    991.0,
+                    1792.0
+                ],
+                [
+                    991.0,
+                    1874.0
+                ],
+                [
+                    906.0,
+                    1874.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Introduction of reforms to\nTreasury Approvals Process for\npublic expenditure to ensure that all\nspending proposals demonstrate value\nfor money and comply with guidance\nand parliamentary expectations\nregarding the use of public money.",
+            "block_bbox": [
+                1465,
+                607,
+                2095,
+                884
+            ],
+            "block_id": 16,
+            "block_order": 9,
+            "group_id": 16,
+            "block_polygon_points": [
+                [
+                    1465.0,
+                    607.0
+                ],
+                [
+                    2095.0,
+                    607.0
+                ],
+                [
+                    2095.0,
+                    884.0
+                ],
+                [
+                    1465.0,
+                    884.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Budget 2024 the first of the new Labour Government.\nCall for Evidence on Financial Services Growth and Competitiveness Strategy published.\nChancellor appoints Tom Hayhoe as new Covid Counter-Fraud Commissioner.",
+            "block_bbox": [
+                375,
+                1933,
+                720,
+                2057
+            ],
+            "block_id": 17,
+            "block_order": 10,
+            "group_id": 17,
+            "block_polygon_points": [
+                [
+                    375.0,
+                    1933.0
+                ],
+                [
+                    720.0,
+                    1933.0
+                ],
+                [
+                    720.0,
+                    2057.0
+                ],
+                [
+                    375.0,
+                    2057.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "",
+            "block_bbox": [
+                376,
+                2123,
+                792,
+                2288
+            ],
+            "block_id": 18,
+            "block_order": 11,
+            "group_id": 17,
+            "block_polygon_points": [
+                [
+                    376.0,
+                    2123.0
+                ],
+                [
+                    792.0,
+                    2123.0
+                ],
+                [
+                    792.0,
+                    2288.0
+                ],
+                [
+                    376.0,
+                    2288.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "",
+            "block_bbox": [
+                376,
+                2361,
+                869,
+                2484
+            ],
+            "block_id": 19,
+            "block_order": 12,
+            "group_id": 17,
+            "block_polygon_points": [
+                [
+                    376.0,
+                    2361.0
+                ],
+                [
+                    869.0,
+                    2361.0
+                ],
+                [
+                    869.0,
+                    2484.0
+                ],
+                [
+                    376.0,
+                    2484.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                690,
+                1938,
+                996,
+                2067
+            ],
+            "block_id": 20,
+            "block_order": null,
+            "group_id": 20,
+            "block_polygon_points": [
+                [
+                    690.0,
+                    1938.0
+                ],
+                [
+                    996.0,
+                    1938.0
+                ],
+                [
+                    996.0,
+                    2067.0
+                ],
+                [
+                    690.0,
+                    2067.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                804,
+                2209,
+                996,
+                2297
+            ],
+            "block_id": 21,
+            "block_order": null,
+            "group_id": 21,
+            "block_polygon_points": [
+                [
+                    804.0,
+                    2209.0
+                ],
+                [
+                    996.0,
+                    2209.0
+                ],
+                [
+                    996.0,
+                    2297.0
+                ],
+                [
+                    804.0,
+                    2297.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                904,
+                2398,
+                995,
+                2479
+            ],
+            "block_id": 22,
+            "block_order": null,
+            "group_id": 22,
+            "block_polygon_points": [
+                [
+                    904.0,
+                    2398.0
+                ],
+                [
+                    995.0,
+                    2398.0
+                ],
+                [
+                    995.0,
+                    2479.0
+                ],
+                [
+                    904.0,
+                    2479.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Chancellor travelled to Beijing and Shanghai for the 2025 UK-China Economic and Financial Dialogue.",
+            "block_bbox": [
+                375,
+                2546,
+                852,
+                2706
+            ],
+            "block_id": 23,
+            "block_order": 13,
+            "group_id": 23,
+            "block_polygon_points": [
+                [
+                    375.0,
+                    2546.0
+                ],
+                [
+                    852.0,
+                    2546.0
+                ],
+                [
+                    852.0,
+                    2706.0
+                ],
+                [
+                    375.0,
+                    2706.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Spring Statement 2025 committed the UK to spend 2.5% of its GDP on defence by 2027 and indicated plans to further increase spending to 3% in the next Parliament.",
+            "block_bbox": [
+                374,
+                2764,
+                837,
+                3002
+            ],
+            "block_id": 24,
+            "block_order": 14,
+            "group_id": 24,
+            "block_polygon_points": [
+                [
+                    374.0,
+                    2764.0
+                ],
+                [
+                    837.0,
+                    2764.0
+                ],
+                [
+                    837.0,
+                    3002.0
+                ],
+                [
+                    374.0,
+                    3002.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                905,
+                2612,
+                991,
+                2700
+            ],
+            "block_id": 25,
+            "block_order": null,
+            "group_id": 25,
+            "block_polygon_points": [
+                [
+                    905.0,
+                    2612.0
+                ],
+                [
+                    991.0,
+                    2612.0
+                ],
+                [
+                    991.0,
+                    2700.0
+                ],
+                [
+                    905.0,
+                    2700.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Election & new Labour government formed.\nNew government launched Fixing the\nfoundations: public spending audit 2024-25",
+            "block_bbox": [
+                1465,
+                991,
+                2171,
+                1114
+            ],
+            "block_id": 26,
+            "block_order": 15,
+            "group_id": 26,
+            "block_polygon_points": [
+                [
+                    1465.0,
+                    991.0
+                ],
+                [
+                    2171.0,
+                    991.0
+                ],
+                [
+                    2171.0,
+                    1114.0
+                ],
+                [
+                    1465.0,
+                    1114.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Charter for Budget Responsibility published.\nThe Office for Value for Money (OVfM) was established.",
+            "block_bbox": [
+                1466,
+                1334,
+                1956,
+                1499
+            ],
+            "block_id": 27,
+            "block_order": 16,
+            "group_id": 27,
+            "block_polygon_points": [
+                [
+                    1466.0,
+                    1334.0
+                ],
+                [
+                    1956.0,
+                    1334.0
+                ],
+                [
+                    1956.0,
+                    1499.0
+                ],
+                [
+                    1466.0,
+                    1499.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                1995,
+                1430,
+                2184,
+                1518
+            ],
+            "block_id": 28,
+            "block_order": null,
+            "group_id": 28,
+            "block_polygon_points": [
+                [
+                    1995.0,
+                    1430.0
+                ],
+                [
+                    2184.0,
+                    1430.0
+                ],
+                [
+                    2184.0,
+                    1518.0
+                ],
+                [
+                    1995.0,
+                    1518.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Invest 2035 Green Paper published (jointly with DBT).",
+            "block_bbox": [
+                1469,
+                1579,
+                1920,
+                1664
+            ],
+            "block_id": 29,
+            "block_order": 17,
+            "group_id": 29,
+            "block_polygon_points": [
+                [
+                    1469.0,
+                    1579.0
+                ],
+                [
+                    1920.0,
+                    1579.0
+                ],
+                [
+                    1920.0,
+                    1664.0
+                ],
+                [
+                    1469.0,
+                    1664.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                2098,
+                1586,
+                2180,
+                1667
+            ],
+            "block_id": 30,
+            "block_order": null,
+            "group_id": 30,
+            "block_polygon_points": [
+                [
+                    2098.0,
+                    1586.0
+                ],
+                [
+                    2180.0,
+                    1586.0
+                ],
+                [
+                    2180.0,
+                    1667.0
+                ],
+                [
+                    2098.0,
+                    1667.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "National Living Wage and National Minimum Wage increases announced for April 2025.",
+            "block_bbox": [
+                1468,
+                1728,
+                2030,
+                1852
+            ],
+            "block_id": 31,
+            "block_order": 18,
+            "group_id": 31,
+            "block_polygon_points": [
+                [
+                    1468.0,
+                    1728.0
+                ],
+                [
+                    2030.0,
+                    1728.0
+                ],
+                [
+                    2030.0,
+                    1852.0
+                ],
+                [
+                    1468.0,
+                    1852.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Sale of NatWest Group shares\nvia directed buyback, raising\n£1 billion.",
+            "block_bbox": [
+                1468,
+                1915,
+                1947,
+                2037
+            ],
+            "block_id": 32,
+            "block_order": 19,
+            "group_id": 32,
+            "block_polygon_points": [
+                [
+                    1468.0,
+                    1915.0
+                ],
+                [
+                    1947.0,
+                    1915.0
+                ],
+                [
+                    1947.0,
+                    2037.0
+                ],
+                [
+                    1468.0,
+                    2037.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                2099,
+                1773,
+                2180,
+                1851
+            ],
+            "block_id": 33,
+            "block_order": null,
+            "group_id": 33,
+            "block_polygon_points": [
+                [
+                    2099.0,
+                    1773.0
+                ],
+                [
+                    2180.0,
+                    1773.0
+                ],
+                [
+                    2180.0,
+                    1851.0
+                ],
+                [
+                    2099.0,
+                    1851.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                1992,
+                1952,
+                2185,
+                2041
+            ],
+            "block_id": 34,
+            "block_order": null,
+            "group_id": 34,
+            "block_polygon_points": [
+                [
+                    1992.0,
+                    1952.0
+                ],
+                [
+                    2185.0,
+                    1952.0
+                ],
+                [
+                    2185.0,
+                    2041.0
+                ],
+                [
+                    1992.0,
+                    2041.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Get Britain Working White Paper published.",
+            "block_bbox": [
+                1470,
+                2100,
+                1899,
+                2186
+            ],
+            "block_id": 35,
+            "block_order": 20,
+            "group_id": 35,
+            "block_polygon_points": [
+                [
+                    1470.0,
+                    2100.0
+                ],
+                [
+                    1899.0,
+                    2100.0
+                ],
+                [
+                    1899.0,
+                    2186.0
+                ],
+                [
+                    1470.0,
+                    2186.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Mansion House speech on financial services sector vision.",
+            "block_bbox": [
+                1468,
+                2253,
+                1959,
+                2338
+            ],
+            "block_id": 36,
+            "block_order": 21,
+            "group_id": 36,
+            "block_polygon_points": [
+                [
+                    1468.0,
+                    2253.0
+                ],
+                [
+                    1959.0,
+                    2253.0
+                ],
+                [
+                    1959.0,
+                    2338.0
+                ],
+                [
+                    1468.0,
+                    2338.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                2097,
+                2106,
+                2181,
+                2193
+            ],
+            "block_id": 37,
+            "block_order": null,
+            "group_id": 37,
+            "block_polygon_points": [
+                [
+                    2097.0,
+                    2106.0
+                ],
+                [
+                    2181.0,
+                    2106.0
+                ],
+                [
+                    2181.0,
+                    2193.0
+                ],
+                [
+                    2097.0,
+                    2193.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                1996,
+                2262,
+                2184,
+                2351
+            ],
+            "block_id": 38,
+            "block_order": null,
+            "group_id": 38,
+            "block_polygon_points": [
+                [
+                    1996.0,
+                    2262.0
+                ],
+                [
+                    2184.0,
+                    2262.0
+                ],
+                [
+                    2184.0,
+                    2351.0
+                ],
+                [
+                    1996.0,
+                    2351.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Spending Review 2025, Phase 2 launched.",
+            "block_bbox": [
+                1468,
+                2410,
+                1846,
+                2495
+            ],
+            "block_id": 39,
+            "block_order": 22,
+            "group_id": 39,
+            "block_polygon_points": [
+                [
+                    1468.0,
+                    2410.0
+                ],
+                [
+                    1846.0,
+                    2410.0
+                ],
+                [
+                    1846.0,
+                    2495.0
+                ],
+                [
+                    1468.0,
+                    2495.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "House of Commons approved the Charter for Budget Responsibility.",
+            "block_bbox": [
+                1468,
+                2561,
+                2013,
+                2648
+            ],
+            "block_id": 40,
+            "block_order": 23,
+            "group_id": 40,
+            "block_polygon_points": [
+                [
+                    1468.0,
+                    2561.0
+                ],
+                [
+                    2013.0,
+                    2561.0
+                ],
+                [
+                    2013.0,
+                    2648.0
+                ],
+                [
+                    1468.0,
+                    2648.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                2095,
+                2419,
+                2183,
+                2500
+            ],
+            "block_id": 41,
+            "block_order": null,
+            "group_id": 41,
+            "block_polygon_points": [
+                [
+                    2095.0,
+                    2419.0
+                ],
+                [
+                    2183.0,
+                    2419.0
+                ],
+                [
+                    2183.0,
+                    2500.0
+                ],
+                [
+                    2095.0,
+                    2500.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                2096,
+                2566,
+                2183,
+                2648
+            ],
+            "block_id": 42,
+            "block_order": null,
+            "group_id": 42,
+            "block_polygon_points": [
+                [
+                    2096.0,
+                    2566.0
+                ],
+                [
+                    2183.0,
+                    2566.0
+                ],
+                [
+                    2183.0,
+                    2648.0
+                ],
+                [
+                    2096.0,
+                    2648.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Chancellor and Ukrainian Finance Minister signed the UK's ERA loan to provide £2.26bn to bolster Ukrainian military capability.",
+            "block_bbox": [
+                1467,
+                2714,
+                2176,
+                2839
+            ],
+            "block_id": 43,
+            "block_order": 24,
+            "group_id": 43,
+            "block_polygon_points": [
+                [
+                    1467.0,
+                    2714.0
+                ],
+                [
+                    2176.0,
+                    2714.0
+                ],
+                [
+                    2176.0,
+                    2839.0
+                ],
+                [
+                    1467.0,
+                    2839.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "OBR's March 2025 forecast confirmed government on track with fiscal rules.",
+            "block_bbox": [
+                1468,
+                2903,
+                1893,
+                3023
+            ],
+            "block_id": 44,
+            "block_order": 25,
+            "group_id": 44,
+            "block_polygon_points": [
+                [
+                    1468.0,
+                    2903.0
+                ],
+                [
+                    1893.0,
+                    2903.0
+                ],
+                [
+                    1893.0,
+                    3023.0
+                ],
+                [
+                    1468.0,
+                    3023.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                1899,
+                2937,
+                2187,
+                3030
+            ],
+            "block_id": 45,
+            "block_order": null,
+            "group_id": 45,
+            "block_polygon_points": [
+                [
+                    1899.0,
+                    2937.0
+                ],
+                [
+                    2187.0,
+                    2937.0
+                ],
+                [
+                    2187.0,
+                    3030.0
+                ],
+                [
+                    1899.0,
+                    3030.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "16",
+            "block_bbox": [
+                224,
+                3203,
+                268,
+                3246
+            ],
+            "block_id": 46,
+            "block_order": null,
+            "group_id": 46,
+            "block_polygon_points": [
+                [
+                    224.0,
+                    3203.0
+                ],
+                [
+                    268.0,
+                    3203.0
+                ],
+                [
+                    268.0,
+                    3246.0
+                ],
+                [
+                    224.0,
+                    3246.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                328,
+                3204,
+                1100,
+                3246
+            ],
+            "block_id": 47,
+            "block_order": null,
+            "group_id": 47,
+            "block_polygon_points": [
+                [
+                    328.0,
+                    3204.0
+                ],
+                [
+                    1100.0,
+                    3204.0
+                ],
+                [
+                    1100.0,
+                    3246.0
+                ],
+                [
+                    328.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.47217386960983276,
+                "coordinate": [
+                    331,
+                    170,
+                    573,
+                    500
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        331.0,
+                        170.0
+                    ],
+                    [
+                        573.0,
+                        170.0
+                    ],
+                    [
+                        573.0,
+                        500.0
+                    ],
+                    [
+                        331.0,
+                        500.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8481524586677551,
+                "coordinate": [
+                    696,
+                    316,
+                    1856,
+                    406
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        696.0,
+                        316.0
+                    ],
+                    [
+                        1856.0,
+                        316.0
+                    ],
+                    [
+                        1856.0,
+                        406.0
+                    ],
+                    [
+                        696.0,
+                        406.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7611087560653687,
+                "coordinate": [
+                    375,
+                    626,
+                    742,
+                    749
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        375.0,
+                        626.0
+                    ],
+                    [
+                        742.0,
+                        626.0
+                    ],
+                    [
+                        742.0,
+                        749.0
+                    ],
+                    [
+                        375.0,
+                        749.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8326930999755859,
+                "coordinate": [
+                    375,
+                    831,
+                    749,
+                    958
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        375.0,
+                        831.0
+                    ],
+                    [
+                        749.0,
+                        831.0
+                    ],
+                    [
+                        749.0,
+                        958.0
+                    ],
+                    [
+                        375.0,
+                        958.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.38971370458602905,
+                "coordinate": [
+                    803,
+                    869,
+                    994,
+                    961
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        803.0,
+                        869.0
+                    ],
+                    [
+                        994.0,
+                        869.0
+                    ],
+                    [
+                        994.0,
+                        961.0
+                    ],
+                    [
+                        803.0,
+                        961.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.6003599762916565,
+                "coordinate": [
+                    373,
+                    1031,
+                    805,
+                    1156
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        373.0,
+                        1031.0
+                    ],
+                    [
+                        805.0,
+                        1031.0
+                    ],
+                    [
+                        805.0,
+                        1156.0
+                    ],
+                    [
+                        373.0,
+                        1156.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.3811309337615967,
+                "coordinate": [
+                    802,
+                    1073,
+                    993,
+                    1162
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        802.0,
+                        1073.0
+                    ],
+                    [
+                        993.0,
+                        1073.0
+                    ],
+                    [
+                        993.0,
+                        1162.0
+                    ],
+                    [
+                        802.0,
+                        1162.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.4938347041606903,
+                "coordinate": [
+                    904,
+                    1231,
+                    995,
+                    1318
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        904.0,
+                        1231.0
+                    ],
+                    [
+                        995.0,
+                        1231.0
+                    ],
+                    [
+                        995.0,
+                        1318.0
+                    ],
+                    [
+                        904.0,
+                        1318.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8215844631195068,
+                "coordinate": [
+                    375,
+                    1219,
+                    790,
+                    1301
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        375.0,
+                        1219.0
+                    ],
+                    [
+                        790.0,
+                        1219.0
+                    ],
+                    [
+                        790.0,
+                        1301.0
+                    ],
+                    [
+                        375.0,
+                        1301.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.47827255725860596,
+                "coordinate": [
+                    906,
+                    1378,
+                    995,
+                    1467
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        906.0,
+                        1378.0
+                    ],
+                    [
+                        995.0,
+                        1378.0
+                    ],
+                    [
+                        995.0,
+                        1467.0
+                    ],
+                    [
+                        906.0,
+                        1467.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8454232215881348,
+                "coordinate": [
+                    375,
+                    1380,
+                    804,
+                    1464
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        375.0,
+                        1380.0
+                    ],
+                    [
+                        804.0,
+                        1380.0
+                    ],
+                    [
+                        804.0,
+                        1464.0
+                    ],
+                    [
+                        375.0,
+                        1464.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.7672123908996582,
+                "coordinate": [
+                    2098,
+                    841,
+                    2181,
+                    921
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        2098.0,
+                        841.0
+                    ],
+                    [
+                        2181.0,
+                        841.0
+                    ],
+                    [
+                        2181.0,
+                        921.0
+                    ],
+                    [
+                        2098.0,
+                        921.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8522124290466309,
+                "coordinate": [
+                    375,
+                    1526,
+                    736,
+                    1612
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        375.0,
+                        1526.0
+                    ],
+                    [
+                        736.0,
+                        1526.0
+                    ],
+                    [
+                        736.0,
+                        1612.0
+                    ],
+                    [
+                        375.0,
+                        1612.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.6585066318511963,
+                "coordinate": [
+                    802,
+                    1532,
+                    998,
+                    1621
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        802.0,
+                        1532.0
+                    ],
+                    [
+                        998.0,
+                        1532.0
+                    ],
+                    [
+                        998.0,
+                        1621.0
+                    ],
+                    [
+                        802.0,
+                        1621.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8640105128288269,
+                "coordinate": [
+                    373,
+                    1681,
+                    872,
+                    1845
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        373.0,
+                        1681.0
+                    ],
+                    [
+                        872.0,
+                        1681.0
+                    ],
+                    [
+                        872.0,
+                        1845.0
+                    ],
+                    [
+                        373.0,
+                        1845.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.36177709698677063,
+                "coordinate": [
+                    906,
+                    1792,
+                    991,
+                    1874
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        906.0,
+                        1792.0
+                    ],
+                    [
+                        991.0,
+                        1792.0
+                    ],
+                    [
+                        991.0,
+                        1874.0
+                    ],
+                    [
+                        906.0,
+                        1874.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8998585343360901,
+                "coordinate": [
+                    1465,
+                    607,
+                    2095,
+                    884
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        1465.0,
+                        607.0
+                    ],
+                    [
+                        2095.0,
+                        607.0
+                    ],
+                    [
+                        2095.0,
+                        884.0
+                    ],
+                    [
+                        1465.0,
+                        884.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.682697594165802,
+                "coordinate": [
+                    375,
+                    1933,
+                    720,
+                    2057
+                ],
+                "order": 10,
+                "polygon_points": [
+                    [
+                        375.0,
+                        1933.0
+                    ],
+                    [
+                        720.0,
+                        1933.0
+                    ],
+                    [
+                        720.0,
+                        2057.0
+                    ],
+                    [
+                        375.0,
+                        2057.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.42406439781188965,
+                "coordinate": [
+                    690,
+                    1938,
+                    996,
+                    2067
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        690.0,
+                        1938.0
+                    ],
+                    [
+                        996.0,
+                        1938.0
+                    ],
+                    [
+                        996.0,
+                        2067.0
+                    ],
+                    [
+                        690.0,
+                        2067.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8914535045623779,
+                "coordinate": [
+                    376,
+                    2123,
+                    792,
+                    2288
+                ],
+                "order": 11,
+                "polygon_points": [
+                    [
+                        376.0,
+                        2123.0
+                    ],
+                    [
+                        792.0,
+                        2123.0
+                    ],
+                    [
+                        792.0,
+                        2288.0
+                    ],
+                    [
+                        376.0,
+                        2288.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.5258629322052002,
+                "coordinate": [
+                    804,
+                    2209,
+                    996,
+                    2297
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        804.0,
+                        2209.0
+                    ],
+                    [
+                        996.0,
+                        2209.0
+                    ],
+                    [
+                        996.0,
+                        2297.0
+                    ],
+                    [
+                        804.0,
+                        2297.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9027224779129028,
+                "coordinate": [
+                    376,
+                    2361,
+                    869,
+                    2484
+                ],
+                "order": 12,
+                "polygon_points": [
+                    [
+                        376.0,
+                        2361.0
+                    ],
+                    [
+                        869.0,
+                        2361.0
+                    ],
+                    [
+                        869.0,
+                        2484.0
+                    ],
+                    [
+                        376.0,
+                        2484.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.6503925323486328,
+                "coordinate": [
+                    904,
+                    2398,
+                    995,
+                    2479
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        904.0,
+                        2398.0
+                    ],
+                    [
+                        995.0,
+                        2398.0
+                    ],
+                    [
+                        995.0,
+                        2479.0
+                    ],
+                    [
+                        904.0,
+                        2479.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9114313125610352,
+                "coordinate": [
+                    375,
+                    2546,
+                    852,
+                    2706
+                ],
+                "order": 13,
+                "polygon_points": [
+                    [
+                        375.0,
+                        2546.0
+                    ],
+                    [
+                        852.0,
+                        2546.0
+                    ],
+                    [
+                        852.0,
+                        2706.0
+                    ],
+                    [
+                        375.0,
+                        2706.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9217144250869751,
+                "coordinate": [
+                    374,
+                    2764,
+                    837,
+                    3002
+                ],
+                "order": 14,
+                "polygon_points": [
+                    [
+                        374.0,
+                        2764.0
+                    ],
+                    [
+                        837.0,
+                        2764.0
+                    ],
+                    [
+                        837.0,
+                        3002.0
+                    ],
+                    [
+                        374.0,
+                        3002.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.4799720048904419,
+                "coordinate": [
+                    905,
+                    2612,
+                    991,
+                    2700
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        905.0,
+                        2612.0
+                    ],
+                    [
+                        991.0,
+                        2612.0
+                    ],
+                    [
+                        991.0,
+                        2700.0
+                    ],
+                    [
+                        905.0,
+                        2700.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9027140736579895,
+                "coordinate": [
+                    1465,
+                    991,
+                    2171,
+                    1114
+                ],
+                "order": 15,
+                "polygon_points": [
+                    [
+                        1465.0,
+                        991.0
+                    ],
+                    [
+                        2171.0,
+                        991.0
+                    ],
+                    [
+                        2171.0,
+                        1114.0
+                    ],
+                    [
+                        1465.0,
+                        1114.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9081155061721802,
+                "coordinate": [
+                    1466,
+                    1334,
+                    1956,
+                    1499
+                ],
+                "order": 16,
+                "polygon_points": [
+                    [
+                        1466.0,
+                        1334.0
+                    ],
+                    [
+                        1956.0,
+                        1334.0
+                    ],
+                    [
+                        1956.0,
+                        1499.0
+                    ],
+                    [
+                        1466.0,
+                        1499.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.8364997506141663,
+                "coordinate": [
+                    1995,
+                    1430,
+                    2184,
+                    1518
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1995.0,
+                        1430.0
+                    ],
+                    [
+                        2184.0,
+                        1430.0
+                    ],
+                    [
+                        2184.0,
+                        1518.0
+                    ],
+                    [
+                        1995.0,
+                        1518.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8856810927391052,
+                "coordinate": [
+                    1469,
+                    1579,
+                    1920,
+                    1664
+                ],
+                "order": 17,
+                "polygon_points": [
+                    [
+                        1469.0,
+                        1579.0
+                    ],
+                    [
+                        1920.0,
+                        1579.0
+                    ],
+                    [
+                        1920.0,
+                        1664.0
+                    ],
+                    [
+                        1469.0,
+                        1664.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.8213456869125366,
+                "coordinate": [
+                    2098,
+                    1586,
+                    2180,
+                    1667
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        2098.0,
+                        1586.0
+                    ],
+                    [
+                        2180.0,
+                        1586.0
+                    ],
+                    [
+                        2180.0,
+                        1667.0
+                    ],
+                    [
+                        2098.0,
+                        1667.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9081916809082031,
+                "coordinate": [
+                    1468,
+                    1728,
+                    2030,
+                    1852
+                ],
+                "order": 18,
+                "polygon_points": [
+                    [
+                        1468.0,
+                        1728.0
+                    ],
+                    [
+                        2030.0,
+                        1728.0
+                    ],
+                    [
+                        2030.0,
+                        1852.0
+                    ],
+                    [
+                        1468.0,
+                        1852.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9001214504241943,
+                "coordinate": [
+                    1468,
+                    1915,
+                    1947,
+                    2037
+                ],
+                "order": 19,
+                "polygon_points": [
+                    [
+                        1468.0,
+                        1915.0
+                    ],
+                    [
+                        1947.0,
+                        1915.0
+                    ],
+                    [
+                        1947.0,
+                        2037.0
+                    ],
+                    [
+                        1468.0,
+                        2037.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.8170367479324341,
+                "coordinate": [
+                    2099,
+                    1773,
+                    2180,
+                    1851
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        2099.0,
+                        1773.0
+                    ],
+                    [
+                        2180.0,
+                        1773.0
+                    ],
+                    [
+                        2180.0,
+                        1851.0
+                    ],
+                    [
+                        2099.0,
+                        1851.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.8286036252975464,
+                "coordinate": [
+                    1992,
+                    1952,
+                    2185,
+                    2041
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1992.0,
+                        1952.0
+                    ],
+                    [
+                        2185.0,
+                        1952.0
+                    ],
+                    [
+                        2185.0,
+                        2041.0
+                    ],
+                    [
+                        1992.0,
+                        2041.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8677346110343933,
+                "coordinate": [
+                    1470,
+                    2100,
+                    1899,
+                    2186
+                ],
+                "order": 20,
+                "polygon_points": [
+                    [
+                        1470.0,
+                        2100.0
+                    ],
+                    [
+                        1899.0,
+                        2100.0
+                    ],
+                    [
+                        1899.0,
+                        2186.0
+                    ],
+                    [
+                        1470.0,
+                        2186.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8712180256843567,
+                "coordinate": [
+                    1468,
+                    2253,
+                    1959,
+                    2338
+                ],
+                "order": 21,
+                "polygon_points": [
+                    [
+                        1468.0,
+                        2253.0
+                    ],
+                    [
+                        1959.0,
+                        2253.0
+                    ],
+                    [
+                        1959.0,
+                        2338.0
+                    ],
+                    [
+                        1468.0,
+                        2338.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.8134953379631042,
+                "coordinate": [
+                    2097,
+                    2106,
+                    2181,
+                    2193
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        2097.0,
+                        2106.0
+                    ],
+                    [
+                        2181.0,
+                        2106.0
+                    ],
+                    [
+                        2181.0,
+                        2193.0
+                    ],
+                    [
+                        2097.0,
+                        2193.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.8011349439620972,
+                "coordinate": [
+                    1996,
+                    2262,
+                    2184,
+                    2351
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1996.0,
+                        2262.0
+                    ],
+                    [
+                        2184.0,
+                        2262.0
+                    ],
+                    [
+                        2184.0,
+                        2351.0
+                    ],
+                    [
+                        1996.0,
+                        2351.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8563686609268188,
+                "coordinate": [
+                    1468,
+                    2410,
+                    1846,
+                    2495
+                ],
+                "order": 22,
+                "polygon_points": [
+                    [
+                        1468.0,
+                        2410.0
+                    ],
+                    [
+                        1846.0,
+                        2410.0
+                    ],
+                    [
+                        1846.0,
+                        2495.0
+                    ],
+                    [
+                        1468.0,
+                        2495.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8973499536514282,
+                "coordinate": [
+                    1468,
+                    2561,
+                    2013,
+                    2648
+                ],
+                "order": 23,
+                "polygon_points": [
+                    [
+                        1468.0,
+                        2561.0
+                    ],
+                    [
+                        2013.0,
+                        2561.0
+                    ],
+                    [
+                        2013.0,
+                        2648.0
+                    ],
+                    [
+                        1468.0,
+                        2648.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.8032961487770081,
+                "coordinate": [
+                    2095,
+                    2419,
+                    2183,
+                    2500
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        2095.0,
+                        2419.0
+                    ],
+                    [
+                        2183.0,
+                        2419.0
+                    ],
+                    [
+                        2183.0,
+                        2500.0
+                    ],
+                    [
+                        2095.0,
+                        2500.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.8049537539482117,
+                "coordinate": [
+                    2096,
+                    2566,
+                    2183,
+                    2648
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        2096.0,
+                        2566.0
+                    ],
+                    [
+                        2183.0,
+                        2566.0
+                    ],
+                    [
+                        2183.0,
+                        2648.0
+                    ],
+                    [
+                        2096.0,
+                        2648.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9126202464103699,
+                "coordinate": [
+                    1467,
+                    2714,
+                    2176,
+                    2839
+                ],
+                "order": 24,
+                "polygon_points": [
+                    [
+                        1467.0,
+                        2714.0
+                    ],
+                    [
+                        2176.0,
+                        2714.0
+                    ],
+                    [
+                        2176.0,
+                        2839.0
+                    ],
+                    [
+                        1467.0,
+                        2839.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.882407546043396,
+                "coordinate": [
+                    1468,
+                    2903,
+                    1893,
+                    3023
+                ],
+                "order": 25,
+                "polygon_points": [
+                    [
+                        1468.0,
+                        2903.0
+                    ],
+                    [
+                        1893.0,
+                        2903.0
+                    ],
+                    [
+                        1893.0,
+                        3023.0
+                    ],
+                    [
+                        1468.0,
+                        3023.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.775713324546814,
+                "coordinate": [
+                    1899,
+                    2937,
+                    2187,
+                    3030
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1899.0,
+                        2937.0
+                    ],
+                    [
+                        2187.0,
+                        2937.0
+                    ],
+                    [
+                        2187.0,
+                        3030.0
+                    ],
+                    [
+                        1899.0,
+                        3030.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.724030613899231,
+                "coordinate": [
+                    224,
+                    3203,
+                    268,
+                    3246
+                ],
+                "order": 26,
+                "polygon_points": [
+                    [
+                        224.0,
+                        3203.0
+                    ],
+                    [
+                        268.0,
+                        3203.0
+                    ],
+                    [
+                        268.0,
+                        3246.0
+                    ],
+                    [
+                        224.0,
+                        3246.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8531568050384521,
+                "coordinate": [
+                    328,
+                    3204,
+                    1100,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        328.0,
+                        3204.0
+                    ],
+                    [
+                        1100.0,
+                        3204.0
+                    ],
+                    [
+                        1100.0,
+                        3246.0
+                    ],
+                    [
+                        328.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

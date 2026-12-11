@@ -1,0 +1,15 @@
+/workspace/final/pipeline_final/runs/20261211T132534Z/input/Financial_Review_Incoming_Email.eml: OK
+/workspace/final/pipeline_final/runs/20261211T132534Z/staging/001_Financial.pdf: OK
+
+----------- SCAN SUMMARY -----------
+Known viruses: 3628211
+Engine version: 1.5.5
+Scanned directories: 0
+Scanned files: 2
+Infected files: 0
+Data scanned: 680.04 MiB
+Data read: 82.67 MiB (ratio 8.23:1)
+Time: 63.069 sec (1 m 3 s)
+Start Date: 2026:12:11 13:25:45
+End Date:   2026:12:11 13:26:48
+clamscan_exit=0

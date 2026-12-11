@@ -1,0 +1,279 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p112.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 3301,
+    "height": 2550,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "aside_text",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                52,
+                1451,
+                97,
+                2229
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    52.0,
+                    1451.0
+                ],
+                [
+                    97.0,
+                    1451.0
+                ],
+                [
+                    97.0,
+                    2229.0
+                ],
+                [
+                    52.0,
+                    2229.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td></td><td></td><td colspan=\"6\">Resource Outturn</td><td colspan=\"3\">Estimate</td><td rowspan=\"3\">Outturn vs Estimate, savings/(excess)</td><td rowspan=\"3\">Prior Year Outturn Total 2023-24</td></tr><tr><td rowspan=\"2\">Type of spend (Resource)</td><td colspan=\"3\">Administration</td><td colspan=\"3\">Programme</td><td rowspan=\"2\">Total</td><td rowspan=\"2\">Total</td><td rowspan=\"2\">Virements</td><td rowspan=\"2\">Total inc. virements</td></tr><tr><td>Gross</td><td>Income</td><td>Net</td><td>Gross</td><td>Income</td><td>Net</td></tr><tr><td colspan=\"13\">Spending in Annually\\nManaged Expenditure (AME)</td></tr><tr><td colspan=\"13\">Voted expenditure</td></tr><tr><td>N</td><td>Core Treasury (AME)</td><td>-</td><td>-</td><td>-</td><td>220</td><td>-</td><td>220</td><td>220</td><td>1,800</td><td>-</td><td>1,800</td><td>(12,468)</td></tr><tr><td>O</td><td>Debt Management Office</td><td>-</td><td>-</td><td>-</td><td>5,330</td><td>(2,238)</td><td>3,092</td><td>3,092</td><td>3,440</td><td>-</td><td>3,440</td><td>3,453</td></tr><tr><td>P</td><td>UK circulating coinage</td><td>-</td><td>-</td><td>-</td><td>4,981</td><td>(1,605)</td><td>3,376</td><td>3,376</td><td>8,300</td><td>-</td><td>8,300</td><td>4,924</td></tr><tr><td>-</td><td>Royal Mint Dividend</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>1,068</td></tr><tr><td>R</td><td>Assistance to financial institutions, businesses and individuals</td><td>-</td><td>-</td><td>-</td><td>34,841,804</td><td>(152,252)</td><td>34,689,552</td><td>34,689,552</td><td>67,909,250</td><td>-</td><td>67,909,250</td><td>33,219,698</td></tr><tr><td>S</td><td>Royal Household (net)</td><td>-</td><td>-</td><td>-</td><td>84,910</td><td>-</td><td>84,910</td><td>84,910</td><td>91,604</td><td>-</td><td>91,604</td><td>6,694</td></tr><tr><td>T</td><td>UK Asset Resolution Ltd (net)</td><td>-</td><td>-</td><td>-</td><td>3,929</td><td>-</td><td>3,929</td><td>3,929</td><td>20,548</td><td>-</td><td>20,548</td><td>16,619</td></tr><tr><td></td><td>Help to Buy (HMT) Limited (net)</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>U</td><td>Help to Buy Schemes</td><td>-</td><td>-</td><td>-</td><td>5,926</td><td>(20,459)</td><td>(14,533)</td><td>(14,533)</td><td>(3,800)</td><td>-</td><td>(3,800)</td><td>10,733</td></tr><tr><td>V</td><td>EU Withdrawal Agreement Financial Settlement</td><td>-</td><td>-</td><td>-</td><td>289,683</td><td>-</td><td>289,683</td><td>289,683</td><td>1,362,849</td><td>-</td><td>1,362,849</td><td>1,073,166</td></tr><tr><td>W</td><td>Reclaim Fund Ltd (net)</td><td>-</td><td>-</td><td>-</td><td>(14,072)</td><td>-</td><td>(14,072)</td><td>(14,072)</td><td>(10,738)</td><td>-</td><td>(10,738)</td><td>3,334</td></tr><tr><td>X</td><td>National Wealth Fund (net)</td><td>-</td><td>-</td><td>-</td><td>23,793</td><td>-</td><td>23,793</td><td>52,793</td><td>210,000</td><td>(23,113)</td><td>186,887</td><td>163,094</td></tr><tr><td>Y</td><td>Pool Reinsurance Company Limited (net)</td><td>-</td><td>-</td><td>-</td><td>(275,538)</td><td>-</td><td>(275,538)</td><td>(275,538)</td><td>(224,651)</td><td>23,113</td><td>(201,538)</td><td>74,000</td></tr><tr><td>Z</td><td>Provisions</td><td>-</td><td>-</td><td>-</td><td>(193,021)</td><td>-</td><td>(193,021)</td><td>(193,021)</td><td>(111,743)</td><td>-</td><td>(111,743)</td><td>81,278</td></tr><tr><td colspan=\"2\">Total Voted AME</td><td>-</td><td>-</td><td>-</td><td>34,777,945</td><td>(176,554)</td><td>34,601,391</td><td>34,601,391</td><td>69,256,859</td><td>-</td><td>69,256,859</td><td>34,655,468</td></tr><tr><td colspan=\"13\">Non-voted expenditure</td></tr><tr><td>AA</td><td>Royal Household Pensions</td><td>-</td><td>-</td><td>-</td><td>5,342</td><td>(277)</td><td>5,065</td><td>5,065</td><td>4,300</td><td>-</td><td>4,300</td><td>(765)</td></tr><tr><td colspan=\"2\">Total Non-voted AME</td><td>-</td><td>-</td><td>-</td><td>5,342</td><td>(277)</td><td>5,065</td><td>5,065</td><td>4,300</td><td>-</td><td>4,300</td><td>(765)</td></tr><tr><td colspan=\"2\">Total spending in AME</td><td>-</td><td>-</td><td>-</td><td>34,783,287</td><td>(176,831)</td><td>34,606,456</td><td>34,606,456</td><td>69,261,159</td><td>-</td><td>69,261,159</td><td>34,654,703</td></tr><tr><td colspan=\"2\">Total Resource</td><td>397,733</td><td>(69,726)</td><td>328,007</td><td>34,813,488</td><td>(195,496)</td><td>34,617,992</td><td>34,945,999</td><td>69,628,499</td><td>-</td><td>69,628,499</td><td>34,682,500</td></tr></table>",
+            "block_bbox": [
+                146,
+                330,
+                3150,
+                1907
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    146.0,
+                    330.0
+                ],
+                [
+                    3150.0,
+                    330.0
+                ],
+                [
+                    3150.0,
+                    1907.0
+                ],
+                [
+                    146.0,
+                    1907.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "TLL",
+            "block_bbox": [
+                55,
+                2280,
+                98,
+                2326
+            ],
+            "block_id": 2,
+            "block_order": null,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    55.0,
+                    2280.0
+                ],
+                [
+                    98.0,
+                    2280.0
+                ],
+                [
+                    98.0,
+                    2326.0
+                ],
+                [
+                    55.0,
+                    2326.0
+                ]
+            ]
+        },
+        {
+            "block_label": "aside_text",
+            "block_content": "Accountability Report",
+            "block_bbox": [
+                3206,
+                1786,
+                3251,
+                2165
+            ],
+            "block_id": 3,
+            "block_order": null,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    3206.0,
+                    1786.0
+                ],
+                [
+                    3251.0,
+                    1786.0
+                ],
+                [
+                    3251.0,
+                    2165.0
+                ],
+                [
+                    3206.0,
+                    2165.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 2,
+                "label": "aside_text",
+                "score": 0.8450406789779663,
+                "coordinate": [
+                    52,
+                    1451,
+                    97,
+                    2229
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        52.0,
+                        1451.0
+                    ],
+                    [
+                        97.0,
+                        1451.0
+                    ],
+                    [
+                        97.0,
+                        2229.0
+                    ],
+                    [
+                        52.0,
+                        2229.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.968073308467865,
+                "coordinate": [
+                    146,
+                    330,
+                    3150,
+                    1907
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        146.0,
+                        330.0
+                    ],
+                    [
+                        3150.0,
+                        330.0
+                    ],
+                    [
+                        3150.0,
+                        1907.0
+                    ],
+                    [
+                        146.0,
+                        1907.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6750322580337524,
+                "coordinate": [
+                    55,
+                    2280,
+                    98,
+                    2326
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        55.0,
+                        2280.0
+                    ],
+                    [
+                        98.0,
+                        2280.0
+                    ],
+                    [
+                        98.0,
+                        2326.0
+                    ],
+                    [
+                        55.0,
+                        2326.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "aside_text",
+                "score": 0.7291880249977112,
+                "coordinate": [
+                    3206,
+                    1786,
+                    3251,
+                    2165
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        3206.0,
+                        1786.0
+                    ],
+                    [
+                        3251.0,
+                        1786.0
+                    ],
+                    [
+                        3251.0,
+                        2165.0
+                    ],
+                    [
+                        3206.0,
+                        2165.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

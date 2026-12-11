@@ -1,0 +1,1072 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p108.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "Accountability Report",
+            "block_bbox": [
+                1795,
+                50,
+                2165,
+                89
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    1795.0,
+                    50.0
+                ],
+                [
+                    2165.0,
+                    50.0
+                ],
+                [
+                    2165.0,
+                    89.0
+                ],
+                [
+                    1795.0,
+                    89.0
+                ]
+            ]
+        },
+        {
+            "block_label": "figure_title",
+            "block_content": "Figure 13: The budgeting system",
+            "block_bbox": [
+                349,
+                191,
+                1072,
+                248
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    349.0,
+                    191.0
+                ],
+                [
+                    1072.0,
+                    191.0
+                ],
+                [
+                    1072.0,
+                    248.0
+                ],
+                [
+                    349.0,
+                    248.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                335,
+                273,
+                2222,
+                1194
+            ],
+            "block_id": 2,
+            "block_order": null,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    335.0,
+                    273.0
+                ],
+                [
+                    2222.0,
+                    273.0
+                ],
+                [
+                    2222.0,
+                    1194.0
+                ],
+                [
+                    335.0,
+                    1194.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The total amount a department spends is referred to as the Total Managed Expenditure (TME); which is split into:",
+            "block_bbox": [
+                322,
+                1252,
+                2206,
+                1360
+            ],
+            "block_id": 3,
+            "block_order": 1,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    322.0,
+                    1252.0
+                ],
+                [
+                    2206.0,
+                    1252.0
+                ],
+                [
+                    2206.0,
+                    1360.0
+                ],
+                [
+                    322.0,
+                    1360.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "• Annually Managed Expenditure (AME)",
+            "block_bbox": [
+                325,
+                1400,
+                1216,
+                1455
+            ],
+            "block_id": 4,
+            "block_order": 2,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    325.0,
+                    1400.0
+                ],
+                [
+                    1216.0,
+                    1400.0
+                ],
+                [
+                    1216.0,
+                    1455.0
+                ],
+                [
+                    325.0,
+                    1455.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Departmental Expenditure Limit (DEL)",
+            "block_bbox": [
+                326,
+                1474,
+                1225,
+                1528
+            ],
+            "block_id": 5,
+            "block_order": 3,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    326.0,
+                    1474.0
+                ],
+                [
+                    1225.0,
+                    1474.0
+                ],
+                [
+                    1225.0,
+                    1528.0
+                ],
+                [
+                    326.0,
+                    1528.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "AME budgets are volatile or demand-led in a way the department cannot control. The department monitors AME forecasts closely and updates them annually.",
+            "block_bbox": [
+                318,
+                1569,
+                2074,
+                1675
+            ],
+            "block_id": 6,
+            "block_order": 4,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    1569.0
+                ],
+                [
+                    2074.0,
+                    1569.0
+                ],
+                [
+                    2074.0,
+                    1675.0
+                ],
+                [
+                    318.0,
+                    1675.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "HM Treasury set firm limits for DEL budgets, as DEL budgets are understood and controllable. The limit is set at spending reviews which are usually reviewed every two years.",
+            "block_bbox": [
+                319,
+                1715,
+                2073,
+                1873
+            ],
+            "block_id": 7,
+            "block_order": 5,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    1715.0
+                ],
+                [
+                    2073.0,
+                    1715.0
+                ],
+                [
+                    2073.0,
+                    1873.0
+                ],
+                [
+                    319.0,
+                    1873.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Budgets are also split into resource and capital categories:",
+            "block_bbox": [
+                320,
+                1913,
+                1583,
+                1968
+            ],
+            "block_id": 8,
+            "block_order": 6,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    1913.0
+                ],
+                [
+                    1583.0,
+                    1913.0
+                ],
+                [
+                    1583.0,
+                    1968.0
+                ],
+                [
+                    320.0,
+                    1968.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "• ‘Resource’ captures current expenditure.",
+            "block_bbox": [
+                326,
+                2009,
+                1261,
+                2060
+            ],
+            "block_id": 9,
+            "block_order": 7,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    326.0,
+                    2009.0
+                ],
+                [
+                    1261.0,
+                    2009.0
+                ],
+                [
+                    1261.0,
+                    2060.0
+                ],
+                [
+                    326.0,
+                    2060.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "• ‘Capital’ captures new investment and financial transactions.",
+            "block_bbox": [
+                324,
+                2081,
+                1695,
+                2136
+            ],
+            "block_id": 10,
+            "block_order": 8,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    324.0,
+                    2081.0
+                ],
+                [
+                    1695.0,
+                    2081.0
+                ],
+                [
+                    1695.0,
+                    2136.0
+                ],
+                [
+                    324.0,
+                    2136.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Resource DEL includes a further split into:",
+            "block_bbox": [
+                322,
+                2176,
+                1231,
+                2230
+            ],
+            "block_id": 11,
+            "block_order": 9,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    322.0,
+                    2176.0
+                ],
+                [
+                    1231.0,
+                    2176.0
+                ],
+                [
+                    1231.0,
+                    2230.0
+                ],
+                [
+                    322.0,
+                    2230.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "• ‘programme’ budgets for frontline service provision.",
+            "block_bbox": [
+                324,
+                2270,
+                1506,
+                2326
+            ],
+            "block_id": 12,
+            "block_order": 10,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    324.0,
+                    2270.0
+                ],
+                [
+                    1506.0,
+                    2270.0
+                ],
+                [
+                    1506.0,
+                    2326.0
+                ],
+                [
+                    324.0,
+                    2326.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "• ‘admin’ budgets such as back-office functions, rent and IT.",
+            "block_bbox": [
+                327,
+                2344,
+                1643,
+                2399
+            ],
+            "block_id": 13,
+            "block_order": 11,
+            "group_id": 13,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    2344.0
+                ],
+                [
+                    1643.0,
+                    2344.0
+                ],
+                [
+                    1643.0,
+                    2399.0
+                ],
+                [
+                    327.0,
+                    2399.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Further information on the Public Spending Framework and the reasons why budgeting rules are different to IFRS can also be found in Chapter 1 of the  $ \\underline{\\text{Consolidated Budgeting Guidance}} $.",
+            "block_bbox": [
+                321,
+                2440,
+                2224,
+                2594
+            ],
+            "block_id": 14,
+            "block_order": 12,
+            "group_id": 14,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    2440.0
+                ],
+                [
+                    2224.0,
+                    2440.0
+                ],
+                [
+                    2224.0,
+                    2594.0
+                ],
+                [
+                    321.0,
+                    2594.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                1450,
+                3207,
+                2226,
+                3245
+            ],
+            "block_id": 15,
+            "block_order": null,
+            "group_id": 15,
+            "block_polygon_points": [
+                [
+                    1450.0,
+                    3207.0
+                ],
+                [
+                    2226.0,
+                    3207.0
+                ],
+                [
+                    2226.0,
+                    3245.0
+                ],
+                [
+                    1450.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "107",
+            "block_bbox": [
+                2275,
+                3204,
+                2331,
+                3244
+            ],
+            "block_id": 16,
+            "block_order": null,
+            "group_id": 16,
+            "block_polygon_points": [
+                [
+                    2275.0,
+                    3204.0
+                ],
+                [
+                    2331.0,
+                    3204.0
+                ],
+                [
+                    2331.0,
+                    3244.0
+                ],
+                [
+                    2275.0,
+                    3244.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.8185843825340271,
+                "coordinate": [
+                    1795,
+                    50,
+                    2165,
+                    89
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1795.0,
+                        50.0
+                    ],
+                    [
+                        2165.0,
+                        50.0
+                    ],
+                    [
+                        2165.0,
+                        89.0
+                    ],
+                    [
+                        1795.0,
+                        89.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "figure_title",
+                "score": 0.8256810307502747,
+                "coordinate": [
+                    349,
+                    191,
+                    1072,
+                    248
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        349.0,
+                        191.0
+                    ],
+                    [
+                        1072.0,
+                        191.0
+                    ],
+                    [
+                        1072.0,
+                        248.0
+                    ],
+                    [
+                        349.0,
+                        248.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9365240335464478,
+                "coordinate": [
+                    335,
+                    273,
+                    2222,
+                    1194
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        335.0,
+                        273.0
+                    ],
+                    [
+                        2222.0,
+                        273.0
+                    ],
+                    [
+                        2222.0,
+                        1194.0
+                    ],
+                    [
+                        335.0,
+                        1194.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.918766975402832,
+                "coordinate": [
+                    322,
+                    1252,
+                    2206,
+                    1360
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        322.0,
+                        1252.0
+                    ],
+                    [
+                        2206.0,
+                        1252.0
+                    ],
+                    [
+                        2206.0,
+                        1360.0
+                    ],
+                    [
+                        322.0,
+                        1360.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.85223788022995,
+                "coordinate": [
+                    325,
+                    1400,
+                    1216,
+                    1455
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        325.0,
+                        1400.0
+                    ],
+                    [
+                        1216.0,
+                        1400.0
+                    ],
+                    [
+                        1216.0,
+                        1455.0
+                    ],
+                    [
+                        325.0,
+                        1455.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8448312878608704,
+                "coordinate": [
+                    326,
+                    1474,
+                    1225,
+                    1528
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        326.0,
+                        1474.0
+                    ],
+                    [
+                        1225.0,
+                        1474.0
+                    ],
+                    [
+                        1225.0,
+                        1528.0
+                    ],
+                    [
+                        326.0,
+                        1528.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9175393581390381,
+                "coordinate": [
+                    318,
+                    1569,
+                    2074,
+                    1675
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        318.0,
+                        1569.0
+                    ],
+                    [
+                        2074.0,
+                        1569.0
+                    ],
+                    [
+                        2074.0,
+                        1675.0
+                    ],
+                    [
+                        318.0,
+                        1675.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9374255537986755,
+                "coordinate": [
+                    319,
+                    1715,
+                    2073,
+                    1873
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        319.0,
+                        1715.0
+                    ],
+                    [
+                        2073.0,
+                        1715.0
+                    ],
+                    [
+                        2073.0,
+                        1873.0
+                    ],
+                    [
+                        319.0,
+                        1873.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8581370711326599,
+                "coordinate": [
+                    320,
+                    1913,
+                    1583,
+                    1968
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        320.0,
+                        1913.0
+                    ],
+                    [
+                        1583.0,
+                        1913.0
+                    ],
+                    [
+                        1583.0,
+                        1968.0
+                    ],
+                    [
+                        320.0,
+                        1968.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.854299008846283,
+                "coordinate": [
+                    326,
+                    2009,
+                    1261,
+                    2060
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        326.0,
+                        2009.0
+                    ],
+                    [
+                        1261.0,
+                        2009.0
+                    ],
+                    [
+                        1261.0,
+                        2060.0
+                    ],
+                    [
+                        326.0,
+                        2060.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8657012581825256,
+                "coordinate": [
+                    324,
+                    2081,
+                    1695,
+                    2136
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        324.0,
+                        2081.0
+                    ],
+                    [
+                        1695.0,
+                        2081.0
+                    ],
+                    [
+                        1695.0,
+                        2136.0
+                    ],
+                    [
+                        324.0,
+                        2136.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8621124625205994,
+                "coordinate": [
+                    322,
+                    2176,
+                    1231,
+                    2230
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        322.0,
+                        2176.0
+                    ],
+                    [
+                        1231.0,
+                        2176.0
+                    ],
+                    [
+                        1231.0,
+                        2230.0
+                    ],
+                    [
+                        322.0,
+                        2230.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8828442096710205,
+                "coordinate": [
+                    324,
+                    2270,
+                    1506,
+                    2326
+                ],
+                "order": 10,
+                "polygon_points": [
+                    [
+                        324.0,
+                        2270.0
+                    ],
+                    [
+                        1506.0,
+                        2270.0
+                    ],
+                    [
+                        1506.0,
+                        2326.0
+                    ],
+                    [
+                        324.0,
+                        2326.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8712449073791504,
+                "coordinate": [
+                    327,
+                    2344,
+                    1643,
+                    2399
+                ],
+                "order": 11,
+                "polygon_points": [
+                    [
+                        327.0,
+                        2344.0
+                    ],
+                    [
+                        1643.0,
+                        2344.0
+                    ],
+                    [
+                        1643.0,
+                        2399.0
+                    ],
+                    [
+                        327.0,
+                        2399.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9377778768539429,
+                "coordinate": [
+                    321,
+                    2440,
+                    2224,
+                    2594
+                ],
+                "order": 12,
+                "polygon_points": [
+                    [
+                        321.0,
+                        2440.0
+                    ],
+                    [
+                        2224.0,
+                        2440.0
+                    ],
+                    [
+                        2224.0,
+                        2594.0
+                    ],
+                    [
+                        321.0,
+                        2594.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8375097513198853,
+                "coordinate": [
+                    1450,
+                    3207,
+                    2226,
+                    3245
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1450.0,
+                        3207.0
+                    ],
+                    [
+                        2226.0,
+                        3207.0
+                    ],
+                    [
+                        2226.0,
+                        3245.0
+                    ],
+                    [
+                        1450.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6973927617073059,
+                "coordinate": [
+                    2275,
+                    3204,
+                    2331,
+                    3244
+                ],
+                "order": 13,
+                "polygon_points": [
+                    [
+                        2275.0,
+                        3204.0
+                    ],
+                    [
+                        2331.0,
+                        3204.0
+                    ],
+                    [
+                        2331.0,
+                        3244.0
+                    ],
+                    [
+                        2275.0,
+                        3244.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

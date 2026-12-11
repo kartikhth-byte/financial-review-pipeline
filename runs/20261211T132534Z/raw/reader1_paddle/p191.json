@@ -1,0 +1,1072 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p191.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "text",
+            "block_content": "The future cash flows arising from the Article 143 and 144 instruments are sensitive to the likelihood of default in the underlying operations (probability of default) and the extent to which defaulted payments can be subsequently recovered (the rate of recovery). The table above applies significant changes in both assumptions. The 50% increase in the probability of default is based on analysis of economic growth and insolvencies, where changes in insolvencies are taken as a broad proxy for changes in the probability of default. A 50% increase was taken as illustrative of a permanent 1% reduction in long-term trend economic growth. The 15% reduction in recovery rates is based on historical corporate recovery data and represents the upper end in the distribution of historic movements.",
+            "block_bbox": [
+                316,
+                157,
+                2164,
+                682
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    316.0,
+                    157.0
+                ],
+                [
+                    2164.0,
+                    157.0
+                ],
+                [
+                    2164.0,
+                    682.0
+                ],
+                [
+                    316.0,
+                    682.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Article 145 “European Coal and Steel Community (ECSC)” and Article 146 “Union Investment in the European Investment Fund (EIF)” known as ‘Assets’",
+            "block_bbox": [
+                318,
+                720,
+                2176,
+                902
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    720.0
+                ],
+                [
+                    2176.0,
+                    720.0
+                ],
+                [
+                    2176.0,
+                    902.0
+                ],
+                [
+                    318.0,
+                    902.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The UK receives its share of the net assets of the ECSC in liquidation as at 31 December 2020. Alongside its share of the investment in paid-in capital of the EIF as at 31 December 2020. The valuation is based on amounts notified by the EU of the UK's share of the ECSC net assets and share of the EIF paid in capital. HM Treasury's estimate of the fair value of the receipts under Article 145 and 146 is £36m (2023-24: £73m).",
+            "block_bbox": [
+                316,
+                916,
+                2213,
+                1183
+            ],
+            "block_id": 2,
+            "block_order": 3,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    316.0,
+                    916.0
+                ],
+                [
+                    2213.0,
+                    916.0
+                ],
+                [
+                    2213.0,
+                    1183.0
+                ],
+                [
+                    316.0,
+                    1183.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Article 147 “Contingent liabilities related to legal cases” known as ‘Legal Cases’",
+            "block_bbox": [
+                316,
+                1222,
+                1993,
+                1343
+            ],
+            "block_id": 3,
+            "block_order": 4,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    316.0,
+                    1222.0
+                ],
+                [
+                    1993.0,
+                    1222.0
+                ],
+                [
+                    1993.0,
+                    1343.0
+                ],
+                [
+                    316.0,
+                    1343.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The UK will pay a share of costs incurred by the EU in relation to certain legal cases around the EU Budget and financial interests where the facts forming the subject matter of those cases occurred before 31 December 2020. A provision of £87m (2023-24: £93m) is recognised in this regard.",
+            "block_bbox": [
+                318,
+                1357,
+                2211,
+                1571
+            ],
+            "block_id": 4,
+            "block_order": 5,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    1357.0
+                ],
+                [
+                    2211.0,
+                    1357.0
+                ],
+                [
+                    2211.0,
+                    1571.0
+                ],
+                [
+                    318.0,
+                    1571.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "In addition to the provision above, the EU disclose contingent liabilities related to legal cases in the 2020 accounts. This includes cases where a reliable estimate cannot be made and instead the damages being sought are disclosed. If these contingent liabilities crystallised as obligations for the EU, which depends on future events, and were they to fall within the scope of this article they could give rise to a liability for HM Treasury in the future. The UK share of these disclosed items is estimated at £13m (2023-24: £15m).",
+            "block_bbox": [
+                317,
+                1607,
+                2176,
+                1977
+            ],
+            "block_id": 5,
+            "block_order": 6,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    1607.0
+                ],
+                [
+                    2176.0,
+                    1607.0
+                ],
+                [
+                    2176.0,
+                    1977.0
+                ],
+                [
+                    317.0,
+                    1977.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Article 150 – EIB known as ‘European Investment Bank’",
+            "block_bbox": [
+                319,
+                2017,
+                1741,
+                2078
+            ],
+            "block_id": 6,
+            "block_order": 7,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    2017.0
+                ],
+                [
+                    1741.0,
+                    2017.0
+                ],
+                [
+                    1741.0,
+                    2078.0
+                ],
+                [
+                    319.0,
+                    2078.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Under Article 150 “Continued liability of the United Kingdom and reimbursement of the paid-in capital”, the UK is entitled to receive an amount equal to the UK’s share of the paid-in subscribed capital of the European Investment Bank (EIB). HM Treasury’s estimate of the receipts under Article 150 is £1.5bn (2023-24: £1.7bn).",
+            "block_bbox": [
+                317,
+                2090,
+                2191,
+                2305
+            ],
+            "block_id": 7,
+            "block_order": 8,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    2090.0
+                ],
+                [
+                    2191.0,
+                    2090.0
+                ],
+                [
+                    2191.0,
+                    2305.0
+                ],
+                [
+                    317.0,
+                    2305.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Financial Risk from EU Financial Settlement",
+            "block_bbox": [
+                322,
+                2349,
+                1711,
+                2420
+            ],
+            "block_id": 8,
+            "block_order": 9,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    322.0,
+                    2349.0
+                ],
+                [
+                    1711.0,
+                    2349.0
+                ],
+                [
+                    1711.0,
+                    2420.0
+                ],
+                [
+                    322.0,
+                    2420.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Group",
+            "block_bbox": [
+                324,
+                2440,
+                498,
+                2495
+            ],
+            "block_id": 9,
+            "block_order": 10,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    324.0,
+                    2440.0
+                ],
+                [
+                    498.0,
+                    2440.0
+                ],
+                [
+                    498.0,
+                    2495.0
+                ],
+                [
+                    324.0,
+                    2495.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "All financial risks relating to the EU Financial Settlement (EUFS) arises in the Core Department and are present also at Group Level.",
+            "block_bbox": [
+                318,
+                2507,
+                2065,
+                2617
+            ],
+            "block_id": 10,
+            "block_order": 11,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    2507.0
+                ],
+                [
+                    2065.0,
+                    2507.0
+                ],
+                [
+                    2065.0,
+                    2617.0
+                ],
+                [
+                    318.0,
+                    2617.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "HM Treasury Core Department and Agencies",
+            "block_bbox": [
+                319,
+                2660,
+                1487,
+                2720
+            ],
+            "block_id": 11,
+            "block_order": 12,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    2660.0
+                ],
+                [
+                    1487.0,
+                    2660.0
+                ],
+                [
+                    1487.0,
+                    2720.0
+                ],
+                [
+                    319.0,
+                    2720.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The financial risks for the Core Department are set out below.",
+            "block_bbox": [
+                320,
+                2731,
+                1653,
+                2789
+            ],
+            "block_id": 12,
+            "block_order": 13,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    2731.0
+                ],
+                [
+                    1653.0,
+                    2731.0
+                ],
+                [
+                    1653.0,
+                    2789.0
+                ],
+                [
+                    320.0,
+                    2789.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Market risk",
+            "block_bbox": [
+                323,
+                2826,
+                584,
+                2879
+            ],
+            "block_id": 13,
+            "block_order": 14,
+            "group_id": 13,
+            "block_polygon_points": [
+                [
+                    323.0,
+                    2826.0
+                ],
+                [
+                    584.0,
+                    2826.0
+                ],
+                [
+                    584.0,
+                    2879.0
+                ],
+                [
+                    323.0,
+                    2879.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The fair value of financial instruments recognised in respect of Articles 143 and 144 of the EU Withdrawal Agreement is sensitive to changes in the probability of default, and the rate of recoveries, of the underlying operations within the scope of the relevant EU",
+            "block_bbox": [
+                317,
+                2894,
+                2184,
+                3054
+            ],
+            "block_id": 14,
+            "block_order": 15,
+            "group_id": 14,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    2894.0
+                ],
+                [
+                    2184.0,
+                    2894.0
+                ],
+                [
+                    2184.0,
+                    3054.0
+                ],
+                [
+                    317.0,
+                    3054.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "190",
+            "block_bbox": [
+                217,
+                3205,
+                276,
+                3244
+            ],
+            "block_id": 15,
+            "block_order": null,
+            "group_id": 15,
+            "block_polygon_points": [
+                [
+                    217.0,
+                    3205.0
+                ],
+                [
+                    276.0,
+                    3205.0
+                ],
+                [
+                    276.0,
+                    3244.0
+                ],
+                [
+                    217.0,
+                    3244.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                327,
+                3204,
+                1101,
+                3246
+            ],
+            "block_id": 16,
+            "block_order": null,
+            "group_id": 16,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    3204.0
+                ],
+                [
+                    1101.0,
+                    3204.0
+                ],
+                [
+                    1101.0,
+                    3246.0
+                ],
+                [
+                    327.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9655950665473938,
+                "coordinate": [
+                    316,
+                    157,
+                    2164,
+                    682
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        316.0,
+                        157.0
+                    ],
+                    [
+                        2164.0,
+                        157.0
+                    ],
+                    [
+                        2164.0,
+                        682.0
+                    ],
+                    [
+                        316.0,
+                        682.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9255606532096863,
+                "coordinate": [
+                    318,
+                    720,
+                    2176,
+                    902
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        318.0,
+                        720.0
+                    ],
+                    [
+                        2176.0,
+                        720.0
+                    ],
+                    [
+                        2176.0,
+                        902.0
+                    ],
+                    [
+                        318.0,
+                        902.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9462249875068665,
+                "coordinate": [
+                    316,
+                    916,
+                    2213,
+                    1183
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        316.0,
+                        916.0
+                    ],
+                    [
+                        2213.0,
+                        916.0
+                    ],
+                    [
+                        2213.0,
+                        1183.0
+                    ],
+                    [
+                        316.0,
+                        1183.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9123187065124512,
+                "coordinate": [
+                    316,
+                    1222,
+                    1993,
+                    1343
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        316.0,
+                        1222.0
+                    ],
+                    [
+                        1993.0,
+                        1222.0
+                    ],
+                    [
+                        1993.0,
+                        1343.0
+                    ],
+                    [
+                        316.0,
+                        1343.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9413763880729675,
+                "coordinate": [
+                    318,
+                    1357,
+                    2211,
+                    1571
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        318.0,
+                        1357.0
+                    ],
+                    [
+                        2211.0,
+                        1357.0
+                    ],
+                    [
+                        2211.0,
+                        1571.0
+                    ],
+                    [
+                        318.0,
+                        1571.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.954094648361206,
+                "coordinate": [
+                    317,
+                    1607,
+                    2176,
+                    1977
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        317.0,
+                        1607.0
+                    ],
+                    [
+                        2176.0,
+                        1607.0
+                    ],
+                    [
+                        2176.0,
+                        1977.0
+                    ],
+                    [
+                        317.0,
+                        1977.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8726800084114075,
+                "coordinate": [
+                    319,
+                    2017,
+                    1741,
+                    2078
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        319.0,
+                        2017.0
+                    ],
+                    [
+                        1741.0,
+                        2017.0
+                    ],
+                    [
+                        1741.0,
+                        2078.0
+                    ],
+                    [
+                        319.0,
+                        2078.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9443066120147705,
+                "coordinate": [
+                    317,
+                    2090,
+                    2191,
+                    2305
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        317.0,
+                        2090.0
+                    ],
+                    [
+                        2191.0,
+                        2090.0
+                    ],
+                    [
+                        2191.0,
+                        2305.0
+                    ],
+                    [
+                        317.0,
+                        2305.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8902755379676819,
+                "coordinate": [
+                    322,
+                    2349,
+                    1711,
+                    2420
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        322.0,
+                        2349.0
+                    ],
+                    [
+                        1711.0,
+                        2349.0
+                    ],
+                    [
+                        1711.0,
+                        2420.0
+                    ],
+                    [
+                        322.0,
+                        2420.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8085237741470337,
+                "coordinate": [
+                    324,
+                    2440,
+                    498,
+                    2495
+                ],
+                "order": 10,
+                "polygon_points": [
+                    [
+                        324.0,
+                        2440.0
+                    ],
+                    [
+                        498.0,
+                        2440.0
+                    ],
+                    [
+                        498.0,
+                        2495.0
+                    ],
+                    [
+                        324.0,
+                        2495.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9143115282058716,
+                "coordinate": [
+                    318,
+                    2507,
+                    2065,
+                    2617
+                ],
+                "order": 11,
+                "polygon_points": [
+                    [
+                        318.0,
+                        2507.0
+                    ],
+                    [
+                        2065.0,
+                        2507.0
+                    ],
+                    [
+                        2065.0,
+                        2617.0
+                    ],
+                    [
+                        318.0,
+                        2617.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8724111914634705,
+                "coordinate": [
+                    319,
+                    2660,
+                    1487,
+                    2720
+                ],
+                "order": 12,
+                "polygon_points": [
+                    [
+                        319.0,
+                        2660.0
+                    ],
+                    [
+                        1487.0,
+                        2660.0
+                    ],
+                    [
+                        1487.0,
+                        2720.0
+                    ],
+                    [
+                        319.0,
+                        2720.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8636765480041504,
+                "coordinate": [
+                    320,
+                    2731,
+                    1653,
+                    2789
+                ],
+                "order": 13,
+                "polygon_points": [
+                    [
+                        320.0,
+                        2731.0
+                    ],
+                    [
+                        1653.0,
+                        2731.0
+                    ],
+                    [
+                        1653.0,
+                        2789.0
+                    ],
+                    [
+                        320.0,
+                        2789.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8413674831390381,
+                "coordinate": [
+                    323,
+                    2826,
+                    584,
+                    2879
+                ],
+                "order": 14,
+                "polygon_points": [
+                    [
+                        323.0,
+                        2826.0
+                    ],
+                    [
+                        584.0,
+                        2826.0
+                    ],
+                    [
+                        584.0,
+                        2879.0
+                    ],
+                    [
+                        323.0,
+                        2879.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9402071237564087,
+                "coordinate": [
+                    317,
+                    2894,
+                    2184,
+                    3054
+                ],
+                "order": 15,
+                "polygon_points": [
+                    [
+                        317.0,
+                        2894.0
+                    ],
+                    [
+                        2184.0,
+                        2894.0
+                    ],
+                    [
+                        2184.0,
+                        3054.0
+                    ],
+                    [
+                        317.0,
+                        3054.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7308797240257263,
+                "coordinate": [
+                    217,
+                    3205,
+                    276,
+                    3244
+                ],
+                "order": 16,
+                "polygon_points": [
+                    [
+                        217.0,
+                        3205.0
+                    ],
+                    [
+                        276.0,
+                        3205.0
+                    ],
+                    [
+                        276.0,
+                        3244.0
+                    ],
+                    [
+                        217.0,
+                        3244.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8361361622810364,
+                "coordinate": [
+                    327,
+                    3204,
+                    1101,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        3204.0
+                    ],
+                    [
+                        1101.0,
+                        3204.0
+                    ],
+                    [
+                        1101.0,
+                        3246.0
+                    ],
+                    [
+                        327.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

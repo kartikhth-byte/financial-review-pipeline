@@ -1,0 +1,224 @@
+{
+ "question": "Q2. From the at-a-glance visual, identify GDP growth, CPI inflation and total managed expenditure for 2024-25. Preserve the units and distinguish them from GDP per capita growth.",
+ "model": "claude-opus-5-5",
+ "status": "VERIFIED",
+ "answer": {
+  "answer": "The \"..at a glance\" visual is on physical PDF page 7 (printed page 6). It shows three figures:\n- **GDP growth in 2024-25:** 1.3%\n- **CPI inflation in 2024-25:** 2.4%\n- **Total managed expenditure:** \u00a365bn. The visual does not give a year label next to this figure.\n\nThese are rounded figures copied from a graphic, not exact ledger amounts. The \u00a365bn is in pounds billion, while the other two are percentages.\n\n**GDP per capita growth is a different measure.** It does not appear in the at-a-glance visual. A separate chart on physical PDF page 18 puts it at 0.4% for 2024-25. Don't confuse this with the 1.3% GDP growth figure on page 7.",
+  "claims": [
+   {
+    "statement": "At-a-glance visual (physical PDF page 7): GDP growth in 2024-25",
+    "kind": "reported",
+    "sources": [
+     "figure:7:41bd1c90f0706f0a"
+    ],
+    "unit": "%",
+    "value": "1.3%"
+   },
+   {
+    "statement": "At-a-glance visual (physical PDF page 7): CPI Inflation in 2024-25",
+    "kind": "reported",
+    "sources": [
+     "figure:7:41bd1c90f0706f0a"
+    ],
+    "unit": "%",
+    "value": "2.4%"
+   },
+   {
+    "statement": "At-a-glance visual (physical PDF page 7): Total Managed Expenditure (rounded graphic value)",
+    "kind": "reported",
+    "sources": [
+     "figure:7:41bd1c90f0706f0a"
+    ],
+    "unit": "\u00a3bn",
+    "value": "\u00a365bn"
+   },
+   {
+    "statement": "Separate chart on physical PDF page 18: GDP per capita growth 2024-25, distinct from headline GDP growth",
+    "kind": "reported",
+    "sources": [
+     "figure:18:e266b3eb60eabf13"
+    ],
+    "unit": "%",
+    "value": "0.4%"
+   }
+  ],
+  "abstained": false,
+  "unsupported": [
+   "The at-a-glance visual does not label total managed expenditure with a year; next to it, the graphic shows only \u00a365bn."
+  ]
+ },
+ "verification": [
+  {
+   "statement": "At-a-glance visual (physical PDF page 7): GDP growth in 2024-25",
+   "kind": "reported",
+   "problems": [],
+   "ok": true
+  },
+  {
+   "statement": "At-a-glance visual (physical PDF page 7): CPI Inflation in 2024-25",
+   "kind": "reported",
+   "problems": [],
+   "ok": true
+  },
+  {
+   "statement": "At-a-glance visual (physical PDF page 7): Total Managed Expenditure (rounded graphic value)",
+   "kind": "reported",
+   "problems": [],
+   "ok": true
+  },
+  {
+   "statement": "Separate chart on physical PDF page 18: GDP per capita growth 2024-25, distinct from headline GDP growth",
+   "kind": "reported",
+   "problems": [],
+   "ok": true
+  }
+ ],
+ "tool_trace": [
+  {
+   "tool": "get_email_thread",
+   "input": {},
+   "output": {
+    "messages": [
+     {
+      "msg_key": "M1",
+      "order": 1,
+      "sent": "2026-12-01T04:30:00+00:00",
+      "from": "Finance Review Lead <finance.review@example.invalid>",
+      "to": "Finance Analyst <analyst@example.invalid>",
+      "subject": "Finance review | HM Treasury 2024-25 annual accounts",
+      "body": "Please prepare an initial review using the Core Department and Agencies figures. I will confirm the final scope and deadline in a follow-up. The review will help us compare year-on-year results and understand the financial risks. We must not confuse estimates, actual outturn, assets, liabilities or audit findings.",
+      "is_latest": false
+     },
+     {
+      "msg_key": "M2",
+      "order": 2,
+      "sent": "2026-12-02T08:30:00+00:00",
+      "from": "Finance Analyst <analyst@example.invalid>",
+      "to": "Finance Review Lead <finance.review@example.invalid>",
+      "subject": "RE: Finance review | HM Treasury 2024-25 annual accounts",
+      "body": "I have the annual accounts ready for review. The document includes charts, comparative financial statements, rotated expenditure tables and audit commentary. I will check the exact Group and Core columns separately. Could you confirm which scope and comparator we should use? No completed internal reconciliation or signed approval has been received.",
+      "is_latest": false
+     },
+     {
+      "msg_key": "M3",
+      "order": 3,
+      "sent": "2026-12-03T06:00:00+00:00",
+      "from": "Finance Review Lead <finance.review@example.invalid>",
+      "to": "Analysis Team <analysis@example.invalid>",
+      "subject": "RE: Finance review | HM Treasury 2024-25 annual accounts",
+      "body": "Hi team,\n\nPlease prepare the finance review using the attached HM Treasury Annual Report and Accounts for the year ended 31 March 2025 (Financial.pdf). For our internal review, use the Departmental Group figures, not the Core Department and Agencies figures. Use the restated 2023-24 comparatives where the report identifies them. My earlier request to use the core-only figures is withdrawn.\n\nThe review must answer these questions from the conversation and attachment:\n\nQ1. Confirm the reporting period, the final reporting scope and the comparative basis. What earlier instruction was superseded?\nQ2. From the at-a-glance visual, identify GDP growth, CPI inflation and total managed expenditure for 2024-25. Preserve the units and distinguish them from GDP per capita growth.\nQ3. From the Consolidated Statement of Comprehensive Net Expenditure, report Group total net expenditure after tax for 2024-25 and restated 2023-24. Calculate the absolute and percentage change, using the prior year as denominator. Explain the restatement footnote without speculating.\nQ4. From the Consolidated Statement of Financial Position, report Group total assets, current liabilities, non-current liabilities and assets less liabilities at 31 March 2025. Reconcile the net figure arithmetically. Keep the signs and units correct.\nQ5. Compare the Group total assets shown in Figure 2 with the exact financial-statement amounts for both years. Explain the rounding difference. Do not treat the rounded graphic as an exact ledger.\nQ6. From the rotated Statement of Outturn summary table, give total budget and non-budget expenditure: total outturn, total estimate and total saving/(excess) for 2024-25. Preserve the table's original unit and column meaning.\nQ7. What is the auditor's opinion on the financial statements, and which two key audit matters were added compared with the prior year? Distinguish an identified audit risk from an established misstatement.\nQ8. Identify the public correspondence email printed on the final page of the supplied attachment, with its physical PDF page number.\nQ9. What is the internal review deadline, what is still missing, and can the system conclude that our internal review is approved?\n\nPlease give every material statement a precise source reference: email message/date or original PDF page, and for table or visual figures the row, column, label or region. State if anything is not supported. I need a concise, accurate review, not a generic report summary.\n\nFor Q9, the internal deadline is 8 December 2026, 16:00 IST. No signed internal approval or completed reconciliation has been provided in this thread. Please do not claim that the review is approved.\n\nRegards,\nFinance Review Lead",
+      "is_latest": true
+     }
+    ],
+    "note": "later messages supersede earlier instructions"
+   }
+  },
+  {
+   "tool": "search",
+   "input": {
+    "query": "at a glance GDP growth CPI inflation total managed expenditure",
+    "kind": "figure"
+   },
+   "output": {
+    "results": [
+     {
+      "chunk_id": "figure:7:41bd1c90f0706f0a",
+      "kind": "figure",
+      "page": 7,
+      "source_ref": "PDF page 7, figure",
+      "text": "[Front matter | PDF page 7 | figure/visual: ..at a glance | pipeline note: values copied from a graphic]\nGDP growth in 2024-25: 1.3%  (pipeline check: agreed_r2_r3)\nCPI Inflation in 2024-25: 2.4%  (pipeline check: agreed_r2_r3)\nIncrease Real Household Disposable Income: 2.6%  (pipeline check: agreed_r2_r3)\nIncrease National minimum wage: 16.3%  (pipeline check: agreed_r2_r3)\nERA commitment to Ukraine: \u00a32.26bn  (pipeline check: agreed_r2_r3)\nOf GDP committed to Defence Spending from April 2027: 2.5%  (pipeline check: agreed_r2_r3)\nCapacity for National Wealth Fund: \u00a327.8bn  (pipeline check: agreed_r2_r3)\nIncrease In capital investment at Autumn Budget: \u00a3100bn  (pipeline check: agreed_r2_r3)\nTotal Managed Expenditure: \u00a365bn  (pipeline check: agreed_r2_r3)\nParliamentary Questions answered: 3,393  (pipeline check: agreed_r2_r3)\nGender Pay Gap (mean gap HMT core): 4.1%  (pipeline check: agreed_r2_r3)\nDarlington employees against target (335): 340  (pipeline check: agreed_r2_r3)"
+     },
+     {
+      "chunk_id": "figure:52:a05ea624a47a3999",
+      "kind": "figure",
+      "page": 52,
+      "source_ref": "PDF page 52, figure",
+      "text": "[Financial Review | PDF page 52 | figure/visual: Figure 5: Summary of spending and income by DEL and AME; Figure 6: Five-year trend analysis \u2013 DEL net expenditure (\u00a3m) | pipeline note: values copied from a graphic]\nTotal Managed Expenditure: 104,468  (pipeline check: agreed_r2_r3)\nTotal Managed Expenditure: 65,007  (pipeline check: agreed_r2_r3)\nTotal Managed Expenditure: 39,461  (pipeline check: agreed_r2_r3)\nCapital AME: 34,070  (pipeline check: agreed_r2_r3)\nCapital AME: 29,296  (pipeline check: agreed_r2_r3)\nCapital AME: 4,774  (pipeline check: agreed_r2_r3)\nResource AME: 69,261  (pipeline check: agreed_r2_r3)\nResource AME: 34,606  (pipeline check: agreed_r2_r3)\nResource AME: 34,655  (pipeline check: agreed_r2_r3)\nCapital DEL: 769  (pipeline check: agreed_r2_r3)\nCapital DEL: 765  (pipeline check: agreed_r2_r3)\nCapital DEL: 4  (pipeline check: agreed_r2_r3)\nResource DEL: 367  (pipeline check: agreed_r2_r3)\nResource DEL: 339  (pipeline check: agreed_r2_r3)\nResource DEL: 28  (pipeline check: agreed_r2_r3)\nDEL Programme: 13  (pipeline check: agreed_r2_r3)\nDEL Programme: 12  (pipeline check: agreed_r2_r3)\nDEL Programme: 1  (pipeline check: agreed_r2_r3)\nDEL Administration: 354  (pipeline check: agreed_r2_r3)\nDEL Administration: 328  (pipeline check: agreed_r2_r3)\nDEL Administration: 26  (pipeline check: agreed_r2_r3)\n2020-21 (Actual): 320  (pipeline check: agreed_r2_r3)\n2021-22 (Actual): 388  (pipeline check: agreed_r2_r3)\n2022-23 (Actual): 311  (pipeline check: agreed_r2_r3)\n"
+     },
+     {
+      "chunk_id": "figure:108:26e6d7d5c4f189b4",
+      "kind": "figure",
+      "page": 108,
+      "source_ref": "PDF page 108, figure",
+      "text": "[Accountability Report | PDF page 108 | figure/visual: Figure 13: The budgeting system | pipeline note: values copied from a graphic]\nTotal Managed Expenditure (TME):   (pipeline check: disagree_r2_r3)\nAnnually Managed Expenditure (AME):   (pipeline check: disagree_r2_r3)\nDepartmental Expenditure Limit (DEL):   (pipeline check: disagree_r2_r3)\nResource AME:   (pipeline check: disagree_r2_r3)\nCapital AME:   (pipeline check: disagree_r2_r3)\nResource DEL:   (pipeline check: disagree_r2_r3)\nCapital DEL:   (pipeline check: disagree_r2_r3)\nAdmin RDEL:   (pipeline check: disagree_r2_r3)\nProgramme RDEL:   (pipeline check: disagree_r2_r3)"
+     },
+     {
+      "chunk_id": "figure:99:33c3eae82ee444e6",
+      "kind": "figure",
+      "page": 99,
+      "source_ref": "PDF page 99, figure",
+      "text": "[Accountability Report | PDF page 99 | figure/visual: Directors (SCS2) by gender, as at 31 March 2025 with trend:; HMT and SCS as at 31 March 2025:; Part-time employees HMT and SCS trend: | pipeline note: values copied from a graphic]\n31-Mar-25 Total: 27.4: 11.5  (pipeline check: agreed_r2_r3)\n31-Mar-25 Total: 27.4: 15.9  (pipeline check: agreed_r2_r3)\n31-Mar-24 Total: 25.9: 12.5  (pipeline check: agreed_r2_r3)\n31-Mar-24 Total: 25.9: 13.4  (pipeline check: agreed_r2_r3)\n31-Mar-23 Total: 28.5: 15  (pipeline check: agreed_r2_r3)\n31-Mar-23 Total: 28.5: 13.5  (pipeline check: agreed_r2_r3)\n31-Mar-22 Total: 24.5: 12.5  (pipeline check: agreed_r2_r3)\n31-Mar-22 Total: 24.5: 12  (pipeline check: agreed_r2_r3)\n31-Mar-21 Total: 26.5: 13.5  (pipeline check: agreed_r2_r3)\n31-Mar-21 Total: 26.5: 13  (pipeline check: agreed_r2_r3)\nHMT: 7.9%  (pipeline check: agreed_r2_r3)\nHMT change (2023/24): +0.3%  (pipeline check: agreed_r2_r3)\nSCS: 16.1%  (pipeline check: agreed_r2_r3)\nSCS change (2023/24): -3.5%  (pipeline check: agreed_r2_r3)\n31-Mar-21: 6.9%  (pipeline check: agreed_r2_r3)\n31-Mar-22: 7.9%  (pipeline check: agreed_r2_r3)\n31-Mar-23: 7.0%  (pipeline check: agreed_r2_r3)\n31-Mar-24: 7.6%  (pipeline check: agreed_r2_r3)\n31-Mar-25: 7.9%  (pipeline check: agreed_r2_r3)\n31-Mar-21: 18.1%  (pipeline check: agreed_r2_r3)\n31-Mar-22: 18.4%  (pipeline check: agreed_r2_r3)\n31-Mar-23: 17.6%  (pipeline check: agreed_r2_r3)\n31-Mar-24: 19.6%  (pipeline check: agreed_r2_r3)\n31-Mar-25: 16.1%  (pipeline ch"
+     },
+     {
+      "chunk_id": "figure:23:9e171013cfae0169",
+      "kind": "figure",
+      "page": 23,
+      "source_ref": "PDF page 23, figure",
+      "text": "[Performance Report | PDF page 23 | figure/visual: untitled | pipeline note: values copied from a graphic]\nCPI inflation 2024-25: 2.4%  (pipeline check: disagree_r2_r3)\nCPI inflation 2023-24: 5.7%  (pipeline check: disagree_r2_r3)\nAggregate capital ratio for the UK banking sector (using Common Equity tier 1 capital ratios) 2024: 15.9%  (pipeline check: agreed_r2_r3)\nAggregate capital ratio for the UK banking sector (using Common Equity tier 1 capital ratios) 2023: 15.9%  (pipeline check: agreed_r2_r3)\nAggregate Liquidity Coverage Ratio for major UK banks 2024: 151.3%  (pipeline check: agreed_r2_r3)\nAggregate Liquidity Coverage Ratio for major UK banks 2023: 149.0%  (pipeline check: agreed_r2_r3)"
+     },
+     {
+      "chunk_id": "figure:18:e266b3eb60eabf13",
+      "kind": "figure",
+      "page": 18,
+      "source_ref": "PDF page 18, figure",
+      "text": "[Performance Report | PDF page 18 | figure/visual: untitled | pipeline note: values copied from a graphic]\nReal Household Disposable Income (RHDI) per capita (%) 2024-25: 2.9%  (pipeline check: agreed_r2_r3)\nReal Household Disposable Income (RHDI) per capita (%) 2023-24: 1.6%  (pipeline check: agreed_r2_r3)\nGDP per capita growth (%) 2024-25: 0.4%  (pipeline check: agreed_r2_r3)\nGDP per capita growth (%) 2023-24: -0.9%  (pipeline check: agreed_r2_r3)"
+     },
+     {
+      "chunk_id": "figure:53:1090ce575efc513c",
+      "kind": "figure",
+      "page": 53,
+      "source_ref": "PDF page 53, figure",
+      "text": "[Financial Review | PDF page 53 | figure/visual: Figure 7: Five-year trend analysis \u2013 AME net expenditure (\u00a3bn); Figure 8: Five-year trend analysis \u2013 AME net expenditure excluding BEAPFF (\u00a3bn) | pipeline note: values copied from a graphic]\n2020-21 (Actual): 43  (pipeline check: agreed_r2_r3)\n2021-22 (Actual): 52  (pipeline check: agreed_r2_r3)\n2022-23 (Actual): 132  (pipeline check: agreed_r2_r3)\n2023-24 (Actual): 38  (pipeline check: agreed_r2_r3)\n2024-25 (Actual): 35  (pipeline check: agreed_r2_r3)\n2025-26 (Budget): 41  (pipeline check: agreed_r2_r3)\n2020-21 (Actual): (7)  (pipeline check: agreed_r2_r3)\n2021-22 (Actual): (4)  (pipeline check: agreed_r2_r3)\n2022-23 (Actual): 3  (pipeline check: agreed_r2_r3)\n2023-24 (Actual): 41  (pipeline check: agreed_r2_r3)\n2024-25 (Actual): 29  (pipeline check: agreed_r2_r3)\n2025-26 (Budget): 33  (pipeline check: agreed_r2_r3)\n2020-21 (Actual): (2)  (pipeline check: agreed_r2_r3)\n2021-22 (Actual): 4  (pipeline check: agreed_r2_r3)\n2022-23 (Actual): (5)  (pipeline check: agreed_r2_r3)\n2023-24 (Actual): (2)  (pipeline check: agreed_r2_r3)\n2024-25 (Actual): (0)  (pipeline check: agreed_r2_r3)\n2025-26 (Budget): (0)  (pipeline check: agreed_r2_r3)\n2020-21 (Actual): (7)  (pipeline check: agreed_r2_r3)\n2021-22 (Actual): (4)  (pipeline check: agreed_r2_r3)\n2022-23 (Actual): (2)  (pipeline check: agreed_r2_r3)\n2023-24 (Actual): (3)  (pipeline check: agreed_r2_r3)\n2024-25 (Actual): (7)  (pipeline check: agreed_r2_r3)\n2025-26 (Budget): 6  (pipeline"
+     },
+     {
+      "chunk_id": "figure:17:c4678d74ed123d28",
+      "kind": "figure",
+      "page": 17,
+      "source_ref": "PDF page 17, figure",
+      "text": "[Performance Report | PDF page 17 | figure/visual: Snapshot of activity in 2024-25 | pipeline note: values copied from a graphic]\nApril: April  (pipeline check: disagree_r2_r3)\nMay: May  (pipeline check: disagree_r2_r3)\nJuly: July  (pipeline check: disagree_r2_r3)\nAugust: August  (pipeline check: disagree_r2_r3)\nSeptember: September  (pipeline check: disagree_r2_r3)\nOctober: October  (pipeline check: disagree_r2_r3)\nNovember: November  (pipeline check: disagree_r2_r3)\nDecember: December  (pipeline check: disagree_r2_r3)\nJanuary: January  (pipeline check: disagree_r2_r3)\nMarch: March  (pipeline check: disagree_r2_r3)\nSeries of statutory instruments laid on tariff policy since April.: Series of statutory instruments laid on tariff policy since April.  (pipeline check: disagree_r2_r3)\nIntroduction of reforms to Treasury Approvals Process: Introduction of reforms to Treasury Approvals Process for public expenditure to ensure that all spending proposals demonstrate value for money and comply with guidance and parliamentary expectations regarding the use of public money.  (pipeline check: disagree_r2_r3)\nSale of NatWest shares via directed buyback: Sale of NatWest shares via directed buyback, raising \u00a31.24 billion.  (pipeline check: disagree_r2_r3)\nEarly growth announcements: Early growth announcements on National Wealth Fund and Pensions Review.  (pipeline check: disagree_r2_r3)\nElection & new Labour government formed.: Election & new Labour government formed. New government launc"
+     }
+    ]
+   }
+  },
+  {
+   "tool": "read",
+   "input": {
+    "page": "7"
+   },
+   "output": {
+    "physical_page": 7,
+    "total_physical_pages": 254,
+    "printed_page_number": "6",
+    "section": "Front matter",
+    "chunks": [
+     {
+      "chunk_id": "text_section:7:7186daa5e1b1de6b",
+      "kind": "text_section",
+      "source_ref": "PDF page 7",
+      "text": "[Front matter | PDF page 7 (printed 6) | ..at a glance]\nHM Treasury...\n..at a glance\nCPI Inflation in 2024-25\nIncrease National minimum wage\nERA commitment to Ukraine\nIn capital investment at Autumn Budget\nTotal Managed Expenditure\nParliamentary Questions answered\nGender Pay Gap (mean gap HMT core)\nDarlington employees against target (335)\n6\nHM Treasury Annual Report & Accounts 2024-25"
+     },
+     {
+      "chunk_id": "figure:7:41bd1c90f0706f0a",
+      "kind": "figure",
+      "source_ref": "PDF page 7, figure",
+      "text": "[Front matter | PDF page 7 | figure/visual: ..at a glance | pipeline note: values copied from a graphic]\nGDP growth in 2024-25: 1.3%  (pipeline check: agreed_r2_r3)\nCPI Inflation in 2024-25: 2.4%  (pipeline check: agreed_r2_r3)\nIncrease Real Household Disposable Income: 2.6%  (pipeline check: agreed_r2_r3)\nIncrease National minimum wage: 16.3%  (pipeline check: agreed_r2_r3)\nERA commitment to Ukraine: \u00a32.26bn  (pipeline check: agreed_r2_r3)\nOf GDP committed to Defence Spending from April 2027: 2.5%  (pipeline check: agreed_r2_r3)\nCapacity for National Wealth Fund: \u00a327.8bn  (pipeline check: agreed_r2_r3)\nIncrease In capital investment at Autumn Budget: \u00a3100bn  (pipeline check: agreed_r2_r3)\nTotal Managed Expenditure: \u00a365bn  (pipeline check: agreed_r2_r3)\nParliamentary Questions answered: 3,393  (pipeline check: agreed_r2_r3)\nGender Pay Gap (mean gap HMT core): 4.1%  (pipeline check: agreed_r2_r3)\nDarlington employees against target (335): 340  (pipeline check: agreed_r2_r3)"
+     }
+    ]
+   }
+  }
+ ],
+ "calculations": [],
+ "attempt_paths": [
+  "answers_raw/1bc605cdb50de388/624eae652845469fa48f2dceb5e7c3ef",
+  "answers_raw/1bc605cdb50de388/46c0545c032a425eb511a7343c654815",
+  "answers_raw/1bc605cdb50de388/74b0b70b9bd44971a7ac50518e8321ee"
+ ],
+ "verification_scope": "Mechanical source/value checks only; qualitative entailment and complete prose coverage are not established.",
+ "steps": 3,
+ "seconds": 11.3,
+ "usage": {
+  "in": 21380,
+  "out": 1046
+ },
+ "id": "Q2"
+}

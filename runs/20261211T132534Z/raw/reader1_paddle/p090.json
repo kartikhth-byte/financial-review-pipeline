@@ -1,0 +1,1224 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p090.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "Accountability Report",
+            "block_bbox": [
+                1793,
+                48,
+                2168,
+                90
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    1793.0,
+                    48.0
+                ],
+                [
+                    2168.0,
+                    48.0
+                ],
+                [
+                    2168.0,
+                    90.0
+                ],
+                [
+                    1793.0,
+                    90.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Fees paid to Non-Executive Board and Audit and Risk Committee members (audited)",
+            "block_bbox": [
+                322,
+                155,
+                2017,
+                301
+            ],
+            "block_id": 1,
+            "block_order": 1,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    322.0,
+                    155.0
+                ],
+                [
+                    2017.0,
+                    155.0
+                ],
+                [
+                    2017.0,
+                    301.0
+                ],
+                [
+                    322.0,
+                    301.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td></td><td colspan=\"2\">2024-25</td><td colspan=\"2\">2023-24</td></tr><tr><td>£&#x27;000 $ ^{37} $</td><td>Fees (FYE)</td><td>Benefits in kind</td><td>Fees (FYE)</td><td>Benefits in kind</td></tr><tr><td>Lord Hill of Oareford CBE Lead Non-Executive for HM Treasury (from 01/03/19 to 05/09/24)</td><td>5-10 (20-25)</td><td>-</td><td>20-25</td><td>-</td></tr><tr><td>Zarin Patel Non-Executive Director and Chair of the Audit and Risk Committee (from 01/03/17)</td><td>20-25</td><td>-</td><td>20-25</td><td>-</td></tr><tr><td>Sir Edward Braham Non-Executive Board member and member of the Audit and Risk Committee (from 01/01/22)</td><td>15-20</td><td>-</td><td>15-20</td><td>-</td></tr><tr><td>Jane Hanson CBE Non-Executive Director and member of the Audit and Risk Committee (from 01/09/22)</td><td>20-25</td><td>-</td><td>20-25</td><td>-</td></tr><tr><td>Gay Huey Evans CBE Non-Executive Board member (from 01/01/19)</td><td>15-20 $ ^{38} $ (15-20)</td><td>-</td><td>15-20</td><td>-</td></tr></table>",
+            "block_bbox": [
+                323,
+                318,
+                2225,
+                1164
+            ],
+            "block_id": 2,
+            "block_order": null,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    323.0,
+                    318.0
+                ],
+                [
+                    2225.0,
+                    318.0
+                ],
+                [
+                    2225.0,
+                    1164.0
+                ],
+                [
+                    323.0,
+                    1164.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "During the year Lord Hill of Oareford CBE donated his fees to charity.",
+            "block_bbox": [
+                319,
+                1211,
+                1220,
+                1322
+            ],
+            "block_id": 3,
+            "block_order": 2,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    1211.0
+                ],
+                [
+                    1220.0,
+                    1211.0
+                ],
+                [
+                    1220.0,
+                    1322.0
+                ],
+                [
+                    319.0,
+                    1322.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Ministerial Salaries",
+            "block_bbox": [
+                322,
+                1368,
+                918,
+                1435
+            ],
+            "block_id": 4,
+            "block_order": 3,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    322.0,
+                    1368.0
+                ],
+                [
+                    918.0,
+                    1368.0
+                ],
+                [
+                    918.0,
+                    1435.0
+                ],
+                [
+                    322.0,
+                    1435.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "In respect of ministers in the House of Commons, departments bear his only the cost of the additional ministerial remuneration. The salary for their services as an MP £91,346 (from 1 April 2024) $ ^{39} $ and various allowances to which they are entitled are borne centrally.",
+            "block_bbox": [
+                317,
+                1453,
+                1235,
+                1822
+            ],
+            "block_id": 5,
+            "block_order": 4,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    1453.0
+                ],
+                [
+                    1235.0,
+                    1453.0
+                ],
+                [
+                    1235.0,
+                    1822.0
+                ],
+                [
+                    317.0,
+                    1822.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "However, the arrangement for ministers in the House of Lords is different in that they do not receive a salary but rather an additional remuneration, which cannot be quantified separately from their ministerial salaries. This total remuneration, as well as the allowances to which they are entitled, is paid by the department and is therefore shown in full in this report.",
+            "block_bbox": [
+                319,
+                1855,
+                1228,
+                2382
+            ],
+            "block_id": 6,
+            "block_order": 5,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    1855.0
+                ],
+                [
+                    1228.0,
+                    1855.0
+                ],
+                [
+                    1228.0,
+                    2382.0
+                ],
+                [
+                    319.0,
+                    2382.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Ministerial benefits in kind",
+            "block_bbox": [
+                322,
+                2427,
+                1172,
+                2493
+            ],
+            "block_id": 7,
+            "block_order": 6,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    322.0,
+                    2427.0
+                ],
+                [
+                    1172.0,
+                    2427.0
+                ],
+                [
+                    1172.0,
+                    2493.0
+                ],
+                [
+                    322.0,
+                    2493.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The monetary value of benefits in kind covers any benefits provided by the department and treated by HMRC as taxable. The Chancellor and Prime Minister have the use of their official residences at Downing Street. Expenses relating to its use, such as heating and lighting, are chargeable to tax under the terms of the Income Tax (Earnings and Pensions) Act 2003. The benefit in kind is capped at 10% of gross salary.",
+            "block_bbox": [
+                318,
+                2508,
+                1169,
+                2826
+            ],
+            "block_id": 8,
+            "block_order": 7,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    2508.0
+                ],
+                [
+                    1169.0,
+                    2508.0
+                ],
+                [
+                    1169.0,
+                    2826.0
+                ],
+                [
+                    318.0,
+                    2826.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "",
+            "block_bbox": [
+                1297,
+                1211,
+                2127,
+                1533
+            ],
+            "block_id": 9,
+            "block_order": 8,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    1297.0,
+                    1211.0
+                ],
+                [
+                    2127.0,
+                    1211.0
+                ],
+                [
+                    2127.0,
+                    1533.0
+                ],
+                [
+                    1297.0,
+                    1533.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Ministerial pensions",
+            "block_bbox": [
+                1300,
+                1577,
+                1942,
+                1644
+            ],
+            "block_id": 10,
+            "block_order": 9,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    1300.0,
+                    1577.0
+                ],
+                [
+                    1942.0,
+                    1577.0
+                ],
+                [
+                    1942.0,
+                    1644.0
+                ],
+                [
+                    1300.0,
+                    1644.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Pension benefits for ministers are provided by the Parliamentary Contributory Pension Fund (PCPF). The scheme is made under statute and the rules are set out within the Ministerial Pension Scheme 2015.",
+            "block_bbox": [
+                1297,
+                1659,
+                2068,
+                1974
+            ],
+            "block_id": 11,
+            "block_order": 10,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    1297.0,
+                    1659.0
+                ],
+                [
+                    2068.0,
+                    1659.0
+                ],
+                [
+                    2068.0,
+                    1974.0
+                ],
+                [
+                    1297.0,
+                    1974.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Those ministers who are Members of Parliament may also accrue an MPs' pension under the PCPF (details of which are not included in this report).",
+            "block_bbox": [
+                1297,
+                2011,
+                2204,
+                2227
+            ],
+            "block_id": 12,
+            "block_order": 11,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    1297.0,
+                    2011.0
+                ],
+                [
+                    2204.0,
+                    2011.0
+                ],
+                [
+                    2204.0,
+                    2227.0
+                ],
+                [
+                    1297.0,
+                    2227.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Benefits for ministers are payable from State Pension age under the 2015 scheme. Pensions are re-valued annually in line with Pensions Increase legislation both before and after retirement. The contribution rate from May 2015 is 11.1% and the accrual rate is 1.775% of pensionable earnings.",
+            "block_bbox": [
+                1296,
+                2260,
+                2189,
+                2686
+            ],
+            "block_id": 13,
+            "block_order": 12,
+            "group_id": 13,
+            "block_polygon_points": [
+                [
+                    1296.0,
+                    2260.0
+                ],
+                [
+                    2189.0,
+                    2260.0
+                ],
+                [
+                    2189.0,
+                    2686.0
+                ],
+                [
+                    1296.0,
+                    2686.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "37 Fees are presented in £5,000 bands. Benefits in kind are presented to the nearest £100.",
+            "block_bbox": [
+                319,
+                2942,
+                1756,
+                2985
+            ],
+            "block_id": 14,
+            "block_order": null,
+            "group_id": 14,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    2942.0
+                ],
+                [
+                    1756.0,
+                    2942.0
+                ],
+                [
+                    1756.0,
+                    2985.0
+                ],
+                [
+                    319.0,
+                    2985.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "38 Gay Huey Evans CBE was overpaid for the period from the 1 January to 31 March and this is reflected in the above disclosure. She repaid this after the year-end on the 13 May 2025.",
+            "block_bbox": [
+                323,
+                2983,
+                2158,
+                3055
+            ],
+            "block_id": 15,
+            "block_order": null,
+            "group_id": 15,
+            "block_polygon_points": [
+                [
+                    323.0,
+                    2983.0
+                ],
+                [
+                    2158.0,
+                    2983.0
+                ],
+                [
+                    2158.0,
+                    3055.0
+                ],
+                [
+                    323.0,
+                    3055.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "39 https://assets.ctfassets.net/nc7hlcs4q6ic/2p6wlkGWOFSxNLGMtaKCVP/57e9f583e6e5a9ca805eb25a23a08e0a/ Supporting_Democracy_MPs_pay_report_2024_IPSA.pdf.",
+            "block_bbox": [
+                320,
+                3059,
+                2113,
+                3134
+            ],
+            "block_id": 16,
+            "block_order": null,
+            "group_id": 16,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    3059.0
+                ],
+                [
+                    2113.0,
+                    3059.0
+                ],
+                [
+                    2113.0,
+                    3134.0
+                ],
+                [
+                    320.0,
+                    3134.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                1451,
+                3205,
+                2226,
+                3246
+            ],
+            "block_id": 17,
+            "block_order": null,
+            "group_id": 17,
+            "block_polygon_points": [
+                [
+                    1451.0,
+                    3205.0
+                ],
+                [
+                    2226.0,
+                    3205.0
+                ],
+                [
+                    2226.0,
+                    3246.0
+                ],
+                [
+                    1451.0,
+                    3246.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "89",
+            "block_bbox": [
+                2278,
+                3206,
+                2326,
+                3246
+            ],
+            "block_id": 18,
+            "block_order": null,
+            "group_id": 18,
+            "block_polygon_points": [
+                [
+                    2278.0,
+                    3206.0
+                ],
+                [
+                    2326.0,
+                    3206.0
+                ],
+                [
+                    2326.0,
+                    3246.0
+                ],
+                [
+                    2278.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.8164697885513306,
+                "coordinate": [
+                    1793,
+                    48,
+                    2168,
+                    90
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1793.0,
+                        48.0
+                    ],
+                    [
+                        2168.0,
+                        48.0
+                    ],
+                    [
+                        2168.0,
+                        90.0
+                    ],
+                    [
+                        1793.0,
+                        90.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.5529373288154602,
+                "coordinate": [
+                    322,
+                    155,
+                    2017,
+                    301
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        322.0,
+                        155.0
+                    ],
+                    [
+                        2017.0,
+                        155.0
+                    ],
+                    [
+                        2017.0,
+                        301.0
+                    ],
+                    [
+                        322.0,
+                        301.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9748436808586121,
+                "coordinate": [
+                    323,
+                    318,
+                    2225,
+                    1164
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        323.0,
+                        318.0
+                    ],
+                    [
+                        2225.0,
+                        318.0
+                    ],
+                    [
+                        2225.0,
+                        1164.0
+                    ],
+                    [
+                        323.0,
+                        1164.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8913121819496155,
+                "coordinate": [
+                    319,
+                    1211,
+                    1220,
+                    1322
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        319.0,
+                        1211.0
+                    ],
+                    [
+                        1220.0,
+                        1211.0
+                    ],
+                    [
+                        1220.0,
+                        1322.0
+                    ],
+                    [
+                        319.0,
+                        1322.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8766701817512512,
+                "coordinate": [
+                    322,
+                    1368,
+                    918,
+                    1435
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        322.0,
+                        1368.0
+                    ],
+                    [
+                        918.0,
+                        1368.0
+                    ],
+                    [
+                        918.0,
+                        1435.0
+                    ],
+                    [
+                        322.0,
+                        1435.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9498059153556824,
+                "coordinate": [
+                    317,
+                    1453,
+                    1235,
+                    1822
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        317.0,
+                        1453.0
+                    ],
+                    [
+                        1235.0,
+                        1453.0
+                    ],
+                    [
+                        1235.0,
+                        1822.0
+                    ],
+                    [
+                        317.0,
+                        1822.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9591875076293945,
+                "coordinate": [
+                    319,
+                    1855,
+                    1228,
+                    2382
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        319.0,
+                        1855.0
+                    ],
+                    [
+                        1228.0,
+                        1855.0
+                    ],
+                    [
+                        1228.0,
+                        2382.0
+                    ],
+                    [
+                        319.0,
+                        2382.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8769080638885498,
+                "coordinate": [
+                    322,
+                    2427,
+                    1172,
+                    2493
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        322.0,
+                        2427.0
+                    ],
+                    [
+                        1172.0,
+                        2427.0
+                    ],
+                    [
+                        1172.0,
+                        2493.0
+                    ],
+                    [
+                        322.0,
+                        2493.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9447648525238037,
+                "coordinate": [
+                    318,
+                    2508,
+                    1169,
+                    2826
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        318.0,
+                        2508.0
+                    ],
+                    [
+                        1169.0,
+                        2508.0
+                    ],
+                    [
+                        1169.0,
+                        2826.0
+                    ],
+                    [
+                        318.0,
+                        2826.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9533243775367737,
+                "coordinate": [
+                    1297,
+                    1211,
+                    2127,
+                    1533
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        1297.0,
+                        1211.0
+                    ],
+                    [
+                        2127.0,
+                        1211.0
+                    ],
+                    [
+                        2127.0,
+                        1533.0
+                    ],
+                    [
+                        1297.0,
+                        1533.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8719696402549744,
+                "coordinate": [
+                    1300,
+                    1577,
+                    1942,
+                    1644
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        1300.0,
+                        1577.0
+                    ],
+                    [
+                        1942.0,
+                        1577.0
+                    ],
+                    [
+                        1942.0,
+                        1644.0
+                    ],
+                    [
+                        1300.0,
+                        1644.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9471167325973511,
+                "coordinate": [
+                    1297,
+                    1659,
+                    2068,
+                    1974
+                ],
+                "order": 10,
+                "polygon_points": [
+                    [
+                        1297.0,
+                        1659.0
+                    ],
+                    [
+                        2068.0,
+                        1659.0
+                    ],
+                    [
+                        2068.0,
+                        1974.0
+                    ],
+                    [
+                        1297.0,
+                        1974.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9404482841491699,
+                "coordinate": [
+                    1297,
+                    2011,
+                    2204,
+                    2227
+                ],
+                "order": 11,
+                "polygon_points": [
+                    [
+                        1297.0,
+                        2011.0
+                    ],
+                    [
+                        2204.0,
+                        2011.0
+                    ],
+                    [
+                        2204.0,
+                        2227.0
+                    ],
+                    [
+                        1297.0,
+                        2227.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9562965035438538,
+                "coordinate": [
+                    1296,
+                    2260,
+                    2189,
+                    2686
+                ],
+                "order": 12,
+                "polygon_points": [
+                    [
+                        1296.0,
+                        2260.0
+                    ],
+                    [
+                        2189.0,
+                        2260.0
+                    ],
+                    [
+                        2189.0,
+                        2686.0
+                    ],
+                    [
+                        1296.0,
+                        2686.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.6985732913017273,
+                "coordinate": [
+                    319,
+                    2942,
+                    1756,
+                    2985
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        319.0,
+                        2942.0
+                    ],
+                    [
+                        1756.0,
+                        2942.0
+                    ],
+                    [
+                        1756.0,
+                        2985.0
+                    ],
+                    [
+                        319.0,
+                        2985.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.7376600503921509,
+                "coordinate": [
+                    323,
+                    2983,
+                    2158,
+                    3055
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        323.0,
+                        2983.0
+                    ],
+                    [
+                        2158.0,
+                        2983.0
+                    ],
+                    [
+                        2158.0,
+                        3055.0
+                    ],
+                    [
+                        323.0,
+                        3055.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.5882509350776672,
+                "coordinate": [
+                    320,
+                    3059,
+                    2113,
+                    3134
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        320.0,
+                        3059.0
+                    ],
+                    [
+                        2113.0,
+                        3059.0
+                    ],
+                    [
+                        2113.0,
+                        3134.0
+                    ],
+                    [
+                        320.0,
+                        3134.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.38609424233436584,
+                "coordinate": [
+                    321,
+                    3095,
+                    1236,
+                    3137
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        321.0,
+                        3095.0
+                    ],
+                    [
+                        1236.0,
+                        3095.0
+                    ],
+                    [
+                        1236.0,
+                        3137.0
+                    ],
+                    [
+                        321.0,
+                        3137.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8378925323486328,
+                "coordinate": [
+                    1451,
+                    3205,
+                    2226,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1451.0,
+                        3205.0
+                    ],
+                    [
+                        2226.0,
+                        3205.0
+                    ],
+                    [
+                        2226.0,
+                        3246.0
+                    ],
+                    [
+                        1451.0,
+                        3246.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6917360424995422,
+                "coordinate": [
+                    2278,
+                    3206,
+                    2326,
+                    3246
+                ],
+                "order": 13,
+                "polygon_points": [
+                    [
+                        2278.0,
+                        3206.0
+                    ],
+                    [
+                        2326.0,
+                        3206.0
+                    ],
+                    [
+                        2326.0,
+                        3246.0
+                    ],
+                    [
+                        2278.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

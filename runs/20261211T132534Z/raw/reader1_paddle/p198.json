@@ -1,0 +1,1438 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p198.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "Financial Statements",
+            "block_bbox": [
+                1793,
+                47,
+                2154,
+                90
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    1793.0,
+                    47.0
+                ],
+                [
+                    2154.0,
+                    47.0
+                ],
+                [
+                    2154.0,
+                    90.0
+                ],
+                [
+                    1793.0,
+                    90.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "17.2 Core Treasury and Agencies",
+            "block_bbox": [
+                321,
+                158,
+                1364,
+                225
+            ],
+            "block_id": 1,
+            "block_order": 1,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    158.0
+                ],
+                [
+                    1364.0,
+                    158.0
+                ],
+                [
+                    1364.0,
+                    225.0
+                ],
+                [
+                    321.0,
+                    225.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Financial Risks",
+            "block_bbox": [
+                324,
+                242,
+                716,
+                301
+            ],
+            "block_id": 2,
+            "block_order": 2,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    324.0,
+                    242.0
+                ],
+                [
+                    716.0,
+                    242.0
+                ],
+                [
+                    716.0,
+                    301.0
+                ],
+                [
+                    324.0,
+                    301.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Risk disclosure relating to transactions within HM Treasury core department and agencies are included within relevant notes:",
+            "block_bbox": [
+                318,
+                316,
+                2053,
+                423
+            ],
+            "block_id": 3,
+            "block_order": 3,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    316.0
+                ],
+                [
+                    2053.0,
+                    316.0
+                ],
+                [
+                    2053.0,
+                    423.0
+                ],
+                [
+                    318.0,
+                    423.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Note 11 – Equity Investments",
+            "block_bbox": [
+                323,
+                462,
+                972,
+                515
+            ],
+            "block_id": 4,
+            "block_order": 4,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    323.0,
+                    462.0
+                ],
+                [
+                    972.0,
+                    462.0
+                ],
+                [
+                    972.0,
+                    515.0
+                ],
+                [
+                    323.0,
+                    515.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Note 13 – Derivatives",
+            "block_bbox": [
+                323,
+                516,
+                797,
+                564
+            ],
+            "block_id": 5,
+            "block_order": 5,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    323.0,
+                    516.0
+                ],
+                [
+                    797.0,
+                    516.0
+                ],
+                [
+                    797.0,
+                    564.0
+                ],
+                [
+                    323.0,
+                    564.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Note 15 – EU Financial Settlement",
+            "block_bbox": [
+                324,
+                565,
+                1080,
+                617
+            ],
+            "block_id": 6,
+            "block_order": 6,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    324.0,
+                    565.0
+                ],
+                [
+                    1080.0,
+                    565.0
+                ],
+                [
+                    1080.0,
+                    617.0
+                ],
+                [
+                    324.0,
+                    617.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Note 16 – Financial guarantees",
+            "block_bbox": [
+                324,
+                618,
+                1013,
+                669
+            ],
+            "block_id": 7,
+            "block_order": 7,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    324.0,
+                    618.0
+                ],
+                [
+                    1013.0,
+                    618.0
+                ],
+                [
+                    1013.0,
+                    669.0
+                ],
+                [
+                    324.0,
+                    669.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Note 22 – Commitments",
+            "block_bbox": [
+                324,
+                671,
+                881,
+                723
+            ],
+            "block_id": 8,
+            "block_order": 8,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    324.0,
+                    671.0
+                ],
+                [
+                    881.0,
+                    671.0
+                ],
+                [
+                    881.0,
+                    723.0
+                ],
+                [
+                    324.0,
+                    723.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Insurance risk",
+            "block_bbox": [
+                323,
+                770,
+                696,
+                824
+            ],
+            "block_id": 9,
+            "block_order": 9,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    323.0,
+                    770.0
+                ],
+                [
+                    696.0,
+                    770.0
+                ],
+                [
+                    696.0,
+                    824.0
+                ],
+                [
+                    323.0,
+                    824.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Insurance risk is a pre-existing risk transferred from the policyholder to the insurer.",
+            "block_bbox": [
+                319,
+                842,
+                2100,
+                898
+            ],
+            "block_id": 10,
+            "block_order": 10,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    842.0
+                ],
+                [
+                    2100.0,
+                    842.0
+                ],
+                [
+                    2100.0,
+                    898.0
+                ],
+                [
+                    319.0,
+                    898.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "HM Treasury has a retrocession agreement in place with Pool Reinsurance Company Ltd (Pool Re), to provide funds if they didn't have sufficient funds to service an insurance claim. HM Treasury has not made any payments under the retrocession agreements to date.",
+            "block_bbox": [
+                320,
+                934,
+                2225,
+                1146
+            ],
+            "block_id": 11,
+            "block_order": 11,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    934.0
+                ],
+                [
+                    2225.0,
+                    934.0
+                ],
+                [
+                    2225.0,
+                    1146.0
+                ],
+                [
+                    320.0,
+                    1146.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The insurance risk associated with the retrocession agreements is considered very remote for three reasons: Firstly, Pool Re has not received a claim since 2017 and the claim was under £1m. Secondly, Pool Re has £7.3bn worth of funds, which are largely invested in high quality corporate and government bonds and a diversified portfolio of equities. Thirdly, Pool Re had a commercial retrocession agreement providing an additional £1.8bn worth of cover at the year end, which would be used before HM Treasury would provide any funds. Details of Pool Re's investments and commercial agreements can be found in the Insurance risk – Pool Re section of Note 17.3 and in Pool Re's 2024-25 annual report.",
+            "block_bbox": [
+                316,
+                1186,
+                2145,
+                1658
+            ],
+            "block_id": 12,
+            "block_order": 12,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    316.0,
+                    1186.0
+                ],
+                [
+                    2145.0,
+                    1186.0
+                ],
+                [
+                    2145.0,
+                    1658.0
+                ],
+                [
+                    316.0,
+                    1658.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Despite the risk being very remote, the retrocession agreement exposes HM Treasury to the possibility of funding very large losses incurred by Pool Re following a major terrorist event. While no payments have been required to date, rare but catastrophic scenarios, remain a real possibility. Such events have the potential to incur losses running into billions of pounds for Pool Re, which if they exceed Pool Re's available reserves, could lead to a multi-billion pound claim being made to HM Treasury. HM Treasury does not hold any investments to fund claims under the retrocession agreement and is funded for any potential payments through the Consolidated Fund via the Supply process as set out in the Reinsurance (Acts of Terrorism) Act 1993.",
+            "block_bbox": [
+                319,
+                1695,
+                2226,
+                2168
+            ],
+            "block_id": 13,
+            "block_order": 13,
+            "group_id": 13,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    1695.0
+                ],
+                [
+                    2226.0,
+                    1695.0
+                ],
+                [
+                    2226.0,
+                    2168.0
+                ],
+                [
+                    319.0,
+                    2168.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "17.3 Group",
+            "block_bbox": [
+                322,
+                2215,
+                688,
+                2283
+            ],
+            "block_id": 14,
+            "block_order": 14,
+            "group_id": 14,
+            "block_polygon_points": [
+                [
+                    322.0,
+                    2215.0
+                ],
+                [
+                    688.0,
+                    2215.0
+                ],
+                [
+                    688.0,
+                    2283.0
+                ],
+                [
+                    322.0,
+                    2283.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "This section focuses on the risks that are associated with Pool Re, NWF and the credit risk for the remainder of the HM Treasury Group, which are not covered in other notes to the accounts.",
+            "block_bbox": [
+                318,
+                2295,
+                2167,
+                2454
+            ],
+            "block_id": 15,
+            "block_order": 15,
+            "group_id": 15,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    2295.0
+                ],
+                [
+                    2167.0,
+                    2295.0
+                ],
+                [
+                    2167.0,
+                    2454.0
+                ],
+                [
+                    318.0,
+                    2454.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "In addition to the below, the following note discusses risks arising from entities consolidated only at Group level: Note 16 – Financial guarantees.",
+            "block_bbox": [
+                317,
+                2493,
+                2022,
+                2604
+            ],
+            "block_id": 16,
+            "block_order": 16,
+            "group_id": 16,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    2493.0
+                ],
+                [
+                    2022.0,
+                    2493.0
+                ],
+                [
+                    2022.0,
+                    2604.0
+                ],
+                [
+                    317.0,
+                    2604.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Pool Re financial risks",
+            "block_bbox": [
+                322,
+                2645,
+                899,
+                2702
+            ],
+            "block_id": 17,
+            "block_order": 17,
+            "group_id": 17,
+            "block_polygon_points": [
+                [
+                    322.0,
+                    2645.0
+                ],
+                [
+                    899.0,
+                    2645.0
+                ],
+                [
+                    899.0,
+                    2702.0
+                ],
+                [
+                    322.0,
+                    2702.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Further information on the below financial risks of Pool Re are published in  $ \\underline{\\text{Pool Re's annual report}} $.",
+            "block_bbox": [
+                319,
+                2718,
+                2156,
+                2825
+            ],
+            "block_id": 18,
+            "block_order": 18,
+            "group_id": 18,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    2718.0
+                ],
+                [
+                    2156.0,
+                    2718.0
+                ],
+                [
+                    2156.0,
+                    2825.0
+                ],
+                [
+                    319.0,
+                    2825.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Insurance risk - Pool Re",
+            "block_bbox": [
+                322,
+                2865,
+                854,
+                2917
+            ],
+            "block_id": 19,
+            "block_order": 19,
+            "group_id": 19,
+            "block_polygon_points": [
+                [
+                    322.0,
+                    2865.0
+                ],
+                [
+                    854.0,
+                    2865.0
+                ],
+                [
+                    854.0,
+                    2917.0
+                ],
+                [
+                    322.0,
+                    2917.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Under the Prudential Regulation Authority capital regime, Pool Re has a capital resource requirement set equal to zero, due to the existence of support from HM Treasury via the Retrocession Agreement, which guarantees the funding of losses from claims.",
+            "block_bbox": [
+                318,
+                2932,
+                2223,
+                3093
+            ],
+            "block_id": 20,
+            "block_order": 20,
+            "group_id": 20,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    2932.0
+                ],
+                [
+                    2223.0,
+                    2932.0
+                ],
+                [
+                    2223.0,
+                    3093.0
+                ],
+                [
+                    318.0,
+                    3093.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                1450,
+                3205,
+                2226,
+                3246
+            ],
+            "block_id": 21,
+            "block_order": null,
+            "group_id": 21,
+            "block_polygon_points": [
+                [
+                    1450.0,
+                    3205.0
+                ],
+                [
+                    2226.0,
+                    3205.0
+                ],
+                [
+                    2226.0,
+                    3246.0
+                ],
+                [
+                    1450.0,
+                    3246.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "197",
+            "block_bbox": [
+                2275,
+                3204,
+                2331,
+                3244
+            ],
+            "block_id": 22,
+            "block_order": null,
+            "group_id": 22,
+            "block_polygon_points": [
+                [
+                    2275.0,
+                    3204.0
+                ],
+                [
+                    2331.0,
+                    3204.0
+                ],
+                [
+                    2331.0,
+                    3244.0
+                ],
+                [
+                    2275.0,
+                    3244.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.8277498483657837,
+                "coordinate": [
+                    1793,
+                    47,
+                    2154,
+                    90
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1793.0,
+                        47.0
+                    ],
+                    [
+                        2154.0,
+                        47.0
+                    ],
+                    [
+                        2154.0,
+                        90.0
+                    ],
+                    [
+                        1793.0,
+                        90.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8968281745910645,
+                "coordinate": [
+                    321,
+                    158,
+                    1364,
+                    225
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        321.0,
+                        158.0
+                    ],
+                    [
+                        1364.0,
+                        158.0
+                    ],
+                    [
+                        1364.0,
+                        225.0
+                    ],
+                    [
+                        321.0,
+                        225.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8904327154159546,
+                "coordinate": [
+                    324,
+                    242,
+                    716,
+                    301
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        324.0,
+                        242.0
+                    ],
+                    [
+                        716.0,
+                        242.0
+                    ],
+                    [
+                        716.0,
+                        301.0
+                    ],
+                    [
+                        324.0,
+                        301.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9190601110458374,
+                "coordinate": [
+                    318,
+                    316,
+                    2053,
+                    423
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        318.0,
+                        316.0
+                    ],
+                    [
+                        2053.0,
+                        316.0
+                    ],
+                    [
+                        2053.0,
+                        423.0
+                    ],
+                    [
+                        318.0,
+                        423.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.812926173210144,
+                "coordinate": [
+                    323,
+                    462,
+                    972,
+                    515
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        323.0,
+                        462.0
+                    ],
+                    [
+                        972.0,
+                        462.0
+                    ],
+                    [
+                        972.0,
+                        515.0
+                    ],
+                    [
+                        323.0,
+                        515.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8229036331176758,
+                "coordinate": [
+                    323,
+                    516,
+                    797,
+                    564
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        323.0,
+                        516.0
+                    ],
+                    [
+                        797.0,
+                        516.0
+                    ],
+                    [
+                        797.0,
+                        564.0
+                    ],
+                    [
+                        323.0,
+                        564.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8242532014846802,
+                "coordinate": [
+                    324,
+                    565,
+                    1080,
+                    617
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        324.0,
+                        565.0
+                    ],
+                    [
+                        1080.0,
+                        565.0
+                    ],
+                    [
+                        1080.0,
+                        617.0
+                    ],
+                    [
+                        324.0,
+                        617.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8251661658287048,
+                "coordinate": [
+                    324,
+                    618,
+                    1013,
+                    669
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        324.0,
+                        618.0
+                    ],
+                    [
+                        1013.0,
+                        618.0
+                    ],
+                    [
+                        1013.0,
+                        669.0
+                    ],
+                    [
+                        324.0,
+                        669.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8163429498672485,
+                "coordinate": [
+                    324,
+                    671,
+                    881,
+                    723
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        324.0,
+                        671.0
+                    ],
+                    [
+                        881.0,
+                        671.0
+                    ],
+                    [
+                        881.0,
+                        723.0
+                    ],
+                    [
+                        324.0,
+                        723.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8725698590278625,
+                "coordinate": [
+                    323,
+                    770,
+                    696,
+                    824
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        323.0,
+                        770.0
+                    ],
+                    [
+                        696.0,
+                        770.0
+                    ],
+                    [
+                        696.0,
+                        824.0
+                    ],
+                    [
+                        323.0,
+                        824.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8554263710975647,
+                "coordinate": [
+                    319,
+                    842,
+                    2100,
+                    898
+                ],
+                "order": 10,
+                "polygon_points": [
+                    [
+                        319.0,
+                        842.0
+                    ],
+                    [
+                        2100.0,
+                        842.0
+                    ],
+                    [
+                        2100.0,
+                        898.0
+                    ],
+                    [
+                        319.0,
+                        898.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9481219053268433,
+                "coordinate": [
+                    320,
+                    934,
+                    2225,
+                    1146
+                ],
+                "order": 11,
+                "polygon_points": [
+                    [
+                        320.0,
+                        934.0
+                    ],
+                    [
+                        2225.0,
+                        934.0
+                    ],
+                    [
+                        2225.0,
+                        1146.0
+                    ],
+                    [
+                        320.0,
+                        1146.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9634580612182617,
+                "coordinate": [
+                    316,
+                    1186,
+                    2145,
+                    1658
+                ],
+                "order": 12,
+                "polygon_points": [
+                    [
+                        316.0,
+                        1186.0
+                    ],
+                    [
+                        2145.0,
+                        1186.0
+                    ],
+                    [
+                        2145.0,
+                        1658.0
+                    ],
+                    [
+                        316.0,
+                        1658.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.96525639295578,
+                "coordinate": [
+                    319,
+                    1695,
+                    2226,
+                    2168
+                ],
+                "order": 13,
+                "polygon_points": [
+                    [
+                        319.0,
+                        1695.0
+                    ],
+                    [
+                        2226.0,
+                        1695.0
+                    ],
+                    [
+                        2226.0,
+                        2168.0
+                    ],
+                    [
+                        319.0,
+                        2168.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8809935450553894,
+                "coordinate": [
+                    322,
+                    2215,
+                    688,
+                    2283
+                ],
+                "order": 14,
+                "polygon_points": [
+                    [
+                        322.0,
+                        2215.0
+                    ],
+                    [
+                        688.0,
+                        2215.0
+                    ],
+                    [
+                        688.0,
+                        2283.0
+                    ],
+                    [
+                        322.0,
+                        2283.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9436872601509094,
+                "coordinate": [
+                    318,
+                    2295,
+                    2167,
+                    2454
+                ],
+                "order": 15,
+                "polygon_points": [
+                    [
+                        318.0,
+                        2295.0
+                    ],
+                    [
+                        2167.0,
+                        2295.0
+                    ],
+                    [
+                        2167.0,
+                        2454.0
+                    ],
+                    [
+                        318.0,
+                        2454.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9327823519706726,
+                "coordinate": [
+                    317,
+                    2493,
+                    2022,
+                    2604
+                ],
+                "order": 16,
+                "polygon_points": [
+                    [
+                        317.0,
+                        2493.0
+                    ],
+                    [
+                        2022.0,
+                        2493.0
+                    ],
+                    [
+                        2022.0,
+                        2604.0
+                    ],
+                    [
+                        317.0,
+                        2604.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8861827850341797,
+                "coordinate": [
+                    322,
+                    2645,
+                    899,
+                    2702
+                ],
+                "order": 17,
+                "polygon_points": [
+                    [
+                        322.0,
+                        2645.0
+                    ],
+                    [
+                        899.0,
+                        2645.0
+                    ],
+                    [
+                        899.0,
+                        2702.0
+                    ],
+                    [
+                        322.0,
+                        2702.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9248592257499695,
+                "coordinate": [
+                    319,
+                    2718,
+                    2156,
+                    2825
+                ],
+                "order": 18,
+                "polygon_points": [
+                    [
+                        319.0,
+                        2718.0
+                    ],
+                    [
+                        2156.0,
+                        2718.0
+                    ],
+                    [
+                        2156.0,
+                        2825.0
+                    ],
+                    [
+                        319.0,
+                        2825.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8524040579795837,
+                "coordinate": [
+                    322,
+                    2865,
+                    854,
+                    2917
+                ],
+                "order": 19,
+                "polygon_points": [
+                    [
+                        322.0,
+                        2865.0
+                    ],
+                    [
+                        854.0,
+                        2865.0
+                    ],
+                    [
+                        854.0,
+                        2917.0
+                    ],
+                    [
+                        322.0,
+                        2917.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9413521885871887,
+                "coordinate": [
+                    318,
+                    2932,
+                    2223,
+                    3093
+                ],
+                "order": 20,
+                "polygon_points": [
+                    [
+                        318.0,
+                        2932.0
+                    ],
+                    [
+                        2223.0,
+                        2932.0
+                    ],
+                    [
+                        2223.0,
+                        3093.0
+                    ],
+                    [
+                        318.0,
+                        3093.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8386080265045166,
+                "coordinate": [
+                    1450,
+                    3205,
+                    2226,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1450.0,
+                        3205.0
+                    ],
+                    [
+                        2226.0,
+                        3205.0
+                    ],
+                    [
+                        2226.0,
+                        3246.0
+                    ],
+                    [
+                        1450.0,
+                        3246.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6988644599914551,
+                "coordinate": [
+                    2275,
+                    3204,
+                    2331,
+                    3244
+                ],
+                "order": 21,
+                "polygon_points": [
+                    [
+                        2275.0,
+                        3204.0
+                    ],
+                    [
+                        2331.0,
+                        3204.0
+                    ],
+                    [
+                        2331.0,
+                        3244.0
+                    ],
+                    [
+                        2275.0,
+                        3244.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

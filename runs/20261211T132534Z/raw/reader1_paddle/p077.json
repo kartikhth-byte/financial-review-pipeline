@@ -1,0 +1,949 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p077.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "doc_title",
+            "block_content": "Principal Accounting Officer's (PAO) report $ ^{23} $\nDelegation",
+            "block_bbox": [
+                320,
+                145,
+                1984,
+                324
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    145.0
+                ],
+                [
+                    1984.0,
+                    145.0
+                ],
+                [
+                    1984.0,
+                    324.0
+                ],
+                [
+                    320.0,
+                    324.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "As the department's Permanent Secretary I am the PAO for the department. I have delegated responsibility to each Director for the delivery of policy and management of risk within their respective groups. Directors are also responsible for ensuring that any policy or operational risks within their groups are communicated across the, supporting the active management of cross-cutting risks facing HM Treasury.",
+            "block_bbox": [
+                319,
+                338,
+                1246,
+                867
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    338.0
+                ],
+                [
+                    1246.0,
+                    338.0
+                ],
+                [
+                    1246.0,
+                    867.0
+                ],
+                [
+                    319.0,
+                    867.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Assurances",
+            "block_bbox": [
+                320,
+                915,
+                699,
+                972
+            ],
+            "block_id": 2,
+            "block_order": 3,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    915.0
+                ],
+                [
+                    699.0,
+                    915.0
+                ],
+                [
+                    699.0,
+                    972.0
+                ],
+                [
+                    320.0,
+                    972.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "During the year, the department benefited from several sources of independent assurance, including the work of the NEDs, internal and external audit, the Head of the Treasury Legal Advisers (Government Legal Department) and other bodies such as the Office of the Civil Service Commissioners.",
+            "block_bbox": [
+                319,
+                990,
+                1236,
+                1412
+            ],
+            "block_id": 3,
+            "block_order": 4,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    990.0
+                ],
+                [
+                    1236.0,
+                    990.0
+                ],
+                [
+                    1236.0,
+                    1412.0
+                ],
+                [
+                    319.0,
+                    1412.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The Group Chief Internal Auditor has provided assurance to me (as outlined in his report on page 77) and to the ARC throughout the period. In turn the ARC has challenged and endorsed the Government Internal Audit Agency's work programme throughout the year, including monitoring the implementation of key internal audit actions by management to ensure they were delivered.\nThe Group Annual Accounts are audited by the Comptroller and Auditor General under the requirements of the Government Resources and Accounts Act 2000. His Certificate and Report is set out from page 125. The cost of the external audit is disclosed in Note 25 – Auditor's Remuneration of the financial statements.",
+            "block_bbox": [
+                319,
+                1446,
+                1200,
+                2024
+            ],
+            "block_id": 4,
+            "block_order": 5,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    1446.0
+                ],
+                [
+                    1200.0,
+                    1446.0
+                ],
+                [
+                    1200.0,
+                    2024.0
+                ],
+                [
+                    319.0,
+                    2024.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "",
+            "block_bbox": [
+                1296,
+                337,
+                2216,
+                756
+            ],
+            "block_id": 5,
+            "block_order": 6,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    1296.0,
+                    337.0
+                ],
+                [
+                    2216.0,
+                    337.0
+                ],
+                [
+                    2216.0,
+                    756.0
+                ],
+                [
+                    1296.0,
+                    756.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Other internal HM Treasury Group assurances have been provided by:",
+            "block_bbox": [
+                1299,
+                794,
+                2070,
+                904
+            ],
+            "block_id": 6,
+            "block_order": 7,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    1299.0,
+                    794.0
+                ],
+                [
+                    2070.0,
+                    794.0
+                ],
+                [
+                    2070.0,
+                    904.0
+                ],
+                [
+                    1299.0,
+                    904.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "- HM Treasury ALBs including; UK Debt Management Office, Government Internal Audit Agency, UK Asset Resolution Ltd, Pool Reinsurance Company Ltd, the Royal Household, Reclaim Fund Ltd, UK Government Investments Ltd, and National Wealth Fund Limited,",
+            "block_bbox": [
+                1304,
+                941,
+                2192,
+                1359
+            ],
+            "block_id": 7,
+            "block_order": 8,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    1304.0,
+                    941.0
+                ],
+                [
+                    2192.0,
+                    941.0
+                ],
+                [
+                    2192.0,
+                    1359.0
+                ],
+                [
+                    1304.0,
+                    1359.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "- HM Treasury's Executive Management Board,",
+            "block_bbox": [
+                1306,
+                1378,
+                2199,
+                1485
+            ],
+            "block_id": 8,
+            "block_order": 9,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    1306.0,
+                    1378.0
+                ],
+                [
+                    2199.0,
+                    1378.0
+                ],
+                [
+                    2199.0,
+                    1485.0
+                ],
+                [
+                    1306.0,
+                    1485.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "the Group Finance Director, and",
+            "block_bbox": [
+                1306,
+                1502,
+                2067,
+                1561
+            ],
+            "block_id": 9,
+            "block_order": 10,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    1306.0,
+                    1502.0
+                ],
+                [
+                    2067.0,
+                    1502.0
+                ],
+                [
+                    2067.0,
+                    1561.0
+                ],
+                [
+                    1306.0,
+                    1561.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The Director of Analysis and Economic Director has confirmed that an appropriate quality assurance framework is in place for business-critical models. In addition, following the Government Internal Audit Agency's (GIAA) identification of areas of improvement, we are actively working to strengthen the framework and its application across the department.",
+            "block_bbox": [
+                1304,
+                1576,
+                2179,
+                2153
+            ],
+            "block_id": 10,
+            "block_order": 11,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    1304.0,
+                    1576.0
+                ],
+                [
+                    2179.0,
+                    1576.0
+                ],
+                [
+                    2179.0,
+                    2153.0
+                ],
+                [
+                    1304.0,
+                    2153.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "23 More detail on the control system is given in the Accounting Officer System Statement",
+            "block_bbox": [
+                319,
+                3093,
+                1752,
+                3137
+            ],
+            "block_id": 11,
+            "block_order": null,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    3093.0
+                ],
+                [
+                    1752.0,
+                    3093.0
+                ],
+                [
+                    1752.0,
+                    3137.0
+                ],
+                [
+                    319.0,
+                    3137.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "76",
+            "block_bbox": [
+                220,
+                3204,
+                271,
+                3245
+            ],
+            "block_id": 12,
+            "block_order": null,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    220.0,
+                    3204.0
+                ],
+                [
+                    271.0,
+                    3204.0
+                ],
+                [
+                    271.0,
+                    3245.0
+                ],
+                [
+                    220.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                326,
+                3205,
+                1102,
+                3247
+            ],
+            "block_id": 13,
+            "block_order": null,
+            "group_id": 13,
+            "block_polygon_points": [
+                [
+                    326.0,
+                    3205.0
+                ],
+                [
+                    1102.0,
+                    3205.0
+                ],
+                [
+                    1102.0,
+                    3247.0
+                ],
+                [
+                    326.0,
+                    3247.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 6,
+                "label": "doc_title",
+                "score": 0.6868723034858704,
+                "coordinate": [
+                    320,
+                    145,
+                    1984,
+                    324
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        320.0,
+                        145.0
+                    ],
+                    [
+                        1984.0,
+                        145.0
+                    ],
+                    [
+                        1984.0,
+                        324.0
+                    ],
+                    [
+                        320.0,
+                        324.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.3413459360599518,
+                "coordinate": [
+                    320,
+                    337,
+                    1250,
+                    598
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        320.0,
+                        337.0
+                    ],
+                    [
+                        1250.0,
+                        337.0
+                    ],
+                    [
+                        1250.0,
+                        598.0
+                    ],
+                    [
+                        320.0,
+                        598.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.754606306552887,
+                "coordinate": [
+                    319,
+                    338,
+                    1246,
+                    867
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        319.0,
+                        338.0
+                    ],
+                    [
+                        1246.0,
+                        338.0
+                    ],
+                    [
+                        1246.0,
+                        867.0
+                    ],
+                    [
+                        319.0,
+                        867.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.32575830817222595,
+                "coordinate": [
+                    320,
+                    598,
+                    1237,
+                    863
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        320.0,
+                        598.0
+                    ],
+                    [
+                        1237.0,
+                        598.0
+                    ],
+                    [
+                        1237.0,
+                        863.0
+                    ],
+                    [
+                        320.0,
+                        863.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.839518129825592,
+                "coordinate": [
+                    320,
+                    915,
+                    699,
+                    972
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        320.0,
+                        915.0
+                    ],
+                    [
+                        699.0,
+                        915.0
+                    ],
+                    [
+                        699.0,
+                        972.0
+                    ],
+                    [
+                        320.0,
+                        972.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9438221454620361,
+                "coordinate": [
+                    319,
+                    990,
+                    1236,
+                    1412
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        319.0,
+                        990.0
+                    ],
+                    [
+                        1236.0,
+                        990.0
+                    ],
+                    [
+                        1236.0,
+                        1412.0
+                    ],
+                    [
+                        319.0,
+                        1412.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9508512020111084,
+                "coordinate": [
+                    319,
+                    1446,
+                    1200,
+                    2024
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        319.0,
+                        1446.0
+                    ],
+                    [
+                        1200.0,
+                        1446.0
+                    ],
+                    [
+                        1200.0,
+                        2024.0
+                    ],
+                    [
+                        319.0,
+                        2024.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9439073204994202,
+                "coordinate": [
+                    1296,
+                    337,
+                    2216,
+                    756
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        1296.0,
+                        337.0
+                    ],
+                    [
+                        2216.0,
+                        337.0
+                    ],
+                    [
+                        2216.0,
+                        756.0
+                    ],
+                    [
+                        1296.0,
+                        756.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8900949358940125,
+                "coordinate": [
+                    1299,
+                    794,
+                    2070,
+                    904
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        1299.0,
+                        794.0
+                    ],
+                    [
+                        2070.0,
+                        794.0
+                    ],
+                    [
+                        2070.0,
+                        904.0
+                    ],
+                    [
+                        1299.0,
+                        904.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9424608945846558,
+                "coordinate": [
+                    1304,
+                    941,
+                    2192,
+                    1359
+                ],
+                "order": 10,
+                "polygon_points": [
+                    [
+                        1304.0,
+                        941.0
+                    ],
+                    [
+                        2192.0,
+                        941.0
+                    ],
+                    [
+                        2192.0,
+                        1359.0
+                    ],
+                    [
+                        1304.0,
+                        1359.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8882098197937012,
+                "coordinate": [
+                    1306,
+                    1378,
+                    2199,
+                    1485
+                ],
+                "order": 11,
+                "polygon_points": [
+                    [
+                        1306.0,
+                        1378.0
+                    ],
+                    [
+                        2199.0,
+                        1378.0
+                    ],
+                    [
+                        2199.0,
+                        1485.0
+                    ],
+                    [
+                        1306.0,
+                        1485.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8321264982223511,
+                "coordinate": [
+                    1306,
+                    1502,
+                    2067,
+                    1561
+                ],
+                "order": 12,
+                "polygon_points": [
+                    [
+                        1306.0,
+                        1502.0
+                    ],
+                    [
+                        2067.0,
+                        1502.0
+                    ],
+                    [
+                        2067.0,
+                        1561.0
+                    ],
+                    [
+                        1306.0,
+                        1561.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9495157599449158,
+                "coordinate": [
+                    1304,
+                    1576,
+                    2179,
+                    2153
+                ],
+                "order": 13,
+                "polygon_points": [
+                    [
+                        1304.0,
+                        1576.0
+                    ],
+                    [
+                        2179.0,
+                        1576.0
+                    ],
+                    [
+                        2179.0,
+                        2153.0
+                    ],
+                    [
+                        1304.0,
+                        2153.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.8588771820068359,
+                "coordinate": [
+                    319,
+                    3093,
+                    1752,
+                    3137
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        319.0,
+                        3093.0
+                    ],
+                    [
+                        1752.0,
+                        3093.0
+                    ],
+                    [
+                        1752.0,
+                        3137.0
+                    ],
+                    [
+                        319.0,
+                        3137.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7193263173103333,
+                "coordinate": [
+                    220,
+                    3204,
+                    271,
+                    3245
+                ],
+                "order": 14,
+                "polygon_points": [
+                    [
+                        220.0,
+                        3204.0
+                    ],
+                    [
+                        271.0,
+                        3204.0
+                    ],
+                    [
+                        271.0,
+                        3245.0
+                    ],
+                    [
+                        220.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8410109281539917,
+                "coordinate": [
+                    326,
+                    3205,
+                    1102,
+                    3247
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        326.0,
+                        3205.0
+                    ],
+                    [
+                        1102.0,
+                        3205.0
+                    ],
+                    [
+                        1102.0,
+                        3247.0
+                    ],
+                    [
+                        326.0,
+                        3247.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

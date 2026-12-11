@@ -1,0 +1,645 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p164.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "Financial Statements",
+            "block_bbox": [
+                1793,
+                46,
+                2153,
+                90
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    1793.0,
+                    46.0
+                ],
+                [
+                    2153.0,
+                    46.0
+                ],
+                [
+                    2153.0,
+                    90.0
+                ],
+                [
+                    1793.0,
+                    90.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "10. Net pension asset\nDefined benefit schemes",
+            "block_bbox": [
+                322,
+                156,
+                1158,
+                325
+            ],
+            "block_id": 1,
+            "block_order": 1,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    322.0,
+                    156.0
+                ],
+                [
+                    1158.0,
+                    156.0
+                ],
+                [
+                    1158.0,
+                    325.0
+                ],
+                [
+                    322.0,
+                    325.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td rowspan=\"2\">In £m</td><td colspan=\"2\">Departmental Group</td></tr><tr><td>2024-25</td><td>2023-24</td></tr><tr><td>Reconciliation of fair value employer assets</td><td></td><td></td></tr><tr><td>Balance at 1 April</td><td>1,424</td><td>1,515</td></tr><tr><td>Interest income</td><td>67</td><td>70</td></tr><tr><td>Contributions paid by employer</td><td>1</td><td>11</td></tr><tr><td>Introduction of insured pensioner liabilities</td><td>-</td><td>-</td></tr><tr><td>Remeasurements:</td><td></td><td></td></tr><tr><td>- Return on plan assets excluding interest income</td><td>(153)</td><td>(120)</td></tr><tr><td>Administrative expenses</td><td>(6)</td><td>(6)</td></tr><tr><td>Benefits paid from plan</td><td>(54)</td><td>(46)</td></tr><tr><td>Balance at 31 March</td><td>1,279</td><td>1,424</td></tr><tr><td>Reconciliation of defined benefit obligations</td><td></td><td></td></tr><tr><td>Balance at 1 April</td><td>(1,093)</td><td>(1,116)</td></tr><tr><td>Interest cost</td><td>(51)</td><td>(51)</td></tr><tr><td>Introduction of insured pensioner liabilities</td><td>-</td><td>-</td></tr><tr><td>Remeasurements:</td><td></td><td></td></tr><tr><td>- effect of GMP equalisation</td><td>-</td><td>-</td></tr><tr><td>- effect of changes in demographic assumptions</td><td>29</td><td>3</td></tr><tr><td>- effect of changes in financial assumptions</td><td>124</td><td>22</td></tr><tr><td>- effect of experience adjustments</td><td>9</td><td>3</td></tr><tr><td>Transfer payments</td><td>-</td><td>-</td></tr><tr><td>Benefits paid from plan</td><td>54</td><td>46</td></tr><tr><td>Balance at 31 March</td><td>(928)</td><td>(1,093)</td></tr><tr><td>Closing net pension assets</td><td>351</td><td>331</td></tr></table>",
+            "block_bbox": [
+                325,
+                348,
+                2226,
+                1857
+            ],
+            "block_id": 2,
+            "block_order": null,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    325.0,
+                    348.0
+                ],
+                [
+                    2226.0,
+                    348.0
+                ],
+                [
+                    2226.0,
+                    1857.0
+                ],
+                [
+                    325.0,
+                    1857.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The above table shows a reconciliation of the net pension asset for the UKAR and Royal Household defined benefit pension schemes. Further details of these schemes, including valuation assumptions for the defined benefit schemes, are included in their respective annual report and accounts. $ ^{86} $",
+            "block_bbox": [
+                318,
+                1892,
+                2185,
+                2110
+            ],
+            "block_id": 3,
+            "block_order": 2,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    1892.0
+                ],
+                [
+                    2185.0,
+                    1892.0
+                ],
+                [
+                    2185.0,
+                    2110.0
+                ],
+                [
+                    318.0,
+                    2110.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                361,
+                2182,
+                448,
+                2268
+            ],
+            "block_id": 4,
+            "block_order": null,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    361.0,
+                    2182.0
+                ],
+                [
+                    448.0,
+                    2182.0
+                ],
+                [
+                    448.0,
+                    2268.0
+                ],
+                [
+                    361.0,
+                    2268.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The Royal Household operate funded defined benefit schemes. The amount recognised in the Statement of Financial Position is a net asset of £0.5m (2023-24: net asset of £0.5m).",
+            "block_bbox": [
+                466,
+                2199,
+                2119,
+                2361
+            ],
+            "block_id": 5,
+            "block_order": 3,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    466.0,
+                    2199.0
+                ],
+                [
+                    2119.0,
+                    2199.0
+                ],
+                [
+                    2119.0,
+                    2361.0
+                ],
+                [
+                    466.0,
+                    2361.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "UKAR operate several retirement benefit plans for the former employees of Northern Rock (NRAM) and Bradford & Bingley (B&B), including defined benefit pension plans and post-retirement healthcare benefits. The current service cost of the HM Treasury Group's defined benefit schemes is £nil (2023-24: £nil), as the UKAR schemes are now closed to future service accrual.",
+            "block_bbox": [
+                462,
+                2387,
+                2189,
+                2655
+            ],
+            "block_id": 6,
+            "block_order": 4,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    462.0,
+                    2387.0
+                ],
+                [
+                    2189.0,
+                    2387.0
+                ],
+                [
+                    2189.0,
+                    2655.0
+                ],
+                [
+                    462.0,
+                    2655.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "86 https://www.ukar.co.uk/financial-reporting/ and https://www.royal.uk/media-centre/financial-reports",
+            "block_bbox": [
+                322,
+                3091,
+                1956,
+                3137
+            ],
+            "block_id": 7,
+            "block_order": null,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    322.0,
+                    3091.0
+                ],
+                [
+                    1956.0,
+                    3091.0
+                ],
+                [
+                    1956.0,
+                    3137.0
+                ],
+                [
+                    322.0,
+                    3137.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                1450,
+                3204,
+                2226,
+                3246
+            ],
+            "block_id": 8,
+            "block_order": null,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    1450.0,
+                    3204.0
+                ],
+                [
+                    2226.0,
+                    3204.0
+                ],
+                [
+                    2226.0,
+                    3246.0
+                ],
+                [
+                    1450.0,
+                    3246.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "163",
+            "block_bbox": [
+                2275,
+                3203,
+                2332,
+                3245
+            ],
+            "block_id": 9,
+            "block_order": null,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    2275.0,
+                    3203.0
+                ],
+                [
+                    2332.0,
+                    3203.0
+                ],
+                [
+                    2332.0,
+                    3245.0
+                ],
+                [
+                    2275.0,
+                    3245.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.8321962952613831,
+                "coordinate": [
+                    1793,
+                    46,
+                    2153,
+                    90
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1793.0,
+                        46.0
+                    ],
+                    [
+                        2153.0,
+                        46.0
+                    ],
+                    [
+                        2153.0,
+                        90.0
+                    ],
+                    [
+                        1793.0,
+                        90.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.7852699160575867,
+                "coordinate": [
+                    322,
+                    156,
+                    1158,
+                    325
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        322.0,
+                        156.0
+                    ],
+                    [
+                        1158.0,
+                        156.0
+                    ],
+                    [
+                        1158.0,
+                        325.0
+                    ],
+                    [
+                        322.0,
+                        325.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9790394902229309,
+                "coordinate": [
+                    325,
+                    348,
+                    2226,
+                    1857
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        325.0,
+                        348.0
+                    ],
+                    [
+                        2226.0,
+                        348.0
+                    ],
+                    [
+                        2226.0,
+                        1857.0
+                    ],
+                    [
+                        325.0,
+                        1857.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9286733865737915,
+                "coordinate": [
+                    318,
+                    1892,
+                    2185,
+                    2110
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        318.0,
+                        1892.0
+                    ],
+                    [
+                        2185.0,
+                        1892.0
+                    ],
+                    [
+                        2185.0,
+                        2110.0
+                    ],
+                    [
+                        318.0,
+                        2110.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.7875612378120422,
+                "coordinate": [
+                    361,
+                    2182,
+                    448,
+                    2268
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        361.0,
+                        2182.0
+                    ],
+                    [
+                        448.0,
+                        2182.0
+                    ],
+                    [
+                        448.0,
+                        2268.0
+                    ],
+                    [
+                        361.0,
+                        2268.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9337360262870789,
+                "coordinate": [
+                    466,
+                    2199,
+                    2119,
+                    2361
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        466.0,
+                        2199.0
+                    ],
+                    [
+                        2119.0,
+                        2199.0
+                    ],
+                    [
+                        2119.0,
+                        2361.0
+                    ],
+                    [
+                        466.0,
+                        2361.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9550697803497314,
+                "coordinate": [
+                    462,
+                    2387,
+                    2189,
+                    2655
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        462.0,
+                        2387.0
+                    ],
+                    [
+                        2189.0,
+                        2387.0
+                    ],
+                    [
+                        2189.0,
+                        2655.0
+                    ],
+                    [
+                        462.0,
+                        2655.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.7983458042144775,
+                "coordinate": [
+                    322,
+                    3091,
+                    1956,
+                    3137
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        322.0,
+                        3091.0
+                    ],
+                    [
+                        1956.0,
+                        3091.0
+                    ],
+                    [
+                        1956.0,
+                        3137.0
+                    ],
+                    [
+                        322.0,
+                        3137.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8365474343299866,
+                "coordinate": [
+                    1450,
+                    3204,
+                    2226,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1450.0,
+                        3204.0
+                    ],
+                    [
+                        2226.0,
+                        3204.0
+                    ],
+                    [
+                        2226.0,
+                        3246.0
+                    ],
+                    [
+                        1450.0,
+                        3246.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.701870858669281,
+                "coordinate": [
+                    2275,
+                    3203,
+                    2332,
+                    3245
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        2275.0,
+                        3203.0
+                    ],
+                    [
+                        2332.0,
+                        3203.0
+                    ],
+                    [
+                        2332.0,
+                        3245.0
+                    ],
+                    [
+                        2275.0,
+                        3245.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

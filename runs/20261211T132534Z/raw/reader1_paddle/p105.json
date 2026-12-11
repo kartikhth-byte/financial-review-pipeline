@@ -1,0 +1,797 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p105.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "text",
+            "block_content": "HM Treasury, its agencies and arm's length bodies use professional service providers to support specialist work. This includes consultancy, contingent labour (temporary workers), legal advice and IT expertise.",
+            "block_bbox": [
+                318,
+                155,
+                2190,
+                320
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    155.0
+                ],
+                [
+                    2190.0,
+                    155.0
+                ],
+                [
+                    2190.0,
+                    320.0
+                ],
+                [
+                    318.0,
+                    320.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Off-payroll",
+            "block_bbox": [
+                321,
+                358,
+                610,
+                420
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    358.0
+                ],
+                [
+                    610.0,
+                    358.0
+                ],
+                [
+                    610.0,
+                    420.0
+                ],
+                [
+                    321.0,
+                    420.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Off-payroll arrangements are those where individuals, either self-employed or acting through a personal service company (PSC) are paid gross by the employer.",
+            "block_bbox": [
+                317,
+                432,
+                2145,
+                544
+            ],
+            "block_id": 2,
+            "block_order": 3,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    432.0
+                ],
+                [
+                    2145.0,
+                    432.0
+                ],
+                [
+                    2145.0,
+                    544.0
+                ],
+                [
+                    317.0,
+                    544.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The tables below show off-payroll engagements for all bodies which are consolidated into the HM Treasury Group. Entities with nil return for all tables are not included for disclosure.",
+            "block_bbox": [
+                318,
+                576,
+                2158,
+                738
+            ],
+            "block_id": 3,
+            "block_order": 4,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    576.0
+                ],
+                [
+                    2158.0,
+                    576.0
+                ],
+                [
+                    2158.0,
+                    738.0
+                ],
+                [
+                    318.0,
+                    738.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Off-payroll engagements as of 31 March 2025, earning £245 $ ^{64} $ per day or greater",
+            "block_bbox": [
+                321,
+                779,
+                2097,
+                907
+            ],
+            "block_id": 4,
+            "block_order": 5,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    779.0
+                ],
+                [
+                    2097.0,
+                    779.0
+                ],
+                [
+                    2097.0,
+                    907.0
+                ],
+                [
+                    321.0,
+                    907.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td></td><td>Core Treasury</td><td>DMO</td><td>NWF</td><td>RFL</td></tr><tr><td>The total number of existing engagements</td><td>3</td><td>14</td><td>10</td><td>5</td></tr><tr><td>Of which:</td><td></td><td></td><td></td><td></td></tr><tr><td>No. that have existed for less than 1 year at time of reporting</td><td>2</td><td>7</td><td>7</td><td>3</td></tr><tr><td>No. that have existed for between 1 and 2 years at time of reporting</td><td>-</td><td>1</td><td>1</td><td>1</td></tr><tr><td>No. that have existed for between 2 and 3 years at time of reporting</td><td>-</td><td>-</td><td>2</td><td>-</td></tr><tr><td>No. that have existed for between 3 and 4 years at time of reporting</td><td>1</td><td>1</td><td>-</td><td>1</td></tr><tr><td>No. that have existed for 4 or more years at time of reporting</td><td>-</td><td>5</td><td>-</td><td>-</td></tr></table>",
+            "block_bbox": [
+                326,
+                916,
+                2224,
+                1688
+            ],
+            "block_id": 5,
+            "block_order": null,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    326.0,
+                    916.0
+                ],
+                [
+                    2224.0,
+                    916.0
+                ],
+                [
+                    2224.0,
+                    1688.0
+                ],
+                [
+                    326.0,
+                    1688.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "All off-payroll engagements at any point during the year ended 31 March 2025 and earning £245 per day or greater",
+            "block_bbox": [
+                321,
+                1723,
+                2187,
+                1849
+            ],
+            "block_id": 6,
+            "block_order": 6,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    1723.0
+                ],
+                [
+                    2187.0,
+                    1723.0
+                ],
+                [
+                    2187.0,
+                    1849.0
+                ],
+                [
+                    321.0,
+                    1849.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td></td><td>Core Treasury</td><td>DMO</td><td>NWF</td><td>GIAA</td><td>RFL</td></tr><tr><td>The total number of engagements</td><td>29</td><td>25</td><td>42</td><td>1</td><td>5</td></tr><tr><td>Of which:</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Not subject to off-payroll legislation $ ^{65} $</td><td>-</td><td>-</td><td>42</td><td>-</td><td>-</td></tr><tr><td>Subject to off-payroll legislation and determined in-scope of IR35</td><td>20</td><td>25</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Subject to off-payroll legislation and determined as out-of-scope of IR35</td><td>9</td><td>-</td><td>-</td><td>1</td><td>5</td></tr><tr><td>No. of engagements reassessed for compliance or assurance purposes during the year</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Of which:</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>No. of engagements that saw a change to the IR35 status following review</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr></table>",
+            "block_bbox": [
+                326,
+                1859,
+                2223,
+                2691
+            ],
+            "block_id": 7,
+            "block_order": null,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    326.0,
+                    1859.0
+                ],
+                [
+                    2223.0,
+                    1859.0
+                ],
+                [
+                    2223.0,
+                    2691.0
+                ],
+                [
+                    326.0,
+                    2691.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "None of these engagements were direct (via PSC, contracted to the department) and are not on the payroll.",
+            "block_bbox": [
+                321,
+                2724,
+                2164,
+                2833
+            ],
+            "block_id": 8,
+            "block_order": 7,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    2724.0
+                ],
+                [
+                    2164.0,
+                    2724.0
+                ],
+                [
+                    2164.0,
+                    2833.0
+                ],
+                [
+                    321.0,
+                    2833.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "64 The £245 threshold is set to approximate the minimum pay scale for a Senior Civil Servant\n65 A worker that provides their services through their own limited company or another type of intermediary to the\nclient will be subject to off-payroll legislation and the department must undertake an assessment to determine whether\nthat worker is in-scope of intermediary's legislation (IR35) or out-of-scope for tax purposes.",
+            "block_bbox": [
+                320,
+                2984,
+                2229,
+                3140
+            ],
+            "block_id": 9,
+            "block_order": null,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    2984.0
+                ],
+                [
+                    2229.0,
+                    2984.0
+                ],
+                [
+                    2229.0,
+                    3140.0
+                ],
+                [
+                    320.0,
+                    3140.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "104",
+            "block_bbox": [
+                214,
+                3205,
+                276,
+                3246
+            ],
+            "block_id": 10,
+            "block_order": null,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    214.0,
+                    3205.0
+                ],
+                [
+                    276.0,
+                    3205.0
+                ],
+                [
+                    276.0,
+                    3246.0
+                ],
+                [
+                    214.0,
+                    3246.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                327,
+                3205,
+                1101,
+                3246
+            ],
+            "block_id": 11,
+            "block_order": null,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    327.0,
+                    3205.0
+                ],
+                [
+                    1101.0,
+                    3205.0
+                ],
+                [
+                    1101.0,
+                    3246.0
+                ],
+                [
+                    327.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9405550360679626,
+                "coordinate": [
+                    318,
+                    155,
+                    2190,
+                    320
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        318.0,
+                        155.0
+                    ],
+                    [
+                        2190.0,
+                        155.0
+                    ],
+                    [
+                        2190.0,
+                        320.0
+                    ],
+                    [
+                        318.0,
+                        320.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8561083078384399,
+                "coordinate": [
+                    321,
+                    358,
+                    610,
+                    420
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        321.0,
+                        358.0
+                    ],
+                    [
+                        610.0,
+                        358.0
+                    ],
+                    [
+                        610.0,
+                        420.0
+                    ],
+                    [
+                        321.0,
+                        420.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9143821001052856,
+                "coordinate": [
+                    317,
+                    432,
+                    2145,
+                    544
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        317.0,
+                        432.0
+                    ],
+                    [
+                        2145.0,
+                        432.0
+                    ],
+                    [
+                        2145.0,
+                        544.0
+                    ],
+                    [
+                        317.0,
+                        544.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9309585690498352,
+                "coordinate": [
+                    318,
+                    576,
+                    2158,
+                    738
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        318.0,
+                        576.0
+                    ],
+                    [
+                        2158.0,
+                        576.0
+                    ],
+                    [
+                        2158.0,
+                        738.0
+                    ],
+                    [
+                        318.0,
+                        738.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8579041957855225,
+                "coordinate": [
+                    321,
+                    779,
+                    2097,
+                    907
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        321.0,
+                        779.0
+                    ],
+                    [
+                        2097.0,
+                        779.0
+                    ],
+                    [
+                        2097.0,
+                        907.0
+                    ],
+                    [
+                        321.0,
+                        907.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9732505679130554,
+                "coordinate": [
+                    326,
+                    916,
+                    2224,
+                    1688
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        326.0,
+                        916.0
+                    ],
+                    [
+                        2224.0,
+                        916.0
+                    ],
+                    [
+                        2224.0,
+                        1688.0
+                    ],
+                    [
+                        326.0,
+                        1688.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7929103970527649,
+                "coordinate": [
+                    321,
+                    1723,
+                    2187,
+                    1849
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        321.0,
+                        1723.0
+                    ],
+                    [
+                        2187.0,
+                        1723.0
+                    ],
+                    [
+                        2187.0,
+                        1849.0
+                    ],
+                    [
+                        321.0,
+                        1849.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9705808758735657,
+                "coordinate": [
+                    326,
+                    1859,
+                    2223,
+                    2691
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        326.0,
+                        1859.0
+                    ],
+                    [
+                        2223.0,
+                        1859.0
+                    ],
+                    [
+                        2223.0,
+                        2691.0
+                    ],
+                    [
+                        326.0,
+                        2691.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9010804891586304,
+                "coordinate": [
+                    321,
+                    2724,
+                    2164,
+                    2833
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        321.0,
+                        2724.0
+                    ],
+                    [
+                        2164.0,
+                        2724.0
+                    ],
+                    [
+                        2164.0,
+                        2833.0
+                    ],
+                    [
+                        321.0,
+                        2833.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.3619527518749237,
+                "coordinate": [
+                    317,
+                    2977,
+                    1807,
+                    3025
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        317.0,
+                        2977.0
+                    ],
+                    [
+                        1807.0,
+                        2977.0
+                    ],
+                    [
+                        1807.0,
+                        3025.0
+                    ],
+                    [
+                        317.0,
+                        3025.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.756825864315033,
+                "coordinate": [
+                    320,
+                    2984,
+                    2229,
+                    3140
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        320.0,
+                        2984.0
+                    ],
+                    [
+                        2229.0,
+                        2984.0
+                    ],
+                    [
+                        2229.0,
+                        3140.0
+                    ],
+                    [
+                        320.0,
+                        3140.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7391878366470337,
+                "coordinate": [
+                    214,
+                    3205,
+                    276,
+                    3246
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        214.0,
+                        3205.0
+                    ],
+                    [
+                        276.0,
+                        3205.0
+                    ],
+                    [
+                        276.0,
+                        3246.0
+                    ],
+                    [
+                        214.0,
+                        3246.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8339172601699829,
+                "coordinate": [
+                    327,
+                    3205,
+                    1101,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        327.0,
+                        3205.0
+                    ],
+                    [
+                        1101.0,
+                        3205.0
+                    ],
+                    [
+                        1101.0,
+                        3246.0
+                    ],
+                    [
+                        327.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

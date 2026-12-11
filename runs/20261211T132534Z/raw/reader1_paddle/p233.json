@@ -1,0 +1,584 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p233.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 3301,
+    "height": 2550,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "aside_text",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                55,
+                322,
+                96,
+                1099
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    55.0,
+                    322.0
+                ],
+                [
+                    96.0,
+                    322.0
+                ],
+                [
+                    96.0,
+                    1099.0
+                ],
+                [
+                    55.0,
+                    1099.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "232",
+            "block_bbox": [
+                59,
+                212,
+                97,
+                278
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    59.0,
+                    212.0
+                ],
+                [
+                    97.0,
+                    212.0
+                ],
+                [
+                    97.0,
+                    278.0
+                ],
+                [
+                    59.0,
+                    278.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Defined benefit obligations",
+            "block_bbox": [
+                169,
+                319,
+                1213,
+                398
+            ],
+            "block_id": 2,
+            "block_order": 1,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    169.0,
+                    319.0
+                ],
+                [
+                    1213.0,
+                    319.0
+                ],
+                [
+                    1213.0,
+                    398.0
+                ],
+                [
+                    169.0,
+                    398.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Amounts carried on the Departmental Groups SoFP",
+            "block_bbox": [
+                165,
+                409,
+                1333,
+                466
+            ],
+            "block_id": 3,
+            "block_order": 2,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    165.0,
+                    409.0
+                ],
+                [
+                    1333.0,
+                    409.0
+                ],
+                [
+                    1333.0,
+                    466.0
+                ],
+                [
+                    165.0,
+                    466.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td rowspan=\"2\">£m</td><td colspan=\"4\">2024-25</td><td colspan=\"4\">2023-24</td></tr><tr><td>Heritage B&amp;B</td><td>Heritage NRAM</td><td>Unfunded &amp; PMI</td><td>Total</td><td>Heritage B&amp;B</td><td>Heritage NRAM</td><td>Unfunded &amp; PMI</td><td>Total</td></tr><tr><td>Present value of defined benefit obligations</td><td>(593.3)</td><td>(297.9)</td><td>13.6</td><td>(891.2)</td><td>(700.3)</td><td>(350.1)</td><td>15.7</td><td>(1,034.7)</td></tr><tr><td>Fair value of defined benefit assets</td><td>839.4</td><td>416.1</td><td>-</td><td>1,255.5</td><td>929.9</td><td>467.3</td><td>-</td><td>1,397.2</td></tr><tr><td>Net defined benefit assets</td><td>246.1</td><td>118.2</td><td>13.6</td><td>364.3</td><td>229.6</td><td>117.2</td><td>15.7</td><td>362.5</td></tr></table>",
+            "block_bbox": [
+                170,
+                501,
+                3132,
+                850
+            ],
+            "block_id": 4,
+            "block_order": null,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    170.0,
+                    501.0
+                ],
+                [
+                    3132.0,
+                    501.0
+                ],
+                [
+                    3132.0,
+                    850.0
+                ],
+                [
+                    170.0,
+                    850.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Amounts carried on the Departmental Groups SoCNE",
+            "block_bbox": [
+                169,
+                902,
+                1269,
+                953
+            ],
+            "block_id": 5,
+            "block_order": 3,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    169.0,
+                    902.0
+                ],
+                [
+                    1269.0,
+                    902.0
+                ],
+                [
+                    1269.0,
+                    953.0
+                ],
+                [
+                    169.0,
+                    953.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td rowspan=\"2\">£m</td><td colspan=\"4\">2024-25</td><td colspan=\"4\">2023-24</td></tr><tr><td>Heritage B&amp;B</td><td>Heritage NRAM</td><td>Unfunded &amp; PMI</td><td>Total</td><td>Heritage B&amp;B</td><td>Heritage NRAM</td><td>Unfunded &amp; PMI</td><td>Total</td></tr><tr><td>Other credit to administrative expenses</td><td>7.6</td><td>3.2</td><td>-</td><td>10.8</td><td>10.1</td><td>3.5</td><td>-</td><td>13.6</td></tr><tr><td>Interest charges on defined benefit obligation</td><td>-</td><td>-</td><td>(0.7)</td><td>(0.7)</td><td>-</td><td>-</td><td>(0.8)</td><td>(0.8)</td></tr><tr><td>Total credit/(charge) recognised in the Income Statement</td><td>7.6</td><td>3.2</td><td>(0.7)</td><td>10.1</td><td>10.1</td><td>3.5</td><td>(0.8)</td><td>12.8</td></tr><tr><td>Credit/(charge) to other comprehensive income</td><td>8.9</td><td>(2.2)</td><td>1.8</td><td>8.5</td><td>(60.3)</td><td>(30.1)</td><td>(1.4)</td><td>(91.8)</td></tr></table>",
+            "block_bbox": [
+                169,
+                960,
+                3131,
+                1370
+            ],
+            "block_id": 6,
+            "block_order": null,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    169.0,
+                    960.0
+                ],
+                [
+                    3131.0,
+                    960.0
+                ],
+                [
+                    3131.0,
+                    1370.0
+                ],
+                [
+                    169.0,
+                    1370.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Movements in the present value of defined benefit obligations:",
+            "block_bbox": [
+                166,
+                1419,
+                1468,
+                1473
+            ],
+            "block_id": 7,
+            "block_order": 4,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    166.0,
+                    1419.0
+                ],
+                [
+                    1468.0,
+                    1419.0
+                ],
+                [
+                    1468.0,
+                    1473.0
+                ],
+                [
+                    166.0,
+                    1473.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td rowspan=\"2\">£m</td><td colspan=\"4\">2024-25</td><td colspan=\"4\">2023-24</td></tr><tr><td>Heritage B&amp;B</td><td>Heritage NRAM</td><td>Unfunded &amp; PMI</td><td>Total</td><td>Heritage B&amp;B</td><td>Heritage NRAM</td><td>Unfunded &amp; PMI</td><td>Total</td></tr><tr><td>At start of year</td><td>700.3</td><td>350.1</td><td>15.7</td><td>1,066.1</td><td>721.9</td><td>352.4</td><td>14.5</td><td>1,088.8</td></tr><tr><td>Interest of defined benefit obligations</td><td>32.8</td><td>16.4</td><td>0.7</td><td>49.9</td><td>33.3</td><td>16.2</td><td>0.8</td><td>50.3</td></tr><tr><td>Remeasurements:</td><td></td><td></td><td></td><td>-</td><td></td><td></td><td></td><td></td></tr><tr><td>- effects of changes in demographic assumptions</td><td>(20.0)</td><td>(8.1)</td><td>(0.6)</td><td>(28.7)</td><td>(2.1)</td><td>(0.3)</td><td>-</td><td>(2.4)</td></tr><tr><td>- effects of changes in financial assumptions</td><td>(80.0)</td><td>(39.1)</td><td>(1.4)</td><td>(120.5)</td><td>(13.7)</td><td>(7.4)</td><td>(0.2)</td><td>(21.3)</td></tr><tr><td>- effects of experience adjustments</td><td>(5.7)</td><td>(4.0)</td><td>0.2</td><td>(9.5)</td><td>(10.3)</td><td>4.7</td><td>1.6</td><td>(4.0)</td></tr><tr><td>Benefits paid from plan</td><td>(34.1)</td><td>(17.4)</td><td>(1.0)</td><td>(52.5)</td><td>(28.8)</td><td>(15.5)</td><td>(1.0)</td><td>(45.3)</td></tr><tr><td>At end of year</td><td>593.3</td><td>297.9</td><td>13.6</td><td>904.8</td><td>700.3</td><td>350.1</td><td>15.7</td><td>1,066.1</td></tr></table>",
+            "block_bbox": [
+                168,
+                1480,
+                3132,
+                2128
+            ],
+            "block_id": 8,
+            "block_order": null,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    168.0,
+                    1480.0
+                ],
+                [
+                    3132.0,
+                    1480.0
+                ],
+                [
+                    3132.0,
+                    2128.0
+                ],
+                [
+                    168.0,
+                    2128.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 2,
+                "label": "aside_text",
+                "score": 0.8423103094100952,
+                "coordinate": [
+                    55,
+                    322,
+                    96,
+                    1099
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        55.0,
+                        322.0
+                    ],
+                    [
+                        96.0,
+                        322.0
+                    ],
+                    [
+                        96.0,
+                        1099.0
+                    ],
+                    [
+                        55.0,
+                        1099.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6322169899940491,
+                "coordinate": [
+                    59,
+                    212,
+                    97,
+                    278
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        59.0,
+                        212.0
+                    ],
+                    [
+                        97.0,
+                        212.0
+                    ],
+                    [
+                        97.0,
+                        278.0
+                    ],
+                    [
+                        59.0,
+                        278.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8673995733261108,
+                "coordinate": [
+                    169,
+                    319,
+                    1213,
+                    398
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        169.0,
+                        319.0
+                    ],
+                    [
+                        1213.0,
+                        319.0
+                    ],
+                    [
+                        1213.0,
+                        398.0
+                    ],
+                    [
+                        169.0,
+                        398.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7371694445610046,
+                "coordinate": [
+                    165,
+                    409,
+                    1333,
+                    466
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        165.0,
+                        409.0
+                    ],
+                    [
+                        1333.0,
+                        409.0
+                    ],
+                    [
+                        1333.0,
+                        466.0
+                    ],
+                    [
+                        165.0,
+                        466.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9537561535835266,
+                "coordinate": [
+                    170,
+                    501,
+                    3132,
+                    850
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        170.0,
+                        501.0
+                    ],
+                    [
+                        3132.0,
+                        501.0
+                    ],
+                    [
+                        3132.0,
+                        850.0
+                    ],
+                    [
+                        170.0,
+                        850.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.6866576671600342,
+                "coordinate": [
+                    169,
+                    902,
+                    1269,
+                    953
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        169.0,
+                        902.0
+                    ],
+                    [
+                        1269.0,
+                        902.0
+                    ],
+                    [
+                        1269.0,
+                        953.0
+                    ],
+                    [
+                        169.0,
+                        953.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9635279178619385,
+                "coordinate": [
+                    169,
+                    960,
+                    3131,
+                    1370
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        169.0,
+                        960.0
+                    ],
+                    [
+                        3131.0,
+                        960.0
+                    ],
+                    [
+                        3131.0,
+                        1370.0
+                    ],
+                    [
+                        169.0,
+                        1370.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.6746058464050293,
+                "coordinate": [
+                    166,
+                    1419,
+                    1468,
+                    1473
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        166.0,
+                        1419.0
+                    ],
+                    [
+                        1468.0,
+                        1419.0
+                    ],
+                    [
+                        1468.0,
+                        1473.0
+                    ],
+                    [
+                        166.0,
+                        1473.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9705562591552734,
+                "coordinate": [
+                    168,
+                    1480,
+                    3132,
+                    2128
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        168.0,
+                        1480.0
+                    ],
+                    [
+                        3132.0,
+                        1480.0
+                    ],
+                    [
+                        3132.0,
+                        2128.0
+                    ],
+                    [
+                        168.0,
+                        2128.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

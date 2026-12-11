@@ -1,0 +1,645 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p168.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "Financial Statements",
+            "block_bbox": [
+                1793,
+                49,
+                2153,
+                89
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    1793.0,
+                    49.0
+                ],
+                [
+                    2153.0,
+                    49.0
+                ],
+                [
+                    2153.0,
+                    89.0
+                ],
+                [
+                    1793.0,
+                    89.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Non-strategic portfolio equity investments, and rights to the residual net assets on wind up of entities with a limited life, are investments held for their return-generating potential. These have been classified to the held at Fair Value Through Profit and Loss (FVTPL) category. This means fair value movements go through profit and loss. See Note 14 – Revaluation of financial assets and liabilities in the SoCNE. The Group Portfolio investments arising from the activities of Pool Re and the National Wealth Fund (NWF) are classified in this category.",
+            "block_bbox": [
+                349,
+                195,
+                2198,
+                560
+            ],
+            "block_id": 1,
+            "block_order": 1,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    349.0,
+                    195.0
+                ],
+                [
+                    2198.0,
+                    195.0
+                ],
+                [
+                    2198.0,
+                    560.0
+                ],
+                [
+                    349.0,
+                    560.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "NWF's equity and equity-like investments may result in gaining significant influence or joint control over the investee. Significant influence relates to the NWF's ability to participate in the financial and operating policy decisions of the investee's business.",
+            "block_bbox": [
+                351,
+                576,
+                2174,
+                735
+            ],
+            "block_id": 2,
+            "block_order": 2,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    351.0,
+                    576.0
+                ],
+                [
+                    2174.0,
+                    576.0
+                ],
+                [
+                    2174.0,
+                    735.0
+                ],
+                [
+                    351.0,
+                    735.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Joint control is the contractually agreed sharing of control of an arrangement, which exists only when decisions about the relevant activities require the unanimous consent of the parties sharing the control.",
+            "block_bbox": [
+                350,
+                754,
+                2170,
+                912
+            ],
+            "block_id": 3,
+            "block_order": 3,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    350.0,
+                    754.0
+                ],
+                [
+                    2170.0,
+                    754.0
+                ],
+                [
+                    2170.0,
+                    912.0
+                ],
+                [
+                    350.0,
+                    912.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "In assessing whether or not significant influence or joint control exists, NWF considers the combined rights attached to the investment. Where rights are protective in nature, these do not meet the criteria for joint control over an investment. Board representation, specific consent or veto rights over relevant activities of the investee, combined with the NWF's status as a cornerstone or a lead investor, are often indicative of significant influence even when NWF does not hold a minimum 20% of voting interest in the investee.",
+            "block_bbox": [
+                350,
+                931,
+                2177,
+                1297
+            ],
+            "block_id": 4,
+            "block_order": 4,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    350.0,
+                    931.0
+                ],
+                [
+                    2177.0,
+                    931.0
+                ],
+                [
+                    2177.0,
+                    1297.0
+                ],
+                [
+                    350.0,
+                    1297.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Each investment is considered individually to determine whether the Company is deemed to have significant influence over the investee. The NWF has elected to take the permitted scope exemption under IAS 28 Investments in Associates and Joint",
+            "block_bbox": [
+                352,
+                1316,
+                2180,
+                1474
+            ],
+            "block_id": 5,
+            "block_order": 5,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    352.0,
+                    1316.0
+                ],
+                [
+                    2180.0,
+                    1316.0
+                ],
+                [
+                    2180.0,
+                    1474.0
+                ],
+                [
+                    352.0,
+                    1474.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Ventures available for venture capital organisations and similar entities which allows for the investments in the associates and joint ventures to be measured at fair value through profit or loss in accordance with IFRS 9, instead of using the equity method of accounting.",
+            "block_bbox": [
+                351,
+                1492,
+                2170,
+                1702
+            ],
+            "block_id": 6,
+            "block_order": 6,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    351.0,
+                    1492.0
+                ],
+                [
+                    2170.0,
+                    1492.0
+                ],
+                [
+                    2170.0,
+                    1702.0
+                ],
+                [
+                    351.0,
+                    1702.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The principal activities of NWF are aligned with the characteristics of venture capital organisations or similar entities, for instance the NWF provides equity finance to unquoted companies and makes its returns mainly through medium term capital gain. These activities might include startup and other early-stage expansion, management buy-out or management buy-in investment which includes an 'equity type' return.",
+            "block_bbox": [
+                350,
+                1721,
+                2173,
+                2035
+            ],
+            "block_id": 7,
+            "block_order": 7,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    350.0,
+                    1721.0
+                ],
+                [
+                    2173.0,
+                    1721.0
+                ],
+                [
+                    2173.0,
+                    2035.0
+                ],
+                [
+                    350.0,
+                    2035.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                1450,
+                3207,
+                2226,
+                3244
+            ],
+            "block_id": 8,
+            "block_order": null,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    1450.0,
+                    3207.0
+                ],
+                [
+                    2226.0,
+                    3207.0
+                ],
+                [
+                    2226.0,
+                    3244.0
+                ],
+                [
+                    1450.0,
+                    3244.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "167",
+            "block_bbox": [
+                2275,
+                3205,
+                2331,
+                3243
+            ],
+            "block_id": 9,
+            "block_order": null,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    2275.0,
+                    3205.0
+                ],
+                [
+                    2331.0,
+                    3205.0
+                ],
+                [
+                    2331.0,
+                    3243.0
+                ],
+                [
+                    2275.0,
+                    3243.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.795707643032074,
+                "coordinate": [
+                    1793,
+                    49,
+                    2153,
+                    89
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1793.0,
+                        49.0
+                    ],
+                    [
+                        2153.0,
+                        49.0
+                    ],
+                    [
+                        2153.0,
+                        89.0
+                    ],
+                    [
+                        1793.0,
+                        89.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9475939869880676,
+                "coordinate": [
+                    349,
+                    195,
+                    2198,
+                    560
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        349.0,
+                        195.0
+                    ],
+                    [
+                        2198.0,
+                        195.0
+                    ],
+                    [
+                        2198.0,
+                        560.0
+                    ],
+                    [
+                        349.0,
+                        560.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9275327324867249,
+                "coordinate": [
+                    351,
+                    576,
+                    2174,
+                    735
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        351.0,
+                        576.0
+                    ],
+                    [
+                        2174.0,
+                        576.0
+                    ],
+                    [
+                        2174.0,
+                        735.0
+                    ],
+                    [
+                        351.0,
+                        735.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9246903657913208,
+                "coordinate": [
+                    350,
+                    754,
+                    2170,
+                    912
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        350.0,
+                        754.0
+                    ],
+                    [
+                        2170.0,
+                        754.0
+                    ],
+                    [
+                        2170.0,
+                        912.0
+                    ],
+                    [
+                        350.0,
+                        912.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9513983726501465,
+                "coordinate": [
+                    350,
+                    931,
+                    2177,
+                    1297
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        350.0,
+                        931.0
+                    ],
+                    [
+                        2177.0,
+                        931.0
+                    ],
+                    [
+                        2177.0,
+                        1297.0
+                    ],
+                    [
+                        350.0,
+                        1297.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.933161199092865,
+                "coordinate": [
+                    352,
+                    1316,
+                    2180,
+                    1474
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        352.0,
+                        1316.0
+                    ],
+                    [
+                        2180.0,
+                        1316.0
+                    ],
+                    [
+                        2180.0,
+                        1474.0
+                    ],
+                    [
+                        352.0,
+                        1474.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9405509233474731,
+                "coordinate": [
+                    351,
+                    1492,
+                    2170,
+                    1702
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        351.0,
+                        1492.0
+                    ],
+                    [
+                        2170.0,
+                        1492.0
+                    ],
+                    [
+                        2170.0,
+                        1702.0
+                    ],
+                    [
+                        351.0,
+                        1702.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9504948854446411,
+                "coordinate": [
+                    350,
+                    1721,
+                    2173,
+                    2035
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        350.0,
+                        1721.0
+                    ],
+                    [
+                        2173.0,
+                        1721.0
+                    ],
+                    [
+                        2173.0,
+                        2035.0
+                    ],
+                    [
+                        350.0,
+                        2035.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.819532036781311,
+                "coordinate": [
+                    1450,
+                    3207,
+                    2226,
+                    3244
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1450.0,
+                        3207.0
+                    ],
+                    [
+                        2226.0,
+                        3207.0
+                    ],
+                    [
+                        2226.0,
+                        3244.0
+                    ],
+                    [
+                        1450.0,
+                        3244.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.684087336063385,
+                "coordinate": [
+                    2275,
+                    3205,
+                    2331,
+                    3243
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        2275.0,
+                        3205.0
+                    ],
+                    [
+                        2331.0,
+                        3205.0
+                    ],
+                    [
+                        2331.0,
+                        3243.0
+                    ],
+                    [
+                        2275.0,
+                        3243.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

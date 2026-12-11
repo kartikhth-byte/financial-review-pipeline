@@ -1,0 +1,828 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p151.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "text",
+            "block_content": "included FReM alignment adjustments from IFRS 17 Insurance contracts to IFRS 4 Insurance contracts. As a result, the figures in this report will not directly align to  $ \\underline{\\text{Pool}} $  $ \\underline{\\text{Re's Annual Report}} $. In 2025-26 these adjustments will be removed.",
+            "block_bbox": [
+                318,
+                156,
+                2174,
+                319
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    156.0
+                ],
+                [
+                    2174.0,
+                    156.0
+                ],
+                [
+                    2174.0,
+                    319.0
+                ],
+                [
+                    318.0,
+                    319.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The current retrocession agreement between HM Treasury and Pool Re $ ^{83} $ in 2022 and later amended in 2024 is under the scope of IFRS 4. The new retrocession agreement, which comes into effect on the 1st April 2025, still makes funding available should Pool Re's own resources be insufficient to pay out on claims it receives. This will be in the scope of IFRS 17 Insurance Contracts.",
+            "block_bbox": [
+                317,
+                355,
+                2186,
+                620
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    355.0
+                ],
+                [
+                    2186.0,
+                    355.0
+                ],
+                [
+                    2186.0,
+                    620.0
+                ],
+                [
+                    317.0,
+                    620.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "HM Treasury has reviewed this contract alongside the new Standard and has begun an impact assessment exercise. HM Treasury has also completed a commission, across the department and group and concluded that the majority of contracts were out of the scope of IFRS 17. HM Treasury will conclude its full assessment over the next financial year.",
+            "block_bbox": [
+                317,
+                658,
+                2188,
+                921
+            ],
+            "block_id": 2,
+            "block_order": 3,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    658.0
+                ],
+                [
+                    2188.0,
+                    658.0
+                ],
+                [
+                    2188.0,
+                    921.0
+                ],
+                [
+                    317.0,
+                    921.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The HM Treasury Group has assessed the impact that the application of IFRS 17 Insurance contracts will have on the comprehensive net expenditure for the financial year ending 31 March 2025 and on the statement of financial position at that date. The figures below represent HM Treasury's current best estimate of the IFRS 17 impact for existing insurance contracts as at 31 March 2025. The full impact of IFRS 17 will be known once the assessment is complete for all contracts.",
+            "block_bbox": [
+                315,
+                958,
+                2186,
+                1277
+            ],
+            "block_id": 3,
+            "block_order": 4,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    315.0,
+                    958.0
+                ],
+                [
+                    2186.0,
+                    958.0
+                ],
+                [
+                    2186.0,
+                    1277.0
+                ],
+                [
+                    315.0,
+                    1277.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The Standard would decrease total group assets 2024–25 by £100m and decrease total group liabilities by £89m.",
+            "block_bbox": [
+                318,
+                1312,
+                2191,
+                1424
+            ],
+            "block_id": 4,
+            "block_order": 5,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    1312.0
+                ],
+                [
+                    2191.0,
+                    1312.0
+                ],
+                [
+                    2191.0,
+                    1424.0
+                ],
+                [
+                    318.0,
+                    1424.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The standard will be applied retrospectively.",
+            "block_bbox": [
+                319,
+                1459,
+                1278,
+                1518
+            ],
+            "block_id": 5,
+            "block_order": 6,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    1459.0
+                ],
+                [
+                    1278.0,
+                    1459.0
+                ],
+                [
+                    1278.0,
+                    1518.0
+                ],
+                [
+                    319.0,
+                    1518.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Comprehensive Net Expenditure (SoCNE) for the period ended 31 March 2025 Group",
+            "block_bbox": [
+                318,
+                1553,
+                2018,
+                1675
+            ],
+            "block_id": 6,
+            "block_order": 7,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    1553.0
+                ],
+                [
+                    2018.0,
+                    1553.0
+                ],
+                [
+                    2018.0,
+                    1675.0
+                ],
+                [
+                    318.0,
+                    1675.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>In £m</td><td>As stated under IFRS 4</td><td>Adjustments</td><td>As restated under IFRS 17</td></tr><tr><td>Insurance premiums</td><td>(263)</td><td>263</td><td>-</td></tr><tr><td>Insurance revenue</td><td>-</td><td>(263)</td><td>(263)</td></tr><tr><td>Total operating income</td><td>(263)</td><td>-</td><td>(263)</td></tr><tr><td>Reinsurance expense</td><td>49</td><td>-</td><td>49</td></tr><tr><td>Other operating expenditure</td><td>3</td><td>(3)</td><td>-</td></tr><tr><td>Insurance service expenditure</td><td>-</td><td>3</td><td>3</td></tr><tr><td>Total operating expenditure</td><td>52</td><td>-</td><td>52</td></tr><tr><td>Net comprehensive expenditure for the year</td><td>(211)</td><td>-</td><td>(211)</td></tr></table>",
+            "block_bbox": [
+                321,
+                1686,
+                2224,
+                2289
+            ],
+            "block_id": 7,
+            "block_order": null,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    1686.0
+                ],
+                [
+                    2224.0,
+                    1686.0
+                ],
+                [
+                    2224.0,
+                    2289.0
+                ],
+                [
+                    321.0,
+                    2289.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "£263m previously presented as other operating income (Insurance premiums) reclassified as Insurance revenue.",
+            "block_bbox": [
+                319,
+                2343,
+                2007,
+                2453
+            ],
+            "block_id": 8,
+            "block_order": 8,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    2343.0
+                ],
+                [
+                    2007.0,
+                    2343.0
+                ],
+                [
+                    2007.0,
+                    2453.0
+                ],
+                [
+                    319.0,
+                    2453.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Operating expenditure related to insurance activities (£3m) are reclassified as Insurance service expenditure.",
+            "block_bbox": [
+                318,
+                2492,
+                2213,
+                2599
+            ],
+            "block_id": 9,
+            "block_order": 9,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    2492.0
+                ],
+                [
+                    2213.0,
+                    2492.0
+                ],
+                [
+                    2213.0,
+                    2599.0
+                ],
+                [
+                    318.0,
+                    2599.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footnote",
+            "block_content": "83 For further details of the retrocession agreement see Note 17 – Financial and Insurance risk.",
+            "block_bbox": [
+                318,
+                3093,
+                1817,
+                3137
+            ],
+            "block_id": 10,
+            "block_order": null,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    3093.0
+                ],
+                [
+                    1817.0,
+                    3093.0
+                ],
+                [
+                    1817.0,
+                    3137.0
+                ],
+                [
+                    318.0,
+                    3137.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "150",
+            "block_bbox": [
+                217,
+                3205,
+                275,
+                3245
+            ],
+            "block_id": 11,
+            "block_order": null,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    217.0,
+                    3205.0
+                ],
+                [
+                    275.0,
+                    3205.0
+                ],
+                [
+                    275.0,
+                    3245.0
+                ],
+                [
+                    217.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                326,
+                3204,
+                1102,
+                3246
+            ],
+            "block_id": 12,
+            "block_order": null,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    326.0,
+                    3204.0
+                ],
+                [
+                    1102.0,
+                    3204.0
+                ],
+                [
+                    1102.0,
+                    3246.0
+                ],
+                [
+                    326.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9312352538108826,
+                "coordinate": [
+                    318,
+                    156,
+                    2174,
+                    319
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        318.0,
+                        156.0
+                    ],
+                    [
+                        2174.0,
+                        156.0
+                    ],
+                    [
+                        2174.0,
+                        319.0
+                    ],
+                    [
+                        318.0,
+                        319.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.949717104434967,
+                "coordinate": [
+                    317,
+                    355,
+                    2186,
+                    620
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        317.0,
+                        355.0
+                    ],
+                    [
+                        2186.0,
+                        355.0
+                    ],
+                    [
+                        2186.0,
+                        620.0
+                    ],
+                    [
+                        317.0,
+                        620.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9461797475814819,
+                "coordinate": [
+                    317,
+                    658,
+                    2188,
+                    921
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        317.0,
+                        658.0
+                    ],
+                    [
+                        2188.0,
+                        658.0
+                    ],
+                    [
+                        2188.0,
+                        921.0
+                    ],
+                    [
+                        317.0,
+                        921.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9512738585472107,
+                "coordinate": [
+                    315,
+                    958,
+                    2186,
+                    1277
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        315.0,
+                        958.0
+                    ],
+                    [
+                        2186.0,
+                        958.0
+                    ],
+                    [
+                        2186.0,
+                        1277.0
+                    ],
+                    [
+                        315.0,
+                        1277.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9140269756317139,
+                "coordinate": [
+                    318,
+                    1312,
+                    2191,
+                    1424
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        318.0,
+                        1312.0
+                    ],
+                    [
+                        2191.0,
+                        1312.0
+                    ],
+                    [
+                        2191.0,
+                        1424.0
+                    ],
+                    [
+                        318.0,
+                        1424.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8348237872123718,
+                "coordinate": [
+                    319,
+                    1459,
+                    1278,
+                    1518
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        319.0,
+                        1459.0
+                    ],
+                    [
+                        1278.0,
+                        1459.0
+                    ],
+                    [
+                        1278.0,
+                        1518.0
+                    ],
+                    [
+                        319.0,
+                        1518.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8350511193275452,
+                "coordinate": [
+                    318,
+                    1553,
+                    2018,
+                    1675
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        318.0,
+                        1553.0
+                    ],
+                    [
+                        2018.0,
+                        1553.0
+                    ],
+                    [
+                        2018.0,
+                        1675.0
+                    ],
+                    [
+                        318.0,
+                        1675.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9648944735527039,
+                "coordinate": [
+                    321,
+                    1686,
+                    2224,
+                    2289
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        321.0,
+                        1686.0
+                    ],
+                    [
+                        2224.0,
+                        1686.0
+                    ],
+                    [
+                        2224.0,
+                        2289.0
+                    ],
+                    [
+                        321.0,
+                        2289.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8793472647666931,
+                "coordinate": [
+                    319,
+                    2343,
+                    2007,
+                    2453
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        319.0,
+                        2343.0
+                    ],
+                    [
+                        2007.0,
+                        2343.0
+                    ],
+                    [
+                        2007.0,
+                        2453.0
+                    ],
+                    [
+                        319.0,
+                        2453.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.909102737903595,
+                "coordinate": [
+                    318,
+                    2492,
+                    2213,
+                    2599
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        318.0,
+                        2492.0
+                    ],
+                    [
+                        2213.0,
+                        2492.0
+                    ],
+                    [
+                        2213.0,
+                        2599.0
+                    ],
+                    [
+                        318.0,
+                        2599.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "footnote",
+                "score": 0.8515086770057678,
+                "coordinate": [
+                    318,
+                    3093,
+                    1817,
+                    3137
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        318.0,
+                        3093.0
+                    ],
+                    [
+                        1817.0,
+                        3093.0
+                    ],
+                    [
+                        1817.0,
+                        3137.0
+                    ],
+                    [
+                        318.0,
+                        3137.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.7289949059486389,
+                "coordinate": [
+                    217,
+                    3205,
+                    275,
+                    3245
+                ],
+                "order": 10,
+                "polygon_points": [
+                    [
+                        217.0,
+                        3205.0
+                    ],
+                    [
+                        275.0,
+                        3205.0
+                    ],
+                    [
+                        275.0,
+                        3245.0
+                    ],
+                    [
+                        217.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8307185173034668,
+                "coordinate": [
+                    326,
+                    3204,
+                    1102,
+                    3246
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        326.0,
+                        3204.0
+                    ],
+                    [
+                        1102.0,
+                        3204.0
+                    ],
+                    [
+                        1102.0,
+                        3246.0
+                    ],
+                    [
+                        326.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

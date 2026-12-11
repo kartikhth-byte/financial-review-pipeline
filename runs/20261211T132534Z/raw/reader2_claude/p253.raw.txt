@@ -1,0 +1,1 @@
+{"page_orientation_seen": "upright", "printed_page_number": "252", "blocks": [{"id": "b1", "type": "footer", "bbox": [78, 955, 115, 978], "text": "252"}], "tables": [], "figures": [], "uncertain": []}

@@ -1,0 +1,523 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p206.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "Financial Statements",
+            "block_bbox": [
+                1793,
+                48,
+                2152,
+                89
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    1793.0,
+                    48.0
+                ],
+                [
+                    2152.0,
+                    48.0
+                ],
+                [
+                    2152.0,
+                    89.0
+                ],
+                [
+                    1793.0,
+                    89.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>In £m</td><td>2024-25</td><td>Level 1</td><td>Level 2</td><td>Level 3</td><td>2023-24</td><td>Level 1</td><td>Level 2 (Restated)</td><td>Level 3 (Restated)</td></tr><tr><td>Derivative financial instruments</td><td>(171,930)</td><td>-</td><td>(171,930)</td><td>-</td><td>(173,414)</td><td>-</td><td>(173,414)</td><td>-</td></tr><tr><td>Commitments</td><td>(1,278)</td><td>-</td><td>-</td><td>(1,278)</td><td>-</td><td>-</td><td>-</td><td>-</td></tr></table>",
+            "block_bbox": [
+                330,
+                167,
+                2219,
+                443
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    330.0,
+                    167.0
+                ],
+                [
+                    2219.0,
+                    167.0
+                ],
+                [
+                    2219.0,
+                    443.0
+                ],
+                [
+                    330.0,
+                    443.0
+                ]
+            ]
+        },
+        {
+            "block_label": "figure_title",
+            "block_content": "A reconciliation from the opening balances to the closing balances of recurring fair value measurements within Level 3 of the fair value hierarchy is given in the table below:",
+            "block_bbox": [
+                321,
+                479,
+                2224,
+                587
+            ],
+            "block_id": 2,
+            "block_order": null,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    479.0
+                ],
+                [
+                    2224.0,
+                    479.0
+                ],
+                [
+                    2224.0,
+                    587.0
+                ],
+                [
+                    321.0,
+                    587.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>In £m</td><td>EU financial settlement receivables</td><td>EU financial settlement payables</td><td>ERA loan asset</td><td>ERA commitment</td><td>Investment securities</td><td>Unlisted equity investments (Restated)</td></tr><tr><td>Balance at 1 April 2023</td><td>2,676</td><td>(933)</td><td>-</td><td>-</td><td>1</td><td>373</td></tr><tr><td>Additions</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>212</td></tr><tr><td>Disposals</td><td>(414)</td><td>904</td><td>-</td><td>-</td><td>-</td><td>(15)</td></tr><tr><td>Gains and losses recognised in SoCNE</td><td>325</td><td>19</td><td>-</td><td>-</td><td>(1)</td><td>(51)</td></tr><tr><td>Balance at 31 March 2024</td><td>2,587</td><td>(10)</td><td></td><td></td><td>-</td><td>519</td></tr><tr><td>Additions</td><td>-</td><td>-</td><td>297</td><td>(1,278)</td><td>-</td><td>166</td></tr><tr><td>Disposals</td><td>(1,507)</td><td>-</td><td>-</td><td>-</td><td>-</td><td>(5)</td></tr><tr><td>Gains and losses recognised in SoCNE</td><td>517</td><td>(92)</td><td>-</td><td>-</td><td>-</td><td>(41)</td></tr><tr><td>Transfer from level 2</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>113</td></tr><tr><td>Balance at 31 March 2025</td><td>1,597</td><td>(102)</td><td>297</td><td>(1,278)</td><td>-</td><td>752</td></tr></table>",
+            "block_bbox": [
+                328,
+                619,
+                2222,
+                1901
+            ],
+            "block_id": 3,
+            "block_order": null,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    328.0,
+                    619.0
+                ],
+                [
+                    2222.0,
+                    619.0
+                ],
+                [
+                    2222.0,
+                    1901.0
+                ],
+                [
+                    328.0,
+                    1901.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Description of basis of valuations in the above table:",
+            "block_bbox": [
+                323,
+                1955,
+                1445,
+                2011
+            ],
+            "block_id": 4,
+            "block_order": 1,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    323.0,
+                    1955.0
+                ],
+                [
+                    1445.0,
+                    1955.0
+                ],
+                [
+                    1445.0,
+                    2011.0
+                ],
+                [
+                    323.0,
+                    2011.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Level 1 The value is determined using quoted prices (unadjusted) in active markets for identical assets and liabilities the entity can access at the measurement date.",
+            "block_bbox": [
+                330,
+                2052,
+                2049,
+                2156
+            ],
+            "block_id": 5,
+            "block_order": 2,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    330.0,
+                    2052.0
+                ],
+                [
+                    2049.0,
+                    2052.0
+                ],
+                [
+                    2049.0,
+                    2156.0
+                ],
+                [
+                    330.0,
+                    2156.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024-25",
+            "block_bbox": [
+                1451,
+                3206,
+                2226,
+                3245
+            ],
+            "block_id": 6,
+            "block_order": null,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    1451.0,
+                    3206.0
+                ],
+                [
+                    2226.0,
+                    3206.0
+                ],
+                [
+                    2226.0,
+                    3245.0
+                ],
+                [
+                    1451.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "205",
+            "block_bbox": [
+                2272,
+                3203,
+                2334,
+                3245
+            ],
+            "block_id": 7,
+            "block_order": null,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    2272.0,
+                    3203.0
+                ],
+                [
+                    2334.0,
+                    3203.0
+                ],
+                [
+                    2334.0,
+                    3245.0
+                ],
+                [
+                    2272.0,
+                    3245.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.8086898922920227,
+                "coordinate": [
+                    1793,
+                    48,
+                    2152,
+                    89
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1793.0,
+                        48.0
+                    ],
+                    [
+                        2152.0,
+                        48.0
+                    ],
+                    [
+                        2152.0,
+                        89.0
+                    ],
+                    [
+                        1793.0,
+                        89.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9551683068275452,
+                "coordinate": [
+                    330,
+                    167,
+                    2219,
+                    443
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        330.0,
+                        167.0
+                    ],
+                    [
+                        2219.0,
+                        167.0
+                    ],
+                    [
+                        2219.0,
+                        443.0
+                    ],
+                    [
+                        330.0,
+                        443.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "figure_title",
+                "score": 0.7134979963302612,
+                "coordinate": [
+                    321,
+                    479,
+                    2224,
+                    587
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        321.0,
+                        479.0
+                    ],
+                    [
+                        2224.0,
+                        479.0
+                    ],
+                    [
+                        2224.0,
+                        587.0
+                    ],
+                    [
+                        321.0,
+                        587.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9656783938407898,
+                "coordinate": [
+                    328,
+                    619,
+                    2222,
+                    1901
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        328.0,
+                        619.0
+                    ],
+                    [
+                        2222.0,
+                        619.0
+                    ],
+                    [
+                        2222.0,
+                        1901.0
+                    ],
+                    [
+                        328.0,
+                        1901.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.5694255232810974,
+                "coordinate": [
+                    323,
+                    1955,
+                    1445,
+                    2011
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        323.0,
+                        1955.0
+                    ],
+                    [
+                        1445.0,
+                        1955.0
+                    ],
+                    [
+                        1445.0,
+                        2011.0
+                    ],
+                    [
+                        323.0,
+                        2011.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.5033520460128784,
+                "coordinate": [
+                    330,
+                    2052,
+                    2049,
+                    2156
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        330.0,
+                        2052.0
+                    ],
+                    [
+                        2049.0,
+                        2052.0
+                    ],
+                    [
+                        2049.0,
+                        2156.0
+                    ],
+                    [
+                        330.0,
+                        2156.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.821507453918457,
+                "coordinate": [
+                    1451,
+                    3206,
+                    2226,
+                    3245
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1451.0,
+                        3206.0
+                    ],
+                    [
+                        2226.0,
+                        3206.0
+                    ],
+                    [
+                        2226.0,
+                        3245.0
+                    ],
+                    [
+                        1451.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6773368716239929,
+                "coordinate": [
+                    2272,
+                    3203,
+                    2334,
+                    3245
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        2272.0,
+                        3203.0
+                    ],
+                    [
+                        2334.0,
+                        3203.0
+                    ],
+                    [
+                        2334.0,
+                        3245.0
+                    ],
+                    [
+                        2272.0,
+                        3245.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

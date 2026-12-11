@@ -1,0 +1,889 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p086.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "Accountability Report",
+            "block_bbox": [
+                1794,
+                50,
+                2166,
+                89
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    1794.0,
+                    50.0
+                ],
+                [
+                    2166.0,
+                    50.0
+                ],
+                [
+                    2166.0,
+                    89.0
+                ],
+                [
+                    1794.0,
+                    89.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td></td><td colspan=\"4\">2024-25</td><td colspan=\"4\">2023-24</td></tr><tr><td>£&#x27;000 $ ^{{25}} $</td><td>Salary (FYE)</td><td>Bonuses</td><td>Pension benefits $ ^{{26}} $</td><td>Total</td><td>Salary (FYE)</td><td>Bonuses</td><td>Pension benefits $ ^{{27}} $</td><td>Total</td></tr><tr><td>Former Management</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Peter King, Treasury Legal Adviser (from 13/09/22 to 31/01/25) $ ^{{30}} $</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Catherine Little CB Second Permanent Secretary (from 17/10/22 to 31/03/24) $ ^{{31}} $</td><td>0-5</td><td>-</td><td>-</td><td>0-5</td><td>170-175</td><td>5-10</td><td>63</td><td>240-245</td></tr><tr><td>Anna Caffyn Director, Finance (from 14/03/19 to 31/03/24)</td><td>-</td><td>-</td><td>-</td><td>-</td><td>105-110</td><td>5-10</td><td>47</td><td>160-165</td></tr><tr><td>Tamara Bruck Director, Operations (from 27/03/23 to 01/03/24) $ ^{{32}} $</td><td>-</td><td>-</td><td>-</td><td>-</td><td>90-95 (95-100)</td><td>-</td><td>32</td><td>120-125</td></tr><tr><td>Philip Duffy Director General, Productivity and Growth (from 01/06/20 to 30/06/23)</td><td>-</td><td>-</td><td>-</td><td>-</td><td>30-35 (130-135)</td><td>-</td><td>2</td><td>35-40</td></tr><tr><td>Veda Poon Director, International (from 23/10/20 to 27/07/23) $ ^{{33}} $</td><td>-</td><td>5-10</td><td>-</td><td>5-10</td><td>35-40 (100-105)</td><td>5-10</td><td>58</td><td>100-105</td></tr></table>",
+            "block_bbox": [
+                325,
+                167,
+                2226,
+                1099
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    325.0,
+                    167.0
+                ],
+                [
+                    2226.0,
+                    167.0
+                ],
+                [
+                    2226.0,
+                    1099.0
+                ],
+                [
+                    325.0,
+                    1099.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Following recommendations of the Senior Salaries Review Body, the level of pay increase and bonus awards for all senior civil servants is set by Cabinet Office.",
+            "block_bbox": [
+                318,
+                1152,
+                2227,
+                1261
+            ],
+            "block_id": 2,
+            "block_order": 1,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    1152.0
+                ],
+                [
+                    2227.0,
+                    1152.0
+                ],
+                [
+                    2227.0,
+                    1261.0
+                ],
+                [
+                    318.0,
+                    1261.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "The bonus awards made in HM Treasury in the current year reflect the previous year's performance and all bonus payments were within the thresholds set by Cabinet Office.",
+            "block_bbox": [
+                317,
+                1299,
+                2202,
+                1408
+            ],
+            "block_id": 3,
+            "block_order": 2,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    317.0,
+                    1299.0
+                ],
+                [
+                    2202.0,
+                    1299.0
+                ],
+                [
+                    2202.0,
+                    1408.0
+                ],
+                [
+                    317.0,
+                    1408.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Senior management – pension benefits (audited) $ ^{34} $",
+            "block_bbox": [
+                322,
+                1445,
+                1441,
+                1500
+            ],
+            "block_id": 4,
+            "block_order": 3,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    322.0,
+                    1445.0
+                ],
+                [
+                    1441.0,
+                    1445.0
+                ],
+                [
+                    1441.0,
+                    1500.0
+                ],
+                [
+                    322.0,
+                    1500.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>£&#x27;000</td><td>Accrued pension at pension age as at 31/03/25 and related lump sum</td><td>Real increase in pension at pension age</td><td>CETV at 31/03/25</td><td>CETV at 31/03/24 $ ^{{35}} $</td><td>Real increase in CETV $ ^{{36}} $</td></tr><tr><td colspan=\"6\">Current management</td></tr><tr><td>James Bowler CB Permanent Secretary (from 17/10/22)</td><td>80–85 plus a lump sum of 200–205</td><td>5–7.5 plus a lump sum of 5–7.5</td><td>1,677</td><td>1,552</td><td>87</td></tr><tr><td>Beth Russell CB Second Permanent Secretary (from 17/10/22)</td><td>60–65 plus a lump sum of 155–160</td><td>2.5–5 plus lump sum of 0</td><td>1,280</td><td>1,249</td><td>5</td></tr><tr><td>Sam Beckett CB Second Permanent Secretary (from 31/05/2023)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr><tr><td>Conrad Smewing Director General, Public Spending (from 17/04/23)</td><td>50–55</td><td>2.5–5</td><td>882</td><td>824</td><td>45</td></tr></table>",
+            "block_bbox": [
+                324,
+                1514,
+                2224,
+                2255
+            ],
+            "block_id": 5,
+            "block_order": null,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    324.0,
+                    1514.0
+                ],
+                [
+                    2224.0,
+                    1514.0
+                ],
+                [
+                    2224.0,
+                    2255.0
+                ],
+                [
+                    324.0,
+                    2255.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "30 Peter King sat on the Executive Management Board but was paid by the Government Legal Department.",
+            "block_bbox": [
+                319,
+                2416,
+                2042,
+                2456
+            ],
+            "block_id": 6,
+            "block_order": 4,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    2416.0
+                ],
+                [
+                    2042.0,
+                    2416.0
+                ],
+                [
+                    2042.0,
+                    2456.0
+                ],
+                [
+                    319.0,
+                    2456.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "31 Catherine Little received an annual leave adjustment payment in April 2024.",
+            "block_bbox": [
+                318,
+                2453,
+                1577,
+                2495
+            ],
+            "block_id": 7,
+            "block_order": 5,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    2453.0
+                ],
+                [
+                    1577.0,
+                    2453.0
+                ],
+                [
+                    1577.0,
+                    2495.0
+                ],
+                [
+                    318.0,
+                    2495.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "32 Tamara Bruck started her role as Operations Director on 27 March 2023, covering Rebecca Coady who went on maternity leave from April 2023. Tamara Bruck departed on 1 March 2024.",
+            "block_bbox": [
+                319,
+                2494,
+                2117,
+                2565
+            ],
+            "block_id": 8,
+            "block_order": 6,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    2494.0
+                ],
+                [
+                    2117.0,
+                    2494.0
+                ],
+                [
+                    2117.0,
+                    2565.0
+                ],
+                [
+                    319.0,
+                    2565.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "33 Veda Poon received a non-consolidated performance related bonus in August 2024.",
+            "block_bbox": [
+                321,
+                2568,
+                1705,
+                2606
+            ],
+            "block_id": 9,
+            "block_order": 7,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    321.0,
+                    2568.0
+                ],
+                [
+                    1705.0,
+                    2568.0
+                ],
+                [
+                    1705.0,
+                    2606.0
+                ],
+                [
+                    321.0,
+                    2606.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "34 Accrued pension benefits included in this table for any individual affected by the Public Service Pensions Remedy have been calculated based on their inclusion in the legacy scheme for the period between 1 April 2015 and 31 March 2022, following the McCloud judgment. The Public Service Pensions Remedy applies to individuals that were members, or eligible to be members, of a public service pension scheme on 31 March 2012 and were members of a public service pension scheme between 1 April 2015 and 31 March 2022. The basis for the calculation reflects the legal position that impacted members have been rolled back into the relevant legacy scheme for the remedy period and that this will apply unless the member actively exercises their entitlement on retirement to decide instead to receive benefits calculated under the terms of the Alpha scheme for the period from 1 April 2015 to 31 March 2022.",
+            "block_bbox": [
+                320,
+                2604,
+                2202,
+                2908
+            ],
+            "block_id": 10,
+            "block_order": 8,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    320.0,
+                    2604.0
+                ],
+                [
+                    2202.0,
+                    2604.0
+                ],
+                [
+                    2202.0,
+                    2908.0
+                ],
+                [
+                    320.0,
+                    2908.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "35 Figures are restated where the Civil Service Pension Scheme have made retrospective updates to their data.\n36 The value of pension benefits accrued during the year is calculated as (the real increase in pension multiplied by 20) plus (the real increase in any lump sum) less (the contributions made by the individual). The real increases exclude increases due to inflation or any increase or decreases due to a transfer of pension rights. For some older pension schemes the increase in pension due to extra service may not be sufficient to offset the effect of inflation so that, in real terms, the pension value can reduce.",
+            "block_bbox": [
+                319,
+                2906,
+                2214,
+                3137
+            ],
+            "block_id": 11,
+            "block_order": 9,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    319.0,
+                    2906.0
+                ],
+                [
+                    2214.0,
+                    2906.0
+                ],
+                [
+                    2214.0,
+                    3137.0
+                ],
+                [
+                    319.0,
+                    3137.0
+                ]
+            ]
+        },
+        {
+            "block_label": "footer",
+            "block_content": "HM Treasury Annual Report & Accounts 2024–25",
+            "block_bbox": [
+                1450,
+                3207,
+                2226,
+                3245
+            ],
+            "block_id": 12,
+            "block_order": null,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    1450.0,
+                    3207.0
+                ],
+                [
+                    2226.0,
+                    3207.0
+                ],
+                [
+                    2226.0,
+                    3245.0
+                ],
+                [
+                    1450.0,
+                    3245.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "85",
+            "block_bbox": [
+                2279,
+                3207,
+                2327,
+                3246
+            ],
+            "block_id": 13,
+            "block_order": null,
+            "group_id": 13,
+            "block_polygon_points": [
+                [
+                    2279.0,
+                    3207.0
+                ],
+                [
+                    2327.0,
+                    3207.0
+                ],
+                [
+                    2327.0,
+                    3246.0
+                ],
+                [
+                    2279.0,
+                    3246.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.8202727437019348,
+                "coordinate": [
+                    1794,
+                    50,
+                    2166,
+                    89
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1794.0,
+                        50.0
+                    ],
+                    [
+                        2166.0,
+                        50.0
+                    ],
+                    [
+                        2166.0,
+                        89.0
+                    ],
+                    [
+                        1794.0,
+                        89.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9760010242462158,
+                "coordinate": [
+                    325,
+                    167,
+                    2226,
+                    1099
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        325.0,
+                        167.0
+                    ],
+                    [
+                        2226.0,
+                        167.0
+                    ],
+                    [
+                        2226.0,
+                        1099.0
+                    ],
+                    [
+                        325.0,
+                        1099.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8925677537918091,
+                "coordinate": [
+                    318,
+                    1152,
+                    2227,
+                    1261
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        318.0,
+                        1152.0
+                    ],
+                    [
+                        2227.0,
+                        1152.0
+                    ],
+                    [
+                        2227.0,
+                        1261.0
+                    ],
+                    [
+                        318.0,
+                        1261.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9177365899085999,
+                "coordinate": [
+                    317,
+                    1299,
+                    2202,
+                    1408
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        317.0,
+                        1299.0
+                    ],
+                    [
+                        2202.0,
+                        1299.0
+                    ],
+                    [
+                        2202.0,
+                        1408.0
+                    ],
+                    [
+                        317.0,
+                        1408.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.4047113060951233,
+                "coordinate": [
+                    322,
+                    1445,
+                    1441,
+                    1500
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        322.0,
+                        1445.0
+                    ],
+                    [
+                        1441.0,
+                        1445.0
+                    ],
+                    [
+                        1441.0,
+                        1500.0
+                    ],
+                    [
+                        322.0,
+                        1500.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9715994596481323,
+                "coordinate": [
+                    324,
+                    1514,
+                    2224,
+                    2255
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        324.0,
+                        1514.0
+                    ],
+                    [
+                        2224.0,
+                        1514.0
+                    ],
+                    [
+                        2224.0,
+                        2255.0
+                    ],
+                    [
+                        324.0,
+                        2255.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.5503498911857605,
+                "coordinate": [
+                    319,
+                    2416,
+                    2042,
+                    2456
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        319.0,
+                        2416.0
+                    ],
+                    [
+                        2042.0,
+                        2416.0
+                    ],
+                    [
+                        2042.0,
+                        2456.0
+                    ],
+                    [
+                        319.0,
+                        2456.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.6258249878883362,
+                "coordinate": [
+                    318,
+                    2453,
+                    1577,
+                    2495
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        318.0,
+                        2453.0
+                    ],
+                    [
+                        1577.0,
+                        2453.0
+                    ],
+                    [
+                        1577.0,
+                        2495.0
+                    ],
+                    [
+                        318.0,
+                        2495.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7672706246376038,
+                "coordinate": [
+                    319,
+                    2494,
+                    2117,
+                    2565
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        319.0,
+                        2494.0
+                    ],
+                    [
+                        2117.0,
+                        2494.0
+                    ],
+                    [
+                        2117.0,
+                        2565.0
+                    ],
+                    [
+                        319.0,
+                        2565.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7835757732391357,
+                "coordinate": [
+                    321,
+                    2568,
+                    1705,
+                    2606
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        321.0,
+                        2568.0
+                    ],
+                    [
+                        1705.0,
+                        2568.0
+                    ],
+                    [
+                        1705.0,
+                        2606.0
+                    ],
+                    [
+                        321.0,
+                        2606.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9318292140960693,
+                "coordinate": [
+                    320,
+                    2604,
+                    2202,
+                    2908
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        320.0,
+                        2604.0
+                    ],
+                    [
+                        2202.0,
+                        2604.0
+                    ],
+                    [
+                        2202.0,
+                        2908.0
+                    ],
+                    [
+                        320.0,
+                        2908.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9260510802268982,
+                "coordinate": [
+                    319,
+                    2906,
+                    2214,
+                    3137
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        319.0,
+                        2906.0
+                    ],
+                    [
+                        2214.0,
+                        2906.0
+                    ],
+                    [
+                        2214.0,
+                        3137.0
+                    ],
+                    [
+                        319.0,
+                        3137.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8373804688453674,
+                "coordinate": [
+                    1450,
+                    3207,
+                    2226,
+                    3245
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1450.0,
+                        3207.0
+                    ],
+                    [
+                        2226.0,
+                        3207.0
+                    ],
+                    [
+                        2226.0,
+                        3245.0
+                    ],
+                    [
+                        1450.0,
+                        3245.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6869180202484131,
+                "coordinate": [
+                    2279,
+                    3207,
+                    2327,
+                    3246
+                ],
+                "order": 10,
+                "polygon_points": [
+                    [
+                        2279.0,
+                        3207.0
+                    ],
+                    [
+                        2327.0,
+                        3207.0
+                    ],
+                    [
+                        2327.0,
+                        3246.0
+                    ],
+                    [
+                        2279.0,
+                        3246.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

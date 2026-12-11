@@ -1,0 +1,1482 @@
+{
+    "input_path": "/workspace/pipeline_run/pages/p238.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2550,
+    "height": 3301,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "use_layout_deform": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "doc_title",
+            "block_content": "Trust Statement",
+            "block_bbox": [
+                318,
+                383,
+                1265,
+                511
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    318.0,
+                    383.0
+                ],
+                [
+                    1265.0,
+                    383.0
+                ],
+                [
+                    1265.0,
+                    511.0
+                ],
+                [
+                    318.0,
+                    511.0
+                ]
+            ]
+        },
+        {
+            "block_label": "header",
+            "block_content": "[11 & 12 GEO. 5.] Exchequer and Audit Departments Act, 1921.",
+            "block_bbox": [
+                850,
+                1351,
+                1382,
+                1503
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    851.6656494140625,
+                    1338.008544921875
+                ],
+                [
+                    1393.1248779296875,
+                    1407.42626953125
+                ],
+                [
+                    1379.7711181640625,
+                    1511.5859375
+                ],
+                [
+                    838.3118896484375,
+                    1442.168212890625
+                ]
+            ]
+        },
+        {
+            "block_label": "header",
+            "block_content": "[Cn. 52.]",
+            "block_bbox": [
+                1449,
+                1446,
+                1588,
+                1507
+            ],
+            "block_id": 2,
+            "block_order": null,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    1449.0,
+                    1446.0
+                ],
+                [
+                    1575.0,
+                    1446.0
+                ],
+                [
+                    1575.0,
+                    1506.0
+                ],
+                [
+                    1449.0,
+                    1506.0
+                ]
+            ]
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                1043,
+                1521,
+                1309,
+                1813
+            ],
+            "block_id": 3,
+            "block_order": null,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    1056.0,
+                    1521.0
+                ],
+                [
+                    1296.0,
+                    1521.0
+                ],
+                [
+                    1296.0,
+                    1812.0
+                ],
+                [
+                    1056.0,
+                    1812.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "CHAPTER 52.\nAn Act to amend the Exchequer and Audit A.D. 1921.\nDepartments Acts, 1866 and 1889.\n[19th August 1921.]",
+            "block_bbox": [
+                761,
+                1809,
+                1653,
+                2034
+            ],
+            "block_id": 4,
+            "block_order": 2,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    761.0,
+                    1827.0
+                ],
+                [
+                    761.0,
+                    1912.0
+                ],
+                [
+                    774.0,
+                    1930.0
+                ],
+                [
+                    838.0,
+                    1947.0
+                ],
+                [
+                    1029.0,
+                    1964.0
+                ],
+                [
+                    1093.0,
+                    1982.0
+                ],
+                [
+                    1169.0,
+                    1999.0
+                ],
+                [
+                    1284.0,
+                    2016.0
+                ],
+                [
+                    1450.0,
+                    2033.0
+                ],
+                [
+                    1512.0,
+                    2033.0
+                ],
+                [
+                    1526.0,
+                    2033.0
+                ],
+                [
+                    1627.0,
+                    2033.0
+                ],
+                [
+                    1640.0,
+                    2016.0
+                ],
+                [
+                    1640.0,
+                    1896.0
+                ],
+                [
+                    1614.0,
+                    1879.0
+                ],
+                [
+                    1539.0,
+                    1879.0
+                ],
+                [
+                    1359.0,
+                    1879.0
+                ],
+                [
+                    1283.0,
+                    1844.0
+                ],
+                [
+                    1258.0,
+                    1844.0
+                ],
+                [
+                    1028.0,
+                    1809.0
+                ],
+                [
+                    1016.0,
+                    1809.0
+                ],
+                [
+                    990.0,
+                    1809.0
+                ],
+                [
+                    965.0,
+                    1809.0
+                ],
+                [
+                    824.0,
+                    1809.0
+                ],
+                [
+                    774.0,
+                    1809.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "B E it enacted by the King's most Excellent Majesty, by and with the advice and consent of the Lords Spiritual and Temporal, and Commons, in this present Parliament assembled, and by the authority of the same, as follows:—",
+            "block_bbox": [
+                716,
+                1945,
+                1504,
+                2197
+            ],
+            "block_id": 5,
+            "block_order": 3,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    742.0,
+                    1962.0
+                ],
+                [
+                    729.0,
+                    2029.0
+                ],
+                [
+                    716.0,
+                    2097.0
+                ],
+                [
+                    716.0,
+                    2112.0
+                ],
+                [
+                    882.0,
+                    2129.0
+                ],
+                [
+                    958.0,
+                    2146.0
+                ],
+                [
+                    1098.0,
+                    2163.0
+                ],
+                [
+                    1238.0,
+                    2180.0
+                ],
+                [
+                    1403.0,
+                    2196.0
+                ],
+                [
+                    1478.0,
+                    2196.0
+                ],
+                [
+                    1491.0,
+                    2180.0
+                ],
+                [
+                    1503.0,
+                    2062.0
+                ],
+                [
+                    1503.0,
+                    2046.0
+                ],
+                [
+                    1465.0,
+                    2029.0
+                ],
+                [
+                    1300.0,
+                    2013.0
+                ],
+                [
+                    1173.0,
+                    1996.0
+                ],
+                [
+                    1084.0,
+                    1979.0
+                ],
+                [
+                    957.0,
+                    1962.0
+                ],
+                [
+                    843.0,
+                    1945.0
+                ],
+                [
+                    755.0,
+                    1945.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "1.—(1) Every appropriation account shall be examined by the Comptroller and Auditor General on behalf of the House of Commons, and in the examination of such accounts the Comptroller and Auditor General shall satisfy himself that the money expended has been applied to the purpose or purposes for which the grants made by Parliament were intended to provide and that the expenditure conforms to the authority which governs it.",
+            "block_bbox": [
+                666,
+                2110,
+                1465,
+                2440
+            ],
+            "block_id": 6,
+            "block_order": 4,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    717.0,
+                    2110.0
+                ],
+                [
+                    692.0,
+                    2193.0
+                ],
+                [
+                    679.0,
+                    2259.0
+                ],
+                [
+                    679.0,
+                    2357.0
+                ],
+                [
+                    907.0,
+                    2390.0
+                ],
+                [
+                    1034.0,
+                    2406.0
+                ],
+                [
+                    1186.0,
+                    2423.0
+                ],
+                [
+                    1377.0,
+                    2439.0
+                ],
+                [
+                    1439.0,
+                    2439.0
+                ],
+                [
+                    1452.0,
+                    2423.0
+                ],
+                [
+                    1464.0,
+                    2291.0
+                ],
+                [
+                    1464.0,
+                    2275.0
+                ],
+                [
+                    1464.0,
+                    2209.0
+                ],
+                [
+                    1452.0,
+                    2193.0
+                ],
+                [
+                    1350.0,
+                    2176.0
+                ],
+                [
+                    1173.0,
+                    2160.0
+                ],
+                [
+                    1059.0,
+                    2143.0
+                ],
+                [
+                    843.0,
+                    2110.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "(2) The Comptroller and Auditor General, after satisfying himself that the vouchers have been examined and certified as correct by the accounting department, may, in his discretion and having regard to the character of the departmental examination, in any particular case admit the sums so certified without further evidence of payment in support of the charges to which they relate:",
+            "block_bbox": [
+                624,
+                2356,
+                1443,
+                2647
+            ],
+            "block_id": 7,
+            "block_order": 5,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    663.0,
+                    2356.0
+                ],
+                [
+                    637.0,
+                    2476.0
+                ],
+                [
+                    624.0,
+                    2562.0
+                ],
+                [
+                    624.0,
+                    2578.0
+                ],
+                [
+                    791.0,
+                    2595.0
+                ],
+                [
+                    919.0,
+                    2612.0
+                ],
+                [
+                    1072.0,
+                    2629.0
+                ],
+                [
+                    1213.0,
+                    2646.0
+                ],
+                [
+                    1417.0,
+                    2646.0
+                ],
+                [
+                    1442.0,
+                    2442.0
+                ],
+                [
+                    1391.0,
+                    2425.0
+                ],
+                [
+                    1238.0,
+                    2408.0
+                ],
+                [
+                    1084.0,
+                    2391.0
+                ],
+                [
+                    943.0,
+                    2374.0
+                ],
+                [
+                    828.0,
+                    2356.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "Provided that, if the Treasury desire the vouchers or any of them to be examined in greater detail, the Comptroller and Auditor General shall take action accordingly.",
+            "block_bbox": [
+                602,
+                2565,
+                1414,
+                2770
+            ],
+            "block_id": 8,
+            "block_order": 6,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    602.0,
+                    2676.0
+                ],
+                [
+                    602.0,
+                    2691.0
+                ],
+                [
+                    729.0,
+                    2706.0
+                ],
+                [
+                    869.0,
+                    2722.0
+                ],
+                [
+                    1008.0,
+                    2738.0
+                ],
+                [
+                    1135.0,
+                    2754.0
+                ],
+                [
+                    1300.0,
+                    2769.0
+                ],
+                [
+                    1388.0,
+                    2769.0
+                ],
+                [
+                    1401.0,
+                    2754.0
+                ],
+                [
+                    1413.0,
+                    2659.0
+                ],
+                [
+                    1413.0,
+                    2644.0
+                ],
+                [
+                    1261.0,
+                    2629.0
+                ],
+                [
+                    1122.0,
+                    2613.0
+                ],
+                [
+                    969.0,
+                    2597.0
+                ],
+                [
+                    843.0,
+                    2581.0
+                ],
+                [
+                    652.0,
+                    2565.0
+                ],
+                [
+                    628.0,
+                    2565.0
+                ],
+                [
+                    615.0,
+                    2597.0
+                ]
+            ]
+        },
+        {
+            "block_label": "aside_text",
+            "block_content": "Examination of appropriation accounts.",
+            "block_bbox": [
+                1467,
+                2203,
+                1615,
+                2313
+            ],
+            "block_id": 9,
+            "block_order": null,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    1467.0,
+                    2219.0
+                ],
+                [
+                    1614.0,
+                    2219.0
+                ],
+                [
+                    1614.0,
+                    2312.0
+                ],
+                [
+                    1467.0,
+                    2312.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "(3) If at any time the Comptroller and Auditor General is required by the Treasury to ascertain whether any expenditure included in any appropriation account is supported by the authority of the Treasury, he shall examine",
+            "block_bbox": [
+                580,
+                2686,
+                1393,
+                2903
+            ],
+            "block_id": 10,
+            "block_order": 7,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    601.4595336914062,
+                    2665.22216796875
+                ],
+                [
+                    1402.881103515625,
+                    2759.67529296875
+                ],
+                [
+                    1384.6533203125,
+                    2914.333984375
+                ],
+                [
+                    583.2318725585938,
+                    2819.880859375
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "1",
+            "block_bbox": [
+                1245,
+                2893,
+                1270,
+                2924
+            ],
+            "block_id": 11,
+            "block_order": null,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    1245.0,
+                    2893.0
+                ],
+                [
+                    1245.0,
+                    2923.0
+                ],
+                [
+                    1269.0,
+                    2923.0
+                ],
+                [
+                    1269.0,
+                    2893.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "237",
+            "block_bbox": [
+                2271,
+                3203,
+                2335,
+                3244
+            ],
+            "block_id": 12,
+            "block_order": null,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    2271.0,
+                    3203.0
+                ],
+                [
+                    2335.0,
+                    3203.0
+                ],
+                [
+                    2335.0,
+                    3244.0
+                ],
+                [
+                    2271.0,
+                    3244.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 6,
+                "label": "doc_title",
+                "score": 0.6218065023422241,
+                "coordinate": [
+                    318,
+                    383,
+                    1265,
+                    511
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        318.0,
+                        383.0
+                    ],
+                    [
+                        1265.0,
+                        383.0
+                    ],
+                    [
+                        1265.0,
+                        511.0
+                    ],
+                    [
+                        318.0,
+                        511.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.4399794638156891,
+                "coordinate": [
+                    850,
+                    1351,
+                    1382,
+                    1503
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        851.6656494140625,
+                        1338.008544921875
+                    ],
+                    [
+                        1393.1248779296875,
+                        1407.42626953125
+                    ],
+                    [
+                        1379.7711181640625,
+                        1511.5859375
+                    ],
+                    [
+                        838.3118896484375,
+                        1442.168212890625
+                    ]
+                ]
+            },
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.3967064917087555,
+                "coordinate": [
+                    1449,
+                    1446,
+                    1588,
+                    1507
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1449.0,
+                        1446.0
+                    ],
+                    [
+                        1575.0,
+                        1446.0
+                    ],
+                    [
+                        1575.0,
+                        1506.0
+                    ],
+                    [
+                        1449.0,
+                        1506.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.8032134771347046,
+                "coordinate": [
+                    1043,
+                    1521,
+                    1309,
+                    1813
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1056.0,
+                        1521.0
+                    ],
+                    [
+                        1296.0,
+                        1521.0
+                    ],
+                    [
+                        1296.0,
+                        1812.0
+                    ],
+                    [
+                        1056.0,
+                        1812.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.42412546277046204,
+                "coordinate": [
+                    1020,
+                    1807,
+                    1281,
+                    1886
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        1020.0,
+                        1807.0
+                    ],
+                    [
+                        1020.0,
+                        1854.0
+                    ],
+                    [
+                        1073.0,
+                        1870.0
+                    ],
+                    [
+                        1190.0,
+                        1885.0
+                    ],
+                    [
+                        1280.0,
+                        1885.0
+                    ],
+                    [
+                        1280.0,
+                        1839.0
+                    ],
+                    [
+                        1163.0,
+                        1823.0
+                    ],
+                    [
+                        1033.0,
+                        1807.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.5392014384269714,
+                "coordinate": [
+                    761,
+                    1809,
+                    1653,
+                    2034
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        761.0,
+                        1827.0
+                    ],
+                    [
+                        761.0,
+                        1912.0
+                    ],
+                    [
+                        774.0,
+                        1930.0
+                    ],
+                    [
+                        838.0,
+                        1947.0
+                    ],
+                    [
+                        1029.0,
+                        1964.0
+                    ],
+                    [
+                        1093.0,
+                        1982.0
+                    ],
+                    [
+                        1169.0,
+                        1999.0
+                    ],
+                    [
+                        1284.0,
+                        2016.0
+                    ],
+                    [
+                        1450.0,
+                        2033.0
+                    ],
+                    [
+                        1512.0,
+                        2033.0
+                    ],
+                    [
+                        1526.0,
+                        2033.0
+                    ],
+                    [
+                        1627.0,
+                        2033.0
+                    ],
+                    [
+                        1640.0,
+                        2016.0
+                    ],
+                    [
+                        1640.0,
+                        1896.0
+                    ],
+                    [
+                        1614.0,
+                        1879.0
+                    ],
+                    [
+                        1539.0,
+                        1879.0
+                    ],
+                    [
+                        1359.0,
+                        1879.0
+                    ],
+                    [
+                        1283.0,
+                        1844.0
+                    ],
+                    [
+                        1258.0,
+                        1844.0
+                    ],
+                    [
+                        1028.0,
+                        1809.0
+                    ],
+                    [
+                        1016.0,
+                        1809.0
+                    ],
+                    [
+                        990.0,
+                        1809.0
+                    ],
+                    [
+                        965.0,
+                        1809.0
+                    ],
+                    [
+                        824.0,
+                        1809.0
+                    ],
+                    [
+                        774.0,
+                        1809.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8982387781143188,
+                "coordinate": [
+                    716,
+                    1945,
+                    1504,
+                    2197
+                ],
+                "order": 4,
+                "polygon_points": [
+                    [
+                        742.0,
+                        1962.0
+                    ],
+                    [
+                        729.0,
+                        2029.0
+                    ],
+                    [
+                        716.0,
+                        2097.0
+                    ],
+                    [
+                        716.0,
+                        2112.0
+                    ],
+                    [
+                        882.0,
+                        2129.0
+                    ],
+                    [
+                        958.0,
+                        2146.0
+                    ],
+                    [
+                        1098.0,
+                        2163.0
+                    ],
+                    [
+                        1238.0,
+                        2180.0
+                    ],
+                    [
+                        1403.0,
+                        2196.0
+                    ],
+                    [
+                        1478.0,
+                        2196.0
+                    ],
+                    [
+                        1491.0,
+                        2180.0
+                    ],
+                    [
+                        1503.0,
+                        2062.0
+                    ],
+                    [
+                        1503.0,
+                        2046.0
+                    ],
+                    [
+                        1465.0,
+                        2029.0
+                    ],
+                    [
+                        1300.0,
+                        2013.0
+                    ],
+                    [
+                        1173.0,
+                        1996.0
+                    ],
+                    [
+                        1084.0,
+                        1979.0
+                    ],
+                    [
+                        957.0,
+                        1962.0
+                    ],
+                    [
+                        843.0,
+                        1945.0
+                    ],
+                    [
+                        755.0,
+                        1945.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9107287526130676,
+                "coordinate": [
+                    666,
+                    2110,
+                    1465,
+                    2440
+                ],
+                "order": 5,
+                "polygon_points": [
+                    [
+                        717.0,
+                        2110.0
+                    ],
+                    [
+                        692.0,
+                        2193.0
+                    ],
+                    [
+                        679.0,
+                        2259.0
+                    ],
+                    [
+                        679.0,
+                        2357.0
+                    ],
+                    [
+                        907.0,
+                        2390.0
+                    ],
+                    [
+                        1034.0,
+                        2406.0
+                    ],
+                    [
+                        1186.0,
+                        2423.0
+                    ],
+                    [
+                        1377.0,
+                        2439.0
+                    ],
+                    [
+                        1439.0,
+                        2439.0
+                    ],
+                    [
+                        1452.0,
+                        2423.0
+                    ],
+                    [
+                        1464.0,
+                        2291.0
+                    ],
+                    [
+                        1464.0,
+                        2275.0
+                    ],
+                    [
+                        1464.0,
+                        2209.0
+                    ],
+                    [
+                        1452.0,
+                        2193.0
+                    ],
+                    [
+                        1350.0,
+                        2176.0
+                    ],
+                    [
+                        1173.0,
+                        2160.0
+                    ],
+                    [
+                        1059.0,
+                        2143.0
+                    ],
+                    [
+                        843.0,
+                        2110.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9064981341362,
+                "coordinate": [
+                    624,
+                    2356,
+                    1443,
+                    2647
+                ],
+                "order": 6,
+                "polygon_points": [
+                    [
+                        663.0,
+                        2356.0
+                    ],
+                    [
+                        637.0,
+                        2476.0
+                    ],
+                    [
+                        624.0,
+                        2562.0
+                    ],
+                    [
+                        624.0,
+                        2578.0
+                    ],
+                    [
+                        791.0,
+                        2595.0
+                    ],
+                    [
+                        919.0,
+                        2612.0
+                    ],
+                    [
+                        1072.0,
+                        2629.0
+                    ],
+                    [
+                        1213.0,
+                        2646.0
+                    ],
+                    [
+                        1417.0,
+                        2646.0
+                    ],
+                    [
+                        1442.0,
+                        2442.0
+                    ],
+                    [
+                        1391.0,
+                        2425.0
+                    ],
+                    [
+                        1238.0,
+                        2408.0
+                    ],
+                    [
+                        1084.0,
+                        2391.0
+                    ],
+                    [
+                        943.0,
+                        2374.0
+                    ],
+                    [
+                        828.0,
+                        2356.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9000968337059021,
+                "coordinate": [
+                    602,
+                    2565,
+                    1414,
+                    2770
+                ],
+                "order": 7,
+                "polygon_points": [
+                    [
+                        602.0,
+                        2676.0
+                    ],
+                    [
+                        602.0,
+                        2691.0
+                    ],
+                    [
+                        729.0,
+                        2706.0
+                    ],
+                    [
+                        869.0,
+                        2722.0
+                    ],
+                    [
+                        1008.0,
+                        2738.0
+                    ],
+                    [
+                        1135.0,
+                        2754.0
+                    ],
+                    [
+                        1300.0,
+                        2769.0
+                    ],
+                    [
+                        1388.0,
+                        2769.0
+                    ],
+                    [
+                        1401.0,
+                        2754.0
+                    ],
+                    [
+                        1413.0,
+                        2659.0
+                    ],
+                    [
+                        1413.0,
+                        2644.0
+                    ],
+                    [
+                        1261.0,
+                        2629.0
+                    ],
+                    [
+                        1122.0,
+                        2613.0
+                    ],
+                    [
+                        969.0,
+                        2597.0
+                    ],
+                    [
+                        843.0,
+                        2581.0
+                    ],
+                    [
+                        652.0,
+                        2565.0
+                    ],
+                    [
+                        628.0,
+                        2565.0
+                    ],
+                    [
+                        615.0,
+                        2597.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "aside_text",
+                "score": 0.7508938908576965,
+                "coordinate": [
+                    1467,
+                    2203,
+                    1615,
+                    2313
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1467.0,
+                        2219.0
+                    ],
+                    [
+                        1614.0,
+                        2219.0
+                    ],
+                    [
+                        1614.0,
+                        2312.0
+                    ],
+                    [
+                        1467.0,
+                        2312.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8779745697975159,
+                "coordinate": [
+                    580,
+                    2686,
+                    1393,
+                    2903
+                ],
+                "order": 8,
+                "polygon_points": [
+                    [
+                        601.4595336914062,
+                        2665.22216796875
+                    ],
+                    [
+                        1402.881103515625,
+                        2759.67529296875
+                    ],
+                    [
+                        1384.6533203125,
+                        2914.333984375
+                    ],
+                    [
+                        583.2318725585938,
+                        2819.880859375
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.5310525894165039,
+                "coordinate": [
+                    1245,
+                    2893,
+                    1270,
+                    2924
+                ],
+                "order": 9,
+                "polygon_points": [
+                    [
+                        1245.0,
+                        2893.0
+                    ],
+                    [
+                        1245.0,
+                        2923.0
+                    ],
+                    [
+                        1269.0,
+                        2923.0
+                    ],
+                    [
+                        1269.0,
+                        2893.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.5094605088233948,
+                "coordinate": [
+                    2271,
+                    3203,
+                    2335,
+                    3244
+                ],
+                "order": 10,
+                "polygon_points": [
+                    [
+                        2271.0,
+                        3203.0
+                    ],
+                    [
+                        2335.0,
+                        3203.0
+                    ],
+                    [
+                        2335.0,
+                        3244.0
+                    ],
+                    [
+                        2271.0,
+                        3244.0
+                    ]
+                ]
+            }
+        ]
+    }
+}
