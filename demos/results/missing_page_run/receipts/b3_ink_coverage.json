@@ -1,0 +1,14 @@
+{
+ "stage": "b3_ink_coverage",
+ "status": "ok",
+ "ink_covered_pct": 97.356,
+ "regions": 376,
+ "verdicts": {
+  "graphic_no_text": 243,
+  "text_already_extracted": 121,
+  "POSSIBLE_UNREAD_TEXT": 12
+ },
+ "flagged": 12,
+ "flagged_already_reviewed": 12,
+ "flagged_not_reviewed": []
+}

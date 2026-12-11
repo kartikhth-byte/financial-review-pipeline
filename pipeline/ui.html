@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ask the accounts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink:#172033; --ink2:#4a5468; --ink3:#7b8496; --paper:#f3f5f7; --surface:#ffffff; --rule:#d9dee5;
+    --ok:#17795e; --okbg:#e3f2ec; --warn:#a15c07; --warnbg:#fbefdc; --ask:#2d5ba8; --askbg:#e6edf8;
+    --mark:#ffd43b; --markbg:rgba(255,212,59,.45);
+    --sans:"Source Sans 3", "Segoe UI", system-ui, sans-serif; --serif:"Source Serif 4", Georgia, serif;
+  }
+  * { box-sizing:border-box; }
+  html, body { height:100%; }
+  body { margin:0; font:17px/1.5 var(--sans); color:var(--ink); background:var(--paper); -webkit-font-smoothing:antialiased; }
+  button { font:inherit; color:inherit; cursor:pointer; }
+  :focus-visible { outline:3px solid var(--ask); outline-offset:2px; border-radius:6px; }
+  .num { font-variant-numeric: tabular-nums lining-nums; }
+
+  header { height:60px; display:flex; align-items:center; gap:28px; padding:0 28px; background:var(--surface); border-bottom:1px solid var(--rule); }
+  .brand { font:600 20px/1 var(--serif); letter-spacing:-.01em; }
+  .brand small { display:block; font:400 13px/1.3 var(--sans); color:var(--ink3); margin-top:3px; letter-spacing:0; }
+  .tabs { display:flex; gap:4px; }
+  .tabs button { border:0; background:none; padding:8px 14px; border-radius:8px; color:var(--ink2); font-weight:500; }
+  .tabs button[aria-selected="true"] { background:var(--paper); color:var(--ink); font-weight:600; }
+  header .grow { flex:1; }
+  .ghost { border:1px solid var(--rule); background:var(--surface); padding:8px 14px; border-radius:8px; font-weight:500; }
+  .ghost:hover { border-color:var(--ink3); }
+
+  main { display:grid; grid-template-columns: minmax(0, 1fr) minmax(360px, 44%); height:calc(100% - 60px); }
+  #ask { display:flex; flex-direction:column; min-height:0; }
+  #thread { flex:1; overflow:auto; padding:32px 28px 12px; }
+  .col { max-width:680px; margin:0 auto; }
+
+  .welcome h1 { font:600 34px/1.15 var(--serif); letter-spacing:-.015em; margin:28px 0 10px; }
+  .welcome p { color:var(--ink2); margin:0 0 26px; max-width:56ch; }
+  .examples { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  .examples button { text-align:left; background:var(--surface); border:1px solid var(--rule); border-radius:12px; padding:14px 16px; line-height:1.35; color:var(--ink); }
+  .examples button:hover { border-color:var(--ink3); }
+
+  .you { margin:30px 0 12px; display:flex; justify-content:flex-end; }
+  .you span { background:var(--ink); color:#fff; padding:10px 16px; border-radius:16px 16px 4px 16px; max-width:85%; }
+  .reply { background:var(--surface); border:1px solid var(--rule); border-radius:4px 16px 16px 16px; padding:20px 22px; }
+  .status { display:inline-flex; align-items:center; gap:8px; font-weight:600; font-size:15px; padding:4px 12px 4px 6px; border-radius:20px; margin-bottom:14px; }
+  .status i { width:22px; height:22px; border-radius:50%; display:grid; place-items:center; font-style:normal; font-size:13px; color:#fff; }
+  .s-ok { color:var(--ok); background:var(--okbg); } .s-ok i { background:var(--ok); }
+  .s-warn { color:var(--warn); background:var(--warnbg); } .s-warn i { background:var(--warn); }
+  .s-ask { color:var(--ask); background:var(--askbg); } .s-ask i { background:var(--ask); }
+  .figures { display:flex; flex-wrap:wrap; gap:14px 34px; margin:4px 0 14px; }
+  .fig b { font:600 32px/1.1 var(--serif); letter-spacing:-.01em; background:linear-gradient(transparent 58%, var(--markbg) 58%); padding:0 2px; }
+  .fig b.bad { background:none; text-decoration:line-through 2px var(--warn); color:var(--ink3); }
+  .fig .unit { font-size:15px; color:var(--ink2); margin-left:4px; }
+  .fig .what { display:block; font-size:14px; color:var(--ink2); margin-top:4px; max-width:30ch; }
+  .answer { margin:0; max-width:62ch; }
+  .clar { font:400 22px/1.35 var(--serif); margin:0; }
+  .gap { margin-top:10px; font-size:15px; color:var(--warn); }
+  .actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:16px; align-items:center; }
+  .src { display:inline-flex; align-items:center; gap:7px; border:1px solid var(--rule); background:var(--surface); border-radius:20px; padding:5px 13px; font-size:15px; font-weight:500; }
+  .src::before { content:""; width:11px; height:14px; border:1.5px solid currentColor; border-radius:2px; opacity:.55; }
+  .src.email::before { width:15px; height:11px; }
+  .src:hover, .src[aria-pressed="true"] { border-color:var(--ink); background:var(--paper); }
+  .working { margin-left:auto; border:0; background:none; color:var(--ink3); font-size:15px; text-decoration:underline; text-underline-offset:3px; }
+  .steps { display:none; margin-top:14px; border-top:1px solid var(--rule); padding-top:12px; font-size:14px; color:var(--ink2); }
+  .steps.open { display:block; }
+  .steps ol { margin:0; padding-left:20px; } .steps li { margin:4px 0; }
+  .steps .why { color:var(--warn); }
+  .wait { color:var(--ink3); display:flex; align-items:center; gap:10px; }
+  .dots i { display:inline-block; width:7px; height:7px; margin-right:4px; border-radius:50%; background:var(--ink3); animation:b 1.2s infinite; }
+  .dots i:nth-child(2){animation-delay:.2s} .dots i:nth-child(3){animation-delay:.4s}
+  @keyframes b { 0%,80%,100%{opacity:.25} 40%{opacity:1} }
+  @media (prefers-reduced-motion: reduce) { .dots i { animation:none; opacity:.6; } }
+
+  form { padding:14px 28px 22px; }
+  .box { max-width:680px; margin:0 auto; display:flex; gap:10px; background:var(--surface); border:1.5px solid var(--rule); border-radius:14px; padding:8px 8px 8px 16px; }
+  .box:focus-within { border-color:var(--ink); }
+  textarea { flex:1; border:0; resize:none; font:inherit; height:28px; max-height:140px; padding:6px 0; outline:none; background:none; color:var(--ink); }
+  .send { border:0; border-radius:10px; background:var(--ink); color:#fff; padding:0 20px; font-weight:600; }
+  .send:disabled { background:var(--ink3); }
+
+  #page { background:var(--surface); border-left:1px solid var(--rule); overflow:auto; }
+  .pv-empty { height:100%; display:grid; place-items:center; text-align:center; color:var(--ink3); padding:40px; }
+  .pv-empty .sheet { width:120px; height:155px; margin:0 auto 18px; border:1.5px solid var(--rule); border-radius:4px; position:relative; background:linear-gradient(var(--rule) 1px, transparent 1px) 0 18px/100% 14px; }
+  .pv-empty .sheet::after { content:""; position:absolute; left:16px; right:30px; top:56px; height:14px; background:var(--markbg); }
+  .pv-head { position:sticky; top:0; background:var(--surface); padding:18px 24px 14px; border-bottom:1px solid var(--rule); z-index:2; }
+  .pv-head h2 { font:600 22px/1.2 var(--serif); margin:0 0 6px; }
+  .pv-head p { margin:0 0 2px; color:var(--ink2); font-size:15px; }
+  .pv-head .val { font:600 18px/1.3 var(--serif); color:var(--ink); background:linear-gradient(transparent 55%, var(--markbg) 55%); }
+  .pv-head .agree { margin-top:8px; font-size:14px; color:var(--ink3); }
+  .pv-close { display:none; }
+  .short { display:none; }
+  .sheetwrap { padding:18px 24px 30px; }
+  .pagebox { position:relative; box-shadow:0 8px 24px rgba(23,32,51,.08); border:1px solid var(--rule); }
+  .pagebox img { display:block; width:100%; }
+  .hl { position:absolute; background:var(--markbg); outline:2px solid var(--mark); mix-blend-mode:multiply; border-radius:2px; }
+  .quote { white-space:pre-wrap; font:400 16px/1.6 var(--serif); background:var(--paper); border-radius:10px; padding:14px 16px; margin:0 0 16px; }
+
+  #qs { display:none; grid-column:1; grid-row:1; overflow:auto; padding:32px 28px; min-height:0; }
+  #qs .col { max-width:760px; }
+  #qs h1 { font:600 34px/1.15 var(--serif); letter-spacing:-.015em; margin:0 0 8px; }
+  #qs .lead { color:var(--ink2); margin:0 0 24px; }
+  .qcard { background:var(--surface); border:1px solid var(--rule); border-radius:14px; padding:18px 20px; margin-bottom:14px; }
+  .qcard h3 { margin:0 0 4px; font-size:17px; } .qcard .qq { color:var(--ink2); font-size:15px; margin:0 0 12px; }
+  .keyrow { display:grid; grid-template-columns:22px minmax(0,1fr); gap:6px; font-size:15px; padding:6px 0; border-top:1px dashed var(--rule); }
+  .keyrow .ok { color:var(--ok); font-weight:700; } .keyrow .no { color:var(--warn); font-weight:700; }
+  .qcard details { margin-top:10px; } .qcard summary { cursor:pointer; color:var(--ink3); font-size:15px; }
+  #proof { display:none; grid-column:1/-1; overflow:auto; padding:40px 28px; }
+  #proof .col { max-width:760px; }
+  #proof h1 { font:600 34px/1.15 var(--serif); letter-spacing:-.015em; margin:0 0 8px; }
+  #proof .lead { color:var(--ink2); margin:0 0 28px; }
+  .checks { list-style:none; margin:0; padding:0; border-top:1px solid var(--rule); }
+  .checks li { display:grid; grid-template-columns:34px 1fr; gap:2px 12px; padding:16px 0; border-bottom:1px solid var(--rule); }
+  .checks .mark { grid-row:span 2; width:28px; height:28px; border-radius:50%; display:grid; place-items:center; color:#fff; font-size:15px; background:var(--ok); }
+  .checks .mark.no { background:var(--warn); }
+  .checks .t { font-weight:600; } .checks .d { color:var(--ink3); font-size:15px; }
+  #proof details { margin-top:26px; } #proof summary { cursor:pointer; color:var(--ink2); font-weight:500; }
+  #proof pre { white-space:pre-wrap; font:13px/1.5 ui-monospace, Menlo, monospace; background:var(--surface); border:1px solid var(--rule); border-radius:10px; padding:16px; overflow:auto; }
+
+  @media (max-width: 900px) {
+    main { grid-template-columns:1fr; }
+    #page { position:fixed; inset:60px 0 0 0; display:none; z-index:5; }
+    #page.show { display:block; }
+    .pv-close { display:inline-block; float:right; }
+    .examples { grid-template-columns:1fr; }
+    header { gap:10px; padding:0 14px; } .brand small { display:none; } .brand { font-size:18px; white-space:nowrap; }
+    .short { display:inline; } .long { display:none; } .tabs button { padding:8px 10px; }
+    #thread { padding:20px 16px 8px; } form { padding:10px 16px 16px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">Ask the accounts<small>HM Treasury Annual Report 2024-25 and its email thread</small></div>
+  <div class="tabs" role="tablist">
+    <button role="tab" id="tAsk" aria-selected="true">Ask</button>
+    <button role="tab" id="tQs" aria-selected="false"><span class="long">Email questions</span><span class="short">Questions</span></button>
+    <button role="tab" id="tProof" aria-selected="false"><span class="long">How it was checked</span><span class="short">Checks</span></button>
+  </div>
+  <span class="grow"></span>
+  <button class="ghost" id="restart"><span class="long">New conversation</span><span class="short">New</span></button>
+</header>
+<main>
+  <section id="ask">
+    <div id="thread"><div class="col" id="col"></div></div>
+    <form id="f"><div class="box">
+      <textarea id="q" rows="1" placeholder="Type a question about the report or the emails" aria-label="Your question"></textarea>
+      <button class="send" id="send">Ask</button>
+    </div></form>
+  </section>
+  <aside id="page" aria-live="polite"></aside>
+  <section id="proof"><div class="col" id="proofcol"></div></section>
+  <section id="qs"><div class="col" id="qscol"></div></section>
+</main>
+<script>
+const P = new URLSearchParams(location.search);
+let TOKEN = P.get("token") || (() => { try { return localStorage.getItem("ata_code") || ""; } catch (e) { return ""; } })();
+if (!TOKEN) {
+  TOKEN = (prompt("Enter your access code") || "").trim();
+  if (TOKEN) { try { localStorage.setItem("ata_code", TOKEN); } catch (e) {} }
+} else if (P.get("token")) { try { localStorage.setItem("ata_code", TOKEN); } catch (e) {} }
+let SESSION = P.get("session") || sessionStorage.getItem("session") || fresh();
+function fresh(){ const s = "ui-" + Math.random().toString(36).slice(2, 10); sessionStorage.setItem("session", s); return s; }
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+async function api(path, opt = {}) {
+  const r = await fetch(path + (path.includes("?") ? "&" : "?") + "token=" + encodeURIComponent(TOKEN), {...opt, headers: {"Content-Type": "application/json", "X-Token": TOKEN}});
+  const j = await r.json(); if (!r.ok) throw new Error(j.error || ("Error " + r.status)); return j;
+}
+const EXAMPLES = [
+  "What was the Departmental Group's total operating income in 2024-25?",
+  "Which reporting period and scope does the latest email ask for?",
+  "How did total net expenditure change from last year, in £ and %?",
+  "What were the core Treasury's staff numbers in June 2026?"
+];
+const UNIT = u => !u ? "" : u.replace(/^GBP million$/i, "£ million").replace(/^GBP thousand$/i, "£ thousand").replace(/^GBP billion$/i, "£ billion").replace(/^percent$/i, "%");
+const STATUS = {
+  VERIFIED: ["s-ok", "✓", "Checked against the report"],
+  HELD:     ["s-warn", "!", "Could not be confirmed"],
+  CLARIFY:  ["s-ask", "?", "Which one do you mean?"]
+};
+function welcome() {
+  $("#col").innerHTML = `<div class="welcome"><h1>Ask a question about the accounts.</h1>
+    <p>Answers come only from the report and its emails. Each number is checked against the page before you see it, and you can open that page with one click.</p>
+    <div class="examples">${EXAMPLES.map(q => `<button type="button" data-q="${esc(q)}">${esc(q)}</button>`).join("")}</div></div>`;
+}
+function emptyPage() {
+  $("#page").innerHTML = `<div class="pv-empty"><div><div class="sheet"></div>Tap a page under an answer<br>to see where it comes from.</div></div>`;
+}
+function turnHTML(rec, rid) {
+  const a = rec.answer || {}, st = rec.status in STATUS ? rec.status : "HELD", [cls, icon, label] = STATUS[st];
+  const info = rec.source_info || {}, ver = rec.verification || [];
+  let h = `<div class="you"><span>${esc(rec.question)}</span></div><div class="reply">`;
+  h += `<div class="status ${cls}"><i aria-hidden="true">${icon}</i>${label}</div>`;
+  if (st === "CLARIFY") return h + `<p class="clar">${esc(a.clarify)}</p></div>`;
+  const figs = (a.claims || []).map((c, i) => ({c, ok: (ver[i] || {}).ok})).filter(x => x.c.value);
+  if (figs.length && figs.length <= 4)
+    h += `<div class="figures">${figs.map(({c, ok}) => `<div class="fig"><b class="num ${ok ? "" : "bad"}">${esc(c.value)}</b><span class="unit">${esc(UNIT(c.unit))}</span><span class="what">${esc(String(c.statement).replace(/ > /g, ", "))}</span></div>`).join("")}</div>`;
+  h += `<p class="answer">${esc(a.answer || (rec.reason ? "No answer was released: " + rec.reason : ""))}</p>`;
+  if ((a.unsupported || []).length) h += `<p class="gap">Not in the report: ${a.unsupported.map(esc).join("; ")}</p>`;
+  const places = {};
+  (a.claims || []).forEach(c => (c.sources || []).forEach(s => { const b = info[s] || {label: "Source"}; if (b.kind === "calc" || b.kind === "missing") return; (places[b.label] ||= {b, ids: []}).ids.push(s); }));
+  h += `<div class="actions">${Object.values(places).sort((x, y) => (x.b.page || 0) - (y.b.page || 0)).map(p =>
+        `<button type="button" class="src ${p.b.kind === "email" ? "email" : ""}" data-ids="${esc(p.ids.join(","))}" data-rid="${esc(rid)}" aria-pressed="false">${esc(p.b.label)}</button>`).join("")}
+        <button type="button" class="working" data-w="${esc(rid)}">Show working</button></div>`;
+  const tr = rec.tool_trace || [], calcs = rec.calculations || [];
+  const say = t => ({search: "Searched for", read: "Read", lookup_cells: "Looked up table values for", get_email_thread: "Read the email thread", calculate: "Calculated"}[t.tool] || t.tool) +
+      (t.tool === "calculate" ? "" : t.input.query ? ` “${t.input.query}”` : t.input.row_contains ? ` “${t.input.row_contains}”` : t.input.page ? ` page ${t.input.page}` : "");
+  h += `<div class="steps" id="w-${esc(rid)}"><ol>${tr.filter(t => t.tool !== "calculate").map(t => `<li>${esc(say(t))}</li>`).join("")}${calcs.map(c => `<li>Calculated ${esc(c.expression)} = <span class="num">${esc(c.result_2dp || c.result)}</span></li>`).join("")}</ol>`;
+  const bad = ver.filter(v => !v.ok).flatMap(v => v.problems || []);
+  if (bad.length) h += `<p class="why">Why it was not confirmed: ${bad.map(esc).join("; ")}</p>`;
+  const meta = [rec.seconds ? Math.round(rec.seconds) + " seconds" : "", rec.context_turns ? `used ${rec.context_turns} earlier question${rec.context_turns > 1 ? "s" : ""} for context` : ""].filter(Boolean).join(", ");
+  h += meta ? `<p>${esc(meta)}.</p></div></div>` : `</div></div>`;
+  return h;
+}
+function add(html) { const w = $("#col").querySelector(".welcome"); if (w) w.remove(); $("#col").insertAdjacentHTML("beforeend", html); $("#thread").scrollTop = $("#thread").scrollHeight; }
+async function ask(q) {
+  q = q.trim(); if (!q || $("#send").disabled) return;
+  $("#send").disabled = true; $("#q").value = ""; grow();
+  const rid = (crypto.randomUUID && crypto.randomUUID()) || String(Date.now());
+  add(`<div id="pending"><div class="you"><span>${esc(q)}</span></div><div class="reply wait"><span class="dots"><i></i><i></i><i></i></span>Reading the report…</div></div>`);
+  try { const rec = await api("/api/ask", {method: "POST", body: JSON.stringify({session: SESSION, question: q, request_id: rid})}); $("#pending").remove(); add(turnHTML(rec, rid)); }
+  catch (e) { $("#pending").remove(); add(`<div class="you"><span>${esc(q)}</span></div><div class="reply"><div class="status s-warn"><i>!</i>No answer</div><p class="answer">${esc(e.message)}. Try again, or start a new conversation.</p></div>`); }
+  $("#send").disabled = false; $("#q").focus();
+}
+async function openSource(btn) {
+  document.querySelectorAll(".src[aria-pressed=true]").forEach(b => b.setAttribute("aria-pressed", "false")); btn.setAttribute("aria-pressed", "true");
+  const ids = btn.dataset.ids.split(","); const all = await Promise.all(ids.map(id => api(`/api/source?id=${encodeURIComponent(id)}&request_id=${encodeURIComponent(btn.dataset.rid)}`)));
+  const s = all[0]; let h = `<div class="pv-head"><button class="ghost pv-close" type="button">Close</button>`;
+  if (s.type === "email") {
+    h += `<h2>Email of ${esc(new Date(s.sent).toLocaleDateString("en-GB", {day: "numeric", month: "long", year: "numeric"}))}</h2><p>${esc(s.from)}${s.is_latest ? ", the latest email" : ""}</p></div><div class="sheetwrap"><p class="quote">${esc(s.body)}</p></div>`;
+  } else if (s.type === "passage" && !s.page) {
+    h += `<h2>Email</h2></div><div class="sheetwrap"><p class="quote">${esc(s.text)}</p></div>`;
+  } else {
+    h += `<h2>Page ${esc(s.page)}</h2>`;
+    all.filter(x => x.type === "table cell").forEach(c => h += `<p><span class="val num">${esc(c.value)}</span> ${esc(UNIT(c.unit))}, ${esc(c.row_label)}, ${esc(String(c.col_header || "").replace(" > ", ", "))}</p>`);
+    const cell = all.find(x => x.type === "table cell");
+    if (cell) h += `<p class="agree">${cell.verification === "two_readers+arithmetic" ? "Both readers read this value, and it adds up with the table's totals." : cell.status === "agreed" ? "Both readers read this value." : "Read by " + esc(cell.status.replace(/_/g, " ")) + "."} The table is highlighted on the page.</p>`;
+    h += `</div><div class="sheetwrap">`;
+    all.filter(x => x.type === "passage" && x.text).slice(0, 1).forEach(x => h += `<p class="quote">${esc(x.text.replace(/^\[[^\]]*\]\n/, "").slice(0, 700))}</p>`);
+    const [W, H] = s.page_size || [2550, 3300]; const boxes = all.flatMap(x => x.boxes || []);
+    h += `<div class="pagebox"><img alt="Page ${esc(s.page)} of the report" src="/page/${s.page}.jpg?token=${encodeURIComponent(TOKEN)}">${boxes.map(b => `<span class="hl" style="left:${b[0]/W*100}%;top:${b[1]/H*100}%;width:${(b[2]-b[0])/W*100}%;height:${(b[3]-b[1])/H*100}%"></span>`).join("")}</div></div>`;
+  }
+  $("#page").innerHTML = h; $("#page").scrollTop = 0; $("#page").classList.add("show");
+}
+document.addEventListener("click", e => {
+  const ex = e.target.closest(".examples button"); if (ex) return ask(ex.dataset.q);
+  const s = e.target.closest(".src"); if (s) return openSource(s);
+  const w = e.target.closest(".working"); if (w) { const el = document.getElementById("w-" + w.dataset.w); el.classList.toggle("open"); w.textContent = el.classList.contains("open") ? "Hide working" : "Show working"; return; }
+  if (e.target.closest(".pv-close")) $("#page").classList.remove("show");
+});
+function grow() { const t = $("#q"); t.style.height = "28px"; t.style.height = Math.min(t.scrollHeight, 140) + "px"; }
+$("#q").addEventListener("input", grow);
+$("#q").addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); ask($("#q").value); } });
+$("#f").addEventListener("submit", e => { e.preventDefault(); ask($("#q").value); });
+$("#restart").onclick = () => { SESSION = fresh(); welcome(); emptyPage(); };
+function tab(which) {
+  $("#tAsk").setAttribute("aria-selected", which === "ask"); $("#tQs").setAttribute("aria-selected", which === "qs"); $("#tProof").setAttribute("aria-selected", which === "proof");
+  $("#ask").style.display = which === "ask" ? "" : "none"; $("#qs").style.display = which === "qs" ? "block" : "none";
+  $("#page").style.display = which === "proof" ? "none" : ""; $("#proof").style.display = which === "proof" ? "block" : "none";
+  if (which === "proof" && !$("#proofcol").dataset.done) loadProof();
+  if (which === "qs" && !$("#qscol").dataset.done) loadQs();
+}
+$("#tAsk").onclick = () => tab("ask"); $("#tQs").onclick = () => tab("qs"); $("#tProof").onclick = () => tab("proof");
+async function loadQs() {
+  const d = await api("/api/assessment");
+  const short = q => q.replace(/^Q\d\.\s*/, "");
+  $("#qscol").innerHTML = `<h1>The email’s questions</h1><p class="lead">Answered once by the pipeline. Each required fact is compared with the answer key frozen before the answers were seen.</p>` +
+    d.questions.map(x => {
+      const rec = x.record, a = rec.answer || {}, info = rec.source_info || {}, [cls, icon, label] = STATUS[rec.status] || STATUS.HELD;
+      const places = {}; (a.claims || []).forEach(c => (c.sources || []).forEach(s => { const b = info[s] || {}; if (!b.label || b.kind === "calc" || b.kind === "missing") return; (places[b.label] ||= {b, ids: []}).ids.push(s); }));
+      const rows = x.fields.filter(f => f.field !== "must_not").map(f => `<div class="keyrow"><span class="${f.result === "PASS" ? "ok" : "no"}">${f.result === "PASS" ? "✓" : "✗"}</span><span>${esc(String(f.expected))}</span></div>`).join("");
+      return `<div class="qcard"><h3>${esc(x.id.replace(/_.*/, ""))}</h3><p class="qq">${esc(short(x.question))}</p><div class="status ${cls}"><i aria-hidden="true">${icon}</i>${label}</div>${rows}
+        <div class="actions">${Object.values(places).sort((p, q) => (p.b.page || 0) - (q.b.page || 0)).map(p => `<button type="button" class="src ${p.b.kind === "email" ? "email" : ""}" data-ids="${esc(p.ids.join(","))}" data-rid="batch:${esc(x.id)}" aria-pressed="false">${esc(p.b.label)}</button>`).join("")}</div>
+        <details><summary>Read the answer</summary><p class="answer" style="margin-top:8px">${esc(a.answer || "")}</p></details></div>`;
+    }).join("");
+  $("#qscol").dataset.done = 1;
+}
+async function loadProof() {
+  const [s, ev] = await Promise.all([api("/api/summary"), api("/api/evidence")]);
+  $("#proofcol").innerHTML = `<h1>How the answers are checked</h1><p class="lead">Every line below comes from the records the pipeline wrote while it ran.</p>
+    <ul class="checks">${s.items.map(i => `<li><span class="mark ${i.ok ? "" : "no"}" aria-label="${i.ok ? "passed" : "needs attention"}">${i.ok ? "✓" : "!"}</span><span class="t">${esc(i.text)}</span><span class="d">${esc(i.detail)}</span></li>`).join("")}</ul>
+    <details><summary>Full run record</summary><pre>${esc(ev.evidence)}</pre></details>
+    <details><summary>Break-it tests in detail</summary><pre>${esc(ev.demos)}</pre></details>`;
+  $("#proofcol").dataset.done = 1;
+}
+(async () => {
+  emptyPage(); welcome();
+  if (!TOKEN) { $("#col").innerHTML = `<div class="welcome"><h1>Open the link from ui.sh.</h1><p>It includes the access key this page needs.</p></div>`; return; }
+  try { const h = await api(`/api/history?session=${encodeURIComponent(SESSION)}`); h.turns.forEach(t => add(turnHTML(t.record, t.request_id))); }
+  catch (e) { $("#col").innerHTML = `<div class="welcome"><h1>Can't reach the report.</h1><p>${esc(e.message)}</p></div>`; }
+})();
+</script>
+</body>
+</html>

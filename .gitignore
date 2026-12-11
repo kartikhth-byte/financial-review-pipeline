@@ -1,0 +1,8 @@
+input/
+admitted/
+staging/
+*.eml
+*.pdf
+__pycache__/
+*.pyc
+.env

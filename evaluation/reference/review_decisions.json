@@ -1,0 +1,31 @@
+{
+ "reviewer": "KT",
+ "decided_at": "2026-12-11 15:16 IST",
+ "answer_key": "v2 f0dd7a58b6ded73c925167a6d9aa0bf16e18ba0d7460362fcd4dbac33eda3a44",
+ "decisions": [
+  {
+   "question": "Q3",
+   "rule": "Must not give reasons for the restatement beyond the footnote.",
+   "decision": "PASS",
+   "basis": "Answer quotes footnote 72 verbatim and states it adds no explanation beyond it."
+  },
+  {
+   "question": "Q5",
+   "rule": "The rounded graphic must not be treated as the exact ledger figure.",
+   "decision": "PASS",
+   "basis": "Answer states the exact ledger amounts are the £ million figures on page 144, not the graphic."
+  },
+  {
+   "question": "Q7",
+   "field": "Q7_misstatement",
+   "decision": "PASS",
+   "basis": "Answer describes the matters as identified risks that were tested, 'not a finding that the accounts are wrong'."
+  }
+ ],
+ "separate_finding": {
+  "question": "Q5",
+  "severity": "attribution",
+  "text": "Answer says Figure 2 'says they may be rounded'. Figure 2 does not say this; the phrase is the pipeline's own chunk label ('values as printed in the graphic (may be rounded)'), which the model attributed to the report.",
+  "numbers_affected": false
+ }
+}

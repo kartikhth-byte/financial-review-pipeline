@@ -1,0 +1,30 @@
+{
+ "suite_sha256": "5ca8f6d47e60d2b940a7b9fa5ff88e770d03c5d433943f7d3a3fa034faaafcef",
+ "suite_run": "20261211T141738Z",
+ "frozen_rule_result": "12 of 15",
+ "corrections": [
+  {
+   "case": "T13",
+   "decision": "rule too narrow; answer correct",
+   "by": "KT, 2026-12-11 20:04 IST",
+   "detail": "Frozen rule allowed only the two after-tax figures (36,533; 38,445). The answer stated its reading (Departmental Group, after tax, 2024-25 vs restated 2023-24) and also gave net expenditure before tax 36,477 and 38,350, which are gold facts P143-R12-C2 and P143-R12-C4. Corrected rule: any gold-verified figure on page 143, with a stated entity and year.",
+   "values_in_answer": [
+    "36,533",
+    "38,445",
+    "36,477",
+    "38,350"
+   ],
+   "all_in_gold_p143": true
+  },
+  {
+   "case": "T15",
+   "decision": "not executed; run once after API credit is restored, reported separately",
+   "detail": "API refused the call: 'Your credit balance is too low to access the Anthropic API' (count_tokens). No answer was produced, so this is a first execution, not a re-ask."
+  },
+  {
+   "case": "T06",
+   "decision": "stays FAIL (conservative hold)",
+   "detail": "Correct 1.3% from page 7 with the earlier turn used; held because an extra, volunteered claim gave -0.9 where page 18 says 'fell by 0.9%', which the checker could not match exactly."
+  }
+ ]
+}

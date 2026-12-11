@@ -1,0 +1,12 @@
+== run /workspace/final/pipeline_final/runs/20261211T074437Z  input corrupt.eml  cache none  answers 0  code f6f6554ec2936b5d
+
+== 07:44:37 a1_intake
+[a1_intake] OK {'summary': '3 messages, 1 attachment(s) staged, NOT yet admitted'}
+
+== 07:44:38 a2_admission
+[a2_admission] OK {'summary': '1 file(s) admitted, 0 quarantined'}
+
+== 07:45:12 a3_render
+[a3_render] FAILED {'reason': 'PDF cannot be opened: Failed to load document (PDFium: Data format error).'}
+!! STOPPED at a3_render (exit 1). Nothing after this stage ran.
+== evidence: /workspace/final/pipeline_final/runs/20261211T074437Z/EVIDENCE.md

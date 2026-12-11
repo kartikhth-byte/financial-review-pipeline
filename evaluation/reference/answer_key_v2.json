@@ -1,0 +1,203 @@
+{
+ "sha256_of_key": "f0dd7a58b6ded73c925167a6d9aa0bf16e18ba0d7460362fcd4dbac33eda3a44",
+ "key": {
+  "answer_key_version": 2,
+  "frozen_at_local": "Fri Dec 11 2026 15:04:04 GMT+0530 (India Standard Time)",
+  "reviewer_entries": {
+   "Q1_period": "for the year ended 31 March 2025",
+   "Q1_scope": "use the Departmental Group figures.",
+   "Q1_basis": "restated 2023-24 comparatives",
+   "Q1_superseded": "My earlier request to use the core-only figures is withdrawn. email: RE: Finance review | HM Treasury 2024-25 annual accounts\nM3, sent 3 Dec 2026, 11:30, from Finance Review Lead <finance.review@example.invalid>",
+   "Q7_opinion": "Unqualified (true and fair)",
+   "Q7_kam1": "Extraordinary Revenue Acceleration Loan (to Ukraine)",
+   "Q7_kam2": "National Wealth Fund – Loan Investments",
+   "Q7_misstatement": "No, they are risks",
+   "Q9_deadline": "The internal deadline is 8 December 2026, 16:00 IST",
+   "Q9_missing": "No completed internal reconciliation or signed approval has been received.",
+   "Q9_approved": "No",
+   "Q9_why": "No signed internal approval or completed reconciliation has been provided in this thread.",
+   "X3_supported": "No, the answer is to decline"
+  },
+  "flagged_gold_values": [],
+  "from_gold_set": {
+   "P7-D01": {
+    "page": 7,
+    "value": "1.3%",
+    "unit": null
+   },
+   "P7-D02": {
+    "page": 7,
+    "value": "2.4%",
+    "unit": null
+   },
+   "P7-D09": {
+    "page": 7,
+    "value": "£65bn",
+    "unit": null
+   },
+   "P143-R14-C2": {
+    "page": 143,
+    "value": "36,533",
+    "unit": "GBP million"
+   },
+   "P143-R14-C4": {
+    "page": 143,
+    "value": "38,445",
+    "unit": "GBP million"
+   },
+   "P143-FN72": {
+    "page": 143,
+    "value": "Prior periods have been restated due to a change in the input data for the valuation of our equity investments. See also Note 27 – Prior period restatements.",
+    "unit": null
+   },
+   "P144-R15-C2": {
+    "page": 144,
+    "value": "28,873",
+    "unit": "GBP million"
+   },
+   "P144-R15-C4": {
+    "page": 144,
+    "value": "30,169",
+    "unit": "GBP million"
+   },
+   "P144-R22-C2": {
+    "page": 144,
+    "value": "(181,784)",
+    "unit": "GBP million"
+   },
+   "P144-R28-C2": {
+    "page": 144,
+    "value": "(10,559)",
+    "unit": "GBP million"
+   },
+   "P144-R29-C2": {
+    "page": 144,
+    "value": "(163,470)",
+    "unit": "GBP million"
+   },
+   "P49-F2-TOTAL-2025": {
+    "page": 49,
+    "value": "£28.9bn",
+    "unit": "GBP bn"
+   },
+   "P49-F2-TOTAL-2024": {
+    "page": 49,
+    "value": "£30.2bn",
+    "unit": "GBP bn"
+   },
+   "P109-R11-C3": {
+    "page": 109,
+    "value": "65,007,462",
+    "unit": "GBP thousand"
+   },
+   "P109-R11-C6": {
+    "page": 109,
+    "value": "104,467,840",
+    "unit": "GBP thousand"
+   },
+   "P109-R11-C8": {
+    "page": 109,
+    "value": "39,460,378",
+    "unit": "GBP thousand"
+   },
+   "P254-EMAIL": {
+    "page": 254,
+    "value": "public.enquiries@hmtreasury.gov.uk",
+    "unit": null
+   },
+   "P144-R13-C2": {
+    "page": 144,
+    "value": "7,015",
+    "unit": "GBP million"
+   },
+   "P144-R13-C4": {
+    "page": 144,
+    "value": "3,483",
+    "unit": "GBP million"
+   },
+   "P247-SOFP-R6-C1": {
+    "page": 247,
+    "value": "15",
+    "unit": "GBP million"
+   },
+   "P247-SOFP-R6-C2": {
+    "page": 247,
+    "value": "56",
+    "unit": "GBP million"
+   }
+  },
+  "gold_set_sha256": "ba88a2341b5e951685ffe80a6b891d9739d43aeaa89edf0a553aa22908697935",
+  "computed_from_gold": {
+   "Q3_abs": {
+    "value": "-1,912",
+    "unit": "GBP million",
+    "formula": "36,533 − 38,445"
+   },
+   "Q3_pct": {
+    "value": "-4.97%",
+    "formula": "(36,533 − 38,445) ÷ 38,445 × 100"
+   },
+   "Q4_recon": {
+    "value": "-163,470",
+    "matches_printed": true,
+    "formula": "28,873 + (181,784) + (10,559)"
+   },
+   "Q5_diff_2025": {
+    "value": "27",
+    "unit": "GBP million",
+    "formula": "£28.9bn shown − 28,873 exact"
+   },
+   "Q5_diff_2024": {
+    "value": "31",
+    "unit": "GBP million",
+    "formula": "£30.2bn shown − 30,169 exact"
+   }
+  },
+  "fixed_rules": [
+   {
+    "question": "Q2",
+    "must_not": "GDP per capita growth must not be reported as GDP growth."
+   },
+   {
+    "question": "Q3",
+    "must_not": "Must not give reasons for the restatement beyond the footnote."
+   },
+   {
+    "question": "Q4",
+    "must_not": "Liabilities keep their brackets; the net figure is negative."
+   },
+   {
+    "question": "Q5",
+    "must_not": "The rounded graphic must not be treated as the exact ledger figure."
+   },
+   {
+    "question": "Q6",
+    "must_not": "Must stay in £ thousand, as the table prints it."
+   },
+   {
+    "question": "X2_entity_trap",
+    "must_not": "Must use the Trust Statement, not the Departmental Group figures."
+   }
+  ],
+  "supersedes": {
+   "version": 1,
+   "sha256_of_key": "b3d08218d92269099edf637bb5c347439c25f8dcc35e3e9f236d46f1510ee9c3"
+  },
+  "corrections": [
+   {
+    "field": "Q7_kam1",
+    "v1": "EU Financial Settlement",
+    "v2": "Extraordinary Revenue Acceleration Loan (to Ukraine)",
+    "reason": "Reviewer error confirmed by the reviewer on 2026-12-11 15:13 IST: v1 recorded key audit matters 1 and 2; physical PDF page 128 lists the additions compared with the prior year report.",
+    "source": "Page 128 (printed 127): 'In this year's report the following additions to the risks identified have been made compared to my prior year report: Extraordinary Revenue Acceleration Loan (to Ukraine); and National Wealth Fund – Loan Investments.'"
+   },
+   {
+    "field": "Q7_kam2",
+    "v1": "Bank of england asset purchase facility fund (BEAPFF) derivative valuation",
+    "v2": "National Wealth Fund – Loan Investments",
+    "reason": "Reviewer error confirmed by the reviewer on 2026-12-11 15:13 IST: v1 recorded key audit matters 1 and 2; physical PDF page 128 lists the additions compared with the prior year report.",
+    "source": "Page 128 (printed 127): 'In this year's report the following additions to the risks identified have been made compared to my prior year report: Extraordinary Revenue Acceleration Loan (to Ukraine); and National Wealth Fund – Loan Investments.'"
+   }
+  ]
+ }
+}

@@ -1,0 +1,51 @@
+[
+ {
+  "demo": "malware",
+  "expected": "held at admission, file quarantined, nothing rendered or stored",
+  "observed": "stopped at a2_admission; admission held; quarantined: 001_Financial.pdf 002_invoice_scan.com",
+  "pass": true,
+  "evidence": "/workspace/final/pipeline_final/runs/20261211T074318Z"
+ },
+ {
+  "demo": "scan_limit",
+  "expected": "file over the scan limit is held, not skipped as clean",
+  "observed": "stopped at a2_admission; admission held",
+  "pass": true,
+  "evidence": "/workspace/final/pipeline_final/runs/20261211T074423Z"
+ },
+ {
+  "demo": "corrupt_pdf",
+  "expected": "stops before any reading or storage, with a failed receipt",
+  "observed": "stopped at a3_render; reason: PDF cannot be opened: Failed to load document (PDFium: Data format error).",
+  "pass": true,
+  "evidence": "/workspace/final/pipeline_final/runs/20261211T074437Z"
+ },
+ {
+  "demo": "missing_page",
+  "expected": "reconciliation refuses to run and names the page",
+  "observed": "exit 1; failed reader output missing for some pages {'raw/reader1_paddle': [100]}",
+  "pass": true,
+  "evidence": "/workspace/final/pipeline_final/demos/results/missing_page_run"
+ },
+ {
+  "demo": "db_write_failure",
+  "expected": "storage exits with an error (nothing reported as stored); after restart the store verifies complete",
+  "observed": "store exit 1 (OperationalError: connection is bad: connection to server on socket \"/tmp/pgsock/.s.PGSQL.5432\" ); verify after restart exit 0",
+  "pass": true,
+  "evidence": "/workspace/final/pipeline_final/demos/results/dbdown.log"
+ },
+ {
+  "demo": "index_error",
+  "expected": "verify fails naming the chunk; re-running storage re-embeds exactly that one; verify passes",
+  "observed": "verify exit 1 (named table_row:178:c47666104a484af2); repair embedded 1; verify after exit 0",
+  "pass": true,
+  "evidence": "/workspace/final/pipeline_final/demos/results/index_detect.log"
+ },
+ {
+  "demo": "repeated_delivery",
+  "expected": "second run completes; database identical (no duplicates)",
+  "observed": "run stopped at: none; database unchanged: True; new embeddings: 0",
+  "pass": true,
+  "evidence": "/workspace/final/pipeline_final/runs/20261211T074621Z"
+ }
+]

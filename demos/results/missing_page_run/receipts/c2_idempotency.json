@@ -1,0 +1,48 @@
+{
+ "stage": "c2_idempotency",
+ "status": "ok",
+ "before": {
+  "sources": {
+   "count": 2,
+   "sha256": "63cd848bffa18d2df563d5f079c696d282eb34b64a9406341f526daa0c2fcbaa"
+  },
+  "messages": {
+   "count": 3,
+   "sha256": "07a20983f46cc0511e14cda67ad403c2aadc7d225f29a3d93447277e454e9376"
+  },
+  "pages": {
+   "count": 254,
+   "sha256": "4c913e44c367c92c2dd674fb7b8109807042abbb08cdd3dc7a42f792b74b98d4"
+  },
+  "cells": {
+   "count": 4194,
+   "sha256": "59492b9db1c85fc5022b048cde9d129912dbf740313d28923f84a8278565a319"
+  },
+  "chunks": {
+   "count": 1761,
+   "sha256": "395b0723f541e07a4dc342fd33e1330c53323f2933de337f6bb9f0581045f62b"
+  }
+ },
+ "after": {
+  "sources": {
+   "count": 2,
+   "sha256": "63cd848bffa18d2df563d5f079c696d282eb34b64a9406341f526daa0c2fcbaa"
+  },
+  "messages": {
+   "count": 3,
+   "sha256": "07a20983f46cc0511e14cda67ad403c2aadc7d225f29a3d93447277e454e9376"
+  },
+  "pages": {
+   "count": 254,
+   "sha256": "4c913e44c367c92c2dd674fb7b8109807042abbb08cdd3dc7a42f792b74b98d4"
+  },
+  "cells": {
+   "count": 4194,
+   "sha256": "59492b9db1c85fc5022b048cde9d129912dbf740313d28923f84a8278565a319"
+  },
+  "chunks": {
+   "count": 1761,
+   "sha256": "395b0723f541e07a4dc342fd33e1330c53323f2933de337f6bb9f0581045f62b"
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "gold": {
+  "correct": 668,
+  "total": 668,
+  "cells": "399/399",
+  "precision": 0.9941
+ },
+ "answers": {
+  "correct": 38,
+  "total": 38,
+  "must_not_pass": 6,
+  "must_not_total": 6,
+  "key": "v2 f0dd7a58",
+  "v1_score": "35/38"
+ },
+ "suite": {
+  "frozen_pass": 12,
+  "after_log": 14,
+  "total": 15,
+  "note": "T13 rule corrected; T15 first execution after API credit failure; T06 held"
+ }
+}

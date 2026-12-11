@@ -1,0 +1,45 @@
+{
+ "stage": "a1_intake",
+ "status": "ok",
+ "written_at": "2026-12-11T07:29:07+0000",
+ "host": "71a91b2f739b",
+ "input": {
+  "file": "Financial_Review_Incoming_Email.eml",
+  "bytes": 50091840,
+  "sha256": "a65dec29efd2665601dd9417ecf84f124a651a520e6eb1427367a1724086a805",
+  "matches_supplied_test_input": true
+ },
+ "messages": [
+  {
+   "msg_key": "M1",
+   "sent": "2026-12-01T10:00:00+05:30",
+   "from": "Finance Review Lead <finance.review@example.invalid>",
+   "subject": "Finance review | HM Treasury 2024-25 annual accounts",
+   "source": "quoted_block"
+  },
+  {
+   "msg_key": "M2",
+   "sent": "2026-12-02T14:00:00+05:30",
+   "from": "Finance Analyst <analyst@example.invalid>",
+   "subject": "RE: Finance review | HM Treasury 2024-25 annual accounts",
+   "source": "quoted_block"
+  },
+  {
+   "msg_key": "M3",
+   "sent": "2026-12-03T11:30:00+05:30",
+   "from": "Finance Review Lead <finance.review@example.invalid>",
+   "subject": "RE: Finance review | HM Treasury 2024-25 annual accounts",
+   "source": "eml_headers"
+  }
+ ],
+ "attachments": [
+  {
+   "filename": "Financial.pdf",
+   "staged_as": "001_Financial.pdf",
+   "content_type": "application/pdf",
+   "bytes": 36598469,
+   "sha256": "fe89016601a8cee2c78a991c6269a2227c7e395a7dfa87435008db8c4ef35369"
+  }
+ ],
+ "summary": "3 messages, 1 attachment(s) staged, NOT yet admitted"
+}

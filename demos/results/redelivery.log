@@ -1,0 +1,265 @@
+== run /workspace/final/pipeline_final/runs/20261211T074621Z  input Financial_Review_Incoming_Email.eml  cache /workspace/final/pipeline_final/runs/20261211T072905Z  answers 0  code f6f6554ec2936b5d
+
+== 07:46:21 a1_intake
+[a1_intake] OK {'summary': '3 messages, 1 attachment(s) staged, NOT yet admitted'}
+
+== 07:46:23 a2_admission
+[a2_admission] OK {'summary': '1 file(s) admitted, 0 quarantined'}
+
+== 07:47:26 a3_render
+/workspace/final/pipeline_final/pipeline/a3_render.py:33: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  ink = sum(1 for px in img.convert("L").resize((200, 260)).getdata() if px < 230) / (200 * 260)
+[a3_render] OK {'reason': None, 'summary': '254/254 pages rendered; 17 rotated; 8 orientation-uncertain; embedded text chars=0'}
+
+== 07:50:29 a35_reader_cache
+[a35_reader_cache] OK {'reason': None, 'summary': "254/254 pages identical to the cached run; copied {'reader1_paddle': 254, 'reader2_sonnet': 254, 'reader2_claude': 253}"}
+
+== 07:51:06 a4_reader1
+Reader 1: every page already has a verified output (cache); checking only, no GPU server
+[a4_reader1] OK {'reason': None, 'summary': '254/254 pages'}
+
+== 07:51:08 a5_reader2_sonnet
+[a5_reader2_sonnet] OK {'reason': None, 'summary': '254/254 pages read; $0.00 this run'}
+
+== 07:51:27 a5_reader3_haiku (advisory)
+p210 budget_stop $0.00
+[a5_reader3_haiku] FAILED {'reason': 'some pages errored/failed to parse; re-run this stage (done pages are skipped)', 'summary': '253/254 pages read; $0.00 this run'}
+
+== 07:51:43 b1_reconcile
+{
+ "pages": 254,
+ "reader3_pages_missing": [
+  210
+ ],
+ "block_agreed": 2820,
+ "block_disagree": 54,
+ "block_minor_diff": 63,
+ "cell_agreed": 3684,
+ "cell_disagree_unresolved": 8,
+ "cell_only_r1": 77,
+ "cell_only_r2": 116,
+ "cell_only_r2_confirmed_r3": 143,
+ "cell_resolved_2of3": 166,
+ "datapoint_agreed_r2_r3": 277,
+ "datapoint_disagree_r2_r3": 120,
+ "datapoint_r3_missing": 49,
+ "r2_text_not_in_r1": 35,
+ "table_header_conflicts": 52
+}
+
+== 07:51:52 b2_arithmetic
+{
+ "checks": {
+  "fail": 59,
+  "no_numeric": 63,
+  "pass": 577,
+  "fail_weak_label": 56
+ },
+ "cells_arith_confirmed": 2272,
+ "by_status_and_arith": {
+  "agreed|no_arith": 1466,
+  "agreed|arith_ok": 2218,
+  "disagree_unresolved|no_arith": 8,
+  "only_r1|no_arith": 77,
+  "only_r2|no_arith": 116,
+  "only_r2_confirmed_r3|no_arith": 134,
+  "only_r2_confirmed_r3|arith_ok": 9,
+  "resolved_2of3|no_arith": 121,
+  "resolved_2of3|arith_ok": 45
+ }
+}
+
+== 07:51:53 b3_ink_coverage
+{
+ "pages": 254,
+ "ink_covered_pct": 97.356,
+ "pages_with_uncovered_regions": 210,
+ "uncovered_regions": 376
+}
+{"graphic_no_text": 243, "text_already_extracted": 121, "POSSIBLE_UNREAD_TEXT": 12}
+12 regions flagged
+   {'page': 7, 'bbox': [324, 480, 2228, 3048], 'words': ['ONO', 'ONO', 'ainrurn', 'eee', 'ONO', 'ONO', 'OON', 'pein', 'eee', 'ONO', 'ONO', 'OONmN']}
+   {'page': 17, 'bbox': [320, 160, 2228, 3088], 'words': ['lax', 'porcy', '08,', 'ane', '08', 'wax', 'hens', '085', 'ane', 'pumnene', '08', 'ane', 'soancelior', 'tevelies', 'SkeChing', 'Maren', 'conrirmea']}
+   {'page': 18, 'bbox': [1528, 2912, 2224, 2940], 'words': ['BSC']}
+   {'page': 46, 'bbox': [100, 304, 1800, 428], 'words': ['nama']}
+   {'page': 56, 'bbox': [100, 304, 1884, 1204], 'words': ['ile', 'TLL']}
+   {'page': 56, 'bbox': [1972, 928, 2364, 1172], 'words': ['eED']}
+   {'page': 56, 'bbox': [2252, 928, 2448, 2532], 'words': ['fae', 'elie', 'Zee', 'etdedaa', 'reese', 'WONT', 'REEF', 'rere']}
+   {'page': 112, 'bbox': [0, 2252, 128, 2340], 'words': ['oll', 'oll']}
+   {'page': 193, 'bbox': [1276, 880, 2232, 2628], 'words': ['Enil.', 'istomers,']}
+   {'page': 194, 'bbox': [320, 160, 2232, 2788], 'words': ['NWE', 'Enil']}
+   {'page': 238, 'bbox': [100, 304, 2452, 1832], 'words': ['463', '34', 'seed', 'fing', 'OCYEF']}
+   {'page': 238, 'bbox': [104, 2292, 968, 3300], 'words': ['Correg', 'exs', '80']}
+ink check: ok 12 flagged regions already reviewed, 0 new
+
+== 07:55:15 c1_label_chunk
+{
+ "chunks": 1761,
+ "by_kind": {
+  "email_message": 3,
+  "text_section": 589,
+  "table_row": 1143,
+  "figure": 26
+ },
+ "units_total": 7615,
+ "units_in_exactly_one_chunk": 7615,
+ "units_missing": 0,
+ "units_duplicated": 0,
+ "duplicate_chunk_ids": 0,
+ "sections": {
+  "Front matter": 12,
+  "Overview": 1,
+  "Performance Report": 34,
+  "Financial Review": 10,
+  "Accountability Report": 86,
+  "Financial Statements": 75,
+  "Annexes": 19,
+  "Trust Statement": 17
+ }
+}
+
+== 07:55:17 db_start
+chown: cannot read directory '/workspace/pipeline_db/pgdata': Permission denied
+chown: changing ownership of '/workspace/pipeline_db/postgres.log': Operation not permitted
+chown: changing ownership of '/workspace/pipeline_db': Operation not permitted
+initdb: error: directory "/workspace/pipeline_db/pgdata" exists but is not empty
+initdb: hint: If you want to create a new database system, either remove or empty the directory "/workspace/pipeline_db/pgdata" or run initdb with an argument other than "/workspace/pipeline_db/pgdata".
+database already running
+
+== 07:55:17 c2_store
+{
+ "chunks_expected": 1761,
+ "chunks_stored": 1761,
+ "chunks_indexed": 1761,
+ "missing_from_db": [],
+ "stored_not_indexed": [],
+ "cells": 4194,
+ "messages": 3,
+ "pages": 254,
+ "source_readback": [
+  {
+   "kind": "email",
+   "file": "Financial_Review_Incoming_Email.eml",
+   "status": "ok",
+   "sha256": "a65dec29efd2665601dd9417ecf84f124a651a520e6eb1427367a1724086a805"
+  },
+  {
+   "kind": "attachment",
+   "file": "001_Financial.pdf",
+   "status": "ok",
+   "sha256": "fe89016601a8cee2c78a991c6269a2227c7e395a7dfa87435008db8c4ef35369"
+  }
+ ],
+ "vector_backend": "vector(384)",
+ "embed_model": "st:BAAI/bge-small-en-v1.5",
+ "embedded_this_run": 0,
+ "seconds": 0.0,
+ "status": "ok"
+}
+
+== 07:55:20 fp_before
+{"sources": 2, "messages": 3, "pages": 254, "cells": 4194, "chunks": 1761}
+
+== 07:55:21 c2_store_repeat
+{
+ "chunks_expected": 1761,
+ "chunks_stored": 1761,
+ "chunks_indexed": 1761,
+ "missing_from_db": [],
+ "stored_not_indexed": [],
+ "cells": 4194,
+ "messages": 3,
+ "pages": 254,
+ "source_readback": [
+  {
+   "kind": "email",
+   "file": "Financial_Review_Incoming_Email.eml",
+   "status": "ok",
+   "sha256": "a65dec29efd2665601dd9417ecf84f124a651a520e6eb1427367a1724086a805"
+  },
+  {
+   "kind": "attachment",
+   "file": "001_Financial.pdf",
+   "status": "ok",
+   "sha256": "fe89016601a8cee2c78a991c6269a2227c7e395a7dfa87435008db8c4ef35369"
+  }
+ ],
+ "vector_backend": "vector(384)",
+ "embed_model": "st:BAAI/bge-small-en-v1.5",
+ "embedded_this_run": 0,
+ "seconds": 0.0,
+ "status": "ok"
+}
+
+== 07:55:25 fp_after
+{"sources": 2, "messages": 3, "pages": 254, "cells": 4194, "chunks": 1761}
+
+== 07:55:25 c2_idempotency
+unchanged
+
+== 07:55:25 c2_verify
+{
+ "stage": "c2_verify",
+ "chunks_expected": 1761,
+ "stored": 1761,
+ "indexed": 1761,
+ "missing_from_db": [],
+ "stored_not_indexed": [],
+ "source_readback": [
+  {
+   "sha256": "a65dec29efd2665601dd9417ecf84f124a651a520e6eb1427367a1724086a805",
+   "status": "ok"
+  },
+  {
+   "sha256": "fe89016601a8cee2c78a991c6269a2227c7e395a7dfa87435008db8c4ef35369",
+   "status": "ok"
+  }
+ ],
+ "status": "ok"
+}
+
+== 07:55:27 db_stop
+chown: cannot read directory '/workspace/pipeline_db/pgdata': Permission denied
+chown: changing ownership of '/workspace/pipeline_db/postgres.log': Operation not permitted
+chown: changing ownership of '/workspace/pipeline_db': Operation not permitted
+waiting for server to shut down.... done
+server stopped
+
+== 07:55:28 db_restart
+chown: cannot read directory '/workspace/pipeline_db/pgdata': Permission denied
+chown: changing ownership of '/workspace/pipeline_db/postgres.log': Operation not permitted
+chown: changing ownership of '/workspace/pipeline_db': Operation not permitted
+initdb: error: directory "/workspace/pipeline_db/pgdata" exists but is not empty
+initdb: hint: If you want to create a new database system, either remove or empty the directory "/workspace/pipeline_db/pgdata" or run initdb with an argument other than "/workspace/pipeline_db/pgdata".
+waiting for server to start.... done
+server started
+
+== 07:55:28 fp_restart
+{"sources": 2, "messages": 3, "pages": 254, "cells": 4194, "chunks": 1761}
+
+== 07:55:29 restart_unchanged
+unchanged
+
+== 07:55:29 c2_verify
+{
+ "stage": "c2_verify",
+ "chunks_expected": 1761,
+ "stored": 1761,
+ "indexed": 1761,
+ "missing_from_db": [],
+ "stored_not_indexed": [],
+ "source_readback": [
+  {
+   "sha256": "a65dec29efd2665601dd9417ecf84f124a651a520e6eb1427367a1724086a805",
+   "status": "ok"
+  },
+  {
+   "sha256": "fe89016601a8cee2c78a991c6269a2227c7e395a7dfa87435008db8c4ef35369",
+   "status": "ok"
+  }
+ ],
+ "status": "ok"
+}
+
+== 07:55:30 run complete
+== evidence: /workspace/final/pipeline_final/runs/20261211T074621Z/EVIDENCE.md

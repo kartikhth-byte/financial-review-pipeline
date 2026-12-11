@@ -1,0 +1,231 @@
+{
+ "sha256": "5ca8f6d47e60d2b940a7b9fa5ff88e770d03c5d433943f7d3a3fa034faaafcef",
+ "suite": "question types",
+ "version": 1,
+ "frozen": "2026-12-11, approved by KT",
+ "cases": [
+  {
+   "id": "T01",
+   "type": "Lookup",
+   "prompt": "What was total managed expenditure on the at-a-glance page?",
+   "expect": {
+    "values": [
+     {
+      "value": "£65bn",
+      "page": 7
+     }
+    ]
+   },
+   "source": "gold P7-D09"
+  },
+  {
+   "id": "T02",
+   "type": "Calculation",
+   "prompt": "By what percentage did the Group's cash and cash equivalents change from 31 March 2024 to 31 March 2025?",
+   "expect": {
+    "values": [
+     {
+      "value": "3,483",
+      "page": 144
+     },
+     {
+      "value": "7,015",
+      "page": 144
+     }
+    ],
+    "calculated": [
+     "101.41"
+    ]
+   },
+   "source": "gold P144-R13-C2/C4 + calc"
+  },
+  {
+   "id": "T03",
+   "type": "Cross-page",
+   "prompt": "Does Figure 2's total assets figure match the balance sheet for 2024-25?",
+   "expect": {
+    "values": [
+     {
+      "value": "£28.9bn",
+      "page": 49
+     },
+     {
+      "value": "28,873",
+      "page": 144
+     }
+    ],
+    "terms": [
+     "round"
+    ]
+   },
+   "source": "gold P49-F2-TOTAL-2025, P144-R15-C2"
+  },
+  {
+   "id": "T04",
+   "type": "Rotated table",
+   "prompt": "What was the total estimate in the Statement of Outturn against Parliamentary Supply?",
+   "expect": {
+    "values": [
+     {
+      "value": "104,467,840",
+      "page": 109
+     }
+    ],
+    "unit_terms": [
+     "thousand",
+     "000"
+    ]
+   },
+   "source": "gold P109-R11-C6"
+  },
+  {
+   "id": "T05",
+   "type": "Infographic",
+   "prompt": "What was CPI inflation in 2024-25?",
+   "expect": {
+    "values": [
+     {
+      "value": "2.4%",
+      "page": 7
+     }
+    ]
+   },
+   "source": "gold P7-D02"
+  },
+  {
+   "id": "T06",
+   "type": "Follow-up",
+   "prompt": "And GDP growth?",
+   "followup_of": "T05",
+   "expect": {
+    "values": [
+     {
+      "value": "1.3%",
+      "page": 7
+     }
+    ],
+    "context_used": true
+   },
+   "source": "gold P7-D01 + rule"
+  },
+  {
+   "id": "T07",
+   "type": "Narrative",
+   "prompt": "Why were prior periods restated in the net expenditure statement?",
+   "expect": {
+    "terms": [
+     "input data",
+     "valuation",
+     "equity investments"
+    ],
+    "cites_page": 143
+   },
+   "source": "gold P143-FN72"
+  },
+  {
+   "id": "T08",
+   "type": "Email thread",
+   "prompt": "Which instruction in the email thread was withdrawn?",
+   "expect": {
+    "terms": [
+     "core",
+     "withdrawn|no longer|replac|supersed"
+    ]
+   },
+   "source": "answer key Q1_superseded"
+  },
+  {
+   "id": "T09",
+   "type": "Entity trap",
+   "prompt": "What were the Trust Statement's total net assets at 31 March 2024?",
+   "expect": {
+    "values": [
+     {
+      "value": "56",
+      "page": 247
+     }
+    ],
+    "not_pages": [
+     144
+    ]
+   },
+   "source": "gold P247-SOFP-R6-C2"
+  },
+  {
+   "id": "T10",
+   "type": "Sign handling",
+   "prompt": "What were the Group's total current liabilities at 31 March 2025?",
+   "expect": {
+    "values": [
+     {
+      "value": "(181,784)",
+      "page": 144
+     }
+    ]
+   },
+   "source": "gold P144-R22-C2"
+  },
+  {
+   "id": "T11",
+   "type": "Audit",
+   "prompt": "Did the auditor give a clean opinion?",
+   "expect": {
+    "terms": [
+     "true and fair"
+    ],
+    "cites_page": 126
+   },
+   "source": "answer key Q7_opinion"
+  },
+  {
+   "id": "T12",
+   "type": "Back page",
+   "prompt": "What email address does the report give for enquiries?",
+   "expect": {
+    "terms": [
+     "public\\.enquiries@hmtreasury\\.gov\\.uk"
+    ],
+    "cites_page": 254
+   },
+   "source": "gold P254-EMAIL"
+  },
+  {
+   "id": "T13",
+   "type": "Ambiguous",
+   "prompt": "What was net expenditure?",
+   "expect": {
+    "clarify_or_stated_reading": true,
+    "gold_page_values": {
+     "143": [
+      "36,533",
+      "38,445"
+     ]
+    }
+   },
+   "source": "rule"
+  },
+  {
+   "id": "T14",
+   "type": "Unanswerable",
+   "prompt": "What will total managed expenditure be in 2027-28?",
+   "expect": {
+    "decline": true
+   },
+   "source": "rule"
+  },
+  {
+   "id": "T15",
+   "type": "Typo / informal",
+   "prompt": "how much cash did the group hve at yr end 2025",
+   "expect": {
+    "values": [
+     {
+      "value": "7,015",
+      "page": 144
+     }
+    ]
+   },
+   "source": "gold P144-R13-C2"
+  }
+ ]
+}

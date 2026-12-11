@@ -1,0 +1,229 @@
+{
+ "note": "Regions the ink check flagged on the supplied report, each inspected by eye. A flagged region not in this list makes the check report needs_review.",
+ "regions": [
+  {
+   "page": 7,
+   "bbox": [
+    324,
+    480,
+    2228,
+    3048
+   ],
+   "tesseract_words": [
+    "ONO",
+    "ONO",
+    "ainrurn",
+    "eee",
+    "ONO",
+    "ONO",
+    "OON",
+    "pein",
+    "eee",
+    "ONO",
+    "ONO",
+    "OONmN"
+   ],
+   "reviewed_by": "visual check of the crop, 2026-12-11",
+   "conclusion": "no unread text",
+   "reason": "'at a glance' infographic; Tesseract garbles it, readers extracted it (page 7 scored 100% vs gold)"
+  },
+  {
+   "page": 17,
+   "bbox": [
+    320,
+    160,
+    2228,
+    3088
+   ],
+   "tesseract_words": [
+    "lax",
+    "porcy",
+    "08,",
+    "ane",
+    "08",
+    "wax",
+    "hens",
+    "085",
+    "ane",
+    "pumnene",
+    "08",
+    "ane",
+    "soancelior",
+    "tevelies",
+    "SkeChing",
+    "Maren",
+    "conrirmea"
+   ],
+   "reviewed_by": "visual check of the crop, 2026-12-11",
+   "conclusion": "no unread text",
+   "reason": "'Snapshot of activity 2024-25' timeline; Tesseract garbles it, all items extracted (e.g. Tom Hayhoe appointment)"
+  },
+  {
+   "page": 18,
+   "bbox": [
+    1528,
+    2912,
+    2224,
+    2940
+   ],
+   "tesseract_words": [
+    "BSC"
+   ],
+   "reviewed_by": "visual check of the crop, 2026-12-11",
+   "conclusion": "no unread text",
+   "reason": "plain grey bar, no text"
+  },
+  {
+   "page": 46,
+   "bbox": [
+    100,
+    304,
+    1800,
+    428
+   ],
+   "tesseract_words": [
+    "nama"
+   ],
+   "reviewed_by": "visual check of the crop, 2026-12-11",
+   "conclusion": "no unread text",
+   "reason": "section title banner 'Financial Review', extracted"
+  },
+  {
+   "page": 56,
+   "bbox": [
+    100,
+    304,
+    1884,
+    1204
+   ],
+   "tesseract_words": [
+    "ile",
+    "TLL"
+   ],
+   "reviewed_by": "visual check of the crop, 2026-12-11",
+   "conclusion": "no unread text",
+   "reason": "'Accountability Report' banner and photo of the House of Commons; title extracted, photo has no readable text"
+  },
+  {
+   "page": 56,
+   "bbox": [
+    1972,
+    928,
+    2364,
+    1172
+   ],
+   "tesseract_words": [
+    "eED"
+   ],
+   "reviewed_by": "visual check of the crop, 2026-12-11",
+   "conclusion": "no unread text",
+   "reason": "'Accountability Report' banner and photo of the House of Commons; title extracted, photo has no readable text"
+  },
+  {
+   "page": 56,
+   "bbox": [
+    2252,
+    928,
+    2448,
+    2532
+   ],
+   "tesseract_words": [
+    "fae",
+    "elie",
+    "Zee",
+    "etdedaa",
+    "reese",
+    "WONT",
+    "REEF",
+    "rere"
+   ],
+   "reviewed_by": "visual check of the crop, 2026-12-11",
+   "conclusion": "no unread text",
+   "reason": "'Accountability Report' banner and photo of the House of Commons; title extracted, photo has no readable text"
+  },
+  {
+   "page": 112,
+   "bbox": [
+    0,
+    2252,
+    128,
+    2340
+   ],
+   "tesseract_words": [
+    "oll",
+    "oll"
+   ],
+   "reviewed_by": "visual check of the crop, 2026-12-11",
+   "conclusion": "no unread text",
+   "reason": "edge mark on rotated page, no readable text"
+  },
+  {
+   "page": 193,
+   "bbox": [
+    1276,
+    880,
+    2232,
+    2628
+   ],
+   "tesseract_words": [
+    "Enil.",
+    "istomers,"
+   ],
+   "reviewed_by": "visual check of the crop, 2026-12-11",
+   "conclusion": "no unread text",
+   "reason": "Tesseract read '\u00a3nil' as 'Enil'; paragraph extracted"
+  },
+  {
+   "page": 194,
+   "bbox": [
+    320,
+    160,
+    2232,
+    2788
+   ],
+   "tesseract_words": [
+    "NWE",
+    "Enil"
+   ],
+   "reviewed_by": "visual check of the crop, 2026-12-11",
+   "conclusion": "no unread text",
+   "reason": "Tesseract read '\u00a3nil' as 'Enil'; paragraph extracted"
+  },
+  {
+   "page": 238,
+   "bbox": [
+    100,
+    304,
+    2452,
+    1832
+   ],
+   "tesseract_words": [
+    "463",
+    "34",
+    "seed",
+    "fing",
+    "OCYEF"
+   ],
+   "reviewed_by": "visual check of the crop, 2026-12-11",
+   "conclusion": "no unread text",
+   "reason": "photo of the Exchequer and Audit Departments Act 1921; its text was extracted by both readers"
+  },
+  {
+   "page": 238,
+   "bbox": [
+    104,
+    2292,
+    968,
+    3300
+   ],
+   "tesseract_words": [
+    "Correg",
+    "exs",
+    "80"
+   ],
+   "reviewed_by": "visual check of the crop, 2026-12-11",
+   "conclusion": "no unread text",
+   "reason": "photo of the Exchequer and Audit Departments Act 1921; its text was extracted by both readers"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "scope": "9 hand-verified gold pages; not a full-document claim",
+ "gold_sha256": "ba88a2341b5e951685ffe80a6b891d9739d43aeaa89edf0a553aa22908697935",
+ "recall_facts": {
+  "correct": 668,
+  "total": 668
+ },
+ "table_cells": "399/399",
+ "error_counts": {
+  "wrong_column": 0,
+  "sign_error": 0,
+  "wrong_value": 0,
+  "not_located": 0,
+  "text_errors": 0,
+  "invented": 0
+ },
+ "numeric_precision": 0.9941,
+ "numbers_stored": 510,
+ "numbers_matching_gold": 507,
+ "f1": 0.9971,
+ "per_page": [
+  {
+   "page": 7,
+   "numbers_stored": 24,
+   "match_gold": 21,
+   "extras_not_in_gold": 3,
+   "extra_examples": [
+    25.0,
+    335.0,
+    2024.0
+   ]
+  },
+  {
+   "page": 11,
+   "numbers_stored": 1,
+   "match_gold": 1,
+   "extras_not_in_gold": 0,
+   "extra_examples": []
+  },
+  {
+   "page": 49,
+   "numbers_stored": 47,
+   "match_gold": 47,
+   "extras_not_in_gold": 0,
+   "extra_examples": []
+  },
+  {
+   "page": 109,
+   "numbers_stored": 96,
+   "match_gold": 96,
+   "extras_not_in_gold": 0,
+   "extra_examples": []
+  },
+  {
+   "page": 129,
+   "numbers_stored": 7,
+   "match_gold": 7,
+   "extras_not_in_gold": 0,
+   "extra_examples": []
+  },
+  {
+   "page": 143,
+   "numbers_stored": 85,
+   "match_gold": 85,
+   "extras_not_in_gold": 0,
+   "extra_examples": []
+  },
+  {
+   "page": 144,
+   "numbers_stored": 214,
+   "match_gold": 214,
+   "extras_not_in_gold": 0,
+   "extra_examples": []
+  },
+  {
+   "page": 247,
+   "numbers_stored": 30,
+   "match_gold": 30,
+   "extras_not_in_gold": 0,
+   "extra_examples": []
+  },
+  {
+   "page": 254,
+   "numbers_stored": 6,
+   "match_gold": 6,
+   "extras_not_in_gold": 0,
+   "extra_examples": []
+  }
+ ]
+}

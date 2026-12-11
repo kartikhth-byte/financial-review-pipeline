@@ -1,0 +1,32 @@
+{
+ "stage": "a2_admission",
+ "status": "ok",
+ "written_at": "2026-12-11T07:30:12+0000",
+ "host": "71a91b2f739b",
+ "scanner": "ClamAV 1.5.5/28208/Fri Dec 11 06:28:04 2026",
+ "scan_exit": 0,
+ "signature_max_age_days": 7,
+ "freshclam_ok": true,
+ "verdicts": [
+  {
+   "file": "Financial_Review_Incoming_Email.eml",
+   "verdict": "OK",
+   "clean": true,
+   "sha256": "a65dec29efd2665601dd9417ecf84f124a651a520e6eb1427367a1724086a805"
+  },
+  {
+   "file": "001_Financial.pdf",
+   "verdict": "OK",
+   "clean": true,
+   "sha256": "fe89016601a8cee2c78a991c6269a2227c7e395a7dfa87435008db8c4ef35369"
+  }
+ ],
+ "admitted": [
+  {
+   "file": "001_Financial.pdf",
+   "sha256": "fe89016601a8cee2c78a991c6269a2227c7e395a7dfa87435008db8c4ef35369"
+  }
+ ],
+ "pdf_matches_supplied_test_input": true,
+ "summary": "1 file(s) admitted, 0 quarantined"
+}

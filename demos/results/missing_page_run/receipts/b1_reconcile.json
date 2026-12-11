@@ -1,0 +1,10 @@
+{
+ "stage": "b1_reconcile",
+ "status": "failed",
+ "reason": "reader output missing for some pages",
+ "missing": {
+  "raw/reader1_paddle": [
+   100
+  ]
+ }
+}

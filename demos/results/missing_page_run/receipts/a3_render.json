@@ -1,0 +1,43 @@
+{
+ "stage": "a3_render",
+ "status": "ok",
+ "written_at": "2026-12-11T07:33:06+0000",
+ "host": "71a91b2f739b",
+ "pdf_sha256": "fe89016601a8cee2c78a991c6269a2227c7e395a7dfa87435008db8c4ef35369",
+ "pdf_page_count": 254,
+ "pages_rendered": 254,
+ "render_errors": [],
+ "embedded_text_chars": 0,
+ "dpi": 300,
+ "rotated_pages": [
+  98,
+  99,
+  100,
+  101,
+  102,
+  109,
+  110,
+  111,
+  112,
+  113,
+  169,
+  174,
+  183,
+  223,
+  233,
+  235,
+  237
+ ],
+ "orientation_uncertain_pages": [
+  11,
+  12,
+  46,
+  55,
+  142,
+  217,
+  218,
+  253
+ ],
+ "reason": null,
+ "summary": "254/254 pages rendered; 17 rotated; 8 orientation-uncertain; embedded text chars=0"
+}

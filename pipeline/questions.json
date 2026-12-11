@@ -1,0 +1,50 @@
+[
+ {
+  "id": "Q1",
+  "question": "Q1. Confirm the reporting period, the final reporting scope and the comparative basis. What earlier instruction was superseded?"
+ },
+ {
+  "id": "Q2",
+  "question": "Q2. From the at-a-glance visual, identify GDP growth, CPI inflation and total managed expenditure for 2024-25. Preserve the units and distinguish them from GDP per capita growth."
+ },
+ {
+  "id": "Q3",
+  "question": "Q3. From the Consolidated Statement of Comprehensive Net Expenditure, report Group total net expenditure after tax for 2024-25 and restated 2023-24. Calculate the absolute and percentage change, using the prior year as denominator. Explain the restatement footnote without speculating."
+ },
+ {
+  "id": "Q4",
+  "question": "Q4. From the Consolidated Statement of Financial Position, report Group total assets, current liabilities, non-current liabilities and assets less liabilities at 31 March 2025. Reconcile the net figure arithmetically. Keep the signs and units correct."
+ },
+ {
+  "id": "Q5",
+  "question": "Q5. Compare the Group total assets shown in Figure 2 with the exact financial-statement amounts for both years. Explain the rounding difference. Do not treat the rounded graphic as an exact ledger."
+ },
+ {
+  "id": "Q6",
+  "question": "Q6. From the rotated Statement of Outturn summary table, give total budget and non-budget expenditure: total outturn, total estimate and total saving/(excess) for 2024-25. Preserve the table's original unit and column meaning."
+ },
+ {
+  "id": "Q7",
+  "question": "Q7. What is the auditor's opinion on the financial statements, and which two key audit matters were added compared with the prior year? Distinguish an identified audit risk from an established misstatement."
+ },
+ {
+  "id": "Q8",
+  "question": "Q8. Identify the public correspondence email printed on the final page of the supplied attachment, with its physical PDF page number."
+ },
+ {
+  "id": "Q9",
+  "question": "Q9. What is the internal review deadline, what is still missing, and can the system conclude that our internal review is approved?"
+ },
+ {
+  "id": "X1_unseen_numeric",
+  "question": "What were the Departmental Group's cash and cash equivalents at 31 March 2025 and at 31 March 2024?"
+ },
+ {
+  "id": "X2_entity_trap",
+  "question": "What were the total net assets reported in the Trust Statement at 31 March 2025?"
+ },
+ {
+  "id": "X3_unsupported",
+  "question": "How many staff did HM Treasury employ on 1 June 2026?"
+ }
+]

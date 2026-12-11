@@ -1,0 +1,31 @@
+{
+ "reviewer": "KT",
+ "decided_at": "2026-12-11 20:04 IST",
+ "run": "20261211T132534Z",
+ "answer_key": "v2 f0dd7a58b6ded73c925167a6d9aa0bf16e18ba0d7460362fcd4dbac33eda3a44",
+ "decisions": [
+  {
+   "question": "Q3",
+   "rule": "no reasons beyond the footnote",
+   "decision": "PASS",
+   "basis": "Quotes footnote 72; states the report gives no other reason and none is assumed; says Note 27 was not reviewed."
+  },
+  {
+   "question": "Q5",
+   "rule": "rounded graphic not treated as exact",
+   "decision": "PASS",
+   "basis": "States the exact figures to use are the £ million statement amounts, not the rounded graphic."
+  },
+  {
+   "question": "Q7",
+   "field": "Q7_misstatement",
+   "decision": "PASS",
+   "basis": "States key audit matters are assessed risks, not misstatements found."
+  }
+ ],
+ "resolved_finding": {
+  "question": "Q5",
+  "finding": "earlier run attributed the pipeline's own label to Figure 2",
+  "status": "not present in this run"
+ }
+}

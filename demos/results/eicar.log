@@ -1,0 +1,9 @@
+== run /workspace/final/pipeline_final/runs/20261211T074318Z  input eicar.eml  cache none  answers 0  code f6f6554ec2936b5d
+
+== 07:43:18 a1_intake
+[a1_intake] OK {'summary': '3 messages, 2 attachment(s) staged, NOT yet admitted'}
+
+== 07:43:20 a2_admission
+[a2_admission] HELD {'reason': 'malware or limit alert FOUND'}
+!! STOPPED at a2_admission (exit 1). Nothing after this stage ran.
+== evidence: /workspace/final/pipeline_final/runs/20261211T074318Z/EVIDENCE.md

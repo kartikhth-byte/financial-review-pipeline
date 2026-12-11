@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/final/pipeline_final/pipeline/c2_store.py", line 11, in <module>
+    conn = db.connect(); V = db.vtype(conn); CAST = db.vcast(conn)
+           ^^^^^^^^^^^^
+  File "/workspace/final/pipeline_final/pipeline/db.py", line 7, in connect
+    return psycopg.connect(DSN, autocommit=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/bakeoff/venvs/stagebc/lib/python3.12/site-packages/psycopg/connection.py", line 126, in connect
+    raise last_ex.with_traceback(None)
+psycopg.OperationalError: connection is bad: connection to server on socket "/tmp/pgsock/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
