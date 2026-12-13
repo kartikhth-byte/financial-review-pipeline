@@ -68,6 +68,20 @@ email (.eml) → intake → ClamAV → render 300 DPI, turn upright → Reader 1
 
 Exact package versions are in `locks/`.
 
+### Hardware, time and cost (actual)
+
+| Step | Where | Time | Cost |
+|---|---|---|---|
+| Reader 1 (PaddleOCR-VL), all 254 pages | RunPod, NVIDIA A40 46 GB, $0.60/hour | Pod up about 27 minutes | About $0.30 |
+| Reader 2 (Claude Sonnet 5.5), all 254 pages | Anthropic API | | $7.98 |
+| Reader 3 (Claude Haiku 5.5), 253 of 254 pages | Anthropic API | | $0.42 |
+| Reader trial on the 9 gold pages (chose Sonnet over Haiku as Reader 2) | Anthropic API | | $0.36 |
+| Recorded run `20261211T132534Z`: stages from rendering to storage, plus 12 answers | RunPod CPU + Anthropic API | 811 s | $1.15 (answers) |
+| Final-code answers: 12 questions + 15-case suite | MacBook Air + Anthropic API | | $2.67 |
+| Laptop re-run from recorded readings (no answers) | Any Linux/macOS machine | About 7 minutes | $0 |
+
+Readings are reused across runs only when a page's rendered pixels are byte-identical, so the recorded run's reading cost was $0. The figures above are what the original reads cost. The RunPod network volume holding the environments costs about $14 a month while kept.
+
 ## Run it
 
 **Just want to see it working?** Follow [`docs/QUICKSTART.md`](docs/QUICKSTART.md): step-by-step for a Mac, Ubuntu, or Windows (through WSL), no technical background needed. After installing a few tools, one command sets everything up, runs the pipeline, confirms it reproduces the recorded run, and opens the app:
