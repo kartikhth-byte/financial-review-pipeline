@@ -8,7 +8,7 @@ There are three ways to check this work. Each one goes deeper than the one befor
 | B | Re-run the whole pipeline on your laptop and confirm it reproduces the recorded run, then use the UI | The supplied .eml, Postgres 16 + pgvector, ClamAV, Tesseract | ~20 min setup, ~7 min run | $0, or about $0.10 per question you ask |
 | C | Full cold run: every page read again from scratch | A RunPod GPU pod and an Anthropic API key | Hours | GPU time plus paid page reads |
 
-Path B was tested end to end on a clean Linux account from a fresh clone of this repository. The re-run produced byte-identical reconciled cells and chunks, and pixel-identical pages, compared with the recorded run.
+Path B was tested end to end on a clean Linux account from a fresh clone of this repository. The re-run produced byte-identical reconciled cells and chunks, and pixel-identical pages, compared with the recorded run. For customer installation, use [QUICKSTART.md](QUICKSTART.md), which has the complete Mac and Windows/WSL steps. The owner also confirmed a working Mac mini installation after the ink-check fix on 2026-12-13; Windows remains unvalidated.
 
 ## A. Re-score the evidence (no install)
 
@@ -116,7 +116,7 @@ macOS notes:
 - Homebrew's ClamAV needs a config file before `freshclam` runs: copy `$(brew --prefix)/etc/clamav/freshclam.conf.sample` to `freshclam.conf` in the same folder and delete its `Example` line.
 - pgvector must be built for the same Postgres version. If the run stops at `c2_store` saying the `vector` extension is missing, install pgvector for Postgres 16.
 
-These steps were tested end to end on Linux. On macOS the same pipeline runs the live demo, but this exact setup script hasn't been run on a clean Mac.
+These manual steps were tested end to end on Linux. The owner-confirmed Mac mini setup used the `start_demo.sh` route in [QUICKSTART.md](QUICKSTART.md), which prepares the ClamAV configuration and builds pgvector for Postgres 16 when needed. Prefer that route for customer installation; the manual sequence here has not been separately validated on a clean Mac.
 
 **2. Set up** (creates `.venvs/` from the pinned versions in `locks/`, writes `local.env`)
 
@@ -180,12 +180,13 @@ Reader budgets are capped in `run.sh` (`READER_BUDGET_USD`, default $12 per Clau
 
 ## Changes after the recorded run
 
-The code in this repository differs from the code that produced `runs/20261211T132534Z` only in ways that don't affect outputs:
+Local installation changes include:
 
 - local-mode database support in `pipeline/pg.sh`
 - `setup_local.sh`
 - argument handling in `run.sh`, so relative paths work
 - Reader 1 checking cached outputs without the GPU environment
 - a separate spend ledger for UI questions (`ANSWER_LEDGER`)
+- four additional, input-identity-checked ink reviews for the Mac setup; see [MAC_INK_REVIEW.md](MAC_INK_REVIEW.md)
 
-The comparison in step B4 confirms the outputs are unchanged. The commit history shows each change.
+The additional reviews can change the ink-check receipt from `needs_review` to `ok` for the inspected inputs; they do not change the extracted readings, canonical cells, chunks, or historical run records. The comparison in step B4 checks canonical cells, chunks, and page pixels against the recorded run. The commit history shows each change.
