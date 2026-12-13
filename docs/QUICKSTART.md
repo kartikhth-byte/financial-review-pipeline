@@ -4,7 +4,7 @@ This guide assumes no technical background. Follow it top to bottom. Every grey 
 
 ## What you need
 
-- A Mac (instructions below) or an Ubuntu Linux computer (further down)
+- A Mac, an Ubuntu Linux computer, or a Windows 10/11 PC (through WSL); instructions for each below
 - An internet connection
 - About 5 GB of free disk space
 - The file **Financial_Review_Incoming_Email.eml** (the email you received for the evaluation)
@@ -127,7 +127,25 @@ bash start_demo.sh ~/Downloads/Financial_Review_Incoming_Email.eml
 
 Then continue from Step 7 above. If your Ubuntu doesn't offer `postgresql-16`, add the official PostgreSQL package source first (instructions at postgresql.org/download/linux/ubuntu).
 
-Windows isn't supported directly.
+---
+
+## On Windows (through WSL)
+
+The app doesn't run directly on Windows, but it runs inside **WSL**, Windows' built-in Ubuntu. You need Windows 10 (version 2004 or later) or Windows 11.
+
+1. **Install WSL with Ubuntu 24.04.** Click Start, type **PowerShell**, right-click it and choose **Run as administrator**, then run:
+   ```
+   wsl --install -d Ubuntu-24.04
+   ```
+   Restart the computer when asked. After the restart an Ubuntu window opens and asks you to choose a username and password (the password doesn't show while you type). Later you can reopen it from Start → **Ubuntu**.
+2. **In the Ubuntu window,** follow the **On Ubuntu Linux** steps above. When you get to the start command, use the email file from your Windows Downloads folder (replace `YourName` with your Windows user name):
+   ```bash
+   bash start_demo.sh /mnt/c/Users/YourName/Downloads/Financial_Review_Incoming_Email.eml
+   ```
+3. **The browser won't open by itself.** Copy the `http://localhost:8765/?token=...` link from the Ubuntu window into your normal Windows browser (Edge or Chrome). It works there.
+4. To stop the app, click the Ubuntu window and press **Ctrl + C**.
+
+Keep the app's folder inside Ubuntu (the `cd ~` in the commands does this); running it from `/mnt/c/...` is much slower.
 
 ---
 
@@ -148,4 +166,4 @@ Windows isn't supported directly.
 
 To remove everything, delete the `financial-review-pipeline` folder in your home folder.
 
-**Tested:** the whole procedure, from a fresh download to the running app, on a clean Ubuntu 24.04 account. On a Mac the same pipeline runs the author's live demo, but this exact first-time setup has not been run on a clean Mac.
+**Tested:** the whole procedure, from a fresh download to the running app, on a clean Ubuntu 24.04 account. On a Mac the same pipeline runs the author's live demo, but this exact first-time setup has not been run on a clean Mac. On Windows, WSL runs the same Ubuntu 24.04, but it has not been tried on a Windows PC.

@@ -69,7 +69,7 @@ Exact package versions are in `locks/`.
 
 ## Run it
 
-**Just want to see it working?** Follow [`docs/QUICKSTART.md`](docs/QUICKSTART.md): step-by-step for a Mac or Ubuntu, no technical background needed. After installing a few tools, one command sets everything up, runs the pipeline, confirms it reproduces the recorded run, and opens the app:
+**Just want to see it working?** Follow [`docs/QUICKSTART.md`](docs/QUICKSTART.md): step-by-step for a Mac, Ubuntu, or Windows (through WSL), no technical background needed. After installing a few tools, one command sets everything up, runs the pipeline, confirms it reproduces the recorded run, and opens the app:
 
 ```bash
 bash start_demo.sh ~/Downloads/Financial_Review_Incoming_Email.eml
