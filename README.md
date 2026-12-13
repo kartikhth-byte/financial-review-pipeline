@@ -137,7 +137,7 @@ The stored evidence (chunks, answers) still quotes the email's text, because tha
 3. **Tie-break gap:** the tie-break reader read 253 of 254 pages, missing page 210. This is recorded as a failed advisory stage in `EVIDENCE.md`.
 4. **Intake:** from an authorised .eml file. Live mailbox connectivity is not demonstrated.
 5. **Strict checker:** the checker holds an answer rather than release a number it cannot match. This can hold a correct answer; it happened once and that case is fixed.
-6. **Chunk edges:** chunks break only between whole paragraphs, so the size limit never cuts a sentence. Two edge cases remain:
-   - A sentence that runs across a page break is split between two chunks, because chunks never span pages.
+6. **Cross-page continuity is not implemented (brief R04):** chunks never span pages. At least 16 sentences and 3 of 167 tables continue onto the next page, and each sits in two unlinked chunks. Running page headers, footers and page numbers also sit inside text chunks. Search finds both halves and the answering model can read whole pages, and no scored fact was affected, but the halves are not linked.
+7. **Chunk size:** chunks break only between whole paragraphs, so the size limit never cuts a sentence. However:
    - The size limit (about 350 words) is checked after each whole paragraph, so 40 chunks run longer. About 23 (1.3%) probably exceed the embedding model's 512-token window, so their final sentences don't count towards meaning search. Keyword search and the answering model still see their full text.
-7. **Source inconsistencies:** the report itself contains two internal inconsistencies (page 109 total, page 18 GDP per capita). Answers report what is printed.
+8. **Source inconsistencies:** the report itself contains two internal inconsistencies (page 109 total, page 18 GDP per capita). Answers report what is printed.
