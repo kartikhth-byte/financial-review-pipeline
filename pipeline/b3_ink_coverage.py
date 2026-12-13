@@ -94,12 +94,9 @@ print(json.dumps(summ["region_verdicts"])); print(len(summ["possible_unread_text
 for x in summ["possible_unread_text"][:40]: print("  ", x)
 
 # ---- compare flagged regions with the hand-reviewed list; anything new is reported, never silently accepted
-def iou(a, b):
-    ix = max(0, min(a[2], b[2]) - max(a[0], b[0])); iy = max(0, min(a[3], b[3]) - max(a[1], b[1]))
-    u = (a[2] - a[0]) * (a[3] - a[1]) + (b[2] - b[0]) * (b[3] - b[1]) - ix * iy
-    return ix * iy / u if u else 0
+from ink_reviews import unreviewed_regions
 rev = json.loads((Path(__file__).parent / "ink_reviewed.json").read_text())["regions"]
-new = [x for x in summ["possible_unread_text"] if not any(r["page"] == x["page"] and iou(r["bbox"], x["bbox"]) > 0.5 for r in rev)]
+new = unreviewed_regions(summ["possible_unread_text"], rev, PG, RUN / "raw/reader1_paddle")
 rc = {"stage": "b3_ink_coverage", "status": "ok" if not new else "needs_review", "ink_covered_pct": summ.get("ink_covered_pct"),
       "regions": summ.get("uncovered_regions"), "verdicts": summ["region_verdicts"], "flagged": len(summ["possible_unread_text"]),
       "flagged_already_reviewed": len(summ["possible_unread_text"]) - len(new), "flagged_not_reviewed": new}

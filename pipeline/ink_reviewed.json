@@ -224,6 +224,74 @@
    "reviewed_by": "visual check of the crop, 2026-12-11",
    "conclusion": "no unread text",
    "reason": "photo of the Exchequer and Audit Departments Act 1921; its text was extracted by both readers"
+  },
+  {
+   "page": 20,
+   "bbox": [
+    320,
+    2108,
+    852,
+    2316
+   ],
+   "tesseract_words": [
+    "Elon"
+   ],
+   "reviewed_by": "Codex visual inspection of original page crop, 2026-12-13; page pixels matched the recorded manifest",
+   "conclusion": "no unread text",
+   "reason": "The crop contains KPI: Current Budget Deficit (\u00a3bn); this label is present in the matching Reader 1 output. Elon is an OCR misreading.",
+   "reviewed_pixel_sha256": "6b1111ef5c49ed2829df310182066035a281119f9c142d2b9336b3a7cdb26bdf",
+   "reviewed_reader1_sha256": "19b0ba5e7783ff35753b5678ba8e5e641eb6409997fb25a9f92dc3f0b0d11a99"
+  },
+  {
+   "page": 163,
+   "bbox": [
+    208,
+    3172,
+    300,
+    3300
+   ],
+   "tesseract_words": [
+    "pel"
+   ],
+   "reviewed_by": "Codex visual inspection of original page crop, 2026-12-13; page pixels matched the recorded manifest",
+   "conclusion": "no unread text",
+   "reason": "Printed page number 162 is present in the matching Reader 1 output. pel is an OCR misreading.",
+   "reviewed_pixel_sha256": "26f87a2e0af5a23c81ea91ad8d34edc99ddfe0ea616ee1523e899ebf529a54ec",
+   "reviewed_reader1_sha256": "2cf17ad36286c4f97a3e2ab7efe450b5e541e68ba6257abf2b57aba9232db173"
+  },
+  {
+   "page": 173,
+   "bbox": [
+    208,
+    3172,
+    300,
+    3300
+   ],
+   "tesseract_words": [
+    "fal"
+   ],
+   "reviewed_by": "Codex visual inspection of original page crop, 2026-12-13; page pixels matched the recorded manifest",
+   "conclusion": "no unread text",
+   "reason": "Printed page number 172 is present in the matching Reader 1 output. fal is an OCR misreading.",
+   "reviewed_pixel_sha256": "ae3b41c3ab3518a2cdb68c53badd8b56d2e3ce753c1eab03ae96699a31603efa",
+   "reviewed_reader1_sha256": "57a0d4d0b49fe67b8752f719a1530f4dd9301de75ac23f50b08933c36c6a8775"
+  },
+  {
+   "page": 238,
+   "bbox": [
+    2072,
+    1212,
+    2340,
+    3216
+   ],
+   "tesseract_words": [
+    "poy"
+   ],
+   "reviewed_by": "Codex visual inspection of original page crop, 2026-12-13; page pixels matched the recorded manifest",
+   "conclusion": "no unread text",
+   "reason": "Visual inspection of this exact region shows the edge of a photographed book and background; poy is not readable source text.",
+   "reviewed_pixel_sha256": "d38fe831586b039d66d13a10ca032fed550c6cc39e000945ab3b188a171b642c",
+   "reviewed_reader1_sha256": "047170173903b7f4f193234a9e114c0ac1c1aad479d9ba68257a896734f6501f"
   }
  ]
 }

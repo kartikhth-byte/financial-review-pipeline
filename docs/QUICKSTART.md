@@ -158,6 +158,7 @@ Keep the app's folder inside Ubuntu (the `cd ~` in the commands does this); runn
 | Ubuntu: `sudo freshclam` says the log file is locked | The definitions are already updating in the background. Wait 5 minutes and continue |
 | `could not download virus definitions` | Check your internet connection and run the command again |
 | `the run stopped. Open runs/latest/EVIDENCE.md` | Run `open runs/latest/EVIDENCE.md` (Mac) to see which stage stopped and why |
+| `b3_ink_coverage` reports `10 flagged regions already reviewed, 4 new` on pages 20, 163, 173 and 238 | From the app folder, run `git pull --ff-only`, then run `bash start_demo.sh ~/Downloads/Financial_Review_Incoming_Email.eml` again. The repository includes reviews of these four OCR false alarms, accepted only when the page pixels and recorded readings match. This creates a new run and preserves the failed run. If it still stops, send the new error to the author; do not bypass the check. |
 | `your run does not match the recorded run` | Your computer rendered some pages differently. The app stops rather than re-read them. Send the printed lines to the author. |
 | The browser doesn't open | Copy the `http://localhost:8765/?token=...` link from Terminal into your browser |
 | `Address already in use` | Another program uses port 8765. Run `UI_PORT=8766 bash start_demo.sh` |
