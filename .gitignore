@@ -10,3 +10,5 @@ __pycache__/
 .pgdata/
 .huggingface/
 local.env
+rescore_answers/
+rescore_extraction/

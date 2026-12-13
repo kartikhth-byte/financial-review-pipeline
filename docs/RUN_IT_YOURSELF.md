@@ -4,7 +4,7 @@ There are three ways to check this work. Each one goes deeper than the one befor
 
 | | What you check | Needs | Time | Cost |
 |---|---|---|---|---|
-| A | Re-score the recorded answers and extraction | Python 3 only | 5 min | $0 |
+| A | Re-score the recorded answers and extraction | git and Python 3, nothing to install | 10 min | $0 |
 | B | Re-run the whole pipeline on your laptop and confirm it reproduces the recorded run, then use the UI | The supplied .eml, Postgres 16 + pgvector, ClamAV, Tesseract | ~20 min setup, ~7 min run | $0, or about $0.10 per question you ask |
 | C | Full cold run: every page read again from scratch | A RunPod GPU pod and an Anthropic API key | Hours | GPU time plus paid page reads |
 
@@ -12,13 +12,80 @@ Path B was tested end to end on a clean Linux account from a fresh clone of this
 
 ## A. Re-score the evidence (no install)
 
+You need `git` and Python 3.9 or newer (check with `python3 --version`; on Windows type `python` instead of `python3`). The scorers use only Python's standard library, so there is nothing to install.
+
+**Step 1. Download the repository**
+
 ```bash
-git clone https://github.com/kartikhth-byte/financial-review-pipeline && cd financial-review-pipeline
-python3 evaluation/scorers/score_answers.py --key evaluation/reference/answer_key_v2.json \
-  --answers runs/20261211T132534Z/answers_final_code --gold evaluation/reference/gold_v1.json --out /tmp/rescore
+git clone https://github.com/kartikhth-byte/financial-review-pipeline
+cd financial-review-pipeline
 ```
 
-Expect 41 PASS and 3 REVIEW. The three REVIEW fields are judgement calls ("does not speculate beyond the footnote"). The reviewer's decisions are in `evaluation/reference/review_decisions_final_code.json`. The test-suite outcomes are in `runs/20261211T132534Z/test_cases/20261211T161255Z/summary.md`, and every stage's receipt is in `runs/20261211T132534Z/receipts/`.
+**Step 2. Re-score the answers to the email's questions**
+
+```bash
+python3 evaluation/scorers/score_answers.py \
+  --key evaluation/reference/answer_key_v2.json \
+  --answers runs/20261211T132534Z/answers_final_code \
+  --gold evaluation/reference/gold_v1.json \
+  --out rescore_answers
+```
+
+It prints a summary. Check these lines:
+
+```
+"answer_key_sha256": "f0dd7a58b6ded73c925167a6d9aa0bf16e18ba0d7460362fcd4dbac33eda3a44",
+"required_fields": 38,
+"pass": 37,
+"fail": 0,
+"review": 1,
+"must_not_rules": { "PASS": 4, "FAIL": 0, "REVIEW": 2 },
+"claims_incorrect": 0,
+```
+
+- `fail: 0` means no required fact was wrong or missing.
+- `REVIEW` marks the 3 fields a script can't judge (for example "does not speculate beyond the footnote").
+- Open `rescore_answers/answer_score.md` to read each REVIEW item next to the answer text. Then open `evaluation/reference/review_decisions_final_code.json`, which records the reviewer's decision on each of the three. 37 + 1 reviewed = 38/38; 4 + 2 reviewed = 6/6.
+
+**Step 3. Re-score the extraction against the hand-checked pages**
+
+```bash
+python3 evaluation/scorers/score_extraction.py \
+  --run runs/20261211T132534Z \
+  --gold evaluation/reference/gold_v1.json \
+  --out rescore_extraction
+```
+
+Check these lines:
+
+```
+"gold_sha256": "ba88a2341b5e951685ffe80a6b891d9739d43aeaa89edf0a553aa22908697935",
+"recall_facts": { "correct": 668, "total": 668 },
+"table_cells": "399/399",
+"error_counts": { "wrong_column": 0, "sign_error": 0, "wrong_value": 0, "not_located": 0, "text_errors": 0, "invented": 0 },
+"numeric_precision": 0.9941,
+```
+
+The precision is below 1.0 because of 3 numbers on page 7 (25, 335, 2024). They are printed on the page, in the Darlington label "(335)" and the footer "2024–25", and they are stored twice: once in the page's label list and once paired with their values. Nothing was invented (`invented: 0`).
+
+**Step 4. Confirm the references are the frozen ones**
+
+The two hashes printed above must match the fingerprints recorded when the references were frozen, before any scoring:
+
+| Reference | SHA-256 (frozen) |
+|---|---|
+| Answer key v2 (`answer_key_v2.json`) | `f0dd7a58b6ded73c925167a6d9aa0bf16e18ba0d7460362fcd4dbac33eda3a44` |
+| Gold set, 9 pages (`gold_v1.json`) | `ba88a2341b5e951685ffe80a6b891d9739d43aeaa89edf0a553aa22908697935` |
+
+
+**Step 5. Check the rest of the recorded run**
+
+| What | Where | Look for |
+|---|---|---|
+| Every stage, pass or fail | `runs/20261211T132534Z/EVIDENCE.md` | The stage table; anything that failed is listed, not hidden |
+| Unseen question types | `runs/20261211T132534Z/test_cases/20261211T161255Z/summary.md` | 15 of 15 passed |
+| Deliberate failures | `demos/results/DEMOS.md` | 7 of 7 caught |
+| Each answer in full | `runs/20261211T132534Z/answers_final_code/Q1.json` … `Q9.json` | The answer text, every number with its source cell or page, and `"status": "VERIFIED"` |
 
 ## B. Re-run on your laptop (no GPU)
 
