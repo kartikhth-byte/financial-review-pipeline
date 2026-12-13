@@ -14,7 +14,8 @@ The PDF has no text layer. Every number, table, chart and footnote is read from 
 | Chunks stored and indexed, after a database restart | 1,761/1,761 | `runs/<run>/receipts/c2_verify.json` |
 | Facts correct on 9 hand-checked pages | 668/668 | `evaluation/results/run_extraction/` |
 | Table cells correct on those pages | 399/399 | same |
-| Required answer fields, the email's nine questions | 38/38 | `evaluation/results/final_code_answers/` |
+| Required answer facts: the email's nine questions | 34/34 |
+| Required answer facts: three extra checks (unseen figure, entity trap, unanswerable question) | 4/4 | `evaluation/results/final_code_answers/` |
 | "Must not" rules kept (no speculation, no rounded value as exact, ...) | 6/6 | same |
 | Unseen question types (frozen suite of 15) | 15/15 | `runs/<run>/test_cases/20261211T161255Z/` |
 | Deliberate failures caught visibly | 7/7 | `demos/results/` |
@@ -26,7 +27,7 @@ Every reference was frozen with a SHA-256 fingerprint before scoring. Three answ
 1. **Run `20261211T132534Z`, earlier code:**
    - Answers: 37/38 scored automatically, plus 3 judged.
    - Test suite: 12/15 by the frozen rules. One case failed because the checker refused "−0.9" when the page says "fell by 0.9%". Two other cases were logged (one rule correction, one API credit failure).
-2. **Final code, same stored data:** 38/38 and 15/15. The only change is in the answer stage (`pipeline/ask.py`):
+2. **Final code, same stored data:** 38/38 required facts (34 on the nine questions + 4 on extra checks) and 15/15. The only change is in the answer stage (`pipeline/ask.py`):
    - A decrease printed in words now matches its signed value.
    - Claims that rest on a table cell the readers could not agree on are held.
 
@@ -42,8 +43,8 @@ Nothing was re-asked within a run. The answer key was corrected once (Q7, the or
 | 4. Semantic chunking without loss | ✓ Table rows keep their headers; 0 of 7,615 pieces lost or duplicated |
 | 5. Storage with source traceability | ✓ Every chunk tied to page, position and source SHA-256; original bytes re-hashed on read-back |
 | 6. Semantic indexing and retrieval | ✓ Meaning search plus exact word and number search; verified after restart |
-| 7. Answers with correct numbers and sources | ✓ 38/38; every answer cites PDF page or email message |
-| 100% on the supplied assessment | ✓ 38/38 |
+| 7. Answers with correct numbers and sources | ✓ 34/34 facts on the nine questions; every answer cites PDF page or email message |
+| 100% on the supplied assessment | ✓ 34/34 on the nine questions (plus 4/4 on extra checks) |
 | No missing pages, fabrication, wrong cell attribution or silent failures | ✓ See limits for what "proven" covers |
 
 ## How it works
