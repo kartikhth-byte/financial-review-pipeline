@@ -21,7 +21,7 @@ cd "$P"; source ./env.sh
 export PIPELINE_RUN=$HERE/runs/$(date -u +%Y%m%dT%H%M%SZ); RUN=$PIPELINE_RUN
 mkdir -p $RUN/input $RUN/logs $RUN/receipts; cp "$EML" $RUN/input/; ln -sfn "$RUN" $HERE/runs/latest
 exec > >(tee -a $RUN/logs/run.log) 2>&1
-echo "== run $RUN  input $(basename "$EML")  cache ${CACHE:-none}  answers $ANSWERS  code $(cat $P/*.py $P/*.sh $P/*.txt | sha256sum | cut -c1-16)"
+echo "== run $RUN  input $(basename "$EML")  cache ${CACHE:-none}  answers $ANSWERS  code $(cat $P/*.py $P/*.sh $P/*.txt | { command -v sha256sum >/dev/null && sha256sum || shasum -a 256; } | cut -c1-16)"
 
 finish() {   # evidence is always written, pass or fail
   $PY evidence.py --run $RUN >/dev/null 2>&1 || $TOOLS_PY evidence.py --run $RUN >/dev/null 2>&1

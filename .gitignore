@@ -12,3 +12,6 @@ __pycache__/
 local.env
 rescore_answers/
 rescore_extraction/
+.build/
+.clamtest
+.demo_verified

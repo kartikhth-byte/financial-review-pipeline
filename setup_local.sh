@@ -21,7 +21,7 @@ cat > "$HERE/local.env" <<ENV
 export VENVS=$V TOOLS_PY=$V/tools/bin/python PY=$V/stagebc/bin/python
 export PG_LOCAL=1 PG_BIN=$PG_BIN PGDATA_ROOT=$HERE/.pgdata PGPORT=55432
 export PIPELINE_DSN="host=$HERE/.pgdata/sock port=55432 user=postgres dbname=postgres"
-export HF_HOME=$HERE/.huggingface EMBED_BACKEND=st:BAAI/bge-small-en-v1.5 EMBED_DIM=384
+export HF_HOME=${HF_HOME:-$HERE/.huggingface} EMBED_BACKEND=${EMBED_BACKEND:-st:BAAI/bge-small-en-v1.5} EMBED_DIM=384
 ENV
 "$V/tools/bin/python" -c "import anthropic, pypdfium2, PIL; print('stage A environment ok')"
 "$V/stagebc/bin/python" -c "import psycopg, numpy, scipy; print('stage B/C environment ok')"

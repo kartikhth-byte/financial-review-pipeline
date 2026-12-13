@@ -89,6 +89,8 @@ The two hashes printed above must match the fingerprints recorded when the refer
 
 ## B. Re-run on your laptop (no GPU)
 
+The simplest way is `bash start_demo.sh <path to the .eml>`, which does steps 2–5 below in one go; see [QUICKSTART.md](QUICKSTART.md). The steps below are the same thing done by hand.
+
 The repository holds the raw readings of all 254 pages from the recorded run. The pipeline renders each page again on your machine and reuses an earlier reading only when the rendered pixels are byte-identical. Everything after the readers runs for real:
 
 - reconciliation, arithmetic checks and the ink-coverage check

@@ -69,7 +69,13 @@ Exact package versions are in `locks/`.
 
 ## Run it
 
-Full instructions: [`docs/RUN_IT_YOURSELF.md`](docs/RUN_IT_YOURSELF.md).
+**Just want to see it working?** Follow [`docs/QUICKSTART.md`](docs/QUICKSTART.md): step-by-step for a Mac or Ubuntu, no technical background needed. After installing a few tools, one command sets everything up, runs the pipeline, confirms it reproduces the recorded run, and opens the app:
+
+```bash
+bash start_demo.sh ~/Downloads/Financial_Review_Incoming_Email.eml
+```
+
+All options, including re-scoring without installing anything: [`docs/RUN_IT_YOURSELF.md`](docs/RUN_IT_YOURSELF.md).
 
 - **A. Re-score the evidence:** Python 3 only, 5 minutes, $0.
 - **B. Re-run the whole pipeline on a laptop, no GPU:** reuses the recorded readings only where your machine renders identical pixels, then checks that it reproduces the recorded run byte for byte, then opens the UI. Tested on a clean Linux account:
