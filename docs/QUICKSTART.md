@@ -2,14 +2,16 @@
 
 This guide assumes no technical background. Follow it top to bottom. Every grey box is a command: copy it, paste it into Terminal, press **Enter**, and wait until Terminal is ready again (you see the blinking cursor after a `%` or `$`).
 
+Choose **On a Mac** or **On Windows (through WSL)** below. The required Mac ink-check fix is included in the repository: no separate patch ZIP, Docker installation, or Tesseract downgrade is needed for the reported four-region issue.
+
 ## What you need
 
 - A Mac, an Ubuntu Linux computer, or a Windows 10/11 PC (through WSL); instructions for each below
 - An internet connection
 - About 5 GB of free disk space
-- The file **Financial_Review_Incoming_Email.eml** (the email you received for the evaluation)
+- The file **Financial_Review_Incoming_Email.eml**, supplied separately by the application owner; the repository does **not** contain this input file
 - About 45 minutes the first time; about 1 minute every time after that
-- Optional: an Anthropic API key, if you want to ask your own questions. Without one you can still browse every recorded answer and check. To get a key: go to console.anthropic.com, sign in, open **API Keys** and click **Create Key**. Your account needs a little credit; each question costs about $0.10.
+- Optional: an Anthropic API key with available credit, if you want to ask your own questions. Without one you can still browse recorded answers and checks. Enter the key only at the app's hidden prompt; do not put it directly in a command, file, or support message. Live questions incur API charges; the amount varies by question.
 
 ---
 
@@ -21,7 +23,7 @@ Press **Cmd + Space**, type **Terminal**, press **Enter**. A window with a line 
 
 ### Step 2. Install Homebrew (a free installer for developer tools)
 
-Paste this and press Enter:
+If `brew --version` already works, skip to Step 3. Otherwise paste this and press Enter:
 
 ```bash
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
@@ -70,16 +72,18 @@ The script works through 6 steps and tells you which one it's on:
 2. Prepares the database's search extension (builds it once, about a minute)
 3. Downloads the virus-scanner's definitions (once, a few minutes)
 4. Sets up the app's Python environment (once, a few minutes)
-5. Runs the full pipeline on the email: virus scan, reading all 254 pages, chunking, database storage. It then confirms your result is **identical** to the recorded run; you'll see `PASS: your run reproduces the recorded run`. About 7–10 minutes.
+5. Scans the email attachment, renders all 254 pages, reuses the recorded readings where the page pixels match, and runs reconciliation, chunking, and database checks. It then compares the reconciled cells, chunks, and page pixels with the recorded run; you'll see `PASS: your run reproduces the recorded run`. About 7–10 minutes. This setup uses `--no-answers`; it does not ask the recorded question suite again.
 6. Starts the app and asks for your API key
 
 At **"API key:"**, either paste your key and press Enter (nothing appears while pasting; that's normal), or just press **Enter** to browse without asking questions.
 
-If it stops at any point, it prints **STOPPED:** in red with the exact thing to do. Do that, then run the Step 6 command again; finished steps are skipped.
+If it stops, keep the error message. Fix the reported problem, then run the Step 6 command again with the email path. Installed tools and existing Python environments are reused. If the pipeline did not finish and pass comparison, the retry creates a **new run**; it does not resume at the failed stage or change the failed run's records. Do not skip a failed check or manually mark the run as passed.
 
 ### Step 7. Use the app
 
 Your browser opens the app by itself. If it doesn't, copy the link Terminal printed (it starts with `http://localhost:8765/?token=`) into your browser.
+
+Keep Terminal open while using the app. Use the complete printed link, including its token; keep that link private and omit it from support messages.
 
 There are three tabs at the top:
 
@@ -131,21 +135,92 @@ Then continue from Step 7 above. If your Ubuntu doesn't offer `postgresql-16`, a
 
 ## On Windows (through WSL)
 
-The app doesn't run directly on Windows, but it runs inside **WSL**, Windows' built-in Ubuntu. You need Windows 10 (version 2004 or later) or Windows 11.
+The app runs on Windows through **WSL 2 with Ubuntu 24.04**, not directly in PowerShell. You need Windows 10 version 2004 / build 19041 or later, or Windows 11. See [Microsoft's WSL installation guide](https://learn.microsoft.com/en-us/windows/wsl/install) if WSL installation fails.
 
-1. **Install WSL with Ubuntu 24.04.** Click Start, type **PowerShell**, right-click it and choose **Run as administrator**, then run:
-   ```
-   wsl --install -d Ubuntu-24.04
-   ```
-   Restart the computer when asked. After the restart an Ubuntu window opens and asks you to choose a username and password (the password doesn't show while you type). Later you can reopen it from Start → **Ubuntu**.
-2. **In the Ubuntu window,** follow the **On Ubuntu Linux** steps above. When you get to the start command, use the email file from your Windows Downloads folder (replace `YourName` with your Windows user name):
-   ```bash
-   bash start_demo.sh /mnt/c/Users/YourName/Downloads/Financial_Review_Incoming_Email.eml
-   ```
-3. **The browser won't open by itself.** Copy the `http://localhost:8765/?token=...` link from the Ubuntu window into your normal Windows browser (Edge or Chrome). It works there.
-4. To stop the app, click the Ubuntu window and press **Ctrl + C**.
+### Step 1. Install Ubuntu through WSL
 
-Keep the app's folder inside Ubuntu (the `cd ~` in the commands does this); running it from `/mnt/c/...` is much slower.
+Click Start, type **PowerShell**, right-click it and choose **Run as administrator**. Run:
+
+```powershell
+wsl --install -d Ubuntu-24.04
+```
+
+Restart Windows when prompted. Open **Ubuntu 24.04** from Start and choose a Linux username and password when asked. Nothing appears while you type the password; this is normal. If you already have Ubuntu 24.04 in WSL, open it and continue.
+
+**Run every remaining command in the Ubuntu window, not PowerShell.**
+
+### Step 2. Install the app's tools
+
+```bash
+sudo apt update
+sudo apt install -y git tesseract-ocr clamav postgresql-16 postgresql-16-pgvector pipx
+pipx install uv
+pipx ensurepath
+sudo freshclam
+```
+
+Use the Linux password you just created if `sudo` asks. If `freshclam` says its log is locked, the background updater may already be running; wait a few minutes. If the app later reports missing definitions, send the error to the application owner.
+
+Close and reopen the **Ubuntu** window so the new `uv` command is available. Check:
+
+```bash
+uv --version
+```
+
+### Step 3. Download the app
+
+```bash
+cd ~
+git clone https://github.com/kartikhth-byte/financial-review-pipeline
+cd financial-review-pipeline
+```
+
+Keep this folder inside Ubuntu, as these commands do. Use the Windows drive only to access the supplied input file.
+
+### Step 4. Start the app
+
+Save **Financial_Review_Incoming_Email.eml** in your Windows Downloads folder. Replace `YourName` below with the actual folder name under `C:\Users` (it may differ from your display name). Keep the quotation marks:
+
+```bash
+bash start_demo.sh "/mnt/c/Users/YourName/Downloads/Financial_Review_Incoming_Email.eml"
+```
+
+If Downloads is redirected to OneDrive or another location, use the file's actual path. The script prepares the local database and verifies the reconstructed data as described in Mac Step 6 above.
+
+At **API key:** paste your Anthropic key to enable live questions, or press **Enter** to browse recorded answers and checks. The key is not displayed or saved by the prompt.
+
+### Step 5. Open and use the app
+
+Copy the complete `http://localhost:8765/?token=...` link from Ubuntu into Edge or Chrome on Windows. Do not rely on the browser opening automatically. See Mac Step 7 for the three app tabs. Keep Ubuntu open; press **Ctrl + C** in that window to stop the app.
+
+### Next time
+
+Open **Ubuntu** and run:
+
+```bash
+cd ~/financial-review-pipeline
+bash start_demo.sh
+```
+
+This shorter command works after the first setup has passed. If setup stopped before verification, retry with the full email path from Step 4 instead.
+
+---
+
+## Updating an existing installation
+
+New clones already include the Mac ink-check fix. For an older checkout, stop the app with **Ctrl + C**, then run in Terminal (Mac) or Ubuntu (Windows):
+
+```bash
+cd ~/financial-review-pipeline
+git pull --ff-only
+```
+
+If Git reports an error or local changes, send its output to the application owner; do not delete your files or force-reset the repository. After a successful update:
+
+- If setup previously completed, run `bash start_demo.sh`.
+- If it stopped at the ink check, repeat the first-start command with the email path for your platform. It creates a new run and retains the failed one.
+
+The four reviewed flags on pages 20, 163, 173, and 238 are accepted only when the images and Reader 1 data match the reviewed inputs. Any other unreviewed region still stops the run. See [the review record](MAC_INK_REVIEW.md).
 
 ---
 
@@ -158,13 +233,13 @@ Keep the app's folder inside Ubuntu (the `cd ~` in the commands does this); runn
 | Ubuntu: `sudo freshclam` says the log file is locked | The definitions are already updating in the background. Wait 5 minutes and continue |
 | `could not download virus definitions` | Check your internet connection and run the command again |
 | `the run stopped. Open runs/latest/EVIDENCE.md` | Run `open runs/latest/EVIDENCE.md` (Mac) to see which stage stopped and why |
-| `b3_ink_coverage` reports `10 flagged regions already reviewed, 4 new` on pages 20, 163, 173 and 238 | From the app folder, run `git pull --ff-only`, then run `bash start_demo.sh ~/Downloads/Financial_Review_Incoming_Email.eml` again. The repository includes reviews of these four OCR false alarms, accepted only when the page pixels and recorded readings match. This creates a new run and preserves the failed run. If it still stops, send the new error to the author; do not bypass the check. |
+| `b3_ink_coverage` reports `10 flagged regions already reviewed, 4 new` on pages 20, 163, 173 and 238 | Follow **Updating an existing installation** above, then retry with your platform's email path. If it still stops, send the new error to the author; do not bypass the check. |
 | `your run does not match the recorded run` | Your computer rendered some pages differently. The app stops rather than re-read them. Send the printed lines to the author. |
 | The browser doesn't open | Copy the `http://localhost:8765/?token=...` link from Terminal into your browser |
 | `Address already in use` | Another program uses port 8765. Run `UI_PORT=8766 bash start_demo.sh` |
 | Answers show `api_error: 401` | The API key was wrong. Stop the app (Ctrl + C), run `bash start_demo.sh` again and paste the key carefully |
-| Answers say the budget is used up | Run `ANSWER_BUDGET_USD=10 bash start_demo.sh` to allow up to $10 of questions |
+| Answers say the budget is used up | Recorded answers remain available. Ask the application owner before changing the question budget. |
 
 To remove everything, delete the `financial-review-pipeline` folder in your home folder.
 
-**Tested:** the whole procedure, from a fresh download to the running app, on a clean Ubuntu 24.04 account. On a Mac the same pipeline runs the author's live demo, but this exact first-time setup has not been run on a clean Mac. On Windows, WSL runs the same Ubuntu 24.04, but it has not been tried on a Windows PC.
+**Validation:** the whole procedure was previously tested on a clean Ubuntu 24.04 account. On 2026-12-13, the owner reported that the Mac mini installation worked after pulling the ink-check fix; that machine reported Tesseract 5.5.5 and Leptonica 1.87.0. This is one confirmed Mac installation, not a guarantee for every macOS or dependency version. Windows instructions use Ubuntu 24.04 through WSL, but have not yet been validated on a Windows PC. No separate Tesseract downgrade is required for the four reviewed flags; if another environment produces new flags, report them rather than bypassing the check.
