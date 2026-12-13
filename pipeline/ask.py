@@ -139,7 +139,7 @@ def answer(question, client=None, context=None, chat=False):
     if cap <= 0: raise RuntimeError("Set an explicitly approved ANSWER_BUDGET_USD before paid answer execution")
     if MODEL != "claude-opus-5-5": raise RuntimeError("No verified answer price configured for this model")
     run = Path(os.environ["PIPELINE_RUN"])
-    ledger = Budget(run / "logs/answer_budget.jsonl", cap)
+    ledger = Budget(Path(os.environ["ANSWER_LEDGER"]) if os.environ.get("ANSWER_LEDGER") else run / "logs/answer_budget.jsonl", cap)
     attempt_paths = []
     for step in range(MAX_STEPS):
         attempt = uuid.uuid4().hex

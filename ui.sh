@@ -10,4 +10,5 @@ RUN=${PIPELINE_RUN:-$(readlink -f ../runs/latest)}
 [[ -n "${PG_EXTERNAL:-}" ]] || { bash pg.sh status >/dev/null 2>&1 || bash pg.sh start; }   # PG_EXTERNAL=1: a database you run yourself (e.g. on a Mac)
 HOST=127.0.0.1; [[ "${1:-}" == "--public" ]] && HOST=0.0.0.0
 export ANSWER_BUDGET_USD=${ANSWER_BUDGET_USD:-6}
+export ANSWER_LEDGER=${ANSWER_LEDGER:-$RUN/logs/ui_answer_budget.jsonl}   # questions asked here have their own ledger; the recorded runs' spend is not counted
 exec $PY ui_server.py --run "$RUN" --host $HOST --port ${UI_PORT:-8765}

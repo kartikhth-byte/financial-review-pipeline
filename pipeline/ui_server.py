@@ -11,7 +11,7 @@ ap = argparse.ArgumentParser(); ap.add_argument("--run", required=True); ap.add_
 a = ap.parse_args(); RUN = Path(a.run).resolve(); os.environ["PIPELINE_RUN"] = str(RUN)
 os.environ.setdefault("ANSWER_BUDGET_USD", "6")
 import chat, tools                                   # after PIPELINE_RUN is set
-HERE = Path(__file__).parent; TOKEN = os.environ.get("UI_TOKEN") or secrets.token_urlsafe(16)
+HERE = Path(__file__).parent; REPO = HERE.parent; TOKEN = os.environ.get("UI_TOKEN") or secrets.token_urlsafe(16)
 ASK_LOCK = threading.Lock()                          # one model conversation at a time (shared DB connection, shared budget)
 conn = tools.conn
 import db
@@ -123,7 +123,7 @@ def summary():
     ch, st, ver = J(RUN / "stageC/chunk_summary.json"), J(RUN / "receipts/c2_store.json"), J(RUN / "receipts/c2_verify.json")
     ink, idem, rst, adm = J(RUN / "receipts/b3_ink_coverage.json"), J(RUN / "receipts/c2_idempotency.json"), J(RUN / "receipts/restart_unchanged.json"), J(RUN / "receipts/a2_admission.json")
     demos = J(HERE.parent / "demos/results/results.json") or []
-    acc = J(RUN / "accuracy/summary.json")
+    acc = J(RUN / "accuracy/summary.json") or J(REPO / "evaluation/results/final_code_summary.json")
     n = a3.get("pdf_page_count")
     items = [
         ("The email was virus-scanned before anything was opened", adm.get("status") == "ok", adm.get("summary", "")),
@@ -145,12 +145,14 @@ def summary():
 
 def assessment():
     """The email's questions as the batch run answered them, each field next to the frozen key's expected value."""
-    sc = json.loads((RUN / "accuracy/answer_score.json").read_text()) if (RUN / "accuracy/answer_score.json").exists() else {"fields": []}
+    sf = next((f for f in (RUN / "accuracy/answer_score.json", REPO / "evaluation/results/final_code_answers/answer_score_reviewed.json") if f.exists()), None)
+    sc = json.loads(sf.read_text()) if sf else {"fields": []}
+    adir = RUN / "answers_final_code" if (RUN / "answers_final_code").is_dir() and sf and "final_code" in str(sf) else RUN / "answers"
     by = {}
     for r in sc["fields"]: by.setdefault(r["question"], []).append(r)
     out = []
     for q in QUESTIONS:
-        f = RUN / "answers" / f"{q['id']}.json"
+        f = adir / f"{q['id']}.json"
         if not f.exists(): continue
         rec = enrich(json.loads(f.read_text()))
         out.append({"id": q["id"], "question": q["question"], "record": rec, "fields": by.get(q["id"], [])})

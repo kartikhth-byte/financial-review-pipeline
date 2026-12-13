@@ -6,3 +6,7 @@ staging/
 __pycache__/
 *.pyc
 .env
+.venvs/
+.pgdata/
+.huggingface/
+local.env

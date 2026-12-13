@@ -1,0 +1,22 @@
+{
+ "gold": {
+  "correct": 668,
+  "total": 668,
+  "cells": "399/399",
+  "precision": 0.9941
+ },
+ "answers": {
+  "correct": 38,
+  "total": 38,
+  "must_not_pass": 6,
+  "must_not_total": 6,
+  "key": "v2 f0dd7a58",
+  "v1_score": "35/38 on the first recorded run"
+ },
+ "suite": {
+  "frozen_pass": 15,
+  "after_log": 15,
+  "total": 15,
+  "note": "final code; the first recorded run scored 12/15 by the same frozen rules"
+ }
+}

@@ -69,18 +69,19 @@ Exact package versions are in `locks/`.
 
 ## Run it
 
-On a RunPod GPU pod with the network volume:
+Full instructions: [`docs/RUN_IT_YOURSELF.md`](docs/RUN_IT_YOURSELF.md).
 
-```bash
-bash setup.sh                     # system packages, Postgres + pgvector, Python environments (from locks/)
-read -s ANTHROPIC_API_KEY; export ANTHROPIC_API_KEY
-bash run.sh <path to .eml>        # one command: intake to checked answers, with receipts for every stage
-bash test_cases.sh                # the frozen 15-case suite, once
-bash ask.sh "your question"       # one new question
-bash ui.sh                        # local web interface with page images and highlighted sources
-```
+- **A. Re-score the evidence:** Python 3 only, 5 minutes, $0.
+- **B. Re-run the whole pipeline on a laptop, no GPU:** reuses the recorded readings only where your machine renders identical pixels, then checks that it reproduces the recorded run byte for byte, then opens the UI. Tested on a clean Linux account:
 
-Re-runs reuse earlier readings only when a page's rendered pixels are byte-identical (`a35_reader_cache`). Step-by-step instructions are in `docs/`.
+  ```bash
+  bash setup_local.sh && source local.env
+  bash run.sh Financial_Review_Incoming_Email.eml --cache runs/20261211T132534Z --no-answers
+  bash scripts/compare_runs.sh runs/latest        # PASS: your run reproduces the recorded run
+  PIPELINE_RUN=$PWD/runs/20261211T132534Z bash ui.sh
+  ```
+
+- **C. Full cold run on a RunPod GPU:** every page is read again.
 
 ## Input (not included)
 

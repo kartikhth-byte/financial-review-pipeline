@@ -9,14 +9,15 @@
 # Every stage writes a receipt. The run stops at the first stage that fails and still writes EVIDENCE.md saying where and why.
 # Output: runs/<timestamp>/ (runs/latest points to it). The database is shared by all runs, so a repeat delivery can be checked.
 set -uo pipefail
-HERE=$(cd "$(dirname "$0")" && pwd); P=$HERE/pipeline; cd "$P"; source ./env.sh
-EML=""; CACHE=""; ANSWERS=1
+HERE=$(cd "$(dirname "$0")" && pwd); P=$HERE/pipeline
+EML=""; CACHE=""; ANSWERS=1                       # arguments are resolved from where you ran the command
 while [[ $# -gt 0 ]]; do case "$1" in
-  --cache) CACHE=$(readlink -f "$2"); shift 2 ;;
+  --cache) CACHE=$(cd "$2" 2>/dev/null && pwd) || { echo "STOP: cache folder not found: $2"; exit 2; }; shift 2 ;;
   --no-answers) ANSWERS=0; shift ;;
-  *) EML=$(readlink -f "$1"); shift ;;
+  *) EML=$(cd "$(dirname "$1")" 2>/dev/null && pwd)/$(basename "$1"); shift ;;
 esac; done
 [[ -f "$EML" ]] || { echo "usage: bash run.sh <email.eml> [--cache <earlier run>] [--no-answers]"; exit 2; }
+cd "$P"; source ./env.sh
 export PIPELINE_RUN=$HERE/runs/$(date -u +%Y%m%dT%H%M%SZ); RUN=$PIPELINE_RUN
 mkdir -p $RUN/input $RUN/logs $RUN/receipts; cp "$EML" $RUN/input/; ln -sfn "$RUN" $HERE/runs/latest
 exec > >(tee -a $RUN/logs/run.log) 2>&1
