@@ -28,6 +28,22 @@ Use the same shell. This selection covers the financial grid, dashboard, ownersh
 )
 ~~~
 
+## Test conversation activation offline
+
+From the repository root after setup, use a shell without credentials. The tests require the PostgreSQL and CPU tools listed above. They use disposable cases, a synthetic scanner and simulated model responses.
+
+~~~bash
+source app/local.env
+export PG_TEST_BIN="$PG_BIN" HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+export PATH="$PG_BIN:$PATH"
+export RUN_BUDGET_USD=0 SLICE_BUDGET_USD=0 ANSWER_BUDGET_USD=0 OCR_BUDGET_USD=0
+export EMBED_BACKEND=hash LANGSMITH_TRACING=false
+export PYTHONPATH="$PWD/app/tests:$PWD/app/pipeline"
+"$PY" -B -m unittest -v test_conversation_cli test_conversation_graph
+~~~
+
+The [activation check](evidence/conversation-activation.txt) passed 35 of 35 tests. Twelve cover the new entry point. The other 23 are existing conversation regressions from the full suite. The earlier full source suite predates the separate opt-in launcher.
+
 ## Test results on 17 December 2026
 
 | Run | Passed | Skipped | What ran |

@@ -8,6 +8,10 @@ The application source is `2da368a37743035915e105a998717decdb2fe003`. The delive
 
 All 1,111 discovered source tests passed. The delivery clone also passed all 218 audit checks and all 162 tests in the focused selection. The [test record](TESTING.md) explains overlap and links to the individual results. The installed tools, pipeline and Docling environments matched all six platform locks on Apple Silicon macOS and Ubuntu x86-64. All 14 cached model files matched their checksums. The practice generator created five messages with the expected attachment counts. No paid model calls, GPU provisioning or external deployment were part of these checks.
 
+### Optional R4 entry point
+
+The separate delivery launcher passed [35 offline checks](evidence/conversation-activation.txt) on Ubuntu with synthetic mail, a disposable PostgreSQL database and simulated models. The tests exercised local preflight, non-interactive refusal, cancellation, spending controls, simultaneous launch protection, changed inputs, stored conversation results and pending attachment review. They do not measure live model accuracy, live pricing or credential validity. The original application tree and offline launcher are unchanged.
+
 ### Independent reference checks
 
 The follow-up review cleared the external-owner correction. Earlier targeted checks had confirmed the note-boundary, incomplete-section and Outlook inventory fixes. The owner check distinguishes another organisation’s accounts from references to the current report.
