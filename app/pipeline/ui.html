@@ -589,6 +589,7 @@ function turnHTML(rec, rid) {
 function add(html) { const w = $("#col").querySelector(".welcome"); if (w) w.remove(); $("#col").insertAdjacentHTML("beforeend", html); $("#thread").scrollTop = $("#thread").scrollHeight; }
 async function ask(q, resumeId) {
   q = q.trim(); if (!q || $("#send").disabled) return;
+  if (typeof inboxAsk==='function') return inboxAsk(q,resumeId);
   $("#send").disabled = true; if (!resumeId) $("#q").value = ""; grow();
   const rid = (crypto.randomUUID && crypto.randomUUID()) || String(Date.now());
   add(`<div id="pending"><div class="you"><span>${esc(q)}</span></div><div class="reply wait"><span class="dots"><i></i><i></i><i></i></span>Reading the report…</div></div>`);
@@ -718,12 +719,13 @@ function tab(which) {
   $("#ask").style.display = which === "ask" ? "" : "none"; $("#qs").style.display = which === "qs" ? "block" : "none";
   $("#page").style.display = which === "proof" ? "none" : ""; $("#proof").style.display = which === "proof" ? "block" : "none";
   if (which === "proof") loadProof().catch(e=>{$("#proofcol").textContent=e.message;});
-  if (which === "qs" && !$("#qscol").dataset.done) loadQs();
+  if (which === "qs" && !$("#qscol").dataset.done) loadQs().catch(e=>{$("#qscol").textContent=e.message;});
 }
 $("#case-audit").onclick = () => tab("proof");
 $("#tAsk").onclick = () => tab("ask"); $("#tQs").onclick = () => tab("qs"); $("#tProof").onclick = () => tab("proof");
 async function loadQs() {
   const conversation=await api('/api/conversation');
+  if(typeof inboxResult==='function' && conversation.case_id) return inboxResult(conversation);
   if(conversation.case_id){
     const c=conversation, byId=new Map((c.acts||[]).map(a=>[a.id,a]));
     const show=id=>{
@@ -987,6 +989,7 @@ async function reviewAttachments() {
       $('#qscol').replaceChildren(); delete $('#qscol').dataset.done;
       $('#proofcol').replaceChildren(); SESSION=fresh(); welcome(); emptyPage();
       add('<p role="status">Attachment permissions saved for this case.</p>');
+      if(typeof inboxAfterReview==='function') await inboxAfterReview();
     } catch(error){ timer?.resume(); $('#permission-error').textContent=error.message; }
     finally {save.disabled=false;}
   };
@@ -1008,6 +1011,7 @@ async function loadDocuments() {
   $('#case-choice').innerHTML = options(cases, caseId, 'Choose case');
   $('#document-choice').innerHTML = choices.map(d => `<label><input type="checkbox" value="${esc(d.document_id)}" ${docIds.includes(d.document_id) ? 'checked' : ''}> ${esc(d.document_name)} <small>(${esc(d.document_id)})</small></label>`).join('');
   function navigate(caseId, docIds) {
+    if (typeof inboxSelect==='function') return inboxSelect(caseId,docIds);
     const url = new URL(location.href);
     url.searchParams.delete('case_id'); url.searchParams.delete('document_id');
     if (caseId) url.searchParams.set('case_id', caseId);
@@ -1080,7 +1084,9 @@ $('#upload-jobs').onclick=async event=>{
   } catch(error) { showUploadError(error); }
 };
 
+/* local inbox */
 (async () => {
+  if(typeof inboxBoot==='function')return inboxBoot();
   emptyPage(); welcome();
   const dialog=document.createElement('dialog');
   dialog.innerHTML='<form method="dialog"><label>Access code <input type="password" required autocomplete="off"></label> <button>Open report</button></form>';

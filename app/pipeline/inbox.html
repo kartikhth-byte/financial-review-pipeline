@@ -1,0 +1,51 @@
+<div id="mail-home">
+  <nav class="inbox-nav">
+    <strong><span class="mail-logo" aria-hidden="true"><svg viewBox="0 0 28 28"><path d="M4 7h20v15H4zM4 8l10 8L24 8M8 4h12"/></svg></span>Ask the accounts</strong>
+    <span class="local-chip"><i></i>Local workspace</span>
+  </nav>
+  <div class="home-content">
+    <div class="mail-heading"><div><h1>Email review</h1><p>Import an email to check its attachments and follow the conversation.</p></div>
+      <button class="ghost" id="mail-pdfs">Upload PDFs</button></div>
+    <label id="drop-mail" for="mail-input">
+      <input id="mail-input" type="file" accept=".eml,.msg,message/rfc822,application/vnd.ms-outlook">
+      <span class="mail-art"><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M6 22l22-15 22 15v26H6z" fill="#dcefe9"/><path d="M14 27V5h28v22M21 13h14M21 19h11" fill="white"/><path d="M6 22l22 14 22-14M6 48l17-15m10 0 17 15"/></svg></span>
+      <strong>Drop an email here</strong>
+      <span>Outlook MSG or EML · Up to 50 MB</span>
+      <span class="primary">Choose email</span>
+    </label>
+    <p class="mail-hint">Import and scanning run locally at no cost. You approve AI analysis separately.</p>
+    <div role="status" id="mail-notice" hidden></div>
+    <div class="case-heading"><h2>Saved cases</h2><button id="refresh-cases" class="link">Refresh</button></div>
+    <div id="saved-cases"></div>
+  </div>
+</div>
+<dialog id="mail-login" class="mail-dialog" aria-labelledby="login-title">
+  <form id="unlock">
+    <div class="kicker">Ask the accounts</div>
+    <h2 id="login-title">Open your workspace</h2>
+    <p>Enter the temporary access code you chose at startup.</p>
+    <label>Access code<input id="local-code" type="password" autocomplete="off" required></label>
+    <span class="mail-error" role="alert"></span>
+    <button class="primary">Open workspace</button>
+  </form>
+</dialog>
+<dialog id="mail-approval" class="mail-dialog" aria-labelledby="approval-title">
+  <form id="approve-form" autocomplete="off">
+    <div class="kicker">Cost review · Anthropic</div>
+    <h2 id="approval-title">Analyse conversation</h2>
+    <div id="quote-detail"></div>
+    <label id="case-limit">Case budget (USD)<input type="number" inputmode="decimal" id="mail-budget" min="0.01" max="2" step="0.01" placeholder="0.01 to 2.00" required></label>
+    <p id="mail-ceiling" aria-live="polite"></p>
+    <label>Anthropic API key<input id="provider-key" type="password" autocomplete="off" spellcheck="false" maxlength="512" required minlength="10" placeholder="Used for this request only"></label>
+    <label class="consent"><input type="checkbox" required id="mail-agree"><span>I approve sending this content to Anthropic and paying for this request within the displayed limit.</span></label>
+    <span class="mail-error" role="alert"></span>
+    <footer><button type="button" id="cancel-approval" class="ghost">Cancel</button><button id="mail-approve" class="primary">Approve analysis</button></footer>
+  </form>
+</dialog>
+<dialog id="mail-progress" class="mail-dialog" aria-labelledby="progress-heading">
+  <div class="kicker">Email review</div>
+  <h2 id="progress-heading">Checking your email</h2>
+  <progress aria-label="Working"></progress>
+  <p id="progress-text" role="status"></p>
+  <button class="ghost" id="dismiss-progress" hidden>Close</button>
+</dialog>

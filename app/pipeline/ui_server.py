@@ -8,20 +8,34 @@ from pathlib import Path
 from urllib.parse import urlparse, parse_qs
 
 ap = argparse.ArgumentParser(); ap.add_argument("--run", required=True); ap.add_argument("--host", default="127.0.0.1"); ap.add_argument("--port", type=int, default=int(os.environ.get("PORT", 8765)))
+ap.add_argument("--inbox", action="store_true", help="Enable the local email workspace")
 a = ap.parse_args(); RUN = Path(a.run).resolve(); os.environ["PIPELINE_RUN"] = str(RUN)
 os.environ.setdefault("ANSWER_BUDGET_USD", "0")
+if a.inbox:
+    if a.host != '127.0.0.1' or RUN != Path(__file__).resolve().parents[2]/'cases':
+        raise SystemExit('The inbox requires the local checkout and loopback address.')
+    os.umask(0o077)
+    for key in ('PIPELINE_CASE_ID','PIPELINE_DOCUMENT_ID','ANTHROPIC_API_KEY','RUNPOD_API_KEY','OPENAI_API_KEY','SLICE_LEDGER','ANSWER_LEDGER'):
+        os.environ.pop(key,None)
+    os.environ.update(SLICE_BUDGET_USD='0',RUN_BUDGET_USD='0',ANSWER_BUDGET_USD='0',OCR_BUDGET_USD='0')
 import db, documents, multi_document as multi
 os.environ.pop('PIPELINE_DOCUMENT_IDS',None)
 # Bootstrap the legacy modules using the explicitly supplied run. HTTP requests
 # still require their own unambiguous selection, independent of this default.
 with db.connect(raw=True) as bootstrap:
     candidates = documents.catalog(bootstrap)
-    if documents.exists(bootstrap):
+    if a.inbox and candidates:
+        RUN=Path(candidates[0]['run_path']).resolve()
+        os.environ['PIPELINE_RUN']=str(RUN)
+    if documents.exists(bootstrap) and (not a.inbox or candidates):
         selected = [d for d in candidates if Path(d['run_path']) == RUN]
         if len(selected) != 1: raise ValueError('--run must name a registered document run')
         os.environ['PIPELINE_CASE_ID'] = selected[0]['case_id']
         os.environ['PIPELINE_DOCUMENT_ID'] = selected[0]['document_id']
+if a.inbox:
+    os.environ['_LOCAL_INBOX_BOOTSTRAP']='1'
 import chat, tools                                   # after PIPELINE_RUN is set
+os.environ.pop('_LOCAL_INBOX_BOOTSTRAP',None)
 HERE = Path(__file__).parent; REPO = HERE.parent; TOKEN = os.environ.pop("UI_TOKEN", "")
 if not TOKEN:raise SystemExit("Set UI_TOKEN with a hidden terminal prompt before launching")
 tls=None
@@ -52,7 +66,7 @@ def ensure_db():
     with DB_LOCK:
         try: conn.execute("SELECT 1"); return
         except Exception: pass
-        new = db.connect(); tools.conn = chat.conn = conn = new
+        new = db.connect(raw=a.inbox); tools.conn = chat.conn = conn = new
 
 # ---- where things are on the page (bounding boxes come from Reader 1's layout; pages are the upright renders)
 jl = lambda p: [json.loads(l) for l in open(p)] if p.exists() else []
@@ -298,11 +312,28 @@ def spent_today(connection=None):
 
 PAGE_HTML = (HERE / "ui.html").read_text()
 
+INBOX = None
+if a.inbox:
+    import sys
+    sys.path.insert(0,str(REPO.parent))
+    from mail_workspace import Inbox
+    INBOX = Inbox()
+    PAGE_HTML = re.sub(r'<link [^>]*fonts\.google[^>]*>', '', PAGE_HTML)
+    PAGE_HTML = PAGE_HTML.replace('</head>', '<style>'+(HERE/'inbox.css').read_text()+'</style></head>')
+    PAGE_HTML = PAGE_HTML.replace('<body>', '<body class="workspace landing">'+(HERE/'inbox.html').read_text())
+    PAGE_HTML = PAGE_HTML.replace('/* local inbox */', (HERE/'inbox.js').read_text())
+
+
 class H(BaseHTTPRequestHandler):
+    inbox = INBOX
     def log_message(self, fmt, *args): pass
     def send(self, code, body, ctype="application/json"):
         b = body if isinstance(body, bytes) else (json.dumps(body, default=str) if ctype == "application/json" else body).encode()
         self.send_response(code); self.send_header("Content-Type", ctype); self.send_header("Content-Length", str(len(b)))
+        if INBOX:
+            self.send_header("Content-Security-Policy", "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'")
+            self.send_header("Referrer-Policy","no-referrer")
+            self.send_header("X-Content-Type-Options","nosniff")
         self.send_header("Cache-Control", "no-store"); self.end_headers(); self.wfile.write(b)
     def authed(self, q):
         from urllib.parse import unquote
@@ -319,6 +350,10 @@ class H(BaseHTTPRequestHandler):
                 and self.headers.get('Host','').split(':')[0] in ('127.0.0.1','localhost'))
 
     def do_GET(self):
+        path=urlparse(self.path).path
+        if getattr(self,"inbox",None) and path.startswith('/api/mail/'):
+            if not self.authed({}):return self.send(403,{'error':'Access code required.'})
+            return self.inbox.handle(self,path)
         with ASK_LOCK:
             self.get_selected()
     def get_selected(self):
@@ -446,6 +481,10 @@ class H(BaseHTTPRequestHandler):
     def do_POST(self):
         u = urlparse(self.path); q = parse_qs(u.query)
         if not self.authed(q): return self.send(403, {"error": "missing or wrong token"})
+        if getattr(self,"inbox",None) and u.path.startswith('/api/mail/'):
+            return self.inbox.handle(self,u.path)
+        if getattr(self,"inbox",None) and u.path=='/api/ask':
+            return self.send(403,{'error':'Review the question and cost in the inbox first.'})
         if u.path.startswith('/api/uploads'):return self.post_upload(u.path)
         if u.path=='/api/proof/simulate':
             if not self.can_confirm() or self.headers.get_content_type()!='application/json':

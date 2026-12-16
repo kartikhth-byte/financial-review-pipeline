@@ -1,6 +1,12 @@
 # Offline validation record
 
-## Current candidate · 17 December 2026
+## R4 browser workflow · 17 December 2026
+
+This delivery adds a local inbox, EML and MSG import, cost review, attachment decisions and follow-up approval to the previous launcher release `ebbd497`. The [R4 test record](evidence/r4-ui.txt) lists the executed checks. All 225 selected workflow and regression tests and all 218 audit tests passed on Ubuntu with PostgreSQL 16. The selections overlap. The [test guide](TESTING.md) includes reproduction steps.
+
+The local HTTP test used a real server and database with simulated scanning and model responses. The separate browser exercise used synthetic responses in Chromium at desktop, tablet and phone widths. It covered upload, cancellation, consent, file review, cited results and follow-ups. No paid API call or GPU job ran. Live model quality, actual billing and deployment on a physical Windows machine remain unverified. The full 1,111-test result below predates the inbox.
+
+## Earlier evidence for 2da368a
 
 The application source is `2da368a37743035915e105a998717decdb2fe003`. The delivery repository has its own history and manifest. Review the [test scope](TESTING.md) and [known limitations](KNOWN_LIMITATIONS.md) before interpreting the results.
 
@@ -25,7 +31,7 @@ The first set had no silent omissions or incomplete ranges marked complete. One 
 
 ### Dashboard and page previews
 
-The UI introduced in `4b8a354` is unchanged in this candidate. Earlier scripted browser checks used synthetic responses at widths of 390, 1,024 and 1,360 pixels. They covered stage filters, nested reference paths and links. Desktop checks also covered a stale preview, denied access and an invalid image. These checks did not use live model answers.
+The earlier `2da368a` build retained the UI introduced in `4b8a354`. Earlier scripted browser checks used synthetic responses at widths of 390, 1,024 and 1,360 pixels. They covered stage filters, nested reference paths and links. Desktop checks also covered a stale preview, denied access and an invalid image. These checks did not use live model answers.
 
 ## Earlier CPU rehearsal · source `735163c`
 

@@ -157,10 +157,14 @@ def analyze(conn,case,models=None,persist=True):
                       measure_permissions=os.getenv('RR6_TELEMETRY')=='1')
     result['case_id']=cid
     if persist:
-        store(conn,cid,result)
-        target=case/'receipts/conversation.json'
-        tmp=target.with_suffix('.'+uuid.uuid4().hex)
-        tmp.write_text(json.dumps(result,default=str,indent=2))
-        tmp.replace(target)
+        publish(conn,case,result)
     return result
 
+
+def publish(conn,case,result):
+    """Share identical approval and receipt handling with the local operator UI."""
+    store(conn,result['case_id'],result)
+    target=case/'receipts/conversation.json'
+    tmp=target.with_suffix('.'+uuid.uuid4().hex)
+    tmp.write_text(json.dumps(result,default=str,indent=2))
+    tmp.replace(target)

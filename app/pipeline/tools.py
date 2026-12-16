@@ -6,7 +6,8 @@ import db, embed, documents, multi_document as multi
 from answer_precision import two_decimal_places
 from verification import unresolved
 getcontext().prec = 28
-conn = db.connect(); CAST = db.vcast(conn)
+import os
+conn = db.connect(raw=os.getenv('_LOCAL_INBOX_BOOTSTRAP')=='1'); CAST = db.vcast(conn)
 if CAST == "::real[]": conn.execute(db.SHIM)
 CALCS = {}   # calc_id -> record (the verifier checks calculated claims against these)
 

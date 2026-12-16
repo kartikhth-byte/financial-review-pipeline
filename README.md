@@ -1,8 +1,8 @@
 # Financial review pipeline
 
-Import an email, inspect what happened to each attachment, and check the evidence for the records stored in PostgreSQL. The default offline workflow runs on CPU with **$0 in paid API calls**. It requires no provider credentials or GPU. [Optional conversation analysis](#6-optional-conversation-analysis) uses Anthropic only after a separate confirmation. The first installation downloads public dependencies and model files.
+**Ask the accounts** is a local workspace for importing email and checking financial evidence. Once the app starts, use the browser to import EML or Outlook MSG files, approve analysis costs, review file permissions, follow citations and ask questions.
 
-**Round 2 release candidate · source `2da368a`.** The targeted review cleared the cross-reference correction. The offline workflow covers intake, scanning, extraction, indexing and inspection. The conversation launcher has been checked offline with simulated responses. Live validation and supervised acceptance are pending. See [known limitations](KNOWN_LIMITATIONS.md) and [validation results](VALIDATION.md) before using the output.
+Email intake runs locally on the CPU. You can inspect a case and its Admin dashboard without an API key. Sending a case or question to Anthropic requires an explicit approval in the local UI. The supervised live assessment remains pending. Read [known limitations](KNOWN_LIMITATIONS.md) before relying on the results.
 
 ## 1. Install system tools
 
@@ -73,71 +73,49 @@ bash prepare-cpu.sh
 
 Wait for **Setup finished**. This creates local Python environments, installs the pinned packages and checks the model files against [the weight checksums](locks/weights.sha256). If setup stops, keep the error and preserve the directory. Use a fresh clone for a new installation. Do not reuse a partially initialized database.
 
-## 4. Read one email
+## 4. Start the app
 
-Generate five synthetic messages once. They cover a whole-euro table, an ambiguous number, a thread without attachments, a nested ZIP, and two reports with a long reference chain.
-
-~~~bash
-app/.venvs/stagebc/bin/python make_practice_mail.py
-MAIL="$PWD/practice/whole_euros.eml"
-bash local-offline.sh read "$MAIL"
-~~~
-
-For another case, set `MAIL` to the absolute path of a different `.eml` or supported Outlook `.msg` file and repeat only the last command. The web upload control is for PDFs. Import email through the terminal.
-
-ClamAV checks the input. The pipeline inventories the message and attachments, reads PDF text and layout with local readers including Docling and Tesseract, then stores and indexes the records. The command checks document receipts against the database. Look for **Recomputed the stage checks** and the case location. A hold, exclusion or error needs inspection. Preserve the original folder if a run stops.
-
-## 5. Inspect the case
-
-Use the same terminal and the same `MAIL` as in step 4. The first 24 characters of the email’s SHA-256 identify its case.
+Run this once per session from the repository folder.
 
 ~~~bash
-CASE="$PWD/cases/email-$(shasum -a 256 "$MAIL" | cut -c1-24)"
-bash local-offline.sh view "$CASE"
+bash start-app.sh
 ~~~
 
-Choose a temporary access code at the hidden prompt. Open [the local interface](http://127.0.0.1:8765) and enter the code. Keep this terminal running while you inspect the case.
+Choose a temporary workspace access code at the hidden startup prompt. Keep the terminal open. Visit [the local workspace](http://127.0.0.1:8765) on the same machine and enter the code. The startup prompt takes a local code only. Enter a provider key only in the browser’s **Cost review** dialog.
 
-1. Select the case and document. Open **Admin dashboard** (**Admin** on a small screen).
-2. Select **Unexplained mismatches** first. Investigate any nonzero result. Then check **With holds** and **With drops** for the affected items and reasons. One check can include both held and dropped items.
-3. Where available, **Simulate a loss** runs on a temporary copy. Confirm that the missing items are reported.
-4. For an existing answer record, review the cited sources, calculations and final answer separately. Under **References**, use **Next unresolved** to inspect a branch that could not be followed. The practice run generates no live answers.
+## 5. Import email in the browser
 
-An **intake budget disabled** conversation receipt is expected after an offline import. The UI may say **Conversation understanding has not run**. Attachment access may remain locked. Do not treat a zero mismatch count as proof of financial accuracy or permission to open a document.
+1. Drag a single EML or MSG onto **Email review**, or click **Choose email**. The browser accepts one message up to 50 MiB per import. An email can have zero, one or many attachments.
+2. The app inventories the message, checks it with ClamAV, processes supported content, and verifies local storage and indexing. No model call is needed. Only import material you are permitted to process locally.
+3. Open **Admin dashboard** to review each stage. Select **Unexplained mismatches**, **With holds** and **With drops**. Counts can overlap. **Simulate a loss**, where available, runs on a copy. Resolve discrepancies before relying on the case.
+4. Choose **Inbox** to return to saved cases or import another email. Uploading the same bytes reopens the original completed case. Keep the database and case directories together.
 
-Press **Ctrl+C** to exit the interface, then stop the local database.
+For an optional practice set, run `app/.venvs/stagebc/bin/python make_practice_mail.py` once from the repository root in another terminal. Choose any generated EML file from the local `practice` folder. The five synthetic examples include a discussion, a table, an ambiguous amount, nested files and a long reference chain.
+
+## 6. Review costs and attachment use
+
+Open **Conversation → Analyse conversation**. Reviewing the estimate is free. You can cancel here and continue inspecting local records.
+
+- Check the subject, case identifier, number of messages and attachments, and **Review scope**. The first-pass estimate uses message size and bundled model rates. It excludes possible additional calls for implied answers, tool use and page checks. Verify rates, model access and provider-side spend limits before using a paid account.
+- If authorized, enter a case budget from USD 0.01 to 2.00. New reservations stop at 80% of the entered amount. For example, a USD 1.00 case stops new reservations at USD 0.80. The same case ledger covers analysis and follow-ups. Local accounting uses estimates and cannot guarantee the final provider bill.
+- Enter your Anthropic API key in the masked field. Review the disclosure, tick the consent box and click **Approve analysis**. The operator’s browser sends the key to the local process for this request. The app does not save it in the case or browser storage. Never include it in a URL or commit.
+- If prompted, inspect the quoted file instructions. Choose **Use for this case**, **Limit to a measure** or **Do not use**, as available for each attachment. A locked exclusion cannot be widened. **Decide later** keeps answers paused and **Review attachments** reopens the decision. Saving permissions triggers no paid retry.
+
+## 7. Check the conversation and ask follow-ups
+
+Review the participants, decisions, assignments, changes to earlier instructions, open questions, attachment decisions and cited summary. Select a citation to highlight the original message. Review partial findings and any holds. Discussion-only emails can produce implied answers within the analysis budget. Where a review paused these answers, select an available draft and approve it separately.
+
+Select **Thread only** in the header to add permitted source files, then **Use selected sources**. Open **Ask a follow-up** or choose an open question. Review the wording and press **Review cost**. Each follow-up requires a new explicit confirmation and a masked key entry. The dialog shows the remaining allowance. The aggregate follow-up limit is the smaller of USD 0.50 and the remaining case allowance. Changing source selection cannot reset it.
+
+Keep the app running during processing. If a request is interrupted, inspect the saved case and existing reservations. A held or unresolved answer is a prompt to review the evidence. Do not delete a ledger or case to bypass a hold.
+
+## 8. End the session
+
+Close the browser tab. Stop the server with **Ctrl+C**, then stop this checkout’s database.
 
 ~~~bash
 bash local-offline.sh stop
 ~~~
-
-To reopen a case, use **view** with its original folder. The launcher refuses a second **read** of the same file in this checkout. Keep the case folder and its database together and private.
-
-## 6. Optional conversation analysis
-
-The default import and viewer stay offline. To analyze one successfully imported email, close the viewer, keep the same `CASE` value from step 5 and return to the checkout root. This check starts the local database if needed. It performs no inference.
-
-~~~bash
-bash analyze-conversation.sh --check "$CASE"
-~~~
-
-Continue only if permitted to send this case to Anthropic. The service receives thread text, participant details and file names. Answering an implied question can also send eligible source excerpts and page images. Verify that the models and rates in [the model client](app/pipeline/answer_graph/models.py) match the provider account. Configure a provider-side spending limit before live use.
-
-**The next command is optional and can incur charges.**
-
-~~~bash
-bash analyze-conversation.sh --run "$CASE"
-~~~
-
-Enter a budget of USD 0.01 to 2.00 for this case, confirm with `ANALYZE`, then enter the API key at the hidden prompt. Leave a prompt blank to cancel. The launcher ignores inherited provider keys. It uses the key in memory for one process. Never put a key in a shell command or commit it.
-
-- The ledger stops new reservations at 80% of the entered budget. Implied answers share the case budget and each has a ceiling of USD 0.50 or the smaller entered amount. These are estimates using the bundled rates. Actual billing is controlled by the provider.
-- The command rechecks the database and case inventory. It uses the existing import and replaces only the budget-disabled conversation placeholder with the analysis receipt. It saves the conversation and any review in the local database. Model cache files and accounting records stay in the ignored local case area.
-- A partial result exits with code 3. Review holds in the UI. Do not discard existing receipts or ledger entries to retry a failed request. The launcher refuses to repeat an existing analysis, overwrite an approval or spend against an existing nonempty ledger.
-
-Reopen the case with `bash local-offline.sh view "$CASE"`. Select a single document, preferably the email thread, then choose **Email questions** (**Questions** on small screens). Review participants, cited statements, decisions, action owners, open questions and changes to earlier instructions. On a discussion-only thread, the system can attempt answers to implied questions. Check the source citations and any unresolved items.
-
-If attachment permissions are unclear, review each file through the local confirmation dialog. Pending review blocks implied answers. Confirming choices does not automatically run another paid request. The offline viewer still has no paid chat, paid OCR or GPU access. Stop it with **Ctrl+C**, then run `bash local-offline.sh stop`.
 
 ## Evidence and testing
 
