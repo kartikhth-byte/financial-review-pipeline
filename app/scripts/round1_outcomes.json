@@ -1,0 +1,6 @@
+{
+  "X3_unsupported": {
+    "question_sha256": "154b870dcae25f7939b528f586560dffb4bc57662355622cae918dc87142b4fc",
+    "expected_status": "ABSTAINED"
+  }
+}

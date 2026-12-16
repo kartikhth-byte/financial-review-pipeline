@@ -1,0 +1,333 @@
+{
+  "method": "Synthetic cases only. Scripted file policy, selection, page transcription and entailment. Real embedding lookup, graph, math, storage, export, source links and browser controls. No inference calls.",
+  "browser": {
+    "errors": [],
+    "simulations": {
+      "intake": {
+        "http": 200,
+        "outcome": "detected",
+        "ids": 2,
+        "detectedText": true,
+        "allIdsShown": true
+      },
+      "admission": {
+        "http": 200,
+        "outcome": "detected",
+        "ids": 1,
+        "detectedText": true,
+        "allIdsShown": true
+      },
+      "rendering": {
+        "http": 200,
+        "outcome": "detected",
+        "ids": 1,
+        "detectedText": true,
+        "allIdsShown": true
+      },
+      "reader": {
+        "http": 200,
+        "outcome": "detected",
+        "ids": 1,
+        "detectedText": true,
+        "allIdsShown": true
+      },
+      "reconcile": {
+        "http": 200,
+        "outcome": "detected",
+        "ids": 4,
+        "detectedText": true,
+        "allIdsShown": true
+      },
+      "chunking": {
+        "http": 200,
+        "outcome": "detected",
+        "ids": 13,
+        "detectedText": true,
+        "allIdsShown": true
+      },
+      "storage": {
+        "http": 200,
+        "outcome": "detected",
+        "ids": 1,
+        "detectedText": true,
+        "allIdsShown": true
+      },
+      "indexing": {
+        "http": 200,
+        "outcome": "detected",
+        "ids": 1,
+        "detectedText": true,
+        "allIdsShown": true
+      },
+      "retrieval": {
+        "http": 200,
+        "outcome": "detected",
+        "ids": 6,
+        "detectedText": true,
+        "allIdsShown": true
+      },
+      "page_check": {
+        "http": 200,
+        "outcome": "detected",
+        "ids": 1,
+        "detectedText": true,
+        "allIdsShown": true
+      }
+    },
+    "headings": [
+      "Facts used",
+      "Pages used",
+      "What the system worked out",
+      "Final answer",
+      "Unchecked or limited",
+      "References"
+    ],
+    "status": "PARTIAL",
+    "citations": 2,
+    "citationHTTP": 200,
+    "loadedImage": true,
+    "stepButtons": 35
+  },
+  "clone_admin": [
+    {
+      "example": "SetA",
+      "proof_http": 200,
+      "rows": 574,
+      "red": 0,
+      "controls": 10,
+      "conversation_status": "held",
+      "unanalysed_pdf_http": [
+        409,
+        409,
+        409
+      ]
+    },
+    {
+      "example": "HTML only",
+      "proof_http": 200,
+      "rows": 19,
+      "red": 0,
+      "controls": 10,
+      "conversation_status": "held",
+      "unanalysed_pdf_http": []
+    },
+    {
+      "example": "Two reports",
+      "proof_http": 200,
+      "rows": 211,
+      "red": 0,
+      "controls": 10,
+      "conversation_status": "held",
+      "unanalysed_pdf_http": [
+        409,
+        409
+      ]
+    }
+  ],
+  "scoping": {
+    "scoped_search": [
+      "South Basin 2025 EUR 92,137",
+      "Elm 2025 EUR 18,320"
+    ],
+    "other_report": "rejected",
+    "same_file_foreign_case": "rejected",
+    "no_files.eml thread": "expected content found",
+    "nested.eml 03": "expected content found",
+    "nested.eml 04": "expected content found"
+  },
+  "comma_example": {
+    "status": "PARTIAL",
+    "source_pages": [
+      1,
+      1
+    ],
+    "page_checks": [
+      "page_checked",
+      "page_checked"
+    ],
+    "derived": 0,
+    "held": [
+      {
+        "reason": "calculation: numeric notation needs clarification"
+      }
+    ],
+    "http": {
+      "unauthenticated": 403,
+      "history": {
+        "http": 200,
+        "bytes": 70585,
+        "saved": true
+      },
+      "proof": {
+        "http": 200,
+        "bytes": 30116,
+        "rows": 75,
+        "mismatches": 0,
+        "controls": [
+          "intake",
+          "admission",
+          "rendering",
+          "reader",
+          "reconcile",
+          "chunking",
+          "storage",
+          "indexing",
+          "retrieval",
+          "page_check"
+        ]
+      },
+      "source": {
+        "http": 200,
+        "bytes": 945,
+        "source_page": 1,
+        "source_fields": [
+          "cell_id",
+          "page",
+          "table_id",
+          "table_title",
+          "row_label",
+          "col_header",
+          "value",
+          "reader1",
+          "reader2",
+          "reader3",
+          "status",
+          "verification",
+          "unit",
+          "entity",
+          "period",
+          "scope",
+          "restated",
+          "type",
+          "boxes",
+          "box_note",
+          "page_size",
+          "document"
+        ]
+      },
+      "image": {
+        "http": 200,
+        "bytes": 97412,
+        "jpeg": true
+      },
+      "json": {
+        "http": 200,
+        "bytes": 109484,
+        "facts": 2,
+        "derived": 0,
+        "steps": 35,
+        "same_final": true,
+        "source_bound": true
+      },
+      "trace": {
+        "http": 200,
+        "bytes": 6464,
+        "valid": true
+      },
+      "pdf": {
+        "http": 200,
+        "bytes": 77357,
+        "pages": 18,
+        "contains_question": true,
+        "contains_amounts": true
+      },
+      "browser_exit": 0,
+      "case_files_unchanged": true
+    }
+  },
+  "whole_euros": {
+    "status": "VERIFIED",
+    "source_pages": [
+      1,
+      1
+    ],
+    "page_checks": [
+      "page_checked",
+      "page_checked"
+    ],
+    "derived": 1,
+    "held": [],
+    "http": {
+      "unauthenticated": 403,
+      "history": {
+        "http": 200,
+        "bytes": 36706,
+        "saved": true
+      },
+      "proof": {
+        "http": 200,
+        "bytes": 26109,
+        "rows": 62,
+        "mismatches": 0,
+        "controls": [
+          "intake",
+          "admission",
+          "rendering",
+          "reader",
+          "reconcile",
+          "chunking",
+          "storage",
+          "indexing",
+          "retrieval",
+          "page_check"
+        ]
+      },
+      "source": {
+        "http": 200,
+        "bytes": 948,
+        "source_page": 1,
+        "source_fields": [
+          "cell_id",
+          "page",
+          "table_id",
+          "table_title",
+          "row_label",
+          "col_header",
+          "value",
+          "reader1",
+          "reader2",
+          "reader3",
+          "status",
+          "verification",
+          "unit",
+          "entity",
+          "period",
+          "scope",
+          "restated",
+          "type",
+          "boxes",
+          "box_note",
+          "page_size",
+          "document"
+        ]
+      },
+      "image": {
+        "http": 200,
+        "bytes": 96355,
+        "jpeg": true
+      },
+      "json": {
+        "http": 200,
+        "bytes": 56135,
+        "facts": 2,
+        "derived": 1,
+        "steps": 14,
+        "same_final": true,
+        "source_bound": true
+      },
+      "trace": {
+        "http": 200,
+        "bytes": 2653,
+        "valid": true
+      },
+      "pdf": {
+        "http": 200,
+        "bytes": 53568,
+        "pages": 10,
+        "contains_question": true,
+        "contains_amounts": true
+      },
+      "case_files_unchanged": true
+    }
+  }
+}

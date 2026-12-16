@@ -1,0 +1,728 @@
+{
+  "description": "Sanitized offline counts and hashes of local receipts. The second pass recomputed the inventory from the database and the case files. The separately scoped scripted answers are documented in interface.json.",
+  "cases": [
+    {
+      "example": "SetA",
+      "status": "ok",
+      "api_calls": 0,
+      "admission": "ok",
+      "messages": 17,
+      "parts": 7,
+      "flags": [
+        "date"
+      ],
+      "checks": 574,
+      "mismatches": 0,
+      "rechecked_rows": 574,
+      "rechecked_mismatches": 0,
+      "conversation": "held",
+      "documents": [
+        {
+          "run": "documents/thread",
+          "status": "ready",
+          "kind": "email_thread",
+          "messages": 17,
+          "chunks": 17,
+          "database": {
+            "chunks_expected": 17,
+            "stored": 17,
+            "indexed": 17,
+            "embed_dim": 384,
+            "status": "ok",
+            "source_checks": 1,
+            "receipt_sha256": "87643056c88caca05b1ba6f94c67db3346398ccd4a7135180eb26112b7e72765"
+          }
+        },
+        {
+          "run": "documents/01",
+          "status": "ready",
+          "detected_type": "pdf",
+          "pages": 18,
+          "chunks": 41,
+          "table_values": 0,
+          "structure_reader": "docling",
+          "values_held_layout_uncertain": 0,
+          "values_confirmed_by_ocr": 0,
+          "pages_awaiting_ocr": null,
+          "structure": {},
+          "database": {
+            "chunks_expected": 41,
+            "stored": 41,
+            "indexed": 41,
+            "embed_dim": 384,
+            "status": "ok",
+            "source_checks": 1,
+            "receipt_sha256": "213836d0cbc4609c10029d49940eb3a8f8fc9f4ee7bade385afe29048142cf24"
+          },
+          "t0_layout_sha256": "287621061db5a2b2dda0678aa26f95368ea5264c6a62469f5a4b52f3073c9273",
+          "t1_text_layer_sha256": "62f967b8a761f07fa9230b37bb8699b257391f12ca05a523c37066be164f291b",
+          "awaiting_ocr": []
+        },
+        {
+          "run": "documents/02",
+          "status": "ready",
+          "detected_type": "pdf",
+          "pages": 109,
+          "chunks": 870,
+          "table_values": 2877,
+          "structure_reader": "docling",
+          "values_held_layout_uncertain": 524,
+          "values_confirmed_by_ocr": 2183,
+          "pages_awaiting_ocr": null,
+          "structure": {
+            "both": 946,
+            "table_model": 1032,
+            "chart": 6,
+            "layout_uncertain": 11,
+            "chart_label": 6,
+            "model_table": 299,
+            "table_model_arithmetic": 168,
+            "no_header": 6,
+            "table_model_label": 32,
+            "model_table_arithmetic": 78,
+            "blank": 124,
+            "polluted_header": 109,
+            "note_reference": 37,
+            "header_mismatch": 14,
+            "layout_only": 3,
+            "ambiguous_period": 6
+          },
+          "database": {
+            "chunks_expected": 870,
+            "stored": 870,
+            "indexed": 870,
+            "embed_dim": 384,
+            "status": "ok",
+            "source_checks": 1,
+            "receipt_sha256": "9ed8f6e606e51764b29c37a4888aa93e5b52150d3cae1c73fb0679877cdb07f1"
+          },
+          "t0_layout_sha256": "5bd7167fd0a4f037631284cbdb5a832a521e3bc0a28bf2d05450ef26b1cadbb3",
+          "t1_text_layer_sha256": "58d3fc8e3698d22d259e15e11e3b0808ab64968b35c7c9586e01b9596b23b7d8",
+          "awaiting_ocr": []
+        },
+        {
+          "run": "documents/03",
+          "status": "ready",
+          "detected_type": "pdf",
+          "pages": 108,
+          "chunks": 801,
+          "table_values": 2518,
+          "structure_reader": "docling",
+          "values_held_layout_uncertain": 468,
+          "values_confirmed_by_ocr": 1871,
+          "pages_awaiting_ocr": null,
+          "structure": {
+            "both": 652,
+            "table_model": 1010,
+            "chart": 9,
+            "chart_label": 9,
+            "model_table": 300,
+            "period_conflict": 7,
+            "layout_uncertain": 7,
+            "table_model_arithmetic": 177,
+            "model_table_arithmetic": 61,
+            "table_model_label": 31,
+            "blank": 107,
+            "polluted_header": 88,
+            "layout_only": 8,
+            "no_header": 2,
+            "note_reference": 33,
+            "ambiguous_period": 12,
+            "header_mismatch": 5
+          },
+          "database": {
+            "chunks_expected": 801,
+            "stored": 801,
+            "indexed": 801,
+            "embed_dim": 384,
+            "status": "ok",
+            "source_checks": 1,
+            "receipt_sha256": "076c26281ff4f85bb3f1fbd5d2bc9fdba3698a0542153cd57ded9ccc185cd3c0"
+          },
+          "t0_layout_sha256": "e1448f813ed4f233c195943efb718bca495cb9999cedfa86e0df03a8e9eb40cf",
+          "t1_text_layer_sha256": "5498f897cebdd2164f734311059de35458e08e5b537c163ef7fd39f374f3fbf7",
+          "awaiting_ocr": []
+        }
+      ],
+      "hashes": {
+        "a1_intake": "84b333973017777c5591211715badf7cb04183f67bd067002835879340980923",
+        "a2_admission": "bee11a0043febf097ca7239269863f6643d5f4bbc28ed6559fb35af2917c7ff8",
+        "process_email": "65a82d423c627480c33223f0a435aaeedaabc11af3db35f6cdb35b321507f821",
+        "stage_counts": "2274f68705206e619954a9f34b430f3d92baf8473987d959aa5fd32f6a7a8d72",
+        "conversation": "01f5c9323220c233f0b7d658712a03d7c6bf9dd20406aa3adaae69984a0dd837"
+      },
+      "by_stage": {
+        "admission": {
+          "checks": 4,
+          "red": 0
+        },
+        "chunking": {
+          "checks": 14,
+          "red": 0
+        },
+        "indexing": {
+          "checks": 8,
+          "red": 0
+        },
+        "intake": {
+          "checks": 7,
+          "red": 0
+        },
+        "processing": {
+          "checks": 1,
+          "red": 0
+        },
+        "reader": {
+          "checks": 490,
+          "red": 0
+        },
+        "reconcile": {
+          "checks": 21,
+          "red": 0
+        },
+        "rendering": {
+          "checks": 6,
+          "red": 0
+        },
+        "storage": {
+          "checks": 23,
+          "red": 0
+        }
+      },
+      "chunks": 1729
+    },
+    {
+      "example": "no_files",
+      "status": "ok",
+      "api_calls": 0,
+      "admission": "ok",
+      "messages": 1,
+      "parts": 1,
+      "flags": [],
+      "checks": 19,
+      "mismatches": 0,
+      "rechecked_rows": 19,
+      "rechecked_mismatches": 0,
+      "conversation": "held",
+      "documents": [
+        {
+          "run": "documents/thread",
+          "status": "ready",
+          "kind": "email_thread",
+          "messages": 1,
+          "chunks": 1,
+          "database": {
+            "chunks_expected": 1,
+            "stored": 1,
+            "indexed": 1,
+            "embed_dim": 384,
+            "status": "ok",
+            "source_checks": 1,
+            "receipt_sha256": "942b1cd3b6e0f75b724cac4289bccadc822bcb8842407bcb095a763cd99a42df"
+          }
+        }
+      ],
+      "hashes": {
+        "a1_intake": "8fda92320ceba94dd85883d1f2e5546c17285192133bdecdb740ed963b414e16",
+        "a2_admission": "1bdecf782338aa634b586476ec749e6fd67a8dcde02271f14e9ab2dc1ad66b8c",
+        "process_email": "9d9263d20c13ab559f25508b087ed15932b6caf968803cff30e20a80eec35be1",
+        "stage_counts": "3e9b002693207bf65526ab9fccd8d482de599bef21aa2f3b040564dbee35f75f",
+        "conversation": "01f5c9323220c233f0b7d658712a03d7c6bf9dd20406aa3adaae69984a0dd837"
+      },
+      "by_stage": {
+        "admission": {
+          "checks": 1,
+          "red": 0
+        },
+        "chunking": {
+          "checks": 2,
+          "red": 0
+        },
+        "indexing": {
+          "checks": 2,
+          "red": 0
+        },
+        "intake": {
+          "checks": 7,
+          "red": 0
+        },
+        "processing": {
+          "checks": 1,
+          "red": 0
+        },
+        "reader": {
+          "checks": 1,
+          "red": 0
+        },
+        "storage": {
+          "checks": 5,
+          "red": 0
+        }
+      },
+      "chunks": 1
+    },
+    {
+      "example": "two_reports",
+      "status": "ok",
+      "api_calls": 0,
+      "admission": "ok",
+      "messages": 1,
+      "parts": 4,
+      "flags": [],
+      "checks": 211,
+      "mismatches": 0,
+      "rechecked_rows": 211,
+      "rechecked_mismatches": 0,
+      "conversation": "held",
+      "documents": [
+        {
+          "run": "documents/thread",
+          "status": "ready",
+          "kind": "email_thread",
+          "messages": 1,
+          "chunks": 1,
+          "database": {
+            "chunks_expected": 1,
+            "stored": 1,
+            "indexed": 1,
+            "embed_dim": 384,
+            "status": "ok",
+            "source_checks": 1,
+            "receipt_sha256": "361d0ef6835e7f76f4e6fda35cac49ff45f6a0df695eceb011f4a0ea1456b496"
+          }
+        },
+        {
+          "run": "documents/01",
+          "status": "ready",
+          "detected_type": "pdf",
+          "pages": 66,
+          "chunks": 199,
+          "table_values": 134,
+          "structure_reader": "docling",
+          "values_held_layout_uncertain": 130,
+          "values_confirmed_by_ocr": 134,
+          "pages_awaiting_ocr": null,
+          "structure": {
+            "table_model_label": 2,
+            "table_model": 4,
+            "layout_uncertain": 128
+          },
+          "database": {
+            "chunks_expected": 199,
+            "stored": 199,
+            "indexed": 199,
+            "embed_dim": 384,
+            "status": "ok",
+            "source_checks": 1,
+            "receipt_sha256": "e16d3af6d48937514191ca9229b5a9082a845e9e233c709fc6628a6a877d9682"
+          },
+          "t0_layout_sha256": "8b44e7be9dbae7ada55c108a4908a0cc11aba172d5adedd3e37ef327a228e0b6",
+          "t1_text_layer_sha256": "fbdbb38ff21efa3da2beb423400854c62d209a81cf0c31a830590e67b6a25bbd",
+          "awaiting_ocr": []
+        },
+        {
+          "run": "documents/02",
+          "status": "ready",
+          "detected_type": "pdf",
+          "pages": 1,
+          "chunks": 5,
+          "table_values": 6,
+          "structure_reader": "docling",
+          "values_held_layout_uncertain": 2,
+          "values_confirmed_by_ocr": 6,
+          "pages_awaiting_ocr": null,
+          "structure": {
+            "table_model_label": 2,
+            "table_model": 4
+          },
+          "database": {
+            "chunks_expected": 5,
+            "stored": 5,
+            "indexed": 5,
+            "embed_dim": 384,
+            "status": "ok",
+            "source_checks": 1,
+            "receipt_sha256": "89a963c13f2edc14c7897252970e49ece0ca00d1d99664306fc7af92f4990a47"
+          },
+          "t0_layout_sha256": "4b824bdc8c9304e49e99630490504149691c50da1530208aaaa4788019d17475",
+          "t1_text_layer_sha256": "9f6d916d872a40cb8b5d7984295e6f7f9d0caee4181ef1372f0888535fff4878",
+          "awaiting_ocr": []
+        }
+      ],
+      "hashes": {
+        "a1_intake": "a6ebfd75a56871b1bca79666307d7719c1d687dad4912e3d4d7c37335d0ddc88",
+        "a2_admission": "c6d747cabf1868a5ec64a244f7d58399018fdc0096756537a0185b54e52fae90",
+        "process_email": "8ab70f6e104208c0b11af4e040cd2d6af29175dd46b750a304b2010dbd4977bf",
+        "stage_counts": "de4b7ddc8b64f208cc95d3e3ed4e9f3c6abc04f7e99999395a2f00e4189685c1",
+        "conversation": "01f5c9323220c233f0b7d658712a03d7c6bf9dd20406aa3adaae69984a0dd837"
+      },
+      "by_stage": {
+        "admission": {
+          "checks": 3,
+          "red": 0
+        },
+        "chunking": {
+          "checks": 10,
+          "red": 0
+        },
+        "indexing": {
+          "checks": 6,
+          "red": 0
+        },
+        "intake": {
+          "checks": 7,
+          "red": 0
+        },
+        "processing": {
+          "checks": 1,
+          "red": 0
+        },
+        "reader": {
+          "checks": 149,
+          "red": 0
+        },
+        "reconcile": {
+          "checks": 14,
+          "red": 0
+        },
+        "rendering": {
+          "checks": 4,
+          "red": 0
+        },
+        "storage": {
+          "checks": 17,
+          "red": 0
+        }
+      },
+      "chunks": 205
+    },
+    {
+      "example": "harbour",
+      "status": "ok",
+      "api_calls": 0,
+      "admission": "ok",
+      "messages": 1,
+      "parts": 3,
+      "flags": [],
+      "checks": 50,
+      "mismatches": 0,
+      "rechecked_rows": 50,
+      "rechecked_mismatches": 0,
+      "conversation": "held",
+      "documents": [
+        {
+          "run": "documents/thread",
+          "status": "ready",
+          "kind": "email_thread",
+          "messages": 1,
+          "chunks": 1,
+          "database": {
+            "chunks_expected": 1,
+            "stored": 1,
+            "indexed": 1,
+            "embed_dim": 384,
+            "status": "ok",
+            "source_checks": 1,
+            "receipt_sha256": "1ff8c068043ae8a2022e33ebcf69b2c0d650d763cde92687c0421318ce3b3804"
+          }
+        },
+        {
+          "run": "documents/01",
+          "status": "ready",
+          "detected_type": "pdf",
+          "pages": 1,
+          "chunks": 5,
+          "table_values": 6,
+          "structure_reader": "docling",
+          "values_held_layout_uncertain": 2,
+          "values_confirmed_by_ocr": 6,
+          "pages_awaiting_ocr": null,
+          "structure": {
+            "table_model_label": 2,
+            "table_model": 4
+          },
+          "database": {
+            "chunks_expected": 5,
+            "stored": 5,
+            "indexed": 5,
+            "embed_dim": 384,
+            "status": "ok",
+            "source_checks": 1,
+            "receipt_sha256": "777e54fa5aacf5a84c9e84aca40db0fdd24bb5af64d922fb65e4d565756f8482"
+          },
+          "t0_layout_sha256": "4ff70ccd7cc8dd48bbe6050a23cf0f42e5e800bf67b5fd543f3be1b3c0ddaf54",
+          "t1_text_layer_sha256": "fe136afd69cad89aa34f1a7df8b9a34db609bb41e8445b478c61bb814f44b5cc",
+          "awaiting_ocr": []
+        }
+      ],
+      "hashes": {
+        "a1_intake": "1bde8dc2560a965204ce5cda3be5b43000f79455202febcd3b8f809d5558dc4f",
+        "a2_admission": "7779638fae8938b89581a39e0dd663bfde6fb1adafec7fa50bb36bdb7d0972e8",
+        "process_email": "7970848e93d1676f094ad34beac969bb0d58990e78c136335a9dffa3a65e3990",
+        "stage_counts": "22a19bcb5bdcc53ec4d27149ab3455a84dc99fecc69da127ee209987c15f4eef",
+        "conversation": "01f5c9323220c233f0b7d658712a03d7c6bf9dd20406aa3adaae69984a0dd837"
+      },
+      "by_stage": {
+        "admission": {
+          "checks": 2,
+          "red": 0
+        },
+        "chunking": {
+          "checks": 6,
+          "red": 0
+        },
+        "indexing": {
+          "checks": 4,
+          "red": 0
+        },
+        "intake": {
+          "checks": 7,
+          "red": 0
+        },
+        "processing": {
+          "checks": 1,
+          "red": 0
+        },
+        "reader": {
+          "checks": 10,
+          "red": 0
+        },
+        "reconcile": {
+          "checks": 7,
+          "red": 0
+        },
+        "rendering": {
+          "checks": 2,
+          "red": 0
+        },
+        "storage": {
+          "checks": 11,
+          "red": 0
+        }
+      },
+      "chunks": 6
+    },
+    {
+      "example": "whole_euros",
+      "status": "ok",
+      "api_calls": 0,
+      "admission": "ok",
+      "messages": 1,
+      "parts": 3,
+      "flags": [],
+      "checks": 50,
+      "mismatches": 0,
+      "rechecked_rows": 50,
+      "rechecked_mismatches": 0,
+      "conversation": "held",
+      "documents": [
+        {
+          "run": "documents/thread",
+          "status": "ready",
+          "kind": "email_thread",
+          "messages": 1,
+          "chunks": 1,
+          "database": {
+            "chunks_expected": 1,
+            "stored": 1,
+            "indexed": 1,
+            "embed_dim": 384,
+            "status": "ok",
+            "source_checks": 1,
+            "receipt_sha256": "7107bedeacc768da371fe5308d3f3a1cf8c3e26c7dd4df514f4d680979fd6d4a"
+          }
+        },
+        {
+          "run": "documents/01",
+          "status": "ready",
+          "detected_type": "pdf",
+          "pages": 1,
+          "chunks": 5,
+          "table_values": 6,
+          "structure_reader": "docling",
+          "values_held_layout_uncertain": 2,
+          "values_confirmed_by_ocr": 6,
+          "pages_awaiting_ocr": null,
+          "structure": {
+            "table_model_label": 2,
+            "table_model": 4
+          },
+          "database": {
+            "chunks_expected": 5,
+            "stored": 5,
+            "indexed": 5,
+            "embed_dim": 384,
+            "status": "ok",
+            "source_checks": 1,
+            "receipt_sha256": "97aa4c5126a5265174e4c891f8d1b14a38c66063821816d785946f0258d5ab17"
+          },
+          "t0_layout_sha256": "3a6d6385546de1b136a962f2544de02cf91ebc7a03594a7757242cd07d5eca46",
+          "t1_text_layer_sha256": "797cebe6056d7b190cf6ddabb223569a656c27d7f570ef5ee522fd8adbb846e4",
+          "awaiting_ocr": []
+        }
+      ],
+      "hashes": {
+        "a1_intake": "ace4698093a11ab62d4e631a4b431eb60c9d50725879edabdfb4903e3ba5b563",
+        "a2_admission": "d6d4a92f5c763cbe9c2613d1c95cd187f45fcf71c38319e4fc8ab2dca16577b0",
+        "process_email": "b4e106b1905a3aa7d497884e17c362474b2ec0ba87378e77430fbd14f87b2919",
+        "stage_counts": "23d298b298a760fb7dda55326aa7fd7ccedecb7582436ad3de6e75b7bdccf322",
+        "conversation": "01f5c9323220c233f0b7d658712a03d7c6bf9dd20406aa3adaae69984a0dd837"
+      },
+      "by_stage": {
+        "admission": {
+          "checks": 2,
+          "red": 0
+        },
+        "chunking": {
+          "checks": 6,
+          "red": 0
+        },
+        "indexing": {
+          "checks": 4,
+          "red": 0
+        },
+        "intake": {
+          "checks": 7,
+          "red": 0
+        },
+        "processing": {
+          "checks": 1,
+          "red": 0
+        },
+        "reader": {
+          "checks": 10,
+          "red": 0
+        },
+        "reconcile": {
+          "checks": 7,
+          "red": 0
+        },
+        "rendering": {
+          "checks": 2,
+          "red": 0
+        },
+        "storage": {
+          "checks": 11,
+          "red": 0
+        }
+      },
+      "chunks": 6
+    },
+    {
+      "example": "nested",
+      "status": "ok",
+      "api_calls": 0,
+      "admission": "ok",
+      "messages": 1,
+      "parts": 3,
+      "flags": [],
+      "checks": 49,
+      "mismatches": 0,
+      "rechecked_rows": 49,
+      "rechecked_mismatches": 0,
+      "conversation": "held",
+      "documents": [
+        {
+          "run": "documents/thread",
+          "status": "ready",
+          "kind": "email_thread",
+          "messages": 1,
+          "chunks": 1,
+          "database": {
+            "chunks_expected": 1,
+            "stored": 1,
+            "indexed": 1,
+            "embed_dim": 384,
+            "status": "ok",
+            "source_checks": 1,
+            "receipt_sha256": "ec712e9e4e50f631a8cd8fec2a4c392f56bcc386510161a46d965c05220272be"
+          }
+        },
+        {
+          "status": "expanded",
+          "detected_type": "zip"
+        },
+        {
+          "status": "expanded",
+          "detected_type": "zip"
+        },
+        {
+          "run": "documents/03",
+          "status": "ready",
+          "detected_type": "xlsx",
+          "pages": 1,
+          "chunks": 2,
+          "table_values": 1,
+          "database": {
+            "chunks_expected": 2,
+            "stored": 2,
+            "indexed": 2,
+            "embed_dim": 384,
+            "status": "ok",
+            "source_checks": 1,
+            "receipt_sha256": "addd095808d2c6e186e9624cb8fe178610d15fa5710eae6d05c3554db258b509"
+          }
+        },
+        {
+          "run": "documents/04",
+          "status": "ready",
+          "detected_type": "docx",
+          "pages": 1,
+          "chunks": 1,
+          "table_values": 0,
+          "database": {
+            "chunks_expected": 1,
+            "stored": 1,
+            "indexed": 1,
+            "embed_dim": 384,
+            "status": "ok",
+            "source_checks": 1,
+            "receipt_sha256": "882bffa7aead7ee838030660e2a2791129d1fc322150407ec6954acc5b8ada6b"
+          }
+        }
+      ],
+      "hashes": {
+        "a1_intake": "dc12a73c9672cd0f95a6520d6402794ac052bbc7955fee0f7216db73ea57aa08",
+        "a2_admission": "0b6c740416ee5100bdde6f88e2f38c15431ea6502e9a44941274346bd2540b77",
+        "process_email": "0d161e5ba8f7508f7e901f721d254f5a0ae95c0cd178f3bcdd7c7dcef65cc0d1",
+        "stage_counts": "a6d3753fbee1c73e42371e86fd945a197ea70f92decdbb9cff91c164451c38bf",
+        "conversation": "01f5c9323220c233f0b7d658712a03d7c6bf9dd20406aa3adaae69984a0dd837"
+      },
+      "by_stage": {
+        "admission": {
+          "checks": 1,
+          "red": 0
+        },
+        "chunking": {
+          "checks": 6,
+          "red": 0
+        },
+        "indexing": {
+          "checks": 6,
+          "red": 0
+        },
+        "intake": {
+          "checks": 8,
+          "red": 0
+        },
+        "processing": {
+          "checks": 2,
+          "red": 0
+        },
+        "reader": {
+          "checks": 7,
+          "red": 0
+        },
+        "reconcile": {
+          "checks": 4,
+          "red": 0
+        },
+        "storage": {
+          "checks": 15,
+          "red": 0
+        }
+      },
+      "chunks": 4
+    }
+  ]
+}

@@ -1,0 +1,1607 @@
+{
+  "suite": 1111,
+  "findings": 146,
+  "outcomes": {
+    "fixed": 146
+  },
+  "by_severity": {
+    "Blocker": {
+      "fixed": 20
+    },
+    "High": {
+      "fixed": 45
+    },
+    "Medium": {
+      "fixed": 55
+    },
+    "Low": {
+      "fixed": 26
+    }
+  },
+  "evidence": [
+    {
+      "id": "H1",
+      "severity": "Blocker",
+      "result": "fixed",
+      "scope": "HTML fallback and plain-text stub handling",
+      "tests": [
+        "test_email_intake.test_html_only_and_stub_plain_bodies_are_read"
+      ]
+    },
+    {
+      "id": "H2",
+      "severity": "Blocker",
+      "result": "fixed",
+      "scope": "Use RFC reply parents, quote patterns and explicit confidence. Separate incomplete marked replies and flag uncertain attribution.",
+      "tests": [
+        "test_email_intake.test_gmail_outlook_forwarded_and_localised_blocks",
+        "test_slice_runtime.test_nesting_carriers_are_not_quoted_senders",
+        "test_reconciliation.test_incomplete_quote_has_no_silent_owner",
+        "test_reconciliation.test_apple_gmail_and_uncertain_unmarked_reply",
+        "test_integrated_rereview.test_spanish_outlook_date_sender_and_body_are_attributed"
+      ]
+    },
+    {
+      "id": "H3",
+      "severity": "Blocker",
+      "result": "fixed",
+      "scope": "Preserve uncertain dates and timezone readings. Do not silently convert them.",
+      "tests": [
+        "test_email_intake.test_missing_or_ambiguous_zone_is_kept_and_flagged_never_guessed"
+      ]
+    },
+    {
+      "id": "H7",
+      "severity": "Blocker",
+      "result": "fixed",
+      "scope": "Missing date and no-attachment input remain searchable.",
+      "tests": [
+        "test_email_intake.test_zero_attachments_html_only_and_unknown_dates_do_not_fail"
+      ]
+    },
+    {
+      "id": "H9",
+      "severity": "Blocker",
+      "result": "fixed",
+      "scope": "Variable inputs and multiple attachments use discovered hashes and scoped storage.",
+      "tests": [
+        "test_process_email.test_two_emails_with_colliding_pages_stay_separate"
+      ]
+    },
+    {
+      "id": "H12",
+      "severity": "Blocker",
+      "result": "fixed",
+      "scope": "Case and document namespaces prevent colliding local IDs.",
+      "tests": [
+        "test_document_isolation.test_colliding_page_cell_chunk_and_email_ids_remain_document_local"
+      ]
+    },
+    {
+      "id": "H13",
+      "severity": "Blocker",
+      "result": "fixed",
+      "scope": "Document-scoped search and source access.",
+      "tests": [
+        "test_multi_document.test_qualified_reads_search_and_lookup_keep_colliding_ids"
+      ]
+    },
+    {
+      "id": "H15",
+      "severity": "Blocker",
+      "result": "fixed",
+      "scope": "Registered documents do not inherit a baseline entity or section list.",
+      "tests": [
+        "test_upload_storage.test_pdf_only_has_no_fabricated_email_or_entity_and_is_hidden_until_verified"
+      ]
+    },
+    {
+      "id": "H19",
+      "severity": "Blocker",
+      "result": "fixed",
+      "scope": "Registered cases use scoped tools and the generic evidence-selection prompt. Legacy instructions are isolated from this path.",
+      "tests": [
+        "test_slice_contract.test_product_prompt_and_entrypoint",
+        "test_slice_navigation.test_long_range"
+      ]
+    },
+    {
+      "id": "H22",
+      "severity": "Blocker",
+      "result": "fixed",
+      "scope": "Question lists come from the selected run. No default list is served to a new case.",
+      "tests": [
+        "test_document_isolation.test_query_string_never_authenticates"
+      ]
+    },
+    {
+      "id": "H23",
+      "severity": "Blocker",
+      "result": "fixed",
+      "scope": "Derive open and implied questions from cited message acts. A discussion without questions still yields decisions and actions.",
+      "tests": [
+        "test_conversation_graph.test_unanswered_question_survives_unrelated_followup",
+        "test_conversation_graph.test_no_question_thread_and_citations"
+      ]
+    },
+    {
+      "id": "H24",
+      "severity": "Blocker",
+      "result": "fixed",
+      "scope": "No global review file on upload. Reuse requires the same image region and reader content.",
+      "tests": [
+        "test_upload_local_pipeline.test_cached_reader_dependency_change_reopens_review",
+        "test_round2_runtime.test_review_is_bound_to_both_readers_and_the_exact_region",
+        "test_round2_runtime.test_upload_does_not_consult_baseline_ink"
+      ]
+    },
+    {
+      "id": "L30",
+      "severity": "Blocker",
+      "result": "fixed",
+      "scope": "Case and document namespaces prevent colliding local IDs.",
+      "tests": [
+        "test_document_isolation.test_colliding_page_cell_chunk_and_email_ids_remain_document_local"
+      ]
+    },
+    {
+      "id": "L31",
+      "severity": "Blocker",
+      "result": "fixed",
+      "scope": "Case and document namespaces prevent colliding local IDs.",
+      "tests": [
+        "test_document_isolation.test_colliding_page_cell_chunk_and_email_ids_remain_document_local"
+      ]
+    },
+    {
+      "id": "R1",
+      "severity": "Blocker",
+      "result": "fixed",
+      "scope": "Variable inputs and multiple attachments use discovered hashes and scoped storage.",
+      "tests": [
+        "test_process_email.test_two_emails_with_colliding_pages_stay_separate"
+      ]
+    },
+    {
+      "id": "R2",
+      "severity": "Blocker",
+      "result": "fixed",
+      "scope": "Case and document namespaces prevent colliding local IDs.",
+      "tests": [
+        "test_document_isolation.test_colliding_page_cell_chunk_and_email_ids_remain_document_local"
+      ]
+    },
+    {
+      "id": "R3",
+      "severity": "Blocker",
+      "result": "fixed",
+      "scope": "Document-scoped search and source access.",
+      "tests": [
+        "test_multi_document.test_qualified_reads_search_and_lookup_keep_colliding_ids"
+      ]
+    },
+    {
+      "id": "R4",
+      "severity": "Blocker",
+      "result": "fixed",
+      "scope": "Enforce selected image provenance and reject mismatched pixels.",
+      "tests": [
+        "test_correctness.test_page_image_mismatch_is_rejected",
+        "test_document_isolation.test_http_sources_images_ambiguity_and_zero_budget"
+      ]
+    },
+    {
+      "id": "R9",
+      "severity": "Blocker",
+      "result": "fixed",
+      "scope": "Derive open and implied questions from cited message acts. A discussion without questions still yields decisions and actions.",
+      "tests": [
+        "test_conversation_graph.test_unanswered_question_survives_unrelated_followup",
+        "test_conversation_graph.test_no_question_thread_and_citations"
+      ]
+    },
+    {
+      "id": "R15",
+      "severity": "Blocker",
+      "result": "fixed",
+      "scope": "Store the pointer index in verified per-chunk PostgreSQL metadata. Match the complete index to current text and traverse with the scoped resolver and follow_reference tool.",
+      "tests": [
+        "test_reference_graph.test_missing_and_ambiguous_targets_and_depth",
+        "test_slice_navigation.test_long_range",
+        "test_round2_graph_regressions.test_original_identity_preserved_after_resume",
+        "test_slice_index_integrity.test_index_missing_ref",
+        "test_slice_index_integrity.test_index_target_drift"
+      ]
+    },
+    {
+      "id": "H4",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Missing date and no-attachment input remain searchable.",
+      "tests": [
+        "test_email_intake.test_zero_attachments_html_only_and_unknown_dates_do_not_fail"
+      ]
+    },
+    {
+      "id": "H5",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Accept one EML or Outlook mail container or an mboxrd batch. Scope messages and admitted documents to original bytes.",
+      "tests": [
+        "test_process_email.test_two_emails_with_colliding_pages_stay_separate",
+        "test_slice_delivery.test_batch_preserves_quoted_from_and_counts_duplicate",
+        "test_slice_reconciliation.test_non_date_is_not_a_valid_envelope",
+        "test_reconciliation.test_native_msg_loader_and_malformed_refusal",
+        "test_process_email.test_native_outlook_attachments_are_scanned_stored_and_scoped"
+      ]
+    },
+    {
+      "id": "H6",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "MIME inventory includes unnamed parts and unstaged reasons.",
+      "tests": [
+        "test_email_intake.test_staged_bytes_match_and_unstaged_parts_have_reasons"
+      ]
+    },
+    {
+      "id": "H8",
+      "severity": "Low",
+      "result": "fixed",
+      "scope": "Verify admitted bytes against this delivery. No reference attachment digest is required.",
+      "tests": [
+        "test_rr_integrity.test_original_hash_bound_to_receipt_and_admitted_bytes"
+      ]
+    },
+    {
+      "id": "H10",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Identify containers before child content. Bound ZIP expansion and inventory each child by occurrence and bytes.",
+      "tests": [
+        "test_process_email.test_office_text_and_image_attachments_are_read_or_listed",
+        "test_slice_delivery.test_batch_refuses_ambiguous_mail_and_trial_roots",
+        "test_reconciliation.test_zip_magic_and_exclusions",
+        "test_process_email.test_nested_zip_independent_dispositions_and_admin_loss",
+        "test_process_email.test_archive_quarantine_blocks_clean_descendants"
+      ]
+    },
+    {
+      "id": "H11",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Read native PDF text and run local OCR as its independent check. Only rejected pages qualify for remote escalation. This does not skip the local OCR check.",
+      "tests": [
+        "test_review_findings.test_F05_one_ocr_reading_confirms_at_most_one_cell_at_its_own_position",
+        "test_process_email.test_mixed_document_publishes_text_pages_and_leaves_scanned_pages_waiting"
+      ]
+    },
+    {
+      "id": "H14",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Registered documents do not inherit a baseline entity or section list.",
+      "tests": [
+        "test_upload_storage.test_pdf_only_has_no_fabricated_email_or_entity_and_is_hidden_until_verified"
+      ]
+    },
+    {
+      "id": "H16",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Registered documents retain raw headings and do not inherit a fixed scope or measure vocabulary. Scope can be absent.",
+      "tests": [
+        "test_correctness.test_all_months_and_column_units",
+        "test_slice_delivery.test_quarter_and_fiscal_year_stay_together",
+        "test_slice_horizontal.test_t1_incompatible_unit_sum",
+        "test_review_findings.test_H16_registered_documents_get_no_fixed_scope_or_measure_vocabulary"
+      ]
+    },
+    {
+      "id": "H17",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Use printed header, period, scope and per-cell unit evidence. Retain raw labels where a unique interpretation is unavailable.",
+      "tests": [
+        "test_correctness.test_all_months_and_column_units",
+        "test_slice_delivery.test_quarter_and_fiscal_year_stay_together",
+        "test_slice_horizontal.test_t1_incompatible_unit_sum"
+      ]
+    },
+    {
+      "id": "H18",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Use printed header, period, scope and per-cell unit evidence. Retain raw labels where a unique interpretation is unavailable.",
+      "tests": [
+        "test_correctness.test_all_months_and_column_units",
+        "test_slice_delivery.test_quarter_and_fiscal_year_stay_together",
+        "test_slice_horizontal.test_t1_incompatible_unit_sum"
+      ]
+    },
+    {
+      "id": "H20",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Registered cases use scoped tools and the generic evidence-selection prompt. Legacy instructions are isolated from this path.",
+      "tests": [
+        "test_slice_contract.test_product_prompt_and_entrypoint",
+        "test_slice_navigation.test_long_range"
+      ]
+    },
+    {
+      "id": "H21",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Registered cases use scoped tools and the generic evidence-selection prompt. Legacy instructions are isolated from this path.",
+      "tests": [
+        "test_slice_contract.test_product_prompt_and_entrypoint",
+        "test_slice_navigation.test_long_range"
+      ]
+    },
+    {
+      "id": "H25",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Preserve row prefixes.",
+      "tests": [
+        "test_correctness.test_labels_keep_country_prefix"
+      ]
+    },
+    {
+      "id": "H26",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Recognize printed total headings across scripts and disallow evidence from incompatible units and hidden gaps.",
+      "tests": [
+        "test_slice_mail.test_nonlatin_total_is_detected",
+        "test_slice_horizontal.test_t1_incompatible_unit_sum"
+      ]
+    },
+    {
+      "id": "H27",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Use the shared numeric grammar in grid detection, layout totals, B2 and checked calculations. Refuse ambiguous arithmetic.",
+      "tests": [
+        "test_claim_context.test_currency_sign_and_parentheses_match_same_quantity",
+        "test_slice_runtime.test_foreign_number_conventions",
+        "test_rereview_financial_numbers.test_unambiguous_and_mixed_notation",
+        "test_slice_boundaries.test_positive_localized_control",
+        "test_slice_controls.test_reconciliation_and_layout_share_number_grammar"
+      ]
+    },
+    {
+      "id": "H28",
+      "severity": "Low",
+      "result": "fixed",
+      "scope": "Historical scoring is CLI-only and outside the registered ingestion and answer path.",
+      "tests": [
+        "test_slice_contract.test_product_prompt_and_entrypoint"
+      ]
+    },
+    {
+      "id": "H29",
+      "severity": "Low",
+      "result": "fixed",
+      "scope": "Select the row-label column or use recorded heuristic grouping. Reject explicit second-column labels that would drop a numeric cell.",
+      "tests": [
+        "test_rereview_0020.test_readers_with_different_heading_words_hold_the_value",
+        "test_slice_controls.test_row_code_configuration_and_numeric_guard"
+      ]
+    },
+    {
+      "id": "H30",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Product model selection and rate overrides use one metered boundary. Reject requests without a known price.",
+      "tests": [
+        "test_slice_contract.test_custom_model_and_pricing"
+      ]
+    },
+    {
+      "id": "H31",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Estimate the OCR work for rejected pages before a paid lease and hold excess pages. Never increase the supplied limits. Actual token reservations remain mandatory.",
+      "tests": [
+        "test_round2_runtime.test_cumulative_after_restart",
+        "test_round2_runtime.test_ledger_selection",
+        "test_round2_runtime.test_settlement_retains_true_cost_and_reports_excess",
+        "test_slice_controls.test_cost_plan_cannot_increase_a_limit",
+        "test_managed_ocr.test_refuse_unfunded_job_before_provisioning"
+      ]
+    },
+    {
+      "id": "H32",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Local OCR works without Paddle. The optional GPU shell validates a configurable port, binaries and bounded timeout.",
+      "tests": [
+        "test_managed_ocr.test_local_success_or_no_access_never_provisions",
+        "test_slice_runtime.test_local_reader_limits_and_config",
+        "test_runpod_interruptions.test_production_shell_cleanup_owns_timeout_and_reader"
+      ]
+    },
+    {
+      "id": "H33",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Use checkout-relative defaults, configured volume, Python, PostgreSQL and model paths. Only explicit provisioning scripts use apt. Importing shared stage paths creates no directories.",
+      "tests": [
+        "test_managed_ocr.test_local_success_or_no_access_never_provisions",
+        "test_slice_runtime.test_local_reader_limits_and_config",
+        "test_slice_models.test_common_import_does_not_create_a_run",
+        "test_slice_models.test_environment_follows_checkout_and_custom_volume",
+        "test_slice_models.test_local_setup_includes_the_graph_dependencies"
+      ]
+    },
+    {
+      "id": "H34",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "The registered path uses an existing database with case-specific repeat checks and no global restart.",
+      "tests": [
+        "test_rr_entrypoints.test_context_missing_never_assumes_historical_labels",
+        "test_slice_contract.test_product_prompt_and_entrypoint",
+        "test_document_isolation.test_scoped_storage_verification_and_repeat"
+      ]
+    },
+    {
+      "id": "H35",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Allow a configurable sentence transformer with auto dimension, validated vectors and supplementary language-neutral keyword ranking. Model quality per language is unscored.",
+      "tests": [
+        "test_postgres_correctness.test_verify_rejects_wrong_embedding_model",
+        "test_slice_runtime.test_local_reader_limits_and_config",
+        "test_document_isolation.test_search_fusion_omits_unrelated_vectors_and_ranks_content",
+        "test_slice_controls.test_embedding_dimension_comes_from_selected_model"
+      ]
+    },
+    {
+      "id": "H36",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Allow ordered form-field blocks in the reader schema, with literal labels, printed values and unresolved marks. Validate fields against the transcription. No live reader assessment.",
+      "tests": [
+        "test_answer_graph.test_heading_correction_and_unchecked_input",
+        "test_slice_controls.test_field_must_match_source_text",
+        "test_slice_closeout.test_invalid_form_value",
+        "test_slice_closeout.test_valid_form_and_explicit_uncertainty"
+      ]
+    },
+    {
+      "id": "H37",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Generate the evidence and reader limitations from run receipts without assessment-specific facts.",
+      "tests": [
+        "test_evidence_scope.test_new_pdf_does_not_inherit_global_tests_and_uses_pdf_admission_wording",
+        "test_reconciliation.test_evidence_is_run_specific_and_cells_reach_screen"
+      ]
+    },
+    {
+      "id": "H38",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Source retrieval enforces selection and verifies image identity.",
+      "tests": [
+        "test_document_isolation.test_http_sources_images_ambiguity_and_zero_budget"
+      ]
+    },
+    {
+      "id": "H39",
+      "severity": "Low",
+      "result": "fixed",
+      "scope": "Portable email dates and generic example questions.",
+      "tests": [
+        "test_slice_contract.test_ui_contract"
+      ]
+    },
+    {
+      "id": "H40",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Current run evidence suppresses unbound accuracy results and global demonstration scores.",
+      "tests": [
+        "test_review_regressions.test_r09_only_current_hash_bound_scores_are_shown",
+        "test_evidence_scope.test_new_pdf_does_not_inherit_global_tests_and_uses_pdf_admission_wording",
+        "test_evidence_scope.test_legacy_report_without_run_bound_demos_does_not_claim_global_passes"
+      ]
+    },
+    {
+      "id": "H41",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Portable email dates and generic example questions.",
+      "tests": [
+        "test_slice_contract.test_ui_contract"
+      ]
+    },
+    {
+      "id": "H42",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Generated scenarios cover unseen email structures, not only frozen documents.",
+      "tests": [
+        "test_email_intake.test_types_by_bytes_duplicates_empties_and_nested_email"
+      ]
+    },
+    {
+      "id": "H43",
+      "severity": "Low",
+      "result": "fixed",
+      "scope": "Failure demos use a real input PDF and available reader and database targets. Body mentions of PDF magic are ignored.",
+      "tests": [
+        "test_slice_delivery.test_generic_demo_copies_first_pdf_by_content",
+        "test_slice_reconciliation.test_demo_pdf_text_is_not_a_pdf"
+      ]
+    },
+    {
+      "id": "H44",
+      "severity": "Low",
+      "result": "fixed",
+      "scope": "Current run evidence suppresses unbound accuracy results and global demonstration scores.",
+      "tests": [
+        "test_review_regressions.test_r09_only_current_hash_bound_scores_are_shown",
+        "test_evidence_scope.test_new_pdf_does_not_inherit_global_tests_and_uses_pdf_admission_wording",
+        "test_evidence_scope.test_legacy_report_without_run_bound_demos_does_not_claim_global_passes"
+      ]
+    },
+    {
+      "id": "H45",
+      "severity": "Low",
+      "result": "fixed",
+      "scope": "Branch guide separates the generic run path from historical one-report instructions.",
+      "tests": [
+        "test_process_email.test_two_emails_with_colliding_pages_stay_separate",
+        "test_slice_delivery.test_batch_submits_only_to_zero_budget_regular_path"
+      ]
+    },
+    {
+      "id": "H46",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Quarantine an infected attachment separately while processing the clean one.",
+      "tests": [
+        "test_clamav_admission.test_one_infected_attachment_is_quarantined_alone"
+      ]
+    },
+    {
+      "id": "H47",
+      "severity": "Low",
+      "result": "fixed",
+      "scope": "Record OSD script and confidence, allow explicit installed languages and check page count and raster workload before rendering. Unreadable scans stay held.",
+      "tests": [
+        "test_reference_graph.test_local_scan_preserves_low_confidence_tokens_and_rejects_noise",
+        "test_slice_delivery.test_installed_language_selection_is_an_argument",
+        "test_slice_runtime.test_tesseract_unicode_omission",
+        "test_slice_controls.test_script_and_orientation_disagreement_is_visible"
+      ]
+    },
+    {
+      "id": "H48",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Bind case, document, filename, delivering message and archive location independently of later policy instructions.",
+      "tests": [
+        "test_conversation_graph.test_pronoun_and_later_limited_permission",
+        "test_slice_runtime.test_nesting_carriers_are_not_quoted_senders",
+        "test_slice_runtime.test_document_tool_keeps_carrier_and_approval_separate",
+        "test_process_email.test_native_outlook_attachments_are_scanned_stored_and_scoped",
+        "test_reconciliation.test_persisted_range_summaries_respect_page_and_policy",
+        "test_integrated_rereview.test_h48_delivery_survives_storage_retrieval_and_selection"
+      ]
+    },
+    {
+      "id": "H49",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Compare structured cell sign, precision, currency and scale with the page and released statement. Cover English, French, German and Spanish examples.",
+      "tests": [
+        "test_claim_context.test_currency_sign_and_parentheses_match_same_quantity",
+        "test_rereview_financial_numbers.test_currency_labels_and_signs",
+        "test_slice_layout_amounts.test_percent_recovered_exactly_once",
+        "test_slice_layout_amounts.test_scale_written_on_value_is_more_specific_than_heading",
+        "test_reconciliation.test_structured_directions_amount_and_unit"
+      ]
+    },
+    {
+      "id": "H50",
+      "severity": "Low",
+      "result": "fixed",
+      "scope": "Bind registered answers to private database connections and explicit case ledgers without changing the active process selection.",
+      "tests": [
+        "test_document_isolation.test_zero_budget_blocks_before_client_or_token_discovery",
+        "test_document_isolation.test_overlapping_case_requests_and_one_use_clarification"
+      ]
+    },
+    {
+      "id": "H51",
+      "severity": "Low",
+      "result": "fixed",
+      "scope": "Adapt classic Paddle and versioned blocks-v1 artifacts into one validated structure. Refuse ambiguous or unsupported schemas.",
+      "tests": [
+        "test_managed_ocr.test_local_success_or_no_access_never_provisions",
+        "test_reconciliation.test_equivalent_schemas_and_rejection",
+        "test_integrated_rereview.test_h51_l11_reader_shapes_and_loss_across_text_tables_figures"
+      ]
+    },
+    {
+      "id": "H52",
+      "severity": "Low",
+      "result": "fixed",
+      "scope": "Budget locking uses an OS-specific adapter. Windows behavior is simulated and native Windows execution is unverified.",
+      "tests": [
+        "test_slice_grids.test_windows_simulated_cleanup_contention_and_noncontention",
+        "test_slice_grids.test_mac_exclusive_released_on_close"
+      ]
+    },
+    {
+      "id": "H53",
+      "severity": "Low",
+      "result": "fixed",
+      "scope": "Keep file order for ties and the top-level message as latest. Unrelated siblings cannot override one another.",
+      "tests": [
+        "test_conversation_graph.test_verified_quote_ancestry_can_resolve_undated_override",
+        "test_conversation_graph.test_sibling_quotes_do_not_establish_precedence",
+        "test_correctness.test_equal_dates_keep_top_message_latest"
+      ]
+    },
+    {
+      "id": "H54",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Preserve folded address headers and parse localized header blocks. Keep unrecognized content as source text.",
+      "tests": [
+        "test_email_intake.test_gmail_outlook_forwarded_and_localised_blocks"
+      ]
+    },
+    {
+      "id": "L1",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Inventory MIME alternatives and keep meaningful disagreements including contradictory HTML and plain text.",
+      "tests": [
+        "test_email_intake.test_expanded_and_divergent_alternatives_are_retained_and_held",
+        "test_email_intake.test_hidden_text_is_removed_and_receipted",
+        "test_slice_mail.test_real_html_denial_is_not_normalized_away",
+        "test_slice_grids.test_related_divergent"
+      ]
+    },
+    {
+      "id": "L2",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Preserve uncertain unmarked attributions with a reason, confidence and policy hold. Split marked Gmail and Apple replies.",
+      "tests": [
+        "test_email_intake.test_gmail_outlook_forwarded_and_localised_blocks",
+        "test_slice_runtime.test_nesting_carriers_are_not_quoted_senders",
+        "test_reconciliation.test_apple_gmail_and_uncertain_unmarked_reply"
+      ]
+    },
+    {
+      "id": "L3",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Keep the quoted header block, including folded lines and extension headers. Link reply headers with their parent.",
+      "tests": [
+        "test_email_intake.test_gmail_outlook_forwarded_and_localised_blocks",
+        "test_reconciliation.test_lossless_fold_and_reply_chain"
+      ]
+    },
+    {
+      "id": "L4",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "MIME inventory includes unnamed parts and unstaged reasons.",
+      "tests": [
+        "test_email_intake.test_staged_bytes_match_and_unstaged_parts_have_reasons"
+      ]
+    },
+    {
+      "id": "L5",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Nested emails are read once and their attachments are registered.",
+      "tests": [
+        "test_review_findings.test_F08_nested_emails_are_parsed_once_and_their_attachments_registered"
+      ]
+    },
+    {
+      "id": "L6",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Keep a disposition and reason for each submitted file, container, excluded member and duplicate.",
+      "tests": [
+        "test_process_email.test_office_text_and_image_attachments_are_read_or_listed",
+        "test_slice_delivery.test_batch_refuses_ambiguous_mail_and_trial_roots",
+        "test_process_email.test_nested_zip_independent_dispositions_and_admin_loss",
+        "test_process_email.test_native_outlook_attachments_are_scanned_stored_and_scoped",
+        "test_process_email.test_encrypted_pdf_has_visible_refusal",
+        "test_process_email.test_archive_quarantine_blocks_clean_descendants"
+      ]
+    },
+    {
+      "id": "L7",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Printed words checked against the PDF layer at their position.",
+      "tests": [
+        "test_review_findings.test_F05_one_ocr_reading_confirms_at_most_one_cell_at_its_own_position"
+      ]
+    },
+    {
+      "id": "L8",
+      "severity": "Low",
+      "result": "fixed",
+      "scope": "Show uncertain orientations, script and conflicting reader observations in the admin warnings. State when an independent orientation is unavailable.",
+      "tests": [
+        "test_reference_graph.test_local_scan_preserves_low_confidence_tokens_and_rejects_noise",
+        "test_slice_delivery.test_installed_language_selection_is_an_argument",
+        "test_slice_runtime.test_tesseract_unicode_omission",
+        "test_slice_controls.test_script_and_orientation_disagreement_is_visible"
+      ]
+    },
+    {
+      "id": "L9",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Reject empty reader schemas.",
+      "tests": [
+        "test_correctness.test_readers_reject_empty_schema"
+      ]
+    },
+    {
+      "id": "L10",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Halves cannot silently substitute for a whole page.",
+      "tests": [
+        "test_correctness.test_cached_halves_are_not_full_page_completion"
+      ]
+    },
+    {
+      "id": "L11",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Validate schemas and independently count reader blocks and numerical tokens by page. Flag missing or disproportionate output.",
+      "tests": [
+        "test_correctness.test_readers_reject_empty_schema",
+        "test_reconciliation.test_valid_but_sparse_reader_flagged",
+        "test_reconciliation.test_evidence_is_run_specific_and_cells_reach_screen",
+        "test_integrated_rereview.test_h51_l11_reader_shapes_and_loss_across_text_tables_figures"
+      ]
+    },
+    {
+      "id": "L12",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Retain uncertainty and missing or invalid tie-breaks in reconciliation. Prevent disputed amounts from being published.",
+      "tests": [
+        "test_managed_ocr.test_paid_disagreement_never_publishes",
+        "test_round2_runtime.test_extraction_audit_receipt_and_unresolved_confidence",
+        "test_round2_runtime.test_optional_and_primary_reader_corruption_are_visible"
+      ]
+    },
+    {
+      "id": "L13",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Expose missing and invalid tie-break pages plus unresolved table coordinates on the admin screen and in evidence.",
+      "tests": [
+        "test_managed_ocr.test_paid_disagreement_never_publishes",
+        "test_round2_runtime.test_extraction_audit_receipt_and_unresolved_confidence",
+        "test_round2_runtime.test_optional_and_primary_reader_corruption_are_visible",
+        "test_reconciliation.test_evidence_is_run_specific_and_cells_reach_screen",
+        "test_integrated_rereview.test_l13_tiebreak_and_cell_coordinates_reach_admin"
+      ]
+    },
+    {
+      "id": "L14",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Retain unmatched reader-one table records, rows and cells with their original reader status.",
+      "tests": [
+        "test_round2_runtime.test_extraction_audit_receipt_and_unresolved_confidence",
+        "test_table_units.test_r1_only_residue_through_real_reconcile_and_chunk"
+      ]
+    },
+    {
+      "id": "L15",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Keep explicit blanks and dashes as non-amount records and check their inventory.",
+      "tests": [
+        "test_slice_grids.test_unboxed_intersection_and_ocr",
+        "test_slice_reconciliation.test_dashes",
+        "test_slice_grids.test_stored_blank_record_is_ineligible"
+      ]
+    },
+    {
+      "id": "L16",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Account for visual blocks per label and list untranscribed page, box and block IDs for review. This measures omissions and does not infer missing chart data.",
+      "tests": [
+        "test_round2_runtime.test_extraction_audit_receipt_and_unresolved_confidence",
+        "test_correctness.test_reconcile_and_chunk_conserve_reader_extras_and_confidence",
+        "test_slice_index.test_visual_omission_and_disagreement_metadata"
+      ]
+    },
+    {
+      "id": "L17",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Store status, source block and comparison reading in database chunk metadata. Mark unresolved chunks and withhold those from the graph.",
+      "tests": [
+        "test_round2_runtime.test_extraction_audit_receipt_and_unresolved_confidence",
+        "test_correctness.test_reconcile_and_chunk_conserve_reader_extras_and_confidence",
+        "test_slice_index.test_visual_omission_and_disagreement_metadata"
+      ]
+    },
+    {
+      "id": "L18",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Expose cell status in row text and prevent unresolved rows or blank cells serving as verified evidence.",
+      "tests": [
+        "test_correctness.test_row_chunk_cannot_hide_unresolved_cell",
+        "test_round2_runtime.test_extraction_audit_receipt_and_unresolved_confidence",
+        "test_slice_grids.test_stored_blank_record_is_ineligible"
+      ]
+    },
+    {
+      "id": "L19",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Any nonzero difference in normalized second-reader text creates an omission record, including small changes.",
+      "tests": [
+        "test_reader_recovery.test_small_omission_is_not_discarded_as_mostly_matching"
+      ]
+    },
+    {
+      "id": "L20",
+      "severity": "Low",
+      "result": "fixed",
+      "scope": "Invalid primary reader output stops reconciliation. Missing or invalid optional pages are listed.",
+      "tests": [
+        "test_round2_runtime.test_optional_and_primary_reader_corruption_are_visible"
+      ]
+    },
+    {
+      "id": "L21",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Block cached-reader publication on any unresolved amount, disputed chart point, unread form field or untranscribed visual. Keep all affected IDs and counts.",
+      "tests": [
+        "test_round2_runtime.test_extraction_audit_receipt_and_unresolved_confidence",
+        "test_slice_controls.test_unresolved_cell_cannot_publish",
+        "test_uploads.test_reconciliation_hold_stops_before_chunking_or_storage",
+        "test_slice_closeout.test_unresolved_form_is_held"
+      ]
+    },
+    {
+      "id": "L22",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Revalidate the source and sidecar, compare only compatible units and recompute after final labelling. Store discrepancies in verification.",
+      "tests": [
+        "test_slice_reconciliation.test_sidecar_missing_never_erases_discrepancy",
+        "test_slice_reconciliation.test_sidecar_swapped_never_erases_discrepancy",
+        "test_slice_reconciliation.test_mixed_units",
+        "test_slice_mail.test_inconsistent_sum_has_cell_warning",
+        "test_slice_boundaries.test_currencies_or_scale_cannot_disappear",
+        "test_slice_boundaries.test_positive_localized_control"
+      ]
+    },
+    {
+      "id": "L23",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Exclude empty or graphic-only boxes from ink coverage and expose dismissal reasons. Synthetic OCR probes exercise flagged regions, not independent OCR accuracy inside a populated box.",
+      "tests": [
+        "test_admin_proof.test_loss_reader",
+        "test_slice_simulation.test_all",
+        "test_slice_controls.test_planted_table_and_paragraph_losses_reach_admin",
+        "test_validation_followups.test_single_digits_reach_actual_ink_gate"
+      ]
+    },
+    {
+      "id": "L24",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "No global review file on upload. Reuse requires the same image region and reader content.",
+      "tests": [
+        "test_upload_local_pipeline.test_cached_reader_dependency_change_reopens_review",
+        "test_round2_runtime.test_review_is_bound_to_both_readers_and_the_exact_region",
+        "test_round2_runtime.test_upload_does_not_consult_baseline_ink"
+      ]
+    },
+    {
+      "id": "L25",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Compare stage boundaries against independent inventories, reader artifacts, stored rows and per-answer tool results. Show missing identities and dispositions.",
+      "tests": [
+        "test_admin_proof.test_correlated_value_deletion_including_receipt",
+        "test_admin_proof.test_loss_chunking",
+        "test_process_email.test_proof_storage_and_idempotent_checkpoint_on_postgres",
+        "test_slice_simulation.test_all",
+        "test_slice_proof.test_removed_reader_receipt",
+        "test_slice_proof.test_deleted_whole_search",
+        "test_slice_layout_amounts.test_native_dotted_dates_are_not_a_number_column",
+        "test_slice_layout_amounts.test_numeric_margins_and_page_labels",
+        "test_slice_layout_amounts.test_amount_removal_still_red"
+      ]
+    },
+    {
+      "id": "L26",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Registered documents do not inherit a baseline entity or section list.",
+      "tests": [
+        "test_upload_storage.test_pdf_only_has_no_fabricated_email_or_entity_and_is_hidden_until_verified"
+      ]
+    },
+    {
+      "id": "L27",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Preserve source symbols.",
+      "tests": [
+        "test_correctness.test_source_symbols_preserved"
+      ]
+    },
+    {
+      "id": "L28",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Isolate chart points and encode all original characters in model-token-bounded windows. Store per-chunk window token counts and pool window vectors under the original source identity.",
+      "tests": [
+        "test_reader_recovery.test_chart_chunks_isolate_disputed_points_and_keep_units",
+        "test_slice_runtime.test_long_native_units_reassemble",
+        "test_slice_models.test_tail_is_encoded_and_changes_vector",
+        "test_slice_models.test_invalid_window_counts_never_pass"
+      ]
+    },
+    {
+      "id": "L29",
+      "severity": "Low",
+      "result": "fixed",
+      "scope": "Retain unmatched reader-one table records, rows and cells with their original reader status.",
+      "tests": [
+        "test_round2_runtime.test_extraction_audit_receipt_and_unresolved_confidence",
+        "test_correctness.test_reconcile_and_chunk_conserve_reader_extras_and_confidence"
+      ]
+    },
+    {
+      "id": "L32",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Readback checks stored records and metadata.",
+      "tests": [
+        "test_postgres_correctness.test_verify_detects_deleted_rows_and_modified_cells"
+      ]
+    },
+    {
+      "id": "L33",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Readback checks stored records and metadata.",
+      "tests": [
+        "test_postgres_correctness.test_verify_detects_deleted_rows_and_modified_cells"
+      ]
+    },
+    {
+      "id": "L34",
+      "severity": "Low",
+      "result": "fixed",
+      "scope": "Preserve attachment names, original message links and delivery identity in the case inventory.",
+      "tests": [
+        "test_process_email.test_office_text_and_image_attachments_are_read_or_listed",
+        "test_slice_runtime.test_nesting_carriers_are_not_quoted_senders"
+      ]
+    },
+    {
+      "id": "L35",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Fingerprint covers vector data, status and source bytes.",
+      "tests": [
+        "test_postgres_correctness.test_fingerprint_covers_vectors_status_and_source_bytes"
+      ]
+    },
+    {
+      "id": "L36",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Reject differing embedding models at verification and query time.",
+      "tests": [
+        "test_postgres_correctness.test_verify_rejects_wrong_embedding_model"
+      ]
+    },
+    {
+      "id": "L37",
+      "severity": "Low",
+      "result": "fixed",
+      "scope": "Atomic store rejects a changed input without mutating it.",
+      "tests": [
+        "test_postgres_correctness.test_different_input_rejected_without_mutation"
+      ]
+    },
+    {
+      "id": "L38",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Typed tools expose totals and cursors without clipping source text.",
+      "tests": [
+        "test_answer_graph.test_typed_tools_and_cursors"
+      ]
+    },
+    {
+      "id": "L39",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Typed tools expose totals and cursors without clipping source text.",
+      "tests": [
+        "test_answer_graph.test_typed_tools_and_cursors"
+      ]
+    },
+    {
+      "id": "L40",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Typed tools expose totals and cursors without clipping source text.",
+      "tests": [
+        "test_answer_graph.test_typed_tools_and_cursors"
+      ]
+    },
+    {
+      "id": "L41",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Typed tools expose totals and cursors without clipping source text.",
+      "tests": [
+        "test_answer_graph.test_typed_tools_and_cursors"
+      ]
+    },
+    {
+      "id": "L42",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Preserve exact evidence-selection payloads and alias bindings in the local step log. Paginate complete records and record each omitted source.",
+      "tests": [
+        "test_reference_graph.test_long_range_loop_and_replay",
+        "test_slice_navigation.test_long_range",
+        "test_slice_navigation.test_context_exhaustion_never_certifies",
+        "test_slice_index_integrity.test_multibatch",
+        "test_slice_index.test_selection_payload_matches_request"
+      ]
+    },
+    {
+      "id": "L43",
+      "severity": "Low",
+      "result": "fixed",
+      "scope": "Report the stopping reason and count held answers by cause for the selected case.",
+      "tests": [
+        "test_reference_graph.test_long_range_loop_and_replay",
+        "test_slice_runtime.test_held_causes_counted_separately"
+      ]
+    },
+    {
+      "id": "L44",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Reject and retry truncated structured responses.",
+      "tests": [
+        "test_slice_contract.test_truncation_rejected_and_costed"
+      ]
+    },
+    {
+      "id": "L45",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "No abstention when results exist but no supported selection was made.",
+      "tests": [
+        "test_answer_graph.test_no_false_abstention"
+      ]
+    },
+    {
+      "id": "L46",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Construct cited statements from complete source spans. Check qualitative entailment and reject unsupported figures and partial quantities.",
+      "tests": [
+        "test_answer_graph.test_span_and_unsupported_interpretation",
+        "test_slice_multipage.test_no_inverted_status",
+        "test_slice_trace.test_final_line_kinds"
+      ]
+    },
+    {
+      "id": "L47",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Construct cited statements from complete source spans. Check qualitative entailment and reject unsupported figures and partial quantities.",
+      "tests": [
+        "test_answer_graph.test_span_and_unsupported_interpretation",
+        "test_slice_multipage.test_no_inverted_status",
+        "test_slice_trace.test_final_line_kinds"
+      ]
+    },
+    {
+      "id": "L48",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Reject a known but unchecked fact as well as an unknown operand.",
+      "tests": [
+        "test_round2_graph_regressions.test_no_unchecked_operands_or_ambiguous_commas"
+      ]
+    },
+    {
+      "id": "L49",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Display the single-reader warning beside the final response and in the citation status.",
+      "tests": [
+        "test_ui_correctness.test_all_cited_passages_emails_pages_and_notes_are_displayed",
+        "test_review_regressions.test_r10_backend_table_row_and_multipage_highlights",
+        "test_slice_contract.test_ui_contract",
+        "test_slice_delivery.test_live_renderer_contract",
+        "test_slice_trace.test_final_line_kinds",
+        "test_slice_controls.test_unknown_source_is_shown_and_single_reader_is_disclosed"
+      ]
+    },
+    {
+      "id": "L50",
+      "severity": "Low",
+      "result": "fixed",
+      "scope": "Recheck corpus and policy on each turn and replay, disclosing omitted history. Only a pending same-session clarification resumes.",
+      "tests": [
+        "test_answer_graph.test_replay_rejects_changed_source_with_same_ids",
+        "test_round2_replay_policy.test_current_record_then_restriction",
+        "test_postgres_correctness.test_chat_context_replay_and_real_corpus_change",
+        "test_slice_runtime.test_clarification_is_scoped_and_one_use"
+      ]
+    },
+    {
+      "id": "L51",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Reconcile answer IDs against the run’s recorded requests and explicit expected outcomes and include missing, held, unresolved and absent third readings in the headline.",
+      "tests": [
+        "test_correctness.test_incomplete_answers_cannot_report_complete",
+        "test_reconciliation.test_evidence_is_run_specific_and_cells_reach_screen",
+        "test_integrated_rereview.test_unseen_requests_policy_and_corruption"
+      ]
+    },
+    {
+      "id": "L52",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Compare retrieved identities, window totals and cursor by attempt, document and query against the graph node and final inventory.",
+      "tests": [
+        "test_admin_proof.test_correlated_value_deletion_including_receipt",
+        "test_admin_proof.test_loss_chunking",
+        "test_process_email.test_proof_storage_and_idempotent_checkpoint_on_postgres",
+        "test_slice_simulation.test_all",
+        "test_slice_proof.test_removed_reader_receipt",
+        "test_slice_proof.test_deleted_whole_search",
+        "test_slice_layout_amounts.test_hold_ambiguous_grid_text_with_original",
+        "test_slice_layout_amounts.test_percent_recovered_exactly_once",
+        "test_reconciliation.test_correlated_retrieval_loss_and_retries"
+      ]
+    },
+    {
+      "id": "L53",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Display limitations, check scope, status, source counts and every linked fact and passage beside the answer.",
+      "tests": [
+        "test_ui_correctness.test_all_cited_passages_emails_pages_and_notes_are_displayed",
+        "test_review_regressions.test_r10_backend_table_row_and_multipage_highlights",
+        "test_slice_contract.test_ui_contract",
+        "test_slice_delivery.test_live_renderer_contract",
+        "test_slice_trace.test_final_line_kinds"
+      ]
+    },
+    {
+      "id": "L54",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Display limitations, check scope, status, source counts and every linked fact and passage beside the answer.",
+      "tests": [
+        "test_ui_correctness.test_all_cited_passages_emails_pages_and_notes_are_displayed",
+        "test_review_regressions.test_r10_backend_table_row_and_multipage_highlights",
+        "test_slice_contract.test_ui_contract",
+        "test_slice_delivery.test_live_renderer_contract",
+        "test_slice_trace.test_final_line_kinds"
+      ]
+    },
+    {
+      "id": "L55",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Enforce selected image provenance and reject mismatched pixels.",
+      "tests": [
+        "test_correctness.test_page_image_mismatch_is_rejected",
+        "test_document_isolation.test_http_sources_images_ambiguity_and_zero_budget"
+      ]
+    },
+    {
+      "id": "L56",
+      "severity": "Low",
+      "result": "fixed",
+      "scope": "Oversized questions are rejected explicitly.",
+      "tests": [
+        "test_ui_correctness.test_long_question_is_rejected_not_shortened"
+      ]
+    },
+    {
+      "id": "L57",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Generated controls check losses across MIME, document, reader, storage, retrieval and calculation paths and render discrepancies.",
+      "tests": [
+        "test_email_intake.test_types_by_bytes_duplicates_empties_and_nested_email",
+        "test_reconciliation.test_all_loss_controls_display_missing_ids",
+        "test_reconciliation.test_omitted_mime_outcomes_and_reader_losses_hit_screen",
+        "test_process_email.test_native_outlook_attachments_are_scanned_stored_and_scoped",
+        "test_process_email.test_nested_zip_independent_dispositions_and_admin_loss",
+        "test_process_email.test_encrypted_pdf_has_visible_refusal",
+        "test_process_email.test_two_emails_with_colliding_pages_stay_separate",
+        "test_correctness.test_row_chunk_cannot_hide_unresolved_cell",
+        "test_postgres_correctness.test_calculator_rejects_unresolved_literals_and_additive_constants",
+        "test_correctness.test_reconciliation_rejects_incomplete_cached_page_despite_ok_receipt",
+        "test_blank_pages.test_empty_outputs_require_pixel_bound_proof",
+        "test_slice_controls.test_unresolved_cell_cannot_publish",
+        "test_reconciliation.test_correlated_retrieval_loss_and_retries",
+        "test_process_email.test_archive_quarantine_blocks_clean_descendants",
+        "test_integrated_rereview.test_l57_distinct_retrieval_calculation_and_final_loss"
+      ]
+    },
+    {
+      "id": "R5",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Record the delivering MIME envelope separately from later instructions. Expose selected document names and message links to typed tools.",
+      "tests": [
+        "test_conversation_graph.test_pronoun_and_later_limited_permission",
+        "test_slice_runtime.test_nesting_carriers_are_not_quoted_senders",
+        "test_slice_runtime.test_document_tool_keeps_carrier_and_approval_separate"
+      ]
+    },
+    {
+      "id": "R6",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Filter before retrieval and provide a typed inventory of permitted documents, carriers, instructions and pages.",
+      "tests": [
+        "test_conversation_graph.test_unknown_attachment_is_not_granted_implicit_permission",
+        "test_slice_contract.test_product_prompt_and_entrypoint",
+        "test_slice_runtime.test_document_tool_keeps_carrier_and_approval_separate"
+      ]
+    },
+    {
+      "id": "R7",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Record the delivering MIME envelope separately from later instructions. Expose selected document names and message links to typed tools.",
+      "tests": [
+        "test_conversation_graph.test_pronoun_and_later_limited_permission",
+        "test_slice_runtime.test_nesting_carriers_are_not_quoted_senders",
+        "test_slice_runtime.test_document_tool_keeps_carrier_and_approval_separate"
+      ]
+    },
+    {
+      "id": "R8",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Registered documents do not inherit a baseline entity or section list.",
+      "tests": [
+        "test_upload_storage.test_pdf_only_has_no_fabricated_email_or_entity_and_is_hidden_until_verified"
+      ]
+    },
+    {
+      "id": "R10",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Split common quoted mail, retain original quoted fields and hold uncertain attribution.",
+      "tests": [
+        "test_email_intake.test_gmail_outlook_forwarded_and_localised_blocks",
+        "test_slice_runtime.test_nesting_carriers_are_not_quoted_senders",
+        "test_reconciliation.test_incomplete_quote_has_no_silent_owner",
+        "test_reconciliation.test_lossless_fold_and_reply_chain",
+        "test_process_email.test_native_outlook_attachments_are_scanned_stored_and_scoped"
+      ]
+    },
+    {
+      "id": "R11",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "HTML fallback and plain-text stub handling",
+      "tests": [
+        "test_email_intake.test_html_only_and_stub_plain_bodies_are_read"
+      ]
+    },
+    {
+      "id": "R12",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Resolve quoted current decisions and override links in code. Reject superseded or unrelated approvals and stale records.",
+      "tests": [
+        "test_conversation_graph.test_later_override_and_question",
+        "test_slice_act_version.test_stale_wrapped_decision_no_file",
+        "test_slice_mixed_decisions.test_combined"
+      ]
+    },
+    {
+      "id": "R13",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Check scope and decision claims against cited, current email spans and later applicable acts on the same subject. Language coverage is bounded.",
+      "tests": [
+        "test_conversation_graph.test_later_override_and_question",
+        "test_slice_instructions.test_latest_unrelated",
+        "test_slice_mixed_decisions.test_combined",
+        "test_reconciliation.test_latest_citation_by_topic_and_language",
+        "test_slice_instructions.test_relevant_denial",
+        "test_integrated_rereview.test_r13_last_relevant_decision_outweighs_a_later_unrelated_one"
+      ]
+    },
+    {
+      "id": "R14",
+      "severity": "Low",
+      "result": "fixed",
+      "scope": "Recheck corpus and policy on each turn and replay, disclosing omitted history. Only a pending same-session clarification resumes.",
+      "tests": [
+        "test_answer_graph.test_replay_rejects_changed_source_with_same_ids",
+        "test_round2_replay_policy.test_current_record_then_restriction",
+        "test_postgres_correctness.test_chat_context_replay_and_real_corpus_change",
+        "test_slice_runtime.test_clarification_is_scoped_and_one_use"
+      ]
+    },
+    {
+      "id": "R16",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Traverse paginated tools and reduce bounded source batches. Record omissions and hold incomplete branches instead of certifying them.",
+      "tests": [
+        "test_reference_graph.test_long_range_loop_and_replay",
+        "test_slice_navigation.test_long_range",
+        "test_slice_navigation.test_context_exhaustion_never_certifies"
+      ]
+    },
+    {
+      "id": "R17",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Persist range previews with source digests and check each requested page, identity and permission before returning excerpts.",
+      "tests": [
+        "test_reference_graph.test_long_range_loop_and_replay",
+        "test_slice_index_integrity.test_range_tools",
+        "test_slice_index.test_source_bound_reference_and_range",
+        "test_reconciliation.test_persisted_range_summaries_respect_page_and_policy",
+        "test_integrated_rereview.test_r17_no_stale_or_out_of_range_preview"
+      ]
+    },
+    {
+      "id": "R18",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Traverse paginated tools and reduce bounded source batches. Record omissions and hold incomplete branches instead of certifying them.",
+      "tests": [
+        "test_reference_graph.test_long_range_loop_and_replay",
+        "test_slice_navigation.test_long_range",
+        "test_slice_navigation.test_context_exhaustion_never_certifies"
+      ]
+    },
+    {
+      "id": "R19",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Checkpoints support replay and resume.",
+      "tests": [
+        "test_answer_graph.test_interruption_and_resume"
+      ]
+    },
+    {
+      "id": "R20",
+      "severity": "Low",
+      "result": "fixed",
+      "scope": "Typed tools expose totals and cursors without clipping source text.",
+      "tests": [
+        "test_answer_graph.test_typed_tools_and_cursors"
+      ]
+    },
+    {
+      "id": "R21",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Only exact supported statements with valid IDs survive final checking.",
+      "tests": [
+        "test_answer_graph.test_heading_correction_and_unchecked_input"
+      ]
+    },
+    {
+      "id": "R22",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Construct cited statements from complete source spans. Check qualitative entailment and reject unsupported figures and partial quantities.",
+      "tests": [
+        "test_answer_graph.test_span_and_unsupported_interpretation",
+        "test_slice_multipage.test_no_inverted_status",
+        "test_slice_trace.test_final_line_kinds"
+      ]
+    },
+    {
+      "id": "R23",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Supply source document, page, statement span and scoped source IDs. Reject other cases.",
+      "tests": [
+        "test_multi_document.test_cross_case_and_unselected_documents_are_rejected",
+        "test_slice_graph.test_multi_page_citation",
+        "test_slice_delivery.test_live_renderer_contract"
+      ]
+    },
+    {
+      "id": "R24",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Bind tool rows by digest, restore current authorized historical results on demand and link steps to claims in UI, PDF and JSON.",
+      "tests": [
+        "test_reference_graph.test_long_range_loop_and_replay",
+        "test_slice_trace.test_export",
+        "test_slice_trace.test_numbered",
+        "test_slice_delivery.test_live_renderer_contract",
+        "test_reconciliation.test_export_rehydrates_only_unchanged_visible_rows",
+        "test_reconciliation.test_step_viewer_renders_full_export_as_text",
+        "test_integrated_rereview.test_historical_permission_revocation_even_when_source_still_exists",
+        "test_integrated_rereview.test_r24_same_calculation_and_citations_in_json_ui_and_pdf"
+      ]
+    },
+    {
+      "id": "R25",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Display limitations, check scope, status, source counts and every linked fact and passage beside the answer.",
+      "tests": [
+        "test_ui_correctness.test_all_cited_passages_emails_pages_and_notes_are_displayed",
+        "test_review_regressions.test_r10_backend_table_row_and_multipage_highlights",
+        "test_slice_contract.test_ui_contract",
+        "test_slice_delivery.test_live_renderer_contract",
+        "test_slice_trace.test_final_line_kinds"
+      ]
+    },
+    {
+      "id": "R26",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Show rejected source aliases in held evidence.",
+      "tests": [
+        "test_reference_graph.test_long_range_loop_and_replay",
+        "test_slice_navigation.test_missing_steps_have_readable_reason",
+        "test_slice_controls.test_unknown_source_is_shown_and_single_reader_is_disclosed"
+      ]
+    },
+    {
+      "id": "R27",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Link each fact and derivation to its supporting numbered steps.",
+      "tests": [
+        "test_reference_graph.test_long_range_loop_and_replay",
+        "test_slice_delivery.test_live_renderer_contract",
+        "test_slice_trace.test_calculation_tool_provenance"
+      ]
+    },
+    {
+      "id": "R28",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Display limitations, check scope, status, source counts and every linked fact and passage beside the answer.",
+      "tests": [
+        "test_ui_correctness.test_all_cited_passages_emails_pages_and_notes_are_displayed",
+        "test_review_regressions.test_r10_backend_table_row_and_multipage_highlights",
+        "test_slice_contract.test_ui_contract",
+        "test_slice_delivery.test_live_renderer_contract",
+        "test_slice_trace.test_final_line_kinds"
+      ]
+    },
+    {
+      "id": "R29",
+      "severity": "High",
+      "result": "fixed",
+      "scope": "Resolve nested and cyclic pointers in the selected document using the checkpointed graph. Missing or ambiguous targets are recorded.",
+      "tests": [
+        "test_reference_graph.test_missing_and_ambiguous_targets_and_depth",
+        "test_slice_navigation.test_long_range",
+        "test_round2_graph_regressions.test_original_identity_preserved_after_resume"
+      ]
+    },
+    {
+      "id": "R30",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Isolate registered requests. Serialize only competing sessions or requests and resolve the latest pending clarification once.",
+      "tests": [
+        "test_answer_graph.test_interruption_and_resume",
+        "test_slice_runtime.test_interrupted_checkpoint_is_consumed",
+        "test_slice_runtime.test_clarification_is_scoped_and_one_use",
+        "test_document_isolation.test_overlapping_case_requests_and_one_use_clarification",
+        "test_integrated_rereview.test_foreign_request_for_still_pending_turn_is_rejected",
+        "test_integrated_rereview.test_concurrent_direct_resumes_have_one_winner"
+      ]
+    },
+    {
+      "id": "R31",
+      "severity": "Medium",
+      "result": "fixed",
+      "scope": "Typed loaders normalize native Outlook mail and nested by-value attachments through the existing admission path.",
+      "tests": [
+        "test_process_email.test_two_emails_with_colliding_pages_stay_separate",
+        "test_slice_delivery.test_batch_preserves_quoted_from_and_counts_duplicate",
+        "test_slice_reconciliation.test_non_date_is_not_a_valid_envelope",
+        "test_reconciliation.test_native_msg_loader_and_malformed_refusal",
+        "test_process_email.test_native_outlook_attachments_are_scanned_stored_and_scoped",
+        "test_integrated_rereview.test_nested_msg_has_stable_identity_and_unique_multipart_boundaries"
+      ]
+    },
+    {
+      "id": "R32",
+      "severity": "Low",
+      "result": "fixed",
+      "scope": "Use a lossless recursive splitter and verify contiguous source spans before XML sweep and coordinate matching. Tables remain atomic.",
+      "tests": [
+        "test_correctness.test_c1_emits_one_continuation_with_page_tagged_locations",
+        "test_slice_runtime.test_long_native_units_reassemble",
+        "test_slice_boundaries.test_one_word_paragraph_keeps_one_copy_and_its_coordinate"
+      ]
+    },
+    {
+      "id": "R33",
+      "severity": "Low",
+      "result": "fixed",
+      "scope": "Typed tools expose totals and cursors without clipping source text.",
+      "tests": [
+        "test_answer_graph.test_typed_tools_and_cursors"
+      ]
+    },
+    {
+      "id": "R34",
+      "severity": "Low",
+      "result": "fixed",
+      "scope": "Account synchronously through a LangChain callback and the existing ledger. Offer redacted Chrome Trace Event export for a standard viewer without hosted tracing.",
+      "tests": [
+        "test_answer_graph.test_all_nodes_checked_math_and_replay",
+        "test_slice_navigation.test_context_exhaustion_never_certifies",
+        "test_reconciliation.test_budget_callbacks_update_once_and_fail_closed",
+        "test_reconciliation.test_portable_trace_has_no_source_text",
+        "test_integrated_rereview.test_duplicate_settlement_preserves_the_original_event"
+      ]
+    },
+    {
+      "id": "R35",
+      "severity": "Low",
+      "result": "fixed",
+      "scope": "Deterministic verification remains a graph step.",
+      "tests": [
+        "test_answer_graph.test_page_mismatch_retry_limit_and_hold"
+      ]
+    }
+  ],
+  "source_sha256": "1e5bac69c48f92fc0a7cc29bbfd596c6f8023c9ca51cdfe4838ede618c5ee1d3",
+  "commit": "2da368a37743035915e105a998717decdb2fe003",
+  "distinct_references": 218,
+  "full_log_sha256": "d86623ec72d33a2b16113810440f099f8a54ee3c93000a126cff80d5d7478865",
+  "status_note": "Implementation register. Independent review covered selected areas. See VALIDATION.md for scope.",
+  "delivery_checks": {
+    "audit": 218,
+    "audit_log_sha256": "d130a4fcce48c112d88a387e745d2b142acfd2e8a1cd065adca2fdfb586fda90",
+    "focused": 162,
+    "focused_log_sha256": "5a3827afcef079ac95c363a368f5b582266157a0ae76544bbeba8814e9829394",
+    "overlap": 14
+  }
+}
